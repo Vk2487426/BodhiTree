@@ -1,0 +1,1302 @@
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (38, 29, 67) (43, 36, 79)",
+    "opts": [
+      "(59, 28, 77)",
+      "(47, 35, 82)",
+      "(34, 47, 83)",
+      "(51, 39, 70)"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B ((47, 35, 82))."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "The second number in the given number-pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) is/are followed in all the number-pairs, except one. Find that odd number-pair.",
+    "opts": [
+      "(1984, 1505)",
+      "(2136, 1657)",
+      "(1805, 1326)",
+      "(1826, 1472)"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D ((1826, 1472))."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘DUST’ is coded as 16 and ‘EARTH’ is coded as 25. How will ‘MAN’ be coded in the same language?",
+    "opts": [
+      "12",
+      "9",
+      "6",
+      "36"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (9)."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "Select the Venn diagram that best illustrates the relationship between the following classes. Pens, Books, Erasers\n[[IMG:data/figs/fig_094d63534968.webp]]\n[[IMG:data/figs/fig_bf43aecdc154.webp]]\n[[IMG:data/figs/fig_e235fb5c90b3.webp]]\n[[IMG:data/figs/fig_ea1e976e356f.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_dd7494395fe5.webp]]",
+      "[[IMG:data/figs/fig_cb8f162d9a84.webp]]",
+      "[[IMG:data/figs/fig_b95c52f80525.webp]]",
+      "[[IMG:data/figs/fig_b3de2d3217d6.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. 1. Diamond 2. Dialogue 3. Dictator 4. Dialect 5. Diameter 6. Diagram",
+    "opts": [
+      "6, 4, 2, 1, 5, 3",
+      "4, 2, 6, 5, 1, 3",
+      "6, 4, 2, 5, 1, 3",
+      "6, 2, 4, 1, 5, 3"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (6, 4, 2, 5, 1, 3)."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "A paper is folded and cut as shown below. How will it appear when unfolded?\n[[IMG:data/figs/cgl23_s37_r_q06_stem.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_7bfa9434aefa.webp]]",
+      "[[IMG:data/figs/fig_42484fe64fd0.webp]]",
+      "[[IMG:data/figs/fig_8425947f0176.webp]]",
+      "[[IMG:data/figs/fig_0c55e69c132d.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that, when placed from left to right in the following blanks, will complete the letter-series. G _ A R E G L _ R _ G _ C _ E G L _ _ E\n[[IMG:data/figs/cgl23_s37_r_q07_stem.webp]]",
+    "opts": [
+      "L A E L R E R",
+      "K B E L R D R",
+      "K B E L R E R",
+      "L B E L R D R"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (L B E L R D R)."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? AJRX, CNXF, ERDN, ?, IZPD",
+    "opts": [
+      "GVKV",
+      "HVIT",
+      "GVJV",
+      "HVJV"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (GVJV)."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_7f2f356f3a33.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_70c7229653f4.webp]]",
+      "[[IMG:data/figs/fig_4abd3e10aeb5.webp]]",
+      "[[IMG:data/figs/fig_448a6750121d.webp]]",
+      "[[IMG:data/figs/fig_c7b52b6c2042.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "Select the Venn diagram that best represents the relationship between the following classes. Snakes, Crocodiles, Reptiles\n[[IMG:data/figs/fig_cafffd5518aa.webp]]\n[[IMG:data/figs/fig_c11bd5fb7b14.webp]]\n[[IMG:data/figs/fig_b54ea12f3f9c.webp]]\n[[IMG:data/figs/fig_1fd73d3886b6.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_eed8316862f5.webp]]",
+      "[[IMG:data/figs/fig_e222b7c3e04c.webp]]",
+      "[[IMG:data/figs/fig_f1756391b012.webp]]",
+      "[[IMG:data/figs/fig_e0af6df1344d.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. (4, 2, 6) (9, 3, 9) (24, 6, ?) (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)",
+    "opts": [
+      "10",
+      "15",
+      "8",
+      "12"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (12)."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+    "opts": [
+      "[[IMG:data/figs/fig_b68e5142e7ee.webp]]",
+      "[[IMG:data/figs/fig_3367853ba86a.webp]]",
+      "[[IMG:data/figs/fig_fb3eaaaf31a4.webp]]",
+      "[[IMG:data/figs/fig_6a5f94b0bc4f.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "Which of the following interchanges of signs would make the given equation correct? 110 ÷ 20 + 5 × 13 – 9 = 153",
+    "opts": [
+      "– and ×",
+      "+ and –",
+      "× and ÷",
+      "÷ and +"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (÷ and +)."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_f9a881080c7f.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_357212afcf46.webp]]",
+      "[[IMG:data/figs/fig_4f04ecd7c4e7.webp]]",
+      "[[IMG:data/figs/fig_8060b7371da9.webp]]",
+      "[[IMG:data/figs/fig_21514a2a21d4.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "If ‘+’ means ‘division’, ‘−’ means ‘multiplication’, ‘÷’ means ‘subtraction’ and ‘×’ means ‘addition’, then what is the value of the following expression? 805 + 23 ÷ 4 − 6 × 2",
+    "opts": [
+      "13",
+      "32",
+      "25",
+      "29"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (13)."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "Looking at the family picture, Sneha said, “She is my brother’s wife’s son’s father’s mother-in-law’s only daughter.’ How is the girl in the photo related to Sneha?",
+    "opts": [
+      "Brother’s wife",
+      "Daughter-in-law",
+      "Sister",
+      "Mother"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Brother’s wife)."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_8826733302cc.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_d476fe03e8e5.webp]]",
+      "[[IMG:data/figs/fig_4a31e572d733.webp]]",
+      "[[IMG:data/figs/fig_2775b31cd62a.webp]]",
+      "[[IMG:data/figs/fig_16b04556dc44.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (17, 26, 37) (170, 197, 226)",
+    "opts": [
+      "(45, 52, 105)",
+      "(16, 28, 36)",
+      "(48, 63, 80)",
+      "(52, 65, 83)"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ((48, 63, 80))."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Ringworm : Skin :: Tapeworm : ?",
+    "opts": [
+      "Lungs",
+      "Heart",
+      "Blood",
+      "Intestine"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Intestine)."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_28ca8ccedc60.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_d73d07238cc4.webp]]",
+      "[[IMG:data/figs/fig_9de1b57317b5.webp]]",
+      "[[IMG:data/figs/fig_7e628e5e332f.webp]]",
+      "[[IMG:data/figs/fig_cb1fd263dfe2.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_b5c4abc14a2f.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_a71cc32b6d04.webp]]",
+      "[[IMG:data/figs/fig_3cc163f5e2f4.webp]]",
+      "[[IMG:data/figs/fig_8d0edcf65786.webp]]",
+      "[[IMG:data/figs/fig_7506b07e9a3c.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "Three of the following four letter-clusters are alike in a certain way and one is different. Pick the odd one out.",
+    "opts": [
+      "FJU",
+      "CGX",
+      "KNP",
+      "IMR"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (KNP)."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (39, 65), (63, 105)",
+    "opts": [
+      "(66, 165)",
+      "(72, 180)",
+      "(96, 160)",
+      "(84, 155)"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ((96, 160))."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘BOOK’ is written as ‘325’, ‘READ’ is written as ‘400’. How will ‘ABLE’ be written in that language?",
+    "opts": [
+      "438",
+      "445",
+      "440",
+      "442"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (440)."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. GPK : MSI : : RHT : VKT :: IDW : ?\n[[IMG:data/figs/cgl23_s37_r_q25_stem.webp]]",
+    "opts": [
+      "KGY",
+      "YIK",
+      "YGK",
+      "ZHL"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (YGK)."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "In T20 cricket matches, a bowler can bowl a maximum of _______.",
+    "opts": [
+      "7 overs",
+      "4 overs",
+      "6 overs",
+      "5 overs"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (4 overs)."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "A natural process of mechanical disintegration and or chemical decomposition of the rocks of the crust of the Earth by certain physical and chemical agencies of the atmosphere is known as:",
+    "opts": [
+      "weathering",
+      "watering of rocks",
+      "mew rock formation",
+      "solidification of rocks"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (weathering)."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "Which institution launched the Self-Help Group – Bank Linkage Programme in 1992-93?",
+    "opts": [
+      "SIDBI",
+      "NABARD",
+      "IDBI",
+      "SBI"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (NABARD)."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "According to the Census of India 2011, which state of India has the highest Hindu population percentage of the total population?",
+    "opts": [
+      "Himachal Pradesh",
+      "Odisha",
+      "Chhattisgarh",
+      "Madhya Pradesh"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Himachal Pradesh)."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "In which year India won gold in men’s hockey in the Olympic games?",
+    "opts": [
+      "1988",
+      "1984",
+      "1992",
+      "1980"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (1980)."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "The compound in which a hydroxy group, -OH, is attached to a saturated carbon atom which has two other carbon atoms attached to it is called:",
+    "opts": [
+      "primary alcohol",
+      "tertiary alcohol",
+      "aldehyde",
+      "secondary alcohol"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (secondary alcohol)."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "Which of the following is mentioned in the Preamble of the Constitution of India?",
+    "opts": [
+      "Liberty of thought, expression, belief, faith and worship",
+      "Justice, social, economic and administrative",
+      "Fraternity assuring human dignity",
+      "Equality of status and employment"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Liberty of thought, expression, belief, faith and worship)."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "In September 2022, who among the following was appointed as Chief of Defence Staff (CDS) of India?",
+    "opts": [
+      "General Dalbir Singh Suhag",
+      "Lt General Anil Chauhan (Retired)",
+      "General Manoj Pande",
+      "General Manoj Mukund Naravane"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Lt General Anil Chauhan (Retired))."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "Name the longest highway single-tube tunnel that reduces the travel time and overall distance between Manali and Keylong.",
+    "opts": [
+      "Jawahar Tunnel",
+      "Karbude Tunnel",
+      "Natuwadi Tunnel",
+      "Atal Tunnel"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Atal Tunnel)."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "In February 2022, West Bengal government launched an open-air classroom programme for students from Class 1 to 7, by the name ________.",
+    "opts": [
+      "Shiksha Abhiyan",
+      "Paray Shikshalaya",
+      "Samagra Shiksha",
+      "SHREYAS"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Paray Shikshalaya)."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "Which actinide, discovered by Glenn T Seaborg in 1940, is used as a heat source for sensitive electrical components in satellites as well as a power source for satellites?",
+    "opts": [
+      "Americium",
+      "Curium",
+      "Nobelium",
+      "Plutonium"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Plutonium)."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "The Gulf of Khambhat, the Gulf of Kutch and Sundarbans region provide ideal conditions for utilising _________ energy in India.",
+    "opts": [
+      "solar",
+      "thermal",
+      "wind",
+      "tidal"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (tidal)."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "The Jagannath Temple in Puri depicts which Indian classical dance form?",
+    "opts": [
+      "Kathak",
+      "Odissi",
+      "Kuchipudi",
+      "Bharatanatyam"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Odissi)."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "The Lomas Rishi cave which is a manmade cave is located in which state of India?",
+    "opts": [
+      "Madhya Pradesh",
+      "Bihar",
+      "Karnataka",
+      "Maharashtra"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Bihar)."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "Which of the following organisations was established in 1885?",
+    "opts": [
+      "Communist Party of India",
+      "Muslim League",
+      "Indian National Congress",
+      "East India Organization"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Indian National Congress)."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "Who among the following revolted against Balban, Sultan of Delhi, and declared himself as an independent ruler of Bengal in 1279?",
+    "opts": [
+      "Tughril Beg",
+      "Muhammad Khan",
+      "Nasir-ud-din Mahmud",
+      "Bughra Khan"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Tughril Beg)."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "Identify an endoparasite found in animals.",
+    "opts": [
+      "Pleurobrachia",
+      "Ctenoplana",
+      "Adamsia",
+      "Flatworms"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Flatworms)."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "Who among the following served the shortest tenure as the Prime Minister of India?",
+    "opts": [
+      "IK Gujral",
+      "HD Deva Gowda",
+      "Chandra Shekhar",
+      "VP Singh"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Chandra Shekhar)."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "The characteristic garlicky odour of garlic is due to _________.",
+    "opts": [
+      "sulphur",
+      "iodine",
+      "copper",
+      "chlorine"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (sulphur)."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "Commercialisation of agriculture is an indication of ___________.",
+    "opts": [
+      "consumer surplus",
+      "income surplus",
+      "producers’ surplus",
+      "marketable surplus"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (marketable surplus)."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "The first day of the Tamil calendar on 14 April is celebrated as________.",
+    "opts": [
+      "Onam",
+      "Mahamaham",
+      "Puthandu",
+      "Pongal"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Puthandu)."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "Padma Shri, Padma Bhushan and Padma Vibushan awardee, Guru Kelucharan Mohapatra, was instrumental in reviving which of the following classical dances?",
+    "opts": [
+      "Odissi",
+      "Kuchipudi",
+      "Manipuri",
+      "Bharatanatyam"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Odissi)."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "Who among the following wrote ‘Anand Math’ from where India’s National song ‘Vande Mataram’ has been taken?",
+    "opts": [
+      "Rabindranath Tagore",
+      "Abanindranath Tagore",
+      "Bankim Chandra Chatterjee",
+      "Mohammad Iqbal"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Bankim Chandra Chatterjee)."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "Ricky Kej won his third Grammy award in 2023 for which of the following albums?",
+    "opts": [
+      "Ballad of Maya",
+      "Divine Tides",
+      "Winds of Samsara",
+      "Mann Mein Aman"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Divine Tides)."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "Who among the following IPS officers in 2023 is one of the first women officers to become the Director General of police in Punjab?",
+    "opts": [
+      "Meera Chadha Borwankar",
+      "Aparajita Rai",
+      "Shashi Prabha Dwivedi",
+      "Ruveda Salam"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Shashi Prabha Dwivedi)."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "If A, B and C can do a work in 6 days, 9 days and 11 days, respectively, then, working together, how many days will they take to do the work?",
+    "opts": [
+      "[[IMG:data/figs/fig_5ea1ea9e43db.webp]]",
+      "[[IMG:data/figs/fig_91f3cb59c24a.webp]]",
+      "[[IMG:data/figs/fig_69e1b0cb5375.webp]]",
+      "[[IMG:data/figs/fig_4a572bec1b61.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_7f700f80e22b.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_2c793ffc098b.webp]]",
+      "[[IMG:data/figs/fig_fa97c335d26c.webp]]",
+      "[[IMG:data/figs/fig_49471f7d2534.webp]]",
+      "[[IMG:data/figs/fig_d36ef80938f6.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "A hemispherical bowl has a radius of 7 cm. It is to be painted from inside as well as outside. Find the cost of painting it at the rate of ₹40 per 20 cm2 ? (Take thickness of the bowl as negligible).",
+    "opts": [
+      "[[IMG:data/figs/fig_1d8272bf9b3e.webp]]",
+      "[[IMG:data/figs/fig_8c8f2d803f26.webp]]",
+      "[[IMG:data/figs/fig_43420e370779.webp]]",
+      "[[IMG:data/figs/fig_288252df0372.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "Sohan and Amit started a car race from the same point in the same direction and at the same time on a circular track of length 1125 m with speeds of 36 km/h and 54 km/h, respectively. After how much time (in seconds) will they meet for the first time since the start of the race?",
+    "opts": [
+      "215",
+      "225",
+      "210",
+      "220"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (225)."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "On selling a painting at ₹1,498, the gain is 25% more than the loss incurred on selling it at ₹1,300. In order to gain 25%, the selling price will be:",
+    "opts": [
+      "₹1,388",
+      "₹1,335",
+      "₹1,755",
+      "₹1,735"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (₹1,735)."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_3acc469913f2.webp]]",
+    "opts": [
+      "35",
+      "47",
+      "67",
+      "56"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (67)."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_3852de31dcf0.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_a9d54ebeb5d0.webp]]",
+      "[[IMG:data/figs/fig_7ad36ffaf475.webp]]",
+      "[[IMG:data/figs/fig_2e10058e95d5.webp]]",
+      "[[IMG:data/figs/fig_11a2c0e57e08.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "Two motorists start together to travel to a certain destination, one at the speed of 4 km/h and the other at the speed of 6 km/h. Find the distance travelled by them (in km) if the motorist travelling at 4 km/h arrives half an hour after the other motorist.",
+    "opts": [
+      "8",
+      "5",
+      "4",
+      "6"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (6)."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "If $2x + 3y = 16$ and xy = 9, then find 8x3 + 27y3.",
+    "opts": [
+      "1504",
+      "2980",
+      "2189",
+      "1980"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (1504)."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_a5052f7869dd.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_230693553a6e.webp]]",
+      "[[IMG:data/figs/sopt_445c543dc071.webp]]",
+      "[[IMG:data/figs/sopt_6b6e641547ff.webp]]",
+      "[[IMG:data/figs/sopt_c2d322d18b8d.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "Rini has mixed two colours ‘C1’ and ‘C2’ in the ratio 2 : 3. If the rate of the colour ‘C1’ is ₹500 per unit and she is selling the mixture of the two colours at ₹650 per unit at breakeven price, then what is the rate (in ₹) per unit of the second colour, that is, ‘C2’?",
+    "opts": [
+      "750",
+      "725",
+      "760",
+      "765"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (750)."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "The difference between the cubes of two given natural numbers is 6272, while the positive difference between the two given numbers is 8. What is the sum of the cubes of the two given numbers?",
+    "opts": [
+      "9684",
+      "8000",
+      "9600",
+      "9728"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (9728)."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_c6b394c038ec.webp]]",
+    "opts": [
+      "½r2",
+      "2r2",
+      "3r2",
+      "2.5r2"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (2.5r2)."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_a90bbc8725d8.webp]]",
+    "opts": [
+      "18 cm",
+      "16 cm",
+      "14 cm",
+      "20 cm"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (18 cm)."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "Ashok and Anil undertake to do a piece of work for ₹4,500. Ashok alone could do the work in the 8 days and Anil in 12 days. With the assistance of Amar, they finished the work in 4 days. What is the share of Amar?",
+    "opts": [
+      "₹2,250",
+      "₹2,500",
+      "₹1,500",
+      "₹750"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (₹750)."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "Which of the following is the smallest ratio?",
+    "opts": [
+      "[[IMG:data/figs/fig_1df48f029135.webp]]",
+      "[[IMG:data/figs/fig_d50c4fffa566.webp]]",
+      "[[IMG:data/figs/fig_b596db9d5022.webp]]",
+      "[[IMG:data/figs/fig_58073ae64fc1.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_f680dc94e47b.webp]]",
+    "opts": [
+      "₹2,610",
+      "₹2,640",
+      "₹2,630",
+      "₹2,600"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (₹2,640)."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "Find the value. 80.40 ÷20 - (-4.02) + 2.06 = _______.",
+    "opts": [
+      "8.2",
+      "10.2",
+      "10.1",
+      "9.8"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (10.1)."
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "Which of the following is the smallest 5-digits number that is exactly divisible by 526?",
+    "opts": [
+      "11046",
+      "10520",
+      "10516",
+      "10426"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (10520)."
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "If $x + y = 25$ and xy = 20, then find the value of x3 + y3 .",
+    "opts": [
+      "14152",
+      "13125",
+      "13152",
+      "14125"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (14125)."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_9f23d46db41f.webp]]",
+    "opts": [
+      "14 cm",
+      "18 cm",
+      "16 cm",
+      "15 cm"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (15 cm)."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_4452c6f4c6e5.webp]]",
+    "opts": [
+      "Class IX",
+      "Class X",
+      "Class VII",
+      "Class VIII"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Class VII)."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "A shopkeeper gives a 12% additional discount on the discounted price, after giving an initial discount of 25% on the labelled price of a radio. If the final selling price of the radio is ₹792, then what is its labelled price (in ₹)?",
+    "opts": [
+      "2330",
+      "1320",
+      "1200",
+      "1980"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (1200)."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "If the price of petrol is increased by 81%, by what percentage should the consumption of petrol be decreased by the consumer if the expenditure on petrol remains unchanged? (Correct to two decimal places)",
+    "opts": [
+      "[[IMG:data/figs/fig_a7e158043451.webp]]",
+      "[[IMG:data/figs/fig_6f63343abffa.webp]]",
+      "[[IMG:data/figs/fig_82aee955a6cb.webp]]",
+      "[[IMG:data/figs/fig_5cf90914ab40.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_aceecbc32131.webp]]",
+    "opts": [
+      "3.5",
+      "2.5",
+      "3.75",
+      "3"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (3.75)."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Robbust",
+      "Oligopoly",
+      "Xylophone",
+      "Zenith"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Robbust)."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Trivial",
+    "opts": [
+      "Significant",
+      "Huge",
+      "Light",
+      "Heavy"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Significant)."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word.\nI __object__ the false claims made against me.",
+    "opts": [
+      "restore",
+      "assent",
+      "ease",
+      "ascertain"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (assent)."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word.\nThe village fair was cancelled due to __incessant__ rains.",
+    "opts": [
+      "Daily",
+      "Sporadic",
+      "Insistent",
+      "Continual"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Sporadic)."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A.It is not a walker’s paradise. So walking is not a fashionable pastime here. B.London is known for its hectic face, frenzied movements, high decibels and dust kicked by the speeding vehicles. C.On the contrary, life in the countryside is laid back and easy paced. Unless it is raining, people set out for walk. D.For these reasons, Max never went out for a walk, nor did anyone ask him to accompany.",
+    "opts": [
+      "BADC",
+      "ADCB",
+      "CADB",
+      "DCAB"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (BADC)."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the italicised group of words in the given sentence. The prime minister paid tributes to the martyrs by laying circular arrangement of flowers.",
+    "opts": [
+      "posies",
+      "buds",
+      "bouquets",
+      "wreaths"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (wreaths)."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. Hard nut to crack",
+    "opts": [
+      "To bid farewell",
+      "A situation that can be altered",
+      "A problem difficult to solve",
+      "To leave an effect"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (A problem difficult to solve)."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Parts of the following sentence have been given as options. Select the option that contains an error. My younger brother were attending a short-term computer course these days.",
+    "opts": [
+      "were attending",
+      "My younger brother",
+      "these days",
+      "a short-term computer course"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (were attending)."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Memory",
+    "opts": [
+      "Oblivion",
+      "Suppress",
+      "Retrospection",
+      "Impart"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Oblivion)."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nHe __described about the scenery__ yesterday.",
+    "opts": [
+      "described the scenery",
+      "described about the scenary",
+      "describe the scenery",
+      "describing about the scenery"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (described the scenery)."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. Sanyukta has to bake fifty-one cakes for the anniversary party.",
+    "opts": [
+      "Fifty-one cakes will be baked by Sanyukta for the anniversary party.",
+      "Fifty-one cakes had to be baken by Sanyukta for the anniversary party.",
+      "Fifty-one cakes has to be baked by Sanyukta for the anniversary party.",
+      "Fifty-one cakes have to be baked by Sanyukta for the anniversary party."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Fifty-one cakes have to be baked by Sanyukta for the anniversary party.)."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. The government's recent efforts have concentrated on strengthening these ties. B. The textile industry in India is one of the country's oldest, stretching back several centuries. C. The textile business is immensely diverse, with hand-spun and hand-woven textiles at one end of the spectrum and capital-intensive modern mills at the other. D. Its tight ties to agriculture (for raw materials such as cotton) and the country's old history and traditions in terms of textiles set it apart from other sectors in the country.",
+    "opts": [
+      "ABCD",
+      "DABC",
+      "CBDA",
+      "BCDA"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (BCDA)."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Select the most appropriate synonym for the highlighted word. This is credible information provided by the informer.",
+    "opts": [
+      "digestible",
+      "commendable",
+      "dependable",
+      "detachable"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (dependable)."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Validity",
+      "Kaleidoscope",
+      "Animation",
+      "Submisive"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Submisive)."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Select the option that will improve the underlined part of the given sentence. In case no improvement is needed, select 'No improvement required' The stranger stood quietly for few moments.",
+    "opts": [
+      "For the few moments",
+      "No improvement required",
+      "For moments",
+      "For a few moments"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (For a few moments)."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Conceal",
+    "opts": [
+      "See",
+      "Reveal",
+      "Watch",
+      "Hide"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Reveal)."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. My father is reading the newspaper.",
+    "opts": [
+      "The newspaper happens to be read by my father.",
+      "My father likes reading the newspaper.",
+      "The newspaper was being read by my father.",
+      "The newspaper is being read by my father."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (The newspaper is being read by my father.)."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. The practice of writing dictionaries",
+    "opts": [
+      "Philology",
+      "Photography",
+      "Lexicography",
+      "Anthropology"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Lexicography)."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nI worked hard so __that I might success__ .",
+    "opts": [
+      "that I might successor",
+      "that I may success",
+      "that I might succeed",
+      "that I might successful"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (that I might succeed)."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Select the most appropriate idiom for the given underlined segment in the sentence.\nRiya always considers sincerity, devotion and dedication as the __highest priority__ of a good employee.",
+    "opts": [
+      "Ever and anon",
+      "Fair and square",
+      "First and foremost",
+      "Free and easy"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (First and foremost)."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe civil service is an integral part of the government and plays a crucial role in implementing policies and programmes that benefit the public. The **(1)________** of civil services is to ensure that the government is able to provide services to citizens in a timely and effective manner. Civil servants are responsible for a wide range of tasks, including **(2)________** the implementation of policies and programmes, managing budgets and providing advice to government officials. In order to perform their duties effectively, civil servants must have a deep understanding of government processes, as well as strong **(3)________** and analytical skills. They must also be able to communicate effectively with a wide range of stakeholders, including government officials, citizens and other organisations. To become a civil servant, individuals typically need to pass a rigorous exam and undergo extensive training. Once they are appointed, civil servants are expected to abide by a code of conduct that emphasises impartiality, integrity and **(4)________** in carrying out their duties. Despite the challenges and demands of civil service work, it can be a highly rewarding career path, providing opportunities to make a positive impact on society and improve the lives of citizens. Whether working in a local, state or federal government agency, civil servants play a vital role in **(5)________** democratic values and promoting the public good.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "function",
+      "mandate",
+      "defunct",
+      "recommendation"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (function)."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe civil service is an integral part of the government and plays a crucial role in implementing policies and programmes that benefit the public. The **(1)________** of civil services is to ensure that the government is able to provide services to citizens in a timely and effective manner. Civil servants are responsible for a wide range of tasks, including **(2)________** the implementation of policies and programmes, managing budgets and providing advice to government officials. In order to perform their duties effectively, civil servants must have a deep understanding of government processes, as well as strong **(3)________** and analytical skills. They must also be able to communicate effectively with a wide range of stakeholders, including government officials, citizens and other organisations. To become a civil servant, individuals typically need to pass a rigorous exam and undergo extensive training. Once they are appointed, civil servants are expected to abide by a code of conduct that emphasises impartiality, integrity and **(4)________** in carrying out their duties. Despite the challenges and demands of civil service work, it can be a highly rewarding career path, providing opportunities to make a positive impact on society and improve the lives of citizens. Whether working in a local, state or federal government agency, civil servants play a vital role in **(5)________** democratic values and promoting the public good.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "developing",
+      "promoting",
+      "escalating",
+      "managing"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (managing)."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe civil service is an integral part of the government and plays a crucial role in implementing policies and programmes that benefit the public. The **(1)________** of civil services is to ensure that the government is able to provide services to citizens in a timely and effective manner. Civil servants are responsible for a wide range of tasks, including **(2)________** the implementation of policies and programmes, managing budgets and providing advice to government officials. In order to perform their duties effectively, civil servants must have a deep understanding of government processes, as well as strong **(3)________** and analytical skills. They must also be able to communicate effectively with a wide range of stakeholders, including government officials, citizens and other organisations. To become a civil servant, individuals typically need to pass a rigorous exam and undergo extensive training. Once they are appointed, civil servants are expected to abide by a code of conduct that emphasises impartiality, integrity and **(4)________** in carrying out their duties. Despite the challenges and demands of civil service work, it can be a highly rewarding career path, providing opportunities to make a positive impact on society and improve the lives of citizens. Whether working in a local, state or federal government agency, civil servants play a vital role in **(5)________** democratic values and promoting the public good.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "accounting",
+      "interpersonal",
+      "technical",
+      "problem-solving"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (problem-solving)."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe civil service is an integral part of the government and plays a crucial role in implementing policies and programmes that benefit the public. The **(1)________** of civil services is to ensure that the government is able to provide services to citizens in a timely and effective manner. Civil servants are responsible for a wide range of tasks, including **(2)________** the implementation of policies and programmes, managing budgets and providing advice to government officials. In order to perform their duties effectively, civil servants must have a deep understanding of government processes, as well as strong **(3)________** and analytical skills. They must also be able to communicate effectively with a wide range of stakeholders, including government officials, citizens and other organisations. To become a civil servant, individuals typically need to pass a rigorous exam and undergo extensive training. Once they are appointed, civil servants are expected to abide by a code of conduct that emphasises impartiality, integrity and **(4)________** in carrying out their duties. Despite the challenges and demands of civil service work, it can be a highly rewarding career path, providing opportunities to make a positive impact on society and improve the lives of citizens. Whether working in a local, state or federal government agency, civil servants play a vital role in **(5)________** democratic values and promoting the public good.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "severity",
+      "efficiency",
+      "activism",
+      "popularity"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (efficiency)."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe civil service is an integral part of the government and plays a crucial role in implementing policies and programmes that benefit the public. The **(1)________** of civil services is to ensure that the government is able to provide services to citizens in a timely and effective manner. Civil servants are responsible for a wide range of tasks, including **(2)________** the implementation of policies and programmes, managing budgets and providing advice to government officials. In order to perform their duties effectively, civil servants must have a deep understanding of government processes, as well as strong **(3)________** and analytical skills. They must also be able to communicate effectively with a wide range of stakeholders, including government officials, citizens and other organisations. To become a civil servant, individuals typically need to pass a rigorous exam and undergo extensive training. Once they are appointed, civil servants are expected to abide by a code of conduct that emphasises impartiality, integrity and **(4)________** in carrying out their duties. Despite the challenges and demands of civil service work, it can be a highly rewarding career path, providing opportunities to make a positive impact on society and improve the lives of citizens. Whether working in a local, state or federal government agency, civil servants play a vital role in **(5)________** democratic values and promoting the public good.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "contextualising",
+      "lacking",
+      "upholding",
+      "mimicking"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (upholding)."
+  }
+]

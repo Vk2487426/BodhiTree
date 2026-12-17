@@ -1,0 +1,1302 @@
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "Which of the following letter-clusters will replace the question mark (?) in the given series? RLV, PNS, NPP, ?, JTJ",
+    "opts": [
+      "LRM",
+      "MSN",
+      "KTM",
+      "KQN"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (LRM)."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_30e9b1dcfca4.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_e3ecc79daa1f.webp]]",
+      "[[IMG:data/figs/fig_cfcdbee105f4.webp]]",
+      "[[IMG:data/figs/fig_0a3d1d7cd1f3.webp]]",
+      "[[IMG:data/figs/fig_7d3ee157723a.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (6, 22, 14) (8, 30, 19)",
+    "opts": [
+      "(7, 26, 17)",
+      "(12, 46, 27)",
+      "(4, 18, 11)",
+      "(9, 34, 22)"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ((4, 18, 11))."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_84397ea6f7a1.webp]]",
+    "opts": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (1)."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. 1. Lesage 2. Laudatory 3. Laureate 4. Latitude 5. Legacy 6. Laudanum 7. Launder",
+    "opts": [
+      "4, 6, 7, 3, 2, 1, 5",
+      "4, 6, 7, 2, 3, 1, 5",
+      "4, 6, 2, 3, 7, 1, 5",
+      "4, 6, 2, 7, 3, 5, 1"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (4, 6, 2, 7, 3, 5, 1)."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Bee : Beehive :: Dog : ?",
+    "opts": [
+      "Shed",
+      "Kennel",
+      "Pen",
+      "Stable"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Kennel)."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (63, 81, 7) (84, 49, 12)\n[[IMG:data/figs/cgl22_s12_r_q07_stem.webp]]",
+    "opts": [
+      "(99, 121, 9)",
+      "(76, 234, 12)",
+      "(12, 125, 56)",
+      "(78, 14, 56)"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ((99, 121, 9))."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are NOT related in the same way as are the numbers of the given set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding / substracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (22, 9, 198)",
+    "opts": [
+      "(26, 5, 130)",
+      "(19, 7, 133)",
+      "(28, 7, 196)",
+      "(17, 9, 157)"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D ((17, 9, 157))."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "In a certain code language, STEAMER is coded as 81, and CRUISE is coded as 75. How will SUBMARINE be coded in that language?",
+    "opts": [
+      "115",
+      "100",
+      "102",
+      "109"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (102)."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "By interchanging the given two signs and numbers which of the following equation will be correct? + and ×, 1 and 2",
+    "opts": [
+      "8 × 3 – 4 ÷ 2 + 1 = 7",
+      "2 × 3 – 8 ÷ 1 + 9 = 18",
+      "8 × 3 – 4 ÷ 2 + 1 = 3",
+      "2 × 3 – 8 ÷ 1 + 2 = 5"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (8 × 3 – 4 ÷ 2 + 1 = 3)."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_d952c7e11ca6.webp]]",
+    "opts": [
+      "11 and 6",
+      "6 and 4",
+      "4 and 12",
+      "3 and 4"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (3 and 4)."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "Select the odd group of numbers. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g.13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)",
+    "opts": [
+      "(90 –93 –96 )",
+      "(84 –87 –90 )",
+      "( 44–49 –52 )",
+      "(58 –61 –64 )"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (( 44–49 –52 ))."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'EDUCATION' is written as 'GFWCATKQP' and ‘PROFESSOR’ is written as ‘RTQFESUQT’. How will 'FACULTIES' be written in that language?\n[[IMG:data/figs/cgl22_s12_r_q13_stem.webp]]",
+    "opts": [
+      "HCEULTKGU",
+      "HCEULVKGU",
+      "HCEWNVKGU",
+      "HCEWLTIGU"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (HCEULTKGU)."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "Three of the following letter-clusters are alike in some manner and hence form a group. Which letter-cluster does not belong to that group?",
+    "opts": [
+      "IMRO",
+      "RDIX",
+      "QFJV",
+      "EQVK"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (QFJV)."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "Three Statements are given followed by Three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: All spoons are forks. All knives are forks. All forks are plates. Conclusions: I. All knives are plates. II. All plates are spoons. III. Some plates are knives.\n[[IMG:data/figs/cgl22_s12_r_q15_stem.webp]]",
+    "opts": [
+      "Both conclusions I and III follow.",
+      "All conclusions follow.",
+      "Both conclusions II and III follow.",
+      "Both conclusions I and II follow."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Both conclusions I and III follow.)."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? ?, 11, 35, 107, 323",
+    "opts": [
+      "8",
+      "5",
+      "4",
+      "3"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (3)."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_030127dddb6d.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_fa0be6ce0427.webp]]",
+      "[[IMG:data/figs/fig_1e0570b42527.webp]]",
+      "[[IMG:data/figs/fig_835586794443.webp]]",
+      "[[IMG:data/figs/fig_8780311d3bf9.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "Select the word-pair that best represents a similar relationship to the one expressed in the given pair of words. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word) Tailor : Sewing machine",
+    "opts": [
+      "Farmer : Plants",
+      "Police : Handcuffs",
+      "Electrician : Expensive",
+      "Scissors : Hair"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Police : Handcuffs)."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "A + B means ‘A is the father of B’ A – B means ‘A is the mother of B’ A @ B means ‘A is the son of B’ A # B means ‘A is the daughter of B’ If A # B – C @ D + E, then how is A related to E?",
+    "opts": [
+      "Sister-in-law",
+      "Sister",
+      "Mother",
+      "Daughter"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Sister)."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "Select the correct combination of mathematical signs to replace the * signs and balance the given equation. 66 * 6 * 12 * 3 * 15 = 12",
+    "opts": [
+      "×, −, ÷, +",
+      "÷, −, ×, +",
+      "+, −, ÷, ×",
+      "÷, ×, +, −"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (+, −, ÷, ×)."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_489040c3f8ff.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_fc329a097024.webp]]",
+      "[[IMG:data/figs/fig_13b17de6e2e1.webp]]",
+      "[[IMG:data/figs/fig_58aefccbecfb.webp]]",
+      "[[IMG:data/figs/fig_a8401ad1b718.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements. Statements: I. All P are Q. II. All R are Q. Conclusion: I. All Q are R. II. All P are R.",
+    "opts": [
+      "Both conclusions I and II follows",
+      "Only conclusion I follows",
+      "Neither conclusion follows",
+      "Only conclusion II follows"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Neither conclusion follows)."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_6076a7918faf.webp]]",
+    "opts": [
+      "USLK",
+      "USIK",
+      "USIP",
+      "UZIK"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (USIK)."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_11d24507ee53.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_392b887c3d05.webp]]",
+      "[[IMG:data/figs/fig_e5282afad0da.webp]]",
+      "[[IMG:data/figs/fig_6e683a9bc081.webp]]",
+      "[[IMG:data/figs/fig_e5fa931d5d57.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "If L × M means that L is the mother of M, L – M means that L is the father of M, L ÷ M means that L is the sister of M, then which of the following expression shows that P is the father of R?\n[[IMG:data/figs/cgl22_s12_r_q25_stem.webp]]",
+    "opts": [
+      "P – Q ÷ R",
+      "R – P × Q",
+      "P – Q × R",
+      "Q – P × R"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (P – Q ÷ R)."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "Which special knowledge or practical experience is NOT a condition for being nominated to Rajya Sabha by the President of India?",
+    "opts": [
+      "Literature",
+      "Eloquence",
+      "Science",
+      "Art"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Eloquence)."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "Who said the following words? “Sarfaroshi ki tamanna ab hamare dil me hai, dekhna hai zor kitna baazu-e-qaatil me hai”",
+    "opts": [
+      "Bhagat Singh",
+      "Subhash Chandra Bose",
+      "Ramprasad Bismil",
+      "Ras Bihari Bose"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Ramprasad Bismil)."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "Which French chemist was one of the first scientists to synthesise organic compounds such as formic acid, methane and acetylene from their elements?",
+    "opts": [
+      "Jacob Berzelius",
+      "Marcellin Berthelot",
+      "Auguste Laurent",
+      "Antoine Lavoisier"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Marcellin Berthelot)."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "Which of the following pairs of countries will host the 2023 FIFA Women’s World Cup?",
+    "opts": [
+      "New Zealand and Australia",
+      "New Zealand and Austria",
+      "Canada and Mexico",
+      "France and Canada"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (New Zealand and Australia)."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "Identify the animal that is NOT a non-chordate.",
+    "opts": [
+      "Arthropods",
+      "Repltiles",
+      "Porifera",
+      "Arachnids"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Repltiles)."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "The Mohiniyattam dance form originated from which state?",
+    "opts": [
+      "Kerala",
+      "Tamil Nadu",
+      "Maharashtra",
+      "Karnataka"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Kerala)."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "Ajmer became the suba headquarters under the ______.",
+    "opts": [
+      "Pallavas",
+      "Cholas",
+      "Delhi Sultanate",
+      "Mughals"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Mughals)."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "In which of the following cases did the Supreme Court of India pronounce the theory of the ‘Basic Structure’ of the Constitution?",
+    "opts": [
+      "Kesavananda Bharati Case, 1973",
+      "Swarn Singh Case, 1989",
+      "Minerva Mills Case, 1980",
+      "Golaknath Case, 1967"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Kesavananda Bharati Case, 1973)."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "Roquefortine C is found in:",
+    "opts": [
+      "chicken",
+      "Meat",
+      "cheese",
+      "Egg"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (cheese)."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "The arms Act which disallowed Indians from having arms was passed in ______.",
+    "opts": [
+      "1920",
+      "1925",
+      "1878",
+      "1855"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (1878)."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "Ugadi is celebrated in which of the following states?",
+    "opts": [
+      "Madhya Pradesh",
+      "Kerala",
+      "Andhra Pradesh",
+      "Himachal Pradesh"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Andhra Pradesh)."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "The body of the ______ is circular in cross-section, hence, the name roundworms. They may be free living, aquatic and terrestrial or parasitic in plants and animals.",
+    "opts": [
+      "Aschelminthes",
+      "Platyhelminthes",
+      "Mollusca",
+      "Ctenophores"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Aschelminthes)."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "Kagyed dance, a customary dance festival which is celebrated annually in Sikkim falls in which month?",
+    "opts": [
+      "December",
+      "May",
+      "October",
+      "August"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (December)."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "The headquarters of the National Institute of Oceanography of India is located at:",
+    "opts": [
+      "Hyderabad",
+      "New Delhi",
+      "Kanyakumari",
+      "Goa"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Goa)."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "Asiad is regulated by_________.",
+    "opts": [
+      "Olympic Council of Asia",
+      "Indian Olympic Council",
+      "International Olympic Council",
+      "Commonwealth Games Federation"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Olympic Council of Asia)."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "Which force is responsible for the motion of the moon around earth?",
+    "opts": [
+      "Centrifugal",
+      "Centripetal",
+      "Van der Waals",
+      "Frictional"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Centripetal)."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "Ravikirti was the court poet of which of the following dynasty ruler?",
+    "opts": [
+      "Cheras",
+      "Pallavas",
+      "Cholas",
+      "Chalukyas"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Chalukyas)."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "Who has been appointed as the Chief Executive Officer of NITI Aayog in June 2022?",
+    "opts": [
+      "Parameswaran Iyer",
+      "Avinash Kulkarni",
+      "Krishna Srinivasan",
+      "Vivek Kumar"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Parameswaran Iyer)."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "Achievement of self-reliance and removal of poverty were twin objectives of which five-year plan?",
+    "opts": [
+      "Fourth",
+      "Second",
+      "Fifth",
+      "Third"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Fifth)."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "For which year was Manna Dey honored with the Dadasaheb Phalke Award?",
+    "opts": [
+      "2001",
+      "2007",
+      "2015",
+      "2019"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (2007)."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "India’s First AI-powered, end-to-end digital Lok Adalat was launched in ________.",
+    "opts": [
+      "Madhya Pradesh",
+      "Gujarat",
+      "Uttar Pradesh",
+      "Rajasthan"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Rajasthan)."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "Who took oath as the 49th Chief Justice of India in August 2022?",
+    "opts": [
+      "Uday Umesh Lalit",
+      "Rajiv Ranjan",
+      "Sanjiv Kapoor",
+      "Ajay Kumar Sood"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Uday Umesh Lalit)."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "Dhuadhar falls originate from which of the following river?",
+    "opts": [
+      "Godavari",
+      "Narmada",
+      "Krishna",
+      "Mahanadi"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Narmada)."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "Unemployment arising due to mismatch between Job availability in the market and skills of available worker is called?",
+    "opts": [
+      "Frictional",
+      "Economical",
+      "Structural",
+      "Seasonal"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Structural)."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "The year whose prices are being used to calculate the real GDP is called ______.",
+    "opts": [
+      "fiscal year",
+      "base year",
+      "current year",
+      "constant year"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (base year)."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_2f97d90e1674.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_0d622c7ef718.webp]]",
+      "[[IMG:data/figs/fig_b438ba78cc5e.webp]]",
+      "[[IMG:data/figs/fig_4646a13d7954.webp]]",
+      "[[IMG:data/figs/fig_9695c0cc9595.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_9afd2bba342c.webp]]",
+    "opts": [
+      "Four",
+      "Three",
+      "One",
+      "Two"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Two)."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "In a $\\triangle ABC$, the median BE intersects AC at E. If BG=12 cm, where G is the centroid, then BE is equal to:",
+    "opts": [
+      "15 cm",
+      "16 cm",
+      "13 cm",
+      "18 cm"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (18 cm)."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_a41ce296ea7e.webp]]",
+    "opts": [
+      "294 cm2",
+      "284 cm2",
+      "216 cm2",
+      "256 cm2"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (294 cm2)."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_e0d22315f045.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_b67a7372274e.webp]]",
+      "[[IMG:data/figs/fig_4a51ef43aefb.webp]]",
+      "[[IMG:data/figs/fig_cfe14f4313ab.webp]]",
+      "[[IMG:data/figs/fig_eb6504beaaec.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_04cc5cb0a77a.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_e8fe4f3d208a.webp]]",
+      "[[IMG:data/figs/fig_b29c71b73773.webp]]",
+      "[[IMG:data/figs/fig_b5d3a7ec8ab0.webp]]",
+      "[[IMG:data/figs/fig_4d9c8f878fb8.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_a351e9a1e570.webp]]",
+    "opts": [
+      "[[IMG:data/figs/sopt_b68120d481a8.webp]]",
+      "[[IMG:data/figs/sopt_c6b4a5e7ea71.webp]]",
+      "[[IMG:data/figs/sopt_05972cabbe9b.webp]]",
+      "[[IMG:data/figs/sopt_fa55fb46152f.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "If the 8-digit number 123456xy is divisible by 8, then the total possible pairs of (x,y) are:",
+    "opts": [
+      "10",
+      "13",
+      "11",
+      "8"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (13)."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "A and B working separately can complete a piece of work in 10 and 16 days, respectively. If they work for a day alternately, with A beginning the work, in how many day(s) will the work be completed?",
+    "opts": [
+      "[[IMG:data/figs/fig_3203e7a23ff1.webp]]",
+      "[[IMG:data/figs/fig_433673bfe2bd.webp]]",
+      "[[IMG:data/figs/fig_2414663fd623.webp]]",
+      "[[IMG:data/figs/cgl22_s12_q_q09_opt3.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "A sum becomes ₹15,500 in 7 years on simple interest at the rate of 30 percent per annum. What is the total interest for the 7 years?",
+    "opts": [
+      "₹12,200",
+      "₹11,500",
+      "₹1,47,000",
+      "₹10,500"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (₹10,500)."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "A dishonest trader says to customers that he sells his goods at a cost price, but he uses a false weight and gains 12.5% as profit. How many grams does he use to weigh 1 kg?",
+    "opts": [
+      "850 g",
+      "880.5 g",
+      "888.8 g",
+      "900 g"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (888.8 g)."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "Two identical circles each of radius 30 cm intersect each other such that the circumference of each one passes through the centre of the other. What is the area of the intersecting region?",
+    "opts": [
+      "[[IMG:data/figs/fig_c0e6ec1f4b41.webp]]",
+      "[[IMG:data/figs/cgl22_s12_q_q12_opt1.webp]]",
+      "[[IMG:data/figs/fig_09f4285c6ca4.webp]]",
+      "[[IMG:data/figs/fig_c0a890b1dd54.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "If $x + y + z = 0$, then what is the value of ?",
+    "opts": [
+      "1",
+      "3",
+      "0",
+      "2"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (3)."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "Find the largest number of 3 digits divisible by 4 and 7.",
+    "opts": [
+      "990",
+      "970",
+      "980",
+      "960"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (980)."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_9fe6d63b2f76.webp]]",
+    "opts": [
+      "$\\sec A + \\tan A$",
+      "$\\sec A - \\tan A$",
+      "$\\csc A + \\cot A$",
+      "$\\csc A - \\cot A$"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ($\\csc A + \\cot A$)."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "In a 1200 m race, bike A beats bike B by 100 m. Bike B beats bike C by 100 m in a 600 m race. If bike A beats bike C by 30 sec in a 720 m race, then what is the speed of bike C?",
+    "opts": [
+      "[[IMG:data/figs/fig_93a4157d6127.webp]]",
+      "[[IMG:data/figs/fig_11bf753c4938.webp]]",
+      "[[IMG:data/figs/fig_c40dfb6eabf4.webp]]",
+      "[[IMG:data/figs/fig_7b628645f5fd.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "The table given below shows the number of players participating in two games in six different schools? What is the ratio of total number of players participating in game A to the total number of players participating in game B?\n[[IMG:data/figs/fig_9f9a9bc12430.webp]]",
+    "opts": [
+      "$117 : 77$",
+      "$67 : 116$",
+      "$116 : 57$",
+      "$77 : 117$"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D ($77 : 117$)."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "The area of a sector of a circle is 308cm2, with the central angle measuring $45^\\circ$. The radius of the circle is:",
+    "opts": [
+      "21 cm",
+      "7 cm",
+      "28 cm",
+      "14 cm"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (28 cm)."
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "What is the possible value of (a + b + c) – 3 , if a2 + b2 + c2 = 9 and ab + bc + ca = 8?",
+    "opts": [
+      "9",
+      "3",
+      "2",
+      "5"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (2)."
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "The marked price of a chair is ₹2,400, which is 20% above the cost price. If the chair is sold at a discount of 10% on marked price, what is the profit percentage?",
+    "opts": [
+      "[[IMG:data/figs/fig_206f4c391528.webp]]",
+      "[[IMG:data/figs/fig_3cfce6df1503.webp]]",
+      "[[IMG:data/figs/fig_d29e388fd0d3.webp]]",
+      "[[IMG:data/figs/fig_5b91b46cd54b.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_3791c634b5dc.webp]]",
+    "opts": [
+      "$5 : 4$",
+      "$3 : 4$",
+      "$4 : 5$",
+      "$4 : 3$"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ($5 : 4$)."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "With an average speed of 45 km/h, a train reaches its destination on time. If it goes with an average speed of 30 km/h, it is late by 15 minutes. The total journey is:",
+    "opts": [
+      "40.5 km",
+      "20.5 km",
+      "22.5 km",
+      "30.5 km"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (22.5 km)."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "The cost of apples is increased by 20% and then decreased by 20%. What is the net pecentage decrease?",
+    "opts": [
+      "6%",
+      "4%",
+      "3%",
+      "5%"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (4%)."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "(mx + n) is a factor of:",
+    "opts": [
+      "m2 x2 + 2mn + n2",
+      "m2 x2 + 2nx + n2",
+      "m2 x2 + 2mx + n2",
+      "m2 x2 + 2mnx + n2"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (m2 x2 + 2mnx + n2)."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_0c8130a65e0f.webp]]",
+    "opts": [
+      "423 ∶ 755",
+      "455 ∶ 268",
+      "$455 : 288$",
+      "321 ∶ 107"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ($455 : 288$)."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Parts of the following sentence have been given as options. Select the option that contains a grammatical error. If you don’t find any error, mark ‘No error’ as your answer. Amla juice / is rich with / Vitamin C. / no error",
+    "opts": [
+      "No error",
+      "Vitamin C.",
+      "Amla juice",
+      "is rich with"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (is rich with)."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. They hired her to increase sales, but her strategies failed to ____________.",
+    "opts": [
+      "move the needle",
+      "get a second wind",
+      "burn bridges",
+      "spill the beans"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (move the needle)."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Choose the incorrectly spelt word.",
+    "opts": [
+      "Pedestrian",
+      "Enervating",
+      "Irritating",
+      "Beguilling"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Beguilling)."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Select the correct passive voice form for the given sentence. Rashi was writing a letter to her husband.",
+    "opts": [
+      "A letter was been written by Rashi to her husband.",
+      "A letter were being written by Rashi to her husband.",
+      "A letter were been written by Rashi to her husband.",
+      "A letter was being written by Rashi to her husband."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (A letter was being written by Rashi to her husband.)."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. Sharp and direct",
+    "opts": [
+      "Anodyne",
+      "Zoonic",
+      "Acerbic",
+      "Acidic"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Acerbic)."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains an error. The newspaper reported / that it was a mystery / how the thieves enter / into the house.",
+    "opts": [
+      "into the house",
+      "how the thieves enter",
+      "that it was a mystery",
+      "The newspaper reported"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (how the thieves enter)."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Select the most appropriate collocating word to fill in the blank. I listened to him with________ attention.",
+    "opts": [
+      "vast",
+      "rapt",
+      "hefty",
+      "massive"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (rapt)."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Exemplary",
+    "opts": [
+      "Unsatisfactory",
+      "Flattering",
+      "Imitative",
+      "Desirable"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Unsatisfactory)."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. One who does something not professionally but for pleasure",
+    "opts": [
+      "Amateur",
+      "Mature",
+      "Professional",
+      "Immature"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Amateur)."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "Rearrange the parts of the sentence in correct order. The nanostructures on the P. with added, or \"doped,\" iron and phosphor Q. surface made of nickel selenide R. offers the high performance and stability S. that are needed for industrial-scale electrolysis",
+    "opts": [
+      "SPQR",
+      "QRSP",
+      "RPQS",
+      "QPRS"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (QPRS)."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Select the word that is OPPOSITE in meaning to the given word. Adversity",
+    "opts": [
+      "Penury",
+      "Fortune",
+      "Brilliance",
+      "Affliction"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Fortune)."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "The question below consists of a set of labeled sentences. Out of the four options given, select the most logical order of the sentences to form a coherent paragraph. P. The award is named after Alfred Nobel, the Swedish inventor of dynamite. Q. A Nobel Prize is an award that is given to someone whose work has benefitted society. R. This award is given in six categories, and medicine is one of those categories. S. This year Professors David Julius and Ardem Petapoutian have won this prize for medicine.",
+    "opts": [
+      "SQRP",
+      "QPRS",
+      "PQSR",
+      "SPQR"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (QPRS)."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in active voice. Let the farewell be bidden to our seniors.",
+    "opts": [
+      "Our seniors should bid farewell to us.",
+      "We should be bidden farewell by our seniors.",
+      "Our seniors should be bidden farewell.",
+      "Let us bid farewell to our seniors."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Let us bid farewell to our seniors.)."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Select the correct indirect form of the given sentence. Kavya said to her husband, “I don’t mind being a busy woman.”",
+    "opts": [
+      "Kavya told her husband that she had not mind being a busy woman.",
+      "Kavya told her husband that she do not mind being a busy woman.",
+      "Kavya told her husband that she did not mind being a busy woman.",
+      "Kavya said to her husband she did not mind being a busy woman."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Kavya told her husband that she did not mind being a busy woman.)."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the underlined group of words.\nAfter my father passed away, I used to look at a __series of stars__, trying to find the unknown.",
+    "opts": [
+      "Constellation",
+      "Caravan",
+      "Galaxy",
+      "Horde"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Constellation)."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Keen",
+    "opts": [
+      "Enthusiastic",
+      "Happy",
+      "Imitate",
+      "Wild"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Enthusiastic)."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the word ‘polite’ in the given sentence. The rude and insensitive murderer pleaded for mercy in the court.",
+    "opts": [
+      "Insensitive",
+      "Pleaded",
+      "Rude",
+      "Mercy"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Rude)."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Adopt",
+      "Acces",
+      "Abase",
+      "Abandon"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Acces)."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. The anchor gave us a _____ welcome, a pleasant smile and a bouquet on reaching the hotel.",
+    "opts": [
+      "warm",
+      "worth",
+      "winning",
+      "wonderful"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (warm)."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. The study of languages",
+    "opts": [
+      "Philosophy",
+      "Anthropology",
+      "Philology",
+      "Lexicography"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Philology)."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWe believe our value is in direct proportion to the value of our accomplishments. If we cannot accomplish certain results, we tend to feel **(1)________** about ourselves. Some of us try too hard and become workaholics and over-achievers. With a few genuine feelings of self-worth, we try to create some and prove that we are somebody by our successes and **(2)________**. Because our desire for perfection is so great, we **(3)________** to set unrealistic goals and place unreasonable demands on ourselves. Failing, rather than encouraging us to have realistic aspirations, only leads to a mere punishing round of self-blame and a resolve to drive ourselves harder next time. If we do not finally achieve our goals, we are **(4)________**; despite everything we have done, we still feel **(5)________** inside.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "high",
+      "better",
+      "low",
+      "good"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (low)."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWe believe our value is in direct proportion to the value of our accomplishments. If we cannot accomplish certain results, we tend to feel **(1)________** about ourselves. Some of us try too hard and become workaholics and over-achievers. With a few genuine feelings of self-worth, we try to create some and prove that we are somebody by our successes and **(2)________**. Because our desire for perfection is so great, we **(3)________** to set unrealistic goals and place unreasonable demands on ourselves. Failing, rather than encouraging us to have realistic aspirations, only leads to a mere punishing round of self-blame and a resolve to drive ourselves harder next time. If we do not finally achieve our goals, we are **(4)________**; despite everything we have done, we still feel **(5)________** inside.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "actions",
+      "obstacles",
+      "anxiety",
+      "achievements"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (achievements)."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWe believe our value is in direct proportion to the value of our accomplishments. If we cannot accomplish certain results, we tend to feel **(1)________** about ourselves. Some of us try too hard and become workaholics and over-achievers. With a few genuine feelings of self-worth, we try to create some and prove that we are somebody by our successes and **(2)________**. Because our desire for perfection is so great, we **(3)________** to set unrealistic goals and place unreasonable demands on ourselves. Failing, rather than encouraging us to have realistic aspirations, only leads to a mere punishing round of self-blame and a resolve to drive ourselves harder next time. If we do not finally achieve our goals, we are **(4)________**; despite everything we have done, we still feel **(5)________** inside.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "crave",
+      "come",
+      "wish",
+      "tend"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (tend)."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWe believe our value is in direct proportion to the value of our accomplishments. If we cannot accomplish certain results, we tend to feel **(1)________** about ourselves. Some of us try too hard and become workaholics and over-achievers. With a few genuine feelings of self-worth, we try to create some and prove that we are somebody by our successes and **(2)________**. Because our desire for perfection is so great, we **(3)________** to set unrealistic goals and place unreasonable demands on ourselves. Failing, rather than encouraging us to have realistic aspirations, only leads to a mere punishing round of self-blame and a resolve to drive ourselves harder next time. If we do not finally achieve our goals, we are **(4)________**; despite everything we have done, we still feel **(5)________** inside.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "glad",
+      "disappointed",
+      "flattered",
+      "protected"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (disappointed)."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWe believe our value is in direct proportion to the value of our accomplishments. If we cannot accomplish certain results, we tend to feel **(1)________** about ourselves. Some of us try too hard and become workaholics and over-achievers. With a few genuine feelings of self-worth, we try to create some and prove that we are somebody by our successes and **(2)________**. Because our desire for perfection is so great, we **(3)________** to set unrealistic goals and place unreasonable demands on ourselves. Failing, rather than encouraging us to have realistic aspirations, only leads to a mere punishing round of self-blame and a resolve to drive ourselves harder next time. If we do not finally achieve our goals, we are **(4)________**; despite everything we have done, we still feel **(5)________** inside.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "empty",
+      "satisfied",
+      "honoured",
+      "lively"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (empty)."
+  }
+]

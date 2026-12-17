@@ -1,0 +1,1302 @@
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "Which two numbers, from amongst the given options, should be interchanged to make the given equation correct? 72 + ( 7 × 8 ) – ( 126 ÷ 14 ) – ( 4 )2 = 150",
+    "opts": [
+      "14 and 7",
+      "8 and 4",
+      "7 and 4",
+      "72 and 126"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (14 and 7)."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "Three statements are given followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: All books are pencils. Some pencils are pens. All pens are erasers. Conclusions: I. Some erasers are pencils. II. All pens are books. III. Some erasers are pens.",
+    "opts": [
+      "All conclusions follow.",
+      "Only conclusions I and III follow.",
+      "Only conclusions I and II follow.",
+      "Only conclusions II and III follow."
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Only conclusions I and III follow.)."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "By Interchanging the given two numbers which of the following equation will be correct? 7 and 4",
+    "opts": [
+      "4 × 3 + 7 – 9 ÷ 3 = 20",
+      "4 – 7 + 6 ÷ 2 × 3 = 12",
+      "7 + 4 × 2 – 6 ÷ 2 = 17",
+      "7 + 5 × 2 – 4 ÷ 1 = 9"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (4 – 7 + 6 ÷ 2 × 3 = 12)."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. TMT, ZOB, FQJ, LSR, ?",
+    "opts": [
+      "RUZ",
+      "RZQ",
+      "RYO",
+      "RZO"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (RUZ)."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_e4a2b3c1d9bc.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_a56febadc04f.webp]]",
+      "[[IMG:data/figs/fig_6bbad85cd5e9.webp]]",
+      "[[IMG:data/figs/fig_bfaf350d1d27.webp]]",
+      "[[IMG:data/figs/fig_e0482c23913d.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_4e2d689bc3d5.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_8e7a9fb77a1f.webp]]",
+      "[[IMG:data/figs/fig_7d6ec0ac1183.webp]]",
+      "[[IMG:data/figs/fig_63b77a0ed366.webp]]",
+      "[[IMG:data/figs/fig_328b9b6094f4.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "Which number will replace the question mark (?) in the following series? 729, 243, ?, 27, 9, 3",
+    "opts": [
+      "36",
+      "81",
+      "78",
+      "54"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (81)."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements. Statements: I. All colour are small. II. No small are big. Conclusion: I. All small are colour. II. Some small are colour. III. All big are colour.\n[[IMG:data/figs/cgl22_s14_r_q08_stem.webp]]",
+    "opts": [
+      "Only conclusion II follows",
+      "Both conclusions I and II follows",
+      "Neither conclusion follows",
+      "Only conclusion III follows"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Only conclusion II follows)."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g., 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed). (5 : 25 : 30) (16 : 256 : 272)",
+    "opts": [
+      "(15 : 225 : 230)",
+      "(13 : 169 : 182)",
+      "(9 : 81 : 109)",
+      "(19 : 361 : 381)"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B ((13 : 169 : 182))."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "Based on the position in the English alphabetical order, three of the following letter-clusters are alike in some manner and one is different. Select the odd letter-cluster.",
+    "opts": [
+      "PNJH",
+      "JHDB",
+      "TRNL",
+      "ZWSQ"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (ZWSQ)."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "In the following question, four number pairs are given. In each pair the number on left side of (–) is related to the number of the right side of (–) with some Logic/Rule/Relation. Three pairs are similar on basis of same Logic/Rule/Relation. Select the odd one out from the given alternatives. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g.13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)",
+    "opts": [
+      "18 – 76",
+      "10 – 44",
+      "8 – 36",
+      "12 – 50"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (12 – 50)."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_de15c6aec508.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_3ec310c592f3.webp]]",
+      "[[IMG:data/figs/fig_138b8ad2acd2.webp]]",
+      "[[IMG:data/figs/fig_ef4f2fb8fa95.webp]]",
+      "[[IMG:data/figs/fig_95defe41cb59.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "A & B means ‘A is the wife of B’ A # B means ‘A is the father of B’ A @ B means ‘A is the son B’ A % B means ‘A is the husband of B’ A + B means ‘A is the mother of B’ If A & B # C & D @ E % F + G, then how is D related to G?\n[[IMG:data/figs/cgl22_s14_r_q13_stem.webp]]",
+    "opts": [
+      "Son-in-law",
+      "Son",
+      "Father",
+      "Brother"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Brother)."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'OXYGEN' is written as ‘QZAIGP’ and ‘MIND’ is written as ‘OKPF’. how will 'DOCTOR' be written in that language?",
+    "opts": [
+      "FQEUPS",
+      "FQEVQT",
+      "EQDUPS",
+      "EQEVQT"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (FQEVQT)."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fourth term in the same way as the first term is related to the second term and the fifth term is related to the sixth term. 729 : 90 :: ? : 56 :: 512 : 72\n[[IMG:data/figs/cgl22_s14_r_q15_stem.webp]]",
+    "opts": [
+      "343",
+      "323",
+      "335",
+      "352"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (343)."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_71951ce3ad45.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_d42e930af666.webp]]",
+      "[[IMG:data/figs/fig_a2b4ac1292d5.webp]]",
+      "[[IMG:data/figs/fig_617fdc24dea5.webp]]",
+      "[[IMG:data/figs/fig_018dbad3dca8.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "By interchanging the given two signs and numbers which of the following equation will be not correct? ÷ and ×, 1 and 3",
+    "opts": [
+      "6 + 4 – 9 × 3 ÷ 1 = –17",
+      "6 ÷ 3 – 1 + 4 × 2 = 5",
+      "5 – 8 × 3 + 9 ÷ 1 = 24",
+      "4 × 3 – 1 + 8 ÷ 2 = 9"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (4 × 3 – 1 + 8 ÷ 2 = 9)."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'STAR’ is coded as '92678' and 'FLAG' is coded as '20261521'. How will 'LOGO' be coded in that language?",
+    "opts": [
+      "12221214",
+      "15122012",
+      "12201325",
+      "12201215"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (12201215)."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "If A ÷ B means that A is the mother of B, A – B means that A is the father of B, A + B means that A is the sister of B, then which of the following expression shows that P is the mother of R?",
+    "opts": [
+      "P – R + Q",
+      "P + Q – R",
+      "Q + P – R",
+      "P ÷ Q + R"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (P ÷ Q + R)."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. AREA : BRFA :: BABY : CACY :: GOLD : ?",
+    "opts": [
+      "HOMD",
+      "HOME",
+      "IOMD",
+      "HOND"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (HOMD)."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 17 : 4607 :: 11 : ? :: 23 : 11615",
+    "opts": [
+      "1440",
+      "1463",
+      "1572",
+      "1199"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (1199)."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_8ccaba2b84aa.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_931551bf4ac0.webp]]",
+      "[[IMG:data/figs/fig_b669de70149f.webp]]",
+      "[[IMG:data/figs/fig_2c0c7cbdf661.webp]]",
+      "[[IMG:data/figs/fig_b7ea0166d7eb.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. 1- Accusable 2- Acerbity 3- Accursed 4- Acetify 5- Accuser",
+    "opts": [
+      "3, 1, 5, 2, 4",
+      "1, 3, 5, 4, 2",
+      "1, 3, 5, 2, 4",
+      "3, 1, 5, 4, 2"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (3, 1, 5, 2, 4)."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "Select the word-pair that best represents a similar relationship to the one expressed in the pair of words given below. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/numbers of consonants/vowels in the word) Race : Track",
+    "opts": [
+      "Exercise : Course",
+      "Wrestling : Court",
+      "Athletics : Stadium",
+      "Cart : Wheel"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Athletics : Stadium)."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "Which of the following letter-clusters will replace the question mark (?) in the given series? WNM, ULO, SJQ, QHS, ?\n[[IMG:data/figs/cgl22_s14_r_q25_stem.webp]]",
+    "opts": [
+      "PFS",
+      "OFU",
+      "PGT",
+      "OGU"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (OFU)."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "In which among the following period Catal Huyuk was one of the most famous sites?",
+    "opts": [
+      "Mesolithic",
+      "Chalcolithic",
+      "Palaeolithic",
+      "Neolithic"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Neolithic)."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "Which of the following became India’s first State Assembly to implement the National e-Vidhan Application (NeVA) programme to become paperless?",
+    "opts": [
+      "Tripura",
+      "Haryana",
+      "Assam",
+      "Nagaland"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Nagaland)."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "‘Imperfect’ is an autobiography of:",
+    "opts": [
+      "Milkha Singh",
+      "Rahul Dravid",
+      "Sanjay Manjrekar",
+      "Ravi Shastri"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Sanjay Manjrekar)."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "The SI unit of electric charge is a ______.",
+    "opts": [
+      "newton",
+      "coulomb",
+      "joule",
+      "watt"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (coulomb)."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "In 1526, the battle of Panipat was fought between ______.",
+    "opts": [
+      "Babur and Ibrahim Lodi",
+      "Babur and Rana Sanga",
+      "Akbar and Hemu",
+      "Humayun and Sher Khan"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Babur and Ibrahim Lodi)."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "In September 2022, the Supreme Court allowed all women, irrespective of their marital status, to safely and legally abort their child till ________of pregnancy under the Medical Termination of Pregnancy (MTP) Act.",
+    "opts": [
+      "24 weeks",
+      "18 weeks",
+      "15 weeks",
+      "30 weeks"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (24 weeks)."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "Which of the followings HYV seeds is/are associated with the Green Revolution in India? (A) Rice (B) Wheat",
+    "opts": [
+      "Neither A nor B",
+      "Only B",
+      "Both A and B",
+      "Only A"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Both A and B)."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "In Tennis which of the following scores is a complete set?",
+    "opts": [
+      "6-4",
+      "6-6",
+      "6-5",
+      "5-3"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (6-4)."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "Identify a protein-digesting enzyme.",
+    "opts": [
+      "lipase",
+      "Collagen",
+      "Amylase",
+      "Pepsin"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Pepsin)."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "Hot, dry winds blowing in the Northern plain in India are known as _______.",
+    "opts": [
+      "Nor westers",
+      "Westerlies",
+      "North easterly winds",
+      "Loo"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Loo)."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "The age range for the Youth Boxer category is:",
+    "opts": [
+      "15 – 16 years",
+      "13 – 18 years",
+      "17 – 18 years",
+      "19 – 20 years"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (17 – 18 years)."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "भारत के संविधान का कौन सा अनुच्छे द यह उल्लेख करता है कि संसद में कामकाज हिंदी या अंग्रेजी में किया जाएगा?",
+    "opts": [
+      "अनुच्छे द 122",
+      "अनुच्छे द 119",
+      "अनुच्छे द 120",
+      "अनुच्छे द 121"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (अनुच्छे द 120)."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "The Right to Freedom of Religion is contained within which Articles of the Constitution of India?",
+    "opts": [
+      "Article 19 to Article 22",
+      "Article 14 to Article 18",
+      "Article 29 to Article 30",
+      "Article 25 to Article 28"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Article 25 to Article 28)."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "फीजेंट तथा मोनाल जैसे पक्षी किस प्रकार के वनों में पाए जाते हैं?",
+    "opts": [
+      "भूमध्यसागरीय वन",
+      "उष्णकटिबंधीय सदाबहार वन",
+      "शीतोष्ण सदाबहार वन",
+      "शीतोष्ण पर्णपाती वन"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (शीतोष्ण पर्णपाती वन)."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "A group of ribosomes attached to mRNA is known as:",
+    "opts": [
+      "polymer",
+      "polysomes",
+      "polypeptide",
+      "monomer"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (polysomes)."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "Highest sex ratio according to census 2011 is of which state?",
+    "opts": [
+      "Tamil Nadu",
+      "Chhattisgarh",
+      "Andhra Pradesh",
+      "Kerala"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Kerala)."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "In 1600, the East India company acquired a charter from which ruler?",
+    "opts": [
+      "Queen Elizabeth-I",
+      "Queen victoria",
+      "King George-I",
+      "King James-I"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Queen Elizabeth-I)."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "निम्नलिखित में से किस नृत्य शैली का उल्लेख 'व्यवहारमाला' नामक प्राचीन ग्रंथ में मिलता है?",
+    "opts": [
+      "मणिपुरी",
+      "सत्रीया",
+      "मोहिनीअट्टम",
+      "ओडिसी"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (मोहिनीअट्टम)."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "Kelucharan Mohapatra, awarded with the Padma Vibhushan in the year 2000, was a dancer of which of the following classical dance forms?",
+    "opts": [
+      "Manipuri",
+      "Kathakali",
+      "Kathak",
+      "Odissi"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Odissi)."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "Motion of an object is ______ if its velocity is constant.",
+    "opts": [
+      "non-uniform",
+      "uniform",
+      "only accelerating",
+      "only decelerating"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (uniform)."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "In which of the following years was the first train run in India?",
+    "opts": [
+      "1853",
+      "1852",
+      "1854",
+      "1855"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (1853)."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "Under which scheme, Lieutenant Governor Manoj Sinha inaugurated \"UMEED Market Place\" in Jammu and Kashmir?",
+    "opts": [
+      "KUSUM scheme",
+      "Ujjwala scheme",
+      "Stand Up India Scheme",
+      "AVSAR Scheme of Airport Authority of India"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (AVSAR Scheme of Airport Authority of India)."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "In which of the following Indian states is Lokrang festival observed?",
+    "opts": [
+      "Gujarat",
+      "Rajasthan",
+      "Jharkhand",
+      "Madhya Pradesh"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Madhya Pradesh)."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "निम्नलिखित में से किस शासक ने दिल्ली पर पृथ्वीराज चौहान से पहले शासन किया था?",
+    "opts": [
+      "गयासुद्दीन बलबन",
+      "जलालुद्दीन ख़लजी",
+      "अनंगपाल",
+      "कु त्बउद्दीन ऐबक"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (अनंगपाल)."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "निम्नलिखित में से कौन सा एक अप्रत्यक्ष कर नहीं है?",
+    "opts": [
+      "उत्पाद शुल्क",
+      "सीमा शुल्क",
+      "संपत्ति कर",
+      "वस्तु और सेवा कर"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (संपत्ति कर)."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "A certain sum of money becomes triple of itself in 26 years at simple interest. In how many years it will becomes five times of itself?",
+    "opts": [
+      "60 years",
+      "52 years",
+      "64 years",
+      "56 years"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (52 years)."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_0a2b1add7ebd.webp]]",
+    "opts": [
+      "Only I",
+      "Only II",
+      "Neither I nor II",
+      "Both I and II"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Only I)."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_cf4631eda287.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_669a9c0ecb53.webp]]",
+      "[[IMG:data/figs/fig_42be2d28b5f2.webp]]",
+      "[[IMG:data/figs/fig_8780a1bd2c45.webp]]",
+      "[[IMG:data/figs/fig_3a8e571a0e23.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "If the ratio of area of two similar triangles is then what is the ratio of the corresponding sides of the two triangles?",
+    "opts": [
+      "$9 : 4$",
+      "$3 : 2$",
+      "[[IMG:data/figs/fig_3c22c30e62ce.webp]]",
+      "[[IMG:data/figs/fig_8ec1ddfba775.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "If an angle of a right-angled triangle is $35^\\circ$, then find the other angles.",
+    "opts": [
+      "$90^\\circ$ and $45^\\circ$",
+      "$90^\\circ$ and $55^\\circ$",
+      "$90^\\circ$ and $35^\\circ$",
+      "$90^\\circ$ and $75^\\circ$"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B ($90^\\circ$ and $55^\\circ$)."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_8167e4aa4b3a.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_dc3739f84d62.webp]]",
+      "[[IMG:data/figs/fig_3402992bca79.webp]]",
+      "[[IMG:data/figs/fig_9eb5d062cdb1.webp]]",
+      "[[IMG:data/figs/fig_6161834c5dfd.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "The average weight of 5 men decreases by 3 kg when one of them weighing 150 kg is replaced by another person. Find the weight of the new person.",
+    "opts": [
+      "135 kg",
+      "125 kg",
+      "120 kg",
+      "100 kg"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (135 kg)."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_fa6669be6ad2.webp]]",
+    "opts": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (2)."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "The length of the side of a cube is 4.2 cm. What is the volume of the largest sphere that can be taken out of the cube?",
+    "opts": [
+      "20.50 cm3",
+      "38.80 cm3",
+      "48.60 cm3",
+      "26.40 cm3"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (38.80 cm3)."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "The total surface area of a cube is 1536 m2.Find its volume.",
+    "opts": [
+      "[[IMG:data/figs/fig_e803faa86ee3.webp]]",
+      "[[IMG:data/figs/fig_d261d5e9b05b.webp]]",
+      "[[IMG:data/figs/fig_b5c7f40e3dfa.webp]]",
+      "[[IMG:data/figs/fig_b5c0374522e5.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "A contractor decided to complete a work in 80 days and employed 60 men at the beginning and 20 men additionally after 20 days and got the work completed as per schedule. If he had not employed the additional men, how many extra days would he have needed to complete the work (round off to the nearest integer)?",
+    "opts": [
+      "30 days",
+      "26 days",
+      "20 days",
+      "32 days"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (20 days)."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "A varies directly as the positive square root of B, and inversely as the cube of C. If A = 15, when B = 27 and C = 2, then find B when A = 9 and C = 2.",
+    "opts": [
+      "[[IMG:data/figs/fig_18a9301f977f.webp]]",
+      "[[IMG:data/figs/fig_de7ecb9d0dd6.webp]]",
+      "[[IMG:data/figs/fig_1505bc98b17a.webp]]",
+      "[[IMG:data/figs/fig_a9a2a9460819.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_0df968c65f18.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_71b0e7ae027f.webp]]",
+      "[[IMG:data/figs/fig_75db9611d405.webp]]",
+      "[[IMG:data/figs/fig_35594317efa9.webp]]",
+      "[[IMG:data/figs/fig_a9dc3a7576c3.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "A dishonest dealer sells a product at 11% loss on cost price, but uses 22% less weight. What is his percentage profit or loss?",
+    "opts": [
+      "14.1% gain",
+      "11.4% gain",
+      "11.4 % loss",
+      "14.1% loss"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (14.1% gain)."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "What will be the value of $\\cos x$ $\\csc x$ – $\\sin x$ $\\sec x$?",
+    "opts": [
+      "2cot 2x",
+      "cot 2x",
+      "tan 2x",
+      "[[IMG:data/figs/fig_b180610edb42.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_b85d3b39a0b6.webp]]",
+    "opts": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (2)."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_dccf25b19a62.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_d1c4a1520610.webp]]",
+      "[[IMG:data/figs/fig_0701fade50ac.webp]]",
+      "[[IMG:data/figs/fig_d02aa4f01ea5.webp]]",
+      "[Figure Option D]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "On dividing a certain number by 363, we get 17 as the remainder. What will be the remainder when the same number is divided by 11?",
+    "opts": [
+      "7",
+      "8",
+      "9",
+      "6"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (6)."
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "If a – b = 2 and a3 – b3 = 80, then what will be the value of ab?",
+    "opts": [
+      "−12",
+      "−24",
+      "24",
+      "12"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (12)."
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "$\\triangle ABC$ and $\\triangle DEF$ are congruent respectively. If AB = 6 = DE, BC = 8 = EF and m $\\angle B = 30^\\circ$, then m $\\angle D$ + m $\\angle C$ =_________.",
+    "opts": [
+      "$150^\\circ$",
+      "$130^\\circ$",
+      "$120^\\circ$",
+      "$160^\\circ$"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ($150^\\circ$)."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "The pie chart given below shows the sales of 7 different companies. The total sales of all these 7 companies is 2160. The sale of a particular company is shown in terms of degree with respect to the total sales of all these 7 companies. The total sales of P, R and S are how much percent less than the total sales of Q, T and U?\n[[IMG:data/figs/fig_040e7e743cab.webp]]",
+    "opts": [
+      "46.53 percent",
+      "32.32 percent",
+      "56.42 percent",
+      "24.42 percent"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (46.53 percent)."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "The largest five-digit number which when divided by 7, 9 and 11, leaves the same remainder as 3 in each case, is:",
+    "opts": [
+      "96720",
+      "98685",
+      "99795",
+      "95840"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (99795)."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "A shopkeeper earns 10% on an investment but loses 20% on another investment. If the ratio of the two investments is 2 : 3, then the combined loss percentage is:",
+    "opts": [
+      "5.5%",
+      "8%",
+      "7%",
+      "6%"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (8%)."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "A tradesman marks his goods 20% above his cost price. If he allows his customer 20% discount on the marked price, how much profit or loss does he make, if any:",
+    "opts": [
+      "3% profit",
+      "4% loss",
+      "2% loss",
+      "1% profit"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (4% loss)."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "The table given below shows the marks obtained by two students in 6 subjects. What is the difference between the total marks obtained by A and B in all the 6 subjects?\n[[IMG:data/figs/fig_dfa92433de89.webp]]",
+    "opts": [
+      "20",
+      "30",
+      "50",
+      "40"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (30)."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Mercy",
+    "opts": [
+      "Legacy",
+      "Clarity",
+      "Clemency",
+      "Plurality"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Clemency)."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the word Amend.",
+    "opts": [
+      "Rectify",
+      "Harm",
+      "Impair",
+      "Worsen"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Rectify)."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Select the correct direct form of the given sentence. Aryan told me that I knew where to find him.",
+    "opts": [
+      "Aryan said to me, “You know where to find me.”",
+      "Aryan said to me, “You are known where to find me.”",
+      "Aryan said to me, “You knowing where to find me.”",
+      "Aryan says to me, “You know where to find me.”"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Aryan said to me, “You know where to find me.”)."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nThe art history teacher was sacked after __she were thought__ taking school supplies.",
+    "opts": [
+      "she was wondered",
+      "she was dumped",
+      "she was enlightened",
+      "she was caught"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (she was caught)."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Rearrange the parts of the sentence in correct order. Lighting has P. to become a disrupter and Q. become human-centric as our R. requirements change during the day and S. lighting has to adapt to our change in needs",
+    "opts": [
+      "QRSP",
+      "PQRS",
+      "RPQS",
+      "PSQR"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (PQRS)."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Select the most appropriate collocation to fill in the blank. Arun and his wife were ______ a baby boy after 18 years of their marriage.",
+    "opts": [
+      "blessed with",
+      "provided with",
+      "delighted with",
+      "prepared with"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (blessed with)."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. This drama is extremely informative __________ life in Roman times.",
+    "opts": [
+      "of",
+      "for",
+      "on",
+      "about"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (about)."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the underlined word in the given sentence. The audience was mesmerised by the speech delivered by the vivacious lady.",
+    "opts": [
+      "Prosperous",
+      "Friendly",
+      "Energetic",
+      "Fearless"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Energetic)."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "The question below consists of a set of labeled sentences. Out of the four options given, select the most logical order of the sentences to form a coherent paragraph. P. They are on the market already but they are costly. Q. Their cost depends on the sort you install and the size of your home. R. These devices extract warmth from the air or the ground, or from water - a bit like a fridge operating in reverse. S. Climate advisers anticipate that most homes in future will be warmed by heat pumps.",
+    "opts": [
+      "RQPS",
+      "PRSQ",
+      "SRPQ",
+      "SQRP"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (SRPQ)."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nIf there is no need to substitute it, select ‘No substitution’. Rita __will never have__ changed her job if she would have been promoted.",
+    "opts": [
+      "shall never have",
+      "should never have",
+      "would never have",
+      "No substitution"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (would never have)."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in active voice. The gate was opened by the peon.",
+    "opts": [
+      "The peon was opening the gate.",
+      "The peon is opening the gate.",
+      "The peon opened the gate.",
+      "The gate was being opened by the peon."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (The peon opened the gate.)."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Select the idiom that can correctly replace the underlined part of the given sentence.\nI know she really wants the promotion, but she really __hit me below the hand__ by telling the boss about my personal problems.",
+    "opts": [
+      "hit me the bricks",
+      "hit me below the bottle",
+      "hit me below the books",
+      "hit me below the belt"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (hit me below the belt)."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Select the correct passive form of the given sentence. My parents have booked a mini-getaway for me.",
+    "opts": [
+      "A mini-getaway have been booked for me by my parents.",
+      "A mini-getaway was being booked for me by my parents.",
+      "A mini-getaway was been booked for me by my parents.",
+      "A mini-getaway had been booked for me by my parents."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (A mini-getaway have been booked for me by my parents.)."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Impede",
+    "opts": [
+      "Prompt",
+      "Hinder",
+      "Intend",
+      "Respite"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Hinder)."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Engineer",
+      "Warden",
+      "Doctor",
+      "Poliseman"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Poliseman)."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. He will make mistakes, but he will learn / by making mistakes. So, dear parents, / once you put the money in your / children’s little pockets, forget all on it.",
+    "opts": [
+      "by making mistakes. So, dear parents,",
+      "He will make mistakes, but he will learn",
+      "once you put the money in your",
+      "children’s little pockets, forget all on it"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (children’s little pockets, forget all on it)."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. There are some monkeys / on the roof of the / carriage but Madhav / did not see them.",
+    "opts": [
+      "carriage but Madhav",
+      "There are some monkeys",
+      "did not see them.",
+      "on the roof of the"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (There are some monkeys)."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. The act of washing oneself",
+    "opts": [
+      "Ablutions",
+      "Steaming",
+      "Bathing",
+      "Solutions"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Ablutions)."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word in the following sentence. Sudhir’s harrassment is not only perceivable and occasional but also has become a matter of humorous incident before his colleague.",
+    "opts": [
+      "harrassment",
+      "colleague",
+      "Humorous",
+      "perceivable"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (harrassment)."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. The trainee wanted to know the________of the course to get a better understanding of the job prospects.",
+    "opts": [
+      "crying need",
+      "tall talk",
+      "ins and outs",
+      "bird’s eye view"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (ins and outs)."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWomen won their present status through **(1)________** and sacrifices rather than through men's kindness. Women and their supporters have fought, and in some places continue to fight for the same rights as **(2)________**. Laws were made to replace local customs which denigrated and suppressed women's rights. Women have **(3)________** higher positions in the world at all levels; political, economic and social. But in reality, women still suffer from **(4)________** at various levels. For example, women work more and earn less than men. In addition to that, the majority of the world's poor and illiterate are women. The road to real **(5)________** is still long.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "struggle",
+      "joy",
+      "dignity",
+      "happiness"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (struggle)."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWomen won their present status through **(1)________** and sacrifices rather than through men's kindness. Women and their supporters have fought, and in some places continue to fight for the same rights as **(2)________**. Laws were made to replace local customs which denigrated and suppressed women's rights. Women have **(3)________** higher positions in the world at all levels; political, economic and social. But in reality, women still suffer from **(4)________** at various levels. For example, women work more and earn less than men. In addition to that, the majority of the world's poor and illiterate are women. The road to real **(5)________** is still long.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "politicians",
+      "men",
+      "everyone",
+      "universal"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (men)."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWomen won their present status through **(1)________** and sacrifices rather than through men's kindness. Women and their supporters have fought, and in some places continue to fight for the same rights as **(2)________**. Laws were made to replace local customs which denigrated and suppressed women's rights. Women have **(3)________** higher positions in the world at all levels; political, economic and social. But in reality, women still suffer from **(4)________** at various levels. For example, women work more and earn less than men. In addition to that, the majority of the world's poor and illiterate are women. The road to real **(5)________** is still long.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "gripped",
+      "gained",
+      "plucked",
+      "snatched"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (gained)."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWomen won their present status through **(1)________** and sacrifices rather than through men's kindness. Women and their supporters have fought, and in some places continue to fight for the same rights as **(2)________**. Laws were made to replace local customs which denigrated and suppressed women's rights. Women have **(3)________** higher positions in the world at all levels; political, economic and social. But in reality, women still suffer from **(4)________** at various levels. For example, women work more and earn less than men. In addition to that, the majority of the world's poor and illiterate are women. The road to real **(5)________** is still long.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "discrimination",
+      "issues",
+      "tolerance",
+      "equality"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (discrimination)."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWomen won their present status through **(1)________** and sacrifices rather than through men's kindness. Women and their supporters have fought, and in some places continue to fight for the same rights as **(2)________**. Laws were made to replace local customs which denigrated and suppressed women's rights. Women have **(3)________** higher positions in the world at all levels; political, economic and social. But in reality, women still suffer from **(4)________** at various levels. For example, women work more and earn less than men. In addition to that, the majority of the world's poor and illiterate are women. The road to real **(5)________** is still long.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "probability",
+      "maturity",
+      "eligibility",
+      "equality"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (equality)."
+  }
+]

@@ -1,0 +1,1302 @@
+[
+  {
+    "n": 1,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the highlighted idiom. The coach was trying to twist the player’s arm by asking him to practice throughout the day.",
+    "opts": [
+      "To try to force someone to do something",
+      "To refrain from resting",
+      "To console the weak",
+      "To train someone in warfare"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (To try to force someone to do something)."
+  },
+  {
+    "n": 2,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. I need to evaluate all the options available by the end of this month.",
+    "opts": [
+      "All the options will be needing evaluation with the end of this month.",
+      "I needed to evaluate all the options by the end of this month.",
+      "All the options available will be needed to evaluate by the end of this month.",
+      "All the options available need to be evaluated by me by the end of this month."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (All the options available need to be evaluated by me by the end of this month.)."
+  },
+  {
+    "n": 3,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Frivolous",
+    "opts": [
+      "Nervous",
+      "Popular",
+      "Serious",
+      "Reputed"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Serious)."
+  },
+  {
+    "n": 4,
+    "sec": "English",
+    "q": "Select the option that will improve the underlined part of the given sentence.\n__Don’t provoke Harsha__, otherwise, she will give you a slap.",
+    "opts": [
+      "Do not vacillate Harsha",
+      "Do not exasperate Harsha",
+      "Do not hesitate Harsha",
+      "Do not equivocate Harsha"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Do not exasperate Harsha)."
+  },
+  {
+    "n": 5,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. Teachers love their students.",
+    "opts": [
+      "Students have been loved by their teachers",
+      "Students are loved by their teachers.",
+      "Students will be loved by their teachers.",
+      "Students are being loved by their teachers."
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Students are loved by their teachers.)."
+  },
+  {
+    "n": 6,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Deception",
+    "opts": [
+      "Cunning",
+      "Reliability",
+      "Cruelty",
+      "Exception"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Cunning)."
+  },
+  {
+    "n": 7,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. One who makes an active effort to promote human welfare",
+    "opts": [
+      "Philosopher",
+      "Philanderer",
+      "Philanthropist",
+      "Physicist"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Philanthropist)."
+  },
+  {
+    "n": 8,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nIf there is no need to substitute it, select ‘No substitution required’. __We are waiting__ for the minister for the last two hours.",
+    "opts": [
+      "We were waiting",
+      "We would be waiting",
+      "No substitution required",
+      "We have been waiting"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (We have been waiting)."
+  },
+  {
+    "n": 9,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. In your birthday suit",
+    "opts": [
+      "A suit which is designed for only birthday functions",
+      "A suit which covers one’s entire body",
+      "Not wearing any clothes",
+      "Birthday celebrations"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Not wearing any clothes)."
+  },
+  {
+    "n": 10,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. People post images of their cuisine, daily cosmetic routines, shopping videos, and dance videos. B. Uploading photos to social networking sites has grown popular in today's society. C. Because of the rising influence of social media on people, they want to constantly appear their best. D. Therefore people have become more image sensors and begun to prioritise personal care.",
+    "opts": [
+      "BACD",
+      "ACBD",
+      "BCAD",
+      "ABCD"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (BACD)."
+  },
+  {
+    "n": 11,
+    "sec": "English",
+    "q": "Select the sentence which has no spelling error.",
+    "opts": [
+      "My cousin closed his eyes in extasy at the thought of coffee.",
+      "Students got in acstasy during inter college baseball match.",
+      "When Reema saw her mother, she was in ecstasy.",
+      "Sandeep was in ektasy when his son won a scholarship."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (When Reema saw her mother, she was in ecstasy.)."
+  },
+  {
+    "n": 12,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. We're asking them to ______ the deadline.",
+    "opts": [
+      "increase",
+      "extend",
+      "broaden",
+      "enlarge"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (extend)."
+  },
+  {
+    "n": 13,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. Cast aside",
+    "opts": [
+      "To reject",
+      "To blow up",
+      "To bear with",
+      "To display"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (To reject)."
+  },
+  {
+    "n": 14,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. A person who loves and collects books",
+    "opts": [
+      "Bookworm",
+      "Biographer",
+      "Bibliophile",
+      "Booker"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Bibliophile)."
+  },
+  {
+    "n": 15,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Benign",
+    "opts": [
+      "Boisterous",
+      "Beneficiary",
+      "Boring",
+      "Benevolent"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Benevolent)."
+  },
+  {
+    "n": 16,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the highlighted word. His action doesn’t warrant such a punishment.",
+    "opts": [
+      "triumph",
+      "breach",
+      "captivate",
+      "support"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (breach)."
+  },
+  {
+    "n": 17,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Scissors",
+      "Humorous",
+      "Occesion",
+      "Mysterious"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Occesion)."
+  },
+  {
+    "n": 18,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Fanatic",
+    "opts": [
+      "Lunatic",
+      "Extremist",
+      "Fantastic",
+      "Tolerant"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Tolerant)."
+  },
+  {
+    "n": 19,
+    "sec": "English",
+    "q": "Select the option that will improve the underlined part of the given sentence.\nI find playing chess __to be difficult__ than playing poker.",
+    "opts": [
+      "to be lesser difficult",
+      "to be most difficult",
+      "to be more difficult",
+      "to be same difficult"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (to be more difficult)."
+  },
+  {
+    "n": 20,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. I am training a new batch of officers now.",
+    "opts": [
+      "A new batch of officers are training me now.",
+      "A new batch of officers are trained now.",
+      "A new batch of officers is being trained by me.",
+      "A new batch of officers were being trained by me now."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (A new batch of officers is being trained by me.)."
+  },
+  {
+    "n": 21,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nConservation of water is not the **(1)________** of only the government. Common citizens can also make a significant **(2)________** in this field. To begin with, we must be conscious that water is life, that it is a precious natural resource and needs to be used **(3)________**. Being conscious will help us to avoid **(4)________**. There are a few simple things that all of us can do. We must not use **(5)________** water to clean our car or house.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "Responsibility",
+      "Complexity",
+      "Opportunity",
+      "Facility"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Responsibility)."
+  },
+  {
+    "n": 22,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nConservation of water is not the **(1)________** of only the government. Common citizens can also make a significant **(2)________** in this field. To begin with, we must be conscious that water is life, that it is a precious natural resource and needs to be used **(3)________**. Being conscious will help us to avoid **(4)________**. There are a few simple things that all of us can do. We must not use **(5)________** water to clean our car or house.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "Contribution",
+      "Connection",
+      "Summation",
+      "Indication"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Contribution)."
+  },
+  {
+    "n": 23,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nConservation of water is not the **(1)________** of only the government. Common citizens can also make a significant **(2)________** in this field. To begin with, we must be conscious that water is life, that it is a precious natural resource and needs to be used **(3)________**. Being conscious will help us to avoid **(4)________**. There are a few simple things that all of us can do. We must not use **(5)________** water to clean our car or house.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "hopefully",
+      "effectively",
+      "carelessly",
+      "judiciously"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (judiciously)."
+  },
+  {
+    "n": 24,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nConservation of water is not the **(1)________** of only the government. Common citizens can also make a significant **(2)________** in this field. To begin with, we must be conscious that water is life, that it is a precious natural resource and needs to be used **(3)________**. Being conscious will help us to avoid **(4)________**. There are a few simple things that all of us can do. We must not use **(5)________** water to clean our car or house.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "greed",
+      "extraction",
+      "storage",
+      "wastage"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (wastage)."
+  },
+  {
+    "n": 25,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nConservation of water is not the **(1)________** of only the government. Common citizens can also make a significant **(2)________** in this field. To begin with, we must be conscious that water is life, that it is a precious natural resource and needs to be used **(3)________**. Being conscious will help us to avoid **(4)________**. There are a few simple things that all of us can do. We must not use **(5)________** water to clean our car or house.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "sewage",
+      "cold",
+      "drinking",
+      "stored"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (drinking)."
+  },
+  {
+    "n": 26,
+    "sec": "Reasoning",
+    "q": "Select the correct combination of mathematical signs to sequentially replace the * signs and to balance the given equation 60*6*3*18*49*5",
+    "opts": [
+      "÷, +, –, ×, =",
+      "×, +, –, ÷, =",
+      "÷, –, ×, +, =",
+      "×, +, ÷, –, ="
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (÷, –, ×, +, =)."
+  },
+  {
+    "n": 27,
+    "sec": "Reasoning",
+    "q": "Three Statements are given followed by Three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: All ices are blues. No ice is yellow. Some pinks are ices. Conclusions: I. Some yellows are blues. II. No pink is blue. III. No yellow is blue.",
+    "opts": [
+      "None of the conclusions follow.",
+      "Only conclusion II follows.",
+      "Both conclusions I and III follow.",
+      "Both conclusions I and II follow."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (None of the conclusions follow.)."
+  },
+  {
+    "n": 28,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (25,19,14) (50, 28, 30) (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed)",
+    "opts": [
+      "(31, 20, 25)",
+      "(35, 22, 21)",
+      "(41, 24, 36)",
+      "(24, 17, 21)"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B ((35, 22, 21))."
+  },
+  {
+    "n": 29,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'I know you' is written as 'Ha Hi He', 'I Like French' is written as 'Ho Hu Ha' and 'You like me' is written as 'He Ho Haa'. How will 'me' be written in that language?",
+    "opts": [
+      "Hu",
+      "Hi",
+      "Ha",
+      "Haa"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Haa)."
+  },
+  {
+    "n": 30,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'PENCIL' is written as '1771771418' and 'ERASER' is written as '6204231024'. How will 'SHARPNER' be written in that language?",
+    "opts": [
+      "201042221201223",
+      "201042221201227",
+      "201042221201224",
+      "201042221201226"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (201042221201226)."
+  },
+  {
+    "n": 31,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth term in the same way as the second term is related to the first term and the fourth term is related to the third term. REMOVAL : MEROLAV :: TYPICAL : PYTILAC :: NUCLEAR : ?",
+    "opts": [
+      "CUNRAEL",
+      "CUNRLAE",
+      "CUNLRAE",
+      "CUNLREA"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (CUNLRAE)."
+  },
+  {
+    "n": 32,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_e34b844a908f.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_07408767eb70.webp]]",
+      "[[IMG:data/figs/fig_4060b005ea72.webp]]",
+      "[[IMG:data/figs/fig_c6cf48c7a4b7.webp]]",
+      "[[IMG:data/figs/fig_339f2bd683fc.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 33,
+    "sec": "Reasoning",
+    "q": "If 1st August 2009 was a Saturday, then what was the day of the week on 1st August 2013?",
+    "opts": [
+      "Thursday",
+      "Friday",
+      "Sunday",
+      "Saturday"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Thursday)."
+  },
+  {
+    "n": 34,
+    "sec": "Reasoning",
+    "q": "Select the correct combination of mathematical signs to sequentially replace the * signs and balance the given equation. 57*35*7*14*2*71",
+    "opts": [
+      "–,+, ×,÷, =",
+      "×, +, ÷,–, =",
+      "–,÷,+,×, =",
+      "+, ÷,–,×, ="
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (–,+, ×,÷, =)."
+  },
+  {
+    "n": 35,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 13 : 195 :: 7 : 63 :: 18 : ?",
+    "opts": [
+      "378",
+      "342",
+      "360",
+      "330"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (360)."
+  },
+  {
+    "n": 36,
+    "sec": "Reasoning",
+    "q": "If 15 August 2001 was Wednesday, then what was the day of the week on 2 October 2001?",
+    "opts": [
+      "Monday",
+      "Tuesday",
+      "Sunday",
+      "Wednesday"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Tuesday)."
+  },
+  {
+    "n": 37,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_d0b7a11c74f6.webp]]",
+    "opts": [
+      "19",
+      "21",
+      "20",
+      "22"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (22)."
+  },
+  {
+    "n": 38,
+    "sec": "Reasoning",
+    "q": "Select the correct combination of mathematical signs to sequentially replace the * signs and to balance the given equation. 16*2*4*8*10*30",
+    "opts": [
+      "–,+,×,÷,=",
+      "÷,×,+,–, =",
+      "×, ÷,–,+, =",
+      "÷,×,–,+, ="
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (÷,×,+,–, =)."
+  },
+  {
+    "n": 39,
+    "sec": "Reasoning",
+    "q": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs except one. Find that odd number pair.",
+    "opts": [
+      "7:64",
+      "9:125",
+      "11:49",
+      "13:343"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (11:49)."
+  },
+  {
+    "n": 40,
+    "sec": "Reasoning",
+    "q": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. First row - 67, 25, 101 Second row - 55, 17, 97 Third row - 45, 19, ? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)",
+    "opts": [
+      "92",
+      "73",
+      "59",
+      "67"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (59)."
+  },
+  {
+    "n": 41,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that, when placed from left to right in the given blanks, will complete the letter series. J _ M K L J J _ K L J J _ K L _ J P _ L",
+    "opts": [
+      "N J J O K",
+      "J N J K O",
+      "N J K J O",
+      "J N O J K"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (J N O J K)."
+  },
+  {
+    "n": 42,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_37a76200d62f.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_959793708d29.webp]]",
+      "[[IMG:data/figs/fig_cec807a47e4e.webp]]",
+      "[[IMG:data/figs/fig_82ac0608c5a2.webp]]",
+      "[[IMG:data/figs/fig_84adcd6198bb.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 43,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'GREEN' is written as 'HTHIS' and ‘SAFFRON’ is written as ‘TCIJWUU’. How will 'WHITE' be written in that language?",
+    "opts": [
+      "XJLWJ",
+      "XJLXJ",
+      "XLLXJ",
+      "XJLVJ"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (XJLXJ)."
+  },
+  {
+    "n": 44,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_9a377d2d9553.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_bf6ac66142e3.webp]]",
+      "[[IMG:data/figs/fig_be868e89e9d3.webp]]",
+      "[[IMG:data/figs/fig_23d3cc25555d.webp]]",
+      "[[IMG:data/figs/fig_55e8762ac8f4.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 45,
+    "sec": "Reasoning",
+    "q": "Select the correct combination of mathematical signs to replace the * signs and to balance the given equation. 14*18*7*79*33",
+    "opts": [
+      "−,=,×,+",
+      "+,−,=,×",
+      "=,×,−,−",
+      "+,×,=,−"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (=,×,−,−)."
+  },
+  {
+    "n": 46,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_88e3926fddef.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_d8f73f3d84ed.webp]]",
+      "[[IMG:data/figs/fig_0184ccca1112.webp]]",
+      "[[IMG:data/figs/fig_3b5730ad3429.webp]]",
+      "[[IMG:data/figs/chsl21_s35_q46_opt3.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 47,
+    "sec": "Reasoning",
+    "q": "The second number in the given number-pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number-pairs EXCEPT one. Find that odd number-pair.",
+    "opts": [
+      "64 : 5",
+      "196 : 11",
+      "36 : 2",
+      "169 : 10"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (36 : 2)."
+  },
+  {
+    "n": 48,
+    "sec": "Reasoning",
+    "q": "Which letter-cluster will replace the question mark (?) to complete the given series? HSDA, IZQT, ?, KNQF, LUDY",
+    "opts": [
+      "JKDS",
+      "JBCR",
+      "JGDM",
+      "JUEW"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (JGDM)."
+  },
+  {
+    "n": 49,
+    "sec": "Reasoning",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? 7, 19, 4, ?, 1, 25",
+    "opts": [
+      "15",
+      "21",
+      "22",
+      "18"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (22)."
+  },
+  {
+    "n": 50,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_abf5c136b3d6.webp]]",
+    "opts": [
+      "10",
+      "7",
+      "9",
+      "8"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (7)."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_5158a01a8df1.webp]]",
+    "opts": [
+      "1636.2 cm3",
+      "1666.2 cm3",
+      "1663.2 cm3",
+      "1665.2 cm3"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (1663.2 cm3)."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "The average weight of each box in a consignment of 20 boxes of mangoes and 15 boxes of apples is 30 kg. If the average weight of a box of mangoes is 35 kg, then what is the average weight of a box of apples?",
+    "opts": [
+      "[[IMG:data/figs/fig_a40a17dd5c2b.webp]]",
+      "[[IMG:data/figs/fig_bb6052dc595d.webp]]",
+      "[[IMG:data/figs/fig_5f6e74be3f23.webp]]",
+      "[[IMG:data/figs/fig_0a2e13804109.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "The average of two numbers is 96. If 2 is added to the smaller number, the ratio between the numbers becomes 2 : 3. The smaller number is _________.",
+    "opts": [
+      "59.6",
+      "75.6",
+      "116.4",
+      "132.4"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (75.6)."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "Find the compound interest on ₹1,60,000 at 10% per annum for 2 years if the interest is compounded half-yearly.",
+    "opts": [
+      "₹34,481",
+      "₹35,550",
+      "₹33,458",
+      "₹32,282"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (₹34,481)."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "In what time will ₹3,90,625 amount to ₹4,56,976 at 8 % per annum, interest being compounded half-yearly?",
+    "opts": [
+      "[[IMG:data/figs/fig_9eb61efafd6a.webp]]",
+      "[[IMG:data/figs/fig_5155e4427b99.webp]]",
+      "[[IMG:data/figs/fig_a379a8125ea7.webp]]",
+      "[[IMG:data/figs/fig_d1107317a949.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_9d75d761ea56.webp]]",
+    "opts": [
+      "85 cm2",
+      "84 cm2",
+      "86 cm2",
+      "88 cm2"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (86 cm2)."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "The salaries of X, Y and Z are in the ratio 2 : 3 : 5. By what percentage is the salary of Z more than that of X?",
+    "opts": [
+      "100",
+      "200",
+      "120",
+      "150"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (150)."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "What value must be given to ‘*’ to make 6347*25 exactly divisible by 11?",
+    "opts": [
+      "0",
+      "1",
+      "8",
+      "2"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (8)."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_b1f462024b4f.webp]]",
+    "opts": [
+      "2",
+      "3",
+      "5",
+      "4"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (5)."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "The number of children in city S is:",
+    "opts": [
+      "6130",
+      "6280",
+      "6310",
+      "6820"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (6280)."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "40% of the cost price of an article is equal to 30% of its selling price. The approximate percentage of profit or loss on the cost price is:",
+    "opts": [
+      "35.55% loss",
+      "33.33% profit",
+      "42.22% loss",
+      "44.44% profit"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (33.33% profit)."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "The average runs of a cricket player in 20 matches is 30. If the average of the first 12 matches is 40, find the average of the last 8 matches.",
+    "opts": [
+      "14",
+      "16",
+      "18",
+      "15"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (15)."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_f3a2ca577a61.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_a65c4188a44d.webp]]",
+      "[[IMG:data/figs/fig_03e35906bac4.webp]]",
+      "[[IMG:data/figs/fig_71fe2ffe6652.webp]]",
+      "[[IMG:data/figs/fig_5b7209619ada.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_3b75d73b297f.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_42c29c7bb24b.webp]]",
+      "[[IMG:data/figs/fig_9ad8accd2846.webp]]",
+      "[[IMG:data/figs/chsl21_s35_q64_opt2.webp]]",
+      "[[IMG:data/figs/fig_54ead916c0eb.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_518d85e8d45a.webp]]",
+    "opts": [
+      "21.92",
+      "17",
+      "13",
+      "4"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (13)."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_b5db03ceb838.webp]]",
+    "opts": [
+      "-55$\\sqrt{5}$",
+      "11$\\sqrt{123}$",
+      "55$\\sqrt{5}$",
+      "-11$\\sqrt{123}$"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (55$\\sqrt{5}$)."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "What is the area of an equilateral triangle whose each sides is 12 cm?",
+    "opts": [
+      "[[IMG:data/figs/fig_490df232f230.webp]]",
+      "[[IMG:data/figs/fig_6fbcd5575eab.webp]]",
+      "[[IMG:data/figs/fig_64fd6d79428c.webp]]",
+      "[[IMG:data/figs/fig_2719fc2bdf62.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_12e5788f5fb1.webp]]",
+    "opts": [
+      "4160",
+      "5260",
+      "4640",
+      "4008"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (4160)."
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "If y varies directly with x, and y = 61 when x = 42, find y when x = 54 (consider integral value).",
+    "opts": [
+      "82",
+      "86",
+      "72",
+      "78"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (78)."
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_359342fd3dc8.webp]]",
+    "opts": [
+      "E and G",
+      "B and D",
+      "A and E",
+      "D and G"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (D and G)."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "The ratio of the cost price to the marked price of an article is 4 ∶ 7. A discount of 25% is given on the marked price and the shopkeeper made a profit of ₹50. Find the cost price of the article.",
+    "opts": [
+      "₹160",
+      "₹155",
+      "₹150",
+      "₹165"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (₹160)."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "A shopkeeper claims that he is selling sugar at ₹27/kg which cost him ₹30/kg, but he gives 750 grams instead of 1000 grams. What is his profit or loss percentage?",
+    "opts": [
+      "2.5 %loss",
+      "10% loss",
+      "20% profit",
+      "7.5% profit"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (20% profit)."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "A, B and C can do a work in 5 days,6 days and 10 days, respectively. Working together, in how many days will they finish the same work?",
+    "opts": [
+      "[[IMG:data/figs/fig_5ceccf522d9b.webp]]",
+      "[[IMG:data/figs/fig_a9338263cc52.webp]]",
+      "[[IMG:data/figs/fig_4f9155b03644.webp]]",
+      "[[IMG:data/figs/fig_83a66fa22708.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_7bd198f7a7cc.webp]]",
+    "opts": [
+      "4",
+      "9",
+      "1",
+      "0"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (1)."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "Two trains having lengths of 230 m and 240 m are 130 m apart. They start moving towards each other on parallel tracks, at speeds of 160 km/h and 200 km/h, respectively. In how much time will the trains cross each other?",
+    "opts": [
+      "6 sec",
+      "5 sec",
+      "7 sec",
+      "8 sec"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (6 sec)."
+  },
+  {
+    "n": 76,
+    "sec": "General Awareness",
+    "q": "Which of the following is the debut novel of Indian novelist Chetan Bhagat, who received the Society Young Achievers Award and the Publisher’s Recognition award for his works?",
+    "opts": [
+      "What Young India Wants",
+      "Revolution 2020",
+      "Five Point Someone",
+      "The Three Mistakes of My Life"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Five Point Someone)."
+  },
+  {
+    "n": 77,
+    "sec": "General Awareness",
+    "q": "Which dancer was awarded in 1968 with a gold medal by the Mexican Government for her choreography for the Ballet Folklorico of Mexico?",
+    "opts": [
+      "Mrinalini Sarabhai",
+      "Sonal Mansingh",
+      "Rukmani Arundale",
+      "Shovana Narayan"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Mrinalini Sarabhai)."
+  },
+  {
+    "n": 78,
+    "sec": "General Awareness",
+    "q": "What disease in adults means ‘soft bones’ that usually develops due to a deficiency of vitamin D (often from not getting enough sunlight), or less often, digestive or kidney disease?",
+    "opts": [
+      "Osteomyelitis",
+      "Osteomalacia",
+      "Osteopenia",
+      "Osteoporosis"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Osteomalacia)."
+  },
+  {
+    "n": 79,
+    "sec": "General Awareness",
+    "q": "Microfinance Institutions Network (MFIN) and Sa-Dhan along with FIDC (Finance Industry Development Council) have jointly launched the _______________ for the micro credit industry in the year 2019.",
+    "opts": [
+      "Code for Micro Lending",
+      "Code for Responsible Lending",
+      "Micro Finance Code",
+      "Industry Codes and Principles"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Code for Responsible Lending)."
+  },
+  {
+    "n": 80,
+    "sec": "General Awareness",
+    "q": "Who among the following is the author of the book ‘Narcopolis’?",
+    "opts": [
+      "Anees Salim",
+      "Jeet Thayil",
+      "David Davidar",
+      "Shashi Tharoor"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Jeet Thayil)."
+  },
+  {
+    "n": 81,
+    "sec": "General Awareness",
+    "q": "Who won Major Dhyan Chand Khel Ratna Award 2021 in football discipline?",
+    "opts": [
+      "Subrata Pal",
+      "Bhaichung Bhutia",
+      "Gurpreet Singh Sandhu",
+      "Sunil Chhetri"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Sunil Chhetri)."
+  },
+  {
+    "n": 82,
+    "sec": "General Awareness",
+    "q": "Name a common ingredient made from the starchy part of corn kernels used as a thickening agent for gravies, marinades, sauces, soups and casseroles.",
+    "opts": [
+      "Pectin",
+      "Gelatine",
+      "Potato starch",
+      "Corn starch"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Corn starch)."
+  },
+  {
+    "n": 83,
+    "sec": "General Awareness",
+    "q": "In which of the following sports is 'Bishop' used?",
+    "opts": [
+      "Snooker",
+      "Baseball",
+      "Billiards",
+      "Chess"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Chess)."
+  },
+  {
+    "n": 84,
+    "sec": "General Awareness",
+    "q": "Which ministry launched the ‘Start-up India Seed Fund Scheme’?",
+    "opts": [
+      "Ministry of Commerce and Industry",
+      "Ministry of Textiles",
+      "Ministry of Finance",
+      "Ministry of Skill Development and Entrepreneurship"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Ministry of Commerce and Industry)."
+  },
+  {
+    "n": 85,
+    "sec": "General Awareness",
+    "q": "Lakshmi Shankar was a Hindustani classical vocalist of the _________ Gharana.",
+    "opts": [
+      "Kirana",
+      "Rangeela",
+      "Patiala",
+      "Gwalior"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Patiala)."
+  },
+  {
+    "n": 86,
+    "sec": "General Awareness",
+    "q": "Whose autobiography is titled ‘An Unsuitable Boy’?",
+    "opts": [
+      "Sanjay Leela Bhansali",
+      "Karan Johar",
+      "Vikram Bhatt",
+      "Aditya Chopra"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Karan Johar)."
+  },
+  {
+    "n": 87,
+    "sec": "General Awareness",
+    "q": "Death Valley is a desert valley in the ________ that is the hottest and driest place with a world record highest air temperature of $134^\\circ$F.",
+    "opts": [
+      "Atacama Desert of Chile",
+      "Sahara Desert of Africa",
+      "Mojave Desert of California",
+      "Lut Desert of Iran"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Mojave Desert of California)."
+  },
+  {
+    "n": 88,
+    "sec": "General Awareness",
+    "q": "Who among the following Indian classical musicians was known as ‘The Queen of Thumri’, who was bestowed the Padma Vibhushan in 2016 for her contribution to music?",
+    "opts": [
+      "Rita Dev",
+      "Gayatri Sankaran",
+      "Shubha Mudgal",
+      "Girija Devi"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Girija Devi)."
+  },
+  {
+    "n": 89,
+    "sec": "General Awareness",
+    "q": "Bala Saraswati was a prominent exponent of which classical dance form?",
+    "opts": [
+      "Mohiniyattam",
+      "Kuchipudi",
+      "Odissi",
+      "Bharatanatyam"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Bharatanatyam)."
+  },
+  {
+    "n": 90,
+    "sec": "General Awareness",
+    "q": "Padma Bhushan Kumudini Lakhia is a _________ dancer.",
+    "opts": [
+      "Kathak",
+      "Bharatanatyam",
+      "Odissi",
+      "Manipuri"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Kathak)."
+  },
+  {
+    "n": 91,
+    "sec": "General Awareness",
+    "q": "Padma Bhushan awardee Vikku Vinayakaram is a __________ player.",
+    "opts": [
+      "Dholak",
+      "Ghatam",
+      "Pakhawaj",
+      "Table"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Ghatam)."
+  },
+  {
+    "n": 92,
+    "sec": "General Awareness",
+    "q": "Ustad Zakir Hussain is the son of ____________, an Indian tabla player.",
+    "opts": [
+      "Fiyaz Khan",
+      "Imrat Khan",
+      "Ustad Alla Rakha",
+      "Amjad Ali Khan"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Ustad Alla Rakha)."
+  },
+  {
+    "n": 93,
+    "sec": "General Awareness",
+    "q": "Held in the month of __________, the Ellora Ajanta Dance Festival is an interface between the culture and history of India.",
+    "opts": [
+      "January",
+      "April",
+      "February",
+      "March"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (January)."
+  },
+  {
+    "n": 94,
+    "sec": "General Awareness",
+    "q": "Identify the disease caused by a monkey bite.",
+    "opts": [
+      "Influenza",
+      "Malaria",
+      "Rabies",
+      "Typhoid"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Rabies)."
+  },
+  {
+    "n": 95,
+    "sec": "General Awareness",
+    "q": "Which water body is the world's third largest ocean spread over an area of 70,560,000 km2 on the earth's surface?",
+    "opts": [
+      "Pacific Ocean",
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Southern Ocean"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Indian Ocean)."
+  },
+  {
+    "n": 96,
+    "sec": "General Awareness",
+    "q": "The 7th ICC T20 World Cup Cricket was jointly organised by ________.",
+    "opts": [
+      "India and Sri Lanka",
+      "UAE and Qatar",
+      "UAE and Oman",
+      "India and Bangladesh"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (UAE and Oman)."
+  },
+  {
+    "n": 97,
+    "sec": "General Awareness",
+    "q": "The first linguistic state in India got established in:",
+    "opts": [
+      "1957",
+      "1951",
+      "1953",
+      "1952"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (1953)."
+  },
+  {
+    "n": 98,
+    "sec": "General Awareness",
+    "q": "Malaria is a deadly disease caused by parasites that are transmitted to people through the bite of ________.",
+    "opts": [
+      "Anopheles mosquito",
+      "Aedes mosquito",
+      "Culex mosquito",
+      "fleas"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Anopheles mosquito)."
+  },
+  {
+    "n": 99,
+    "sec": "General Awareness",
+    "q": "Which mountain range is the source of Krishna River?",
+    "opts": [
+      "Vindhya Range",
+      "Satpura Range",
+      "Eastern Ghats",
+      "Sahyadri Range"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Sahyadri Range)."
+  },
+  {
+    "n": 100,
+    "sec": "General Awareness",
+    "q": "Who among the following won Arjuna Award 2021 in athletics discipline?",
+    "opts": [
+      "Arpinder Singh",
+      "G S Sandhu",
+      "Satish Kumar",
+      "Lakha Singh"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Arpinder Singh)."
+  }
+]

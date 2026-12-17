@@ -1,0 +1,1302 @@
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (121, 93, 214) (115, 87, 202) (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/deleting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "opts": [
+      "(135, 117, 259)",
+      "(110, 94, 224)",
+      "(84, 99, 189)",
+      "(97, 112, 209)"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D ((97, 112, 209))."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "Select the figure from among the given options that can replace the question mark (?) in the following series.\n[[IMG:data/figs/cgl24_s06_r_q02_stem.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_fdd8461c15f8.webp]]",
+      "[[IMG:data/figs/fig_a99ba2aaa698.webp]]",
+      "[[IMG:data/figs/fig_945b8725d9da.webp]]",
+      "[[IMG:data/figs/fig_bfeba64dae77.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "Two different positions of the same dice with faces 3, 7, 8, 2, 9 and 4 are shown below. Select the number that will be on the face opposite to the one having 4.\n[[IMG:data/figs/cgl24_s06_r_q03_stem.webp]]",
+    "opts": [
+      "8",
+      "3",
+      "9",
+      "2"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (8)."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "How many squares are there in the given figure?\n[[IMG:data/figs/fig_7c2c9e300430.webp]]",
+    "opts": [
+      "11",
+      "10",
+      "12",
+      "13"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (13)."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "Select the word pair that best represents a similar relationship to the one expressed in the pair of words given below. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word) Presence : Abundance",
+    "opts": [
+      "Nourish : Neglect",
+      "Infinite : Cosmic",
+      "Abstract : Concrete",
+      "Concise : Verbose"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Infinite : Cosmic)."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "Six letters K, L, M, N, O and P are written on different faces of a dice. Three positions of this dice are shown in the figure. Find the letter on the face opposite to M.\n[[IMG:data/figs/fig_4e5a17481886.webp]]",
+    "opts": [
+      "P",
+      "N",
+      "K",
+      "L"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (N)."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "What will come in the place of ‘?’ in the following equation, if ‘÷’ and ‘–‘ are interchanged and ‘×’ and ‘+’ are interchanged? 15 × 9 + 7÷ 26 – 13 = ?",
+    "opts": [
+      "68",
+      "72",
+      "76",
+      "84"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (76)."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘A + B’ means ‘A is the mother of B’; ‘A − B’ means ‘A is the brother of B’; ‘A × B’ means ‘A is the wife of B’ and ‘A ÷ B’ means ‘A is the father of B’. Based on the above, how is 5 related to 3 if ‘5 − 2 × 4 ÷ 3’?",
+    "opts": [
+      "Father’s sister",
+      "Mother’s brother",
+      "Father’s brother",
+      "Mother’s sister"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Mother’s brother)."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "Three of the following four are alike in a certain way and thus form a group. Which is the one that does NOT belong to that group? ( Note :The odd one out is not based on the number of consonants/vowels or their position in the letter cluster)\n[[IMG:data/figs/cgl24_s06_r_q09_stem.webp]]",
+    "opts": [
+      "EJM",
+      "DIM",
+      "FKN",
+      "CHK"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (DIM)."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "Identify the figure given in the options which when put in place of the question mark (?) will logically complete the series?\n[[IMG:data/figs/fig_5e7246b03533.webp]]\n[[IMG:data/figs/fig_f0642a4cb9b3.webp]]\n[[IMG:data/figs/fig_088a2c721b70.webp]]\n[[IMG:data/figs/fig_ce2f0ebc2e6b.webp]]\n[[IMG:data/figs/fig_1be307d99233.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_0d6b3caee34e.webp]]",
+      "[[IMG:data/figs/fig_5ed3c3211243.webp]]",
+      "[[IMG:data/figs/fig_9b037e9e4b9d.webp]]",
+      "[[IMG:data/figs/fig_c629ef26ed8f.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "62 is related to 79 following certain logic. Following the same logic, 98 is related to 119. To which of the following numbers is 14 related, following the same logic? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "opts": [
+      "24",
+      "23",
+      "19",
+      "21"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (23)."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "Which of the following letter-clusters will replace the question mark (?) in the given series to make it logically complete? NUT, RYX, VCB, ZGF, ?",
+    "opts": [
+      "EKJ",
+      "DKL",
+      "EKL",
+      "DKJ"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (DKJ)."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "Which of the following numbers will replace the question marks (?) in the given series? 4, ?, ?, 49, 121, 169, 289",
+    "opts": [
+      "9, 16",
+      "9, 25",
+      "3, 9",
+      "16, 25"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (9, 25)."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "All of the letters in the word ‘WISDOM’ are arranged in alphabetical order. How many letters are there in the English alphabetical series between the letter which is third from the left end and the one which is second from the right end in the new letter-cluster thus formed?",
+    "opts": [
+      "Three",
+      "Six",
+      "Five",
+      "Two"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Five)."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "Select the correct mirror image of the given figure when the mirror is placed at MN.\n[[IMG:data/figs/fig_f359a4df7c74.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_59f8b8c32350.webp]]",
+      "[[IMG:data/figs/fig_569e28397fbc.webp]]",
+      "[[IMG:data/figs/fig_2337c945673a.webp]]",
+      "[[IMG:data/figs/fig_b4c2b455e948.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "Select the number that will come in the place of the question mark(?), if ‘+’ and ‘ – ‘ are interchanged and ‘×’ and ‘÷’ are interchanged 11 ÷ 12 – 78 × 6 + 57 = ?",
+    "opts": [
+      "74",
+      "95",
+      "83",
+      "88"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (88)."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "Three of the following four options are alike in a certain way and thus form a group. Which is the one that does NOT belong to that group? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "opts": [
+      "81 – 118 – 91",
+      "52 – 68 – 51",
+      "99 – 104 – 71",
+      "21 – 38 – 31"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (52 – 68 – 51)."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "The sequence of folding a paper and the manner in which the folded paper is cut is shown in the following figures. How would this paper look when unfolded?\n[[IMG:data/figs/cgl24_s06_r_q18_stem.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_a787093070c1.webp]]",
+      "[[IMG:data/figs/fig_e6afe876d273.webp]]",
+      "[[IMG:data/figs/fig_f417ec09df0b.webp]]",
+      "[[IMG:data/figs/fig_6b9861da9420.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that when placed from left to right in the blanks below will complete the given letter series. P Q _ S _ P P Q P _ A P P Q _ S A P _ Q",
+    "opts": [
+      "QPASP",
+      "PQSAP",
+      "PASPP",
+      "QSPAP"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (PASPP)."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth term in the same way as the second term is related to the first term and the fourth term is related to the third term. SWEET : WSETE :: SALTY : ASLYT :: DRINK : ?",
+    "opts": [
+      "RDIKN",
+      "ESJOL",
+      "RDNIK",
+      "DRIKN"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (RDIKN)."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_d1a7da011525.webp]]",
+    "opts": [
+      "11",
+      "17",
+      "29",
+      "18"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (18)."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘make some more’ is coded as ‘pb gq st’ and ‘need more time’ is coded as ‘ru ek gq’. What is the code for ‘more’ in that language?",
+    "opts": [
+      "st",
+      "ek",
+      "gq",
+      "pb"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (gq)."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (173, 246) (148, 196) (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)",
+    "opts": [
+      "(142, 176)",
+      "(169, 247)",
+      "(127, 194)",
+      "(154, 208)"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D ((154, 208))."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘VERY’ is written as ‘6314’ and ‘VARY’ is written as ‘1438’. How will ‘A’ be written in that language?",
+    "opts": [
+      "6",
+      "8",
+      "4",
+      "1"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (8)."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_c1aff4a69395.webp]]",
+    "opts": [
+      "19",
+      "63",
+      "12",
+      "7"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (19)."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "Rudrasena II of which of the following dynasties married Prabhavatigupta, the daughter of Chandragupta II of the Gupta dynasty?",
+    "opts": [
+      "Pushyabhuti",
+      "Vakataka",
+      "Chalukya",
+      "Pallava"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Vakataka)."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "Madhuri Barthwal, a folk singer and Padma Shri 2022 awardee, belongs to which of the following states of India?",
+    "opts": [
+      "Uttarakhand",
+      "Himachal Pradesh",
+      "Uttar Pradesh",
+      "Maharashtra"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Uttarakhand)."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "Which of the following options is the legislative organ of the Union government?",
+    "opts": [
+      "Judiciary",
+      "Legislative assembly",
+      "Executive",
+      "Parliament"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Parliament)."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "Which of the following elements is a metalloid?",
+    "opts": [
+      "Iron",
+      "Oxygen",
+      "Sodium",
+      "Silicon"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Silicon)."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "Which country has the Republic feature of the Indian Constitution been borrowed from?",
+    "opts": [
+      "French Constitution",
+      "Irish Constitution",
+      "British Constitution",
+      "Australian Constitution"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (French Constitution)."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "Which of the following States has declared a social security scheme for registered newspaper hawkers in the State in 2021 considering the losses they faced during the pandemic and that they are a part of the unorganised sector?",
+    "opts": [
+      "Gujarat",
+      "Maharashtra",
+      "Odisha",
+      "Tamil Nadu"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Odisha)."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "Which of the following is the main cause of land degradation in Jharkhand and Chhattisgarh?",
+    "opts": [
+      "Intensive use of manure",
+      "Over-irrigation",
+      "Deforestation due to mining",
+      "Overgrazing"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Deforestation due to mining)."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "The Accelerated Female Literacy Programme was initiated in districts where the female literacy rate, based on the 2001 census, was _______.",
+    "opts": [
+      "below 35%",
+      "below 45%",
+      "below 30%",
+      "below 50%"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (below 30%)."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "As of 2021, which is the world's largest drainage basin with an area of ​ ​ about ₹0,00,000 km2 ?",
+    "opts": [
+      "Congo basin",
+      "Amur basin",
+      "Amazon basin",
+      "Nile basin"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Amazon basin)."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "National Sports University is situated in ________.",
+    "opts": [
+      "Mizoram",
+      "Tripura",
+      "Meghalaya",
+      "Manipur"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Manipur)."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "Which of the following characteristics is NOT of Aves?",
+    "opts": [
+      "They have four-chambered heart.",
+      "They give birth to live young ones with some exceptions those lay eggs.",
+      "These are warm-blooded animals.",
+      "They breathe through the lungs"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (They give birth to live young ones with some exceptions those lay eggs.)."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "In which of the following states is the development of rail transport less, due to its geographical conditions?",
+    "opts": [
+      "Sikkim",
+      "Haryana",
+      "Bihar",
+      "Uttar Pradesh"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Sikkim)."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "Which of the following books is INCORRECTLY paired with its respective author?",
+    "opts": [
+      "Hind Swaraj – Mahatma Gandhi",
+      "Gitanjali – Rabindranath Tagore",
+      "The Discovery of India – Subhash Chandra Bose",
+      "Why I am an Atheist – Bhagat Singh"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (The Discovery of India – Subhash Chandra Bose)."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "Who among the following was a poet who won Nobel Prize for literature in 1913?",
+    "opts": [
+      "Aurobindo Ghose",
+      "Rudyard Kipling",
+      "Bankin Chandra Chattopadhyay",
+      "Rabindranath Tagore"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Rabindranath Tagore)."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "In which year was the National Institute of Kathak Dance established?",
+    "opts": [
+      "1964",
+      "1961",
+      "1954",
+      "1969"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (1964)."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "As for the year 2020-21, which of the following states had the lowest unemployment rate among persons aged 15 years and above?",
+    "opts": [
+      "Sikkim",
+      "Madhya Pradesh",
+      "Gujarat",
+      "Chhattisgarh"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Gujarat)."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "When was the Indian Hockey Federation established?",
+    "opts": [
+      "1925",
+      "1955",
+      "1945",
+      "1935"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (1925)."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "Which cell organelle is defined as the small round organelle that undergoes oxidation reaction to produce hydrogen peroxide?",
+    "opts": [
+      "Centrosome",
+      "Vacuole",
+      "Nucleus",
+      "Peroxisomes"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Peroxisomes)."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "The cause of a redox reaction is the:",
+    "opts": [
+      "transfer of electrons between two reactants",
+      "transfer of electrons between two products",
+      "transfer of neutrons between two reactants",
+      "exchange of halogens between two reactants"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (transfer of electrons between two reactants)."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "‘Sangken’ is a festival celebrated in Arunachal Pradesh by people of which of the following religions?",
+    "opts": [
+      "Islam",
+      "Buddhism",
+      "Jainism",
+      "Hinduism"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Buddhism)."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "Which group of people will be benefited by the Mukhya Mantri Sukh Ashray Yojana approved by Himachal Pradesh?",
+    "opts": [
+      "Students and teachers",
+      "Orphans, specially abled children, destitute women and senior citizens",
+      "Unemployed youth",
+      "Farmers and agricultural labourers"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Orphans, specially abled children, destitute women and senior citizens)."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "What is the aim of the PM Ujjwala 2.0 Yojna launched in August 2021?",
+    "opts": [
+      "Free LPG connections for commercial use",
+      "20 million LPG connections will be provided to the beneficiaries",
+      "10 million LPG connections will be provided to the beneficiaries",
+      "Free gas stove for BPL Households"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (10 million LPG connections will be provided to the beneficiaries)."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "MG Music Awards is presented annually by which of the following states?",
+    "opts": [
+      "Mizoram",
+      "Nagaland",
+      "Manipur",
+      "Chhattisgarh"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Nagaland)."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "If assets of a bank are greater than liabilities, it will be recorded as:",
+    "opts": [
+      "liabilities",
+      "net worth",
+      "reserves",
+      "assets"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (net worth)."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "Which of the following departments of Delhi Sultanate was reorganized by Balban?",
+    "opts": [
+      "Diwan-i-Ishtiaq",
+      "Diwan-i-Arz",
+      "Diwan-i-Risalat",
+      "Diwan-i-Mustakhraj"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Diwan-i-Arz)."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "​ If 45 ÷ 3 + 4 × A – 48 ÷ 24 + 4 = 1, then the value of A is:",
+    "opts": [
+      "−2",
+      "4",
+      "2",
+      "−4"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (−4)."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_7258f79f964a.webp]]",
+    "opts": [
+      "$13 : 12$",
+      "$12 : 11$",
+      "$11 : 12$",
+      "$13 : 11$"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ($13 : 12$)."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "If the length of a common external tangent to two circles is 9 and that of a common internal tangent is 5, then the product of the radii of the two circles is:",
+    "opts": [
+      "12",
+      "8",
+      "14",
+      "10"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (14)."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "If ∆PQR≅∆MON such that $\\angle PQR = 82^\\circ$,$\\angle QRP = 47^\\circ$,$\\angle RPQ = 51^\\circ$,$\\angle MON$ = (5y - 8)°,QR = 24 and ON = 3x + y,then find (x + y).",
+    "opts": [
+      "14",
+      "18",
+      "16",
+      "20"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (20)."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "Which digits should come in the place of * and #, respectively, if the 7-digit number 62684*# is divisible by both 8 and 5?",
+    "opts": [
+      "2 and 0",
+      "4 and 0",
+      "5 and 0",
+      "0 and 5"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (4 and 0)."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_43ffc2790bbf.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_29f895c32135.webp]]",
+      "[[IMG:data/figs/fig_de56dc8d0601.webp]]",
+      "[[IMG:data/figs/fig_5187cb136c8a.webp]]",
+      "[[IMG:data/figs/fig_e220de875aba.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "The average of the squares of the first 45 natural numbers is",
+    "opts": [
+      "698.67",
+      "699.67",
+      "697.67",
+      "696.67"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (697.67)."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "A rectangular piece of paper is 50 cm long and 22 cm wide. If a cylinder is formed by rolling the paper along its breadth, then the volume of the cylinder is:",
+    "opts": [
+      "[[IMG:data/figs/fig_1c44c7fac395.webp]]",
+      "[[IMG:data/figs/fig_b230f38f9cb7.webp]]",
+      "[[IMG:data/figs/fig_0f988a664557.webp]]",
+      "[[IMG:data/figs/fig_6dfb04fc7f4b.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_76b5b172ac12.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_aa948880910d.webp]]",
+      "[[IMG:data/figs/fig_78720759eaaa.webp]]",
+      "[[IMG:data/figs/fig_86bb36aa2bd5.webp]]",
+      "[[IMG:data/figs/fig_aae247536af4.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "The speed of a boat in still water is 18 km/h and the speed of the stream is 3 km/h. How much time (in hours) will it take to cover a distance of 105 km in downstream and in coming back?",
+    "opts": [
+      "12",
+      "10",
+      "15",
+      "9"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (12)."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "Simple interest on a certain sum is one-fifth of the sum and the interest rate per cent per annum is 5 times the number of years. If the rate of interest increases by 3%, then how much will the simple interest (in ₹) be on ₹5,600 for 6 years?",
+    "opts": [
+      "4668",
+      "4168",
+      "4268",
+      "4368"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (4368)."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "A bronze article having a marked price of ₹1,000 is sold during a festive season sale after three successive discounts of 20% and 30% and 10%. What will be the amount (in ₹) to be paid by a customer if she buys the article during the festival season?",
+    "opts": [
+      "508",
+      "564",
+      "504",
+      "496"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (504)."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "Pipes P and Q can completely fill a water tank in 10 hours and 15 hours, respectively. A pipe R can empty a tank filled completely with water in 12 hours. Initially, the tank is empty and only pipes P and Q are opened at 6 a.m. and pipe R is also opened at 9 a.m. By what time will the tank be completely filled?",
+    "opts": [
+      "1 p.m.",
+      "2 p.m.",
+      "11 a.m.",
+      "3 p.m."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (3 p.m.)."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "For what value of k will the lines 2x + 7ky – 8 = 0 and x + y – 9 = 0 have no solution?",
+    "opts": [
+      "[[IMG:data/figs/fig_a7d4a345e167.webp]]",
+      "[[IMG:data/figs/fig_279fb396d07d.webp]]",
+      "[[IMG:data/figs/fig_9845b2683eae.webp]]",
+      "[[IMG:data/figs/fig_7a86064a77ca.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "The radii of two circle are 5 cm and 10 cm and the distance between their centres is 17 cm. Find the length of the transverse common tangent.",
+    "opts": [
+      "[[IMG:data/figs/sopt_0a407beeadab.webp]]",
+      "[[IMG:data/figs/sopt_a187d99405ad.webp]]",
+      "[[IMG:data/figs/sopt_fadaab065bf0.webp]]",
+      "[[IMG:data/figs/sopt_a4543f6cd43e.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "The pie chart given below shows the number of hours spent by a student for different activities on a working day. The percentage of hours spent at school in a day is _____.\n[[IMG:data/figs/fig_f30b4e00b316.webp]]",
+    "opts": [
+      "25%",
+      "35%",
+      "40%",
+      "30%"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (25%)."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "In an election between Sunita and Mamata, 85% of voters cast their votes but 2% of votes were invalid. If Sunita got 64,974 votes which is 78% of valid votes, then the total number of voters enrolled in the election was:",
+    "opts": [
+      "1,25,000",
+      "1,00,000",
+      "1,65,000",
+      "1,80,000"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (1,00,000)."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_d2739bf8cbb3.webp]]",
+    "opts": [
+      "2019",
+      "2018",
+      "2015",
+      "2016"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (2016)."
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_abdb881b1ef6.webp]]",
+    "opts": [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (1)."
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_a30cd2c87bdc.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_3f74ab90f472.webp]]",
+      "[[IMG:data/figs/fig_7917aa7d312f.webp]]",
+      "[[IMG:data/figs/fig_1a09b87c90a0.webp]]",
+      "[[IMG:data/figs/fig_eae231892d25.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_ad7dabdb0d5e.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_f24ea8b41fcf.webp]]",
+      "[[IMG:data/figs/fig_520eb7cc786e.webp]]",
+      "[[IMG:data/figs/fig_4f2de5b54bf5.webp]]",
+      "[[IMG:data/figs/fig_dbe71ed7aedd.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "If one man adds 6 litres of water to 10 litres of milk and another man adds 4 litres of water to 8 litres of milk. Find the ratio of milk in the two mixtures.",
+    "opts": [
+      "$16 : 15$",
+      "$12 : 11$",
+      "$16 : 17$",
+      "$15 : 16$"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D ($15 : 16$)."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "A shopkeeper allows a discount of 20% on the marked price of an item and thus gains 10%. What is the ratio of the cost price to the marked price of the item?",
+    "opts": [
+      "[[IMG:data/figs/fig_c326ab188fff.webp]]",
+      "[[IMG:data/figs/fig_16f7f4c68eb8.webp]]",
+      "[[IMG:data/figs/fig_58c39f1cf36e.webp]]",
+      "[[IMG:data/figs/fig_6b5d28aa9506.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_50827d006ded.webp]]",
+    "opts": [
+      "302.42%",
+      "402.42%",
+      "102.42%",
+      "202.42%"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (202.42%)."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "What is the central angle of a sector of a circle whose area and perimeter are, respectively, equal to 209 cm2 and 63 cm if it is given that its radius is a non-negative integer (roundup to one decimal place)?",
+    "opts": [
+      "$55.5^\\circ$",
+      "$53.5^\\circ$",
+      "$49.5^\\circ$",
+      "$51.5^\\circ$"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ($49.5^\\circ$)."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. Fear of closed spaces",
+    "opts": [
+      "Photophobia",
+      "Optophobia",
+      "Agoraphobia",
+      "Claustrophobia"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Claustrophobia)."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. Historians tell us how this country was divided into three.",
+    "opts": [
+      "We are told by historians how this country has been divided into three.",
+      "We are told by historians how this country divided into three.",
+      "We are told by historians how this country was divided into three.",
+      "We have been told by historians how this country was divided into three."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (We are told by historians how this country was divided into three.)."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Select the correctly spelt word to fill in the blank. The transistors are used as the main _________, which are built into computer chips.",
+    "opts": [
+      "components",
+      "cumponents",
+      "kamponents",
+      "kumponents"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (components)."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Parts of a sentence are given below in jumbled order. Select the option that arranges the parts in the correct sequence to form a meaningful sentence. (P) technology has revolutionised (Q) and it has transformed the way (O) every aspect of our lives (R) we communicate and connect",
+    "opts": [
+      "RPQO",
+      "RPOQ",
+      "POQR",
+      "ORQP"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (POQR)."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the word in the brackets to fill in the blank. The ______ to the venue was decorated with beautiful lights. [exit]",
+    "opts": [
+      "house",
+      "road",
+      "entry",
+      "ceremony"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (entry)."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. Care a hang",
+    "opts": [
+      "Hanging clothes to dry",
+      "Putting an outfit on a hanger",
+      "Caring too much",
+      "Showing no interest"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Showing no interest)."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. The company will launch the new product next month, and they are already promoting it through various marketing channels.",
+    "opts": [
+      "The new product will be launched by the company next month, and it is already being promoted through various marketing channels.",
+      "The new product were been launched by the company next month, and it already was promoting through various marketing channels.",
+      "The new product was launched by the company next month, and it is already promoted through various marketing channels.",
+      "The new product will have been launched by the company next month, and it was already being promoted through various marketing channels."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (The new product will be launched by the company next month, and it is already being promoted through various marketing channels.)."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Mechanical",
+    "opts": [
+      "Surrogate",
+      "Automatised",
+      "Yielding",
+      "Manual"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Manual)."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the underlined word.\nSolomon’s reputation as an accountant is __taintless__ .",
+    "opts": [
+      "flawed",
+      "faultless",
+      "dubious",
+      "inconsistent"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (faultless)."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "The following sentence has been divided into four segments. Identify the segment that contains a grammatical error. My sister, Juliet, / got married / as her / was 23.",
+    "opts": [
+      "was 23.",
+      "as her",
+      "My sister, Juliet,",
+      "got married"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (as her)."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. a short section (as of a book) that leads to or explains the main part.",
+    "opts": [
+      "Foreword",
+      "Conclusion",
+      "Postscript",
+      "Paraphrase"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Foreword)."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Verminous",
+      "Vomitus",
+      "Voluptuous",
+      "Verifibility"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Verifibility)."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Select the most appropriate option to substitute the underlined word in the given sentence.\nMayra has the __ability__ for mathematics.",
+    "opts": [
+      "astute",
+      "altitude",
+      "aptitude",
+      "attitude"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (aptitude)."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Select the word which means the same as the group of words given. Choice between two unsatisfactory alternatives",
+    "opts": [
+      "Dilemma",
+      "Problem",
+      "Confusion",
+      "Difficulty"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Dilemma)."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Parts of the following sentence have been underlined and given as options.\nSelect the option that contains an error. The supermarket is __open from 10 a.m. still 10 p.m__.",
+    "opts": [
+      "open",
+      "from 10 a.m.",
+      "The supermarket",
+      "still 10 p.m."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (still 10 p.m.)."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "Select the most appropriate option to substitute the underlined segment in the given sentence.\nTo __tell others secret information__ only for enjoyment is not a good practice.",
+    "opts": [
+      "spill the words",
+      "spill the cat",
+      "spill the onions",
+      "spill the beans"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (spill the beans)."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the bracketed word in the following sentence to fill in the blank. The media, these days, constructs ________(misleading) narratives on politics and celebrities to increase the viewership.",
+    "opts": [
+      "sincere",
+      "true",
+      "candid",
+      "mendacious"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (mendacious)."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. The group of travellers were wonderstruck by the ___________ of the coin.",
+    "opts": [
+      "wait",
+      "white",
+      "wide",
+      "weight"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (weight)."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Evaluate",
+    "opts": [
+      "Misjudge",
+      "Assess",
+      "Unity",
+      "Misquote"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Assess)."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Select the option that can substitute/replace the bracketed word correctly and complete the sentence. They could (always) stay in, or go for a walk.",
+    "opts": [
+      "had better",
+      "not only",
+      "either",
+      "neither"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (either)."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nAs a result of Covid-19, the quick **(1)________** to digital training has exposed the hazards of student disengagement and the resulting consequences of lower student performance across **(2)________** courses. The latest **(3)________** has altered the education of millions of people around the world. New approaches and improvements in the school system are urgently required. Considering the increasing digital divide, the strategy may exacerbate existing inequality disparities. More than 500 million students, at various levels, around the world were forced to **(4)________** their studies. These changes have caused and will continue to cause some inconvenience, but they will also foster innovation and future reforms inside this education system. During a global Covid-19 pandemic, the 'pile-on effect' of the coronavirus can have long-term consequences for schooling, notably for the most vulnerable. Children, **(5)________** basic, core learning (reading, math, languages, etc.) was weak to begin with, face a significant risk of regression. During Covid-19, millions of children whose right to education has already been violated, particularly girls, are exposed to greater health and well-being hazards (both psychosocial and physical).\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "end",
+      "transition",
+      "set",
+      "stagnation"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (transition)."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nAs a result of Covid-19, the quick **(1)________** to digital training has exposed the hazards of student disengagement and the resulting consequences of lower student performance across **(2)________** courses. The latest **(3)________** has altered the education of millions of people around the world. New approaches and improvements in the school system are urgently required. Considering the increasing digital divide, the strategy may exacerbate existing inequality disparities. More than 500 million students, at various levels, around the world were forced to **(4)________** their studies. These changes have caused and will continue to cause some inconvenience, but they will also foster innovation and future reforms inside this education system. During a global Covid-19 pandemic, the 'pile-on effect' of the coronavirus can have long-term consequences for schooling, notably for the most vulnerable. Children, **(5)________** basic, core learning (reading, math, languages, etc.) was weak to begin with, face a significant risk of regression. During Covid-19, millions of children whose right to education has already been violated, particularly girls, are exposed to greater health and well-being hazards (both psychosocial and physical).\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "numerous",
+      "fewer",
+      "particular",
+      "limit"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (numerous)."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nAs a result of Covid-19, the quick **(1)________** to digital training has exposed the hazards of student disengagement and the resulting consequences of lower student performance across **(2)________** courses. The latest **(3)________** has altered the education of millions of people around the world. New approaches and improvements in the school system are urgently required. Considering the increasing digital divide, the strategy may exacerbate existing inequality disparities. More than 500 million students, at various levels, around the world were forced to **(4)________** their studies. These changes have caused and will continue to cause some inconvenience, but they will also foster innovation and future reforms inside this education system. During a global Covid-19 pandemic, the 'pile-on effect' of the coronavirus can have long-term consequences for schooling, notably for the most vulnerable. Children, **(5)________** basic, core learning (reading, math, languages, etc.) was weak to begin with, face a significant risk of regression. During Covid-19, millions of children whose right to education has already been violated, particularly girls, are exposed to greater health and well-being hazards (both psychosocial and physical).\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "local",
+      "endemic",
+      "epidemic",
+      "pandemic"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (pandemic)."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nAs a result of Covid-19, the quick **(1)________** to digital training has exposed the hazards of student disengagement and the resulting consequences of lower student performance across **(2)________** courses. The latest **(3)________** has altered the education of millions of people around the world. New approaches and improvements in the school system are urgently required. Considering the increasing digital divide, the strategy may exacerbate existing inequality disparities. More than 500 million students, at various levels, around the world were forced to **(4)________** their studies. These changes have caused and will continue to cause some inconvenience, but they will also foster innovation and future reforms inside this education system. During a global Covid-19 pandemic, the 'pile-on effect' of the coronavirus can have long-term consequences for schooling, notably for the most vulnerable. Children, **(5)________** basic, core learning (reading, math, languages, etc.) was weak to begin with, face a significant risk of regression. During Covid-19, millions of children whose right to education has already been violated, particularly girls, are exposed to greater health and well-being hazards (both psychosocial and physical).\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "suspend",
+      "resume",
+      "reopened",
+      "carry on"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (suspend)."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nAs a result of Covid-19, the quick **(1)________** to digital training has exposed the hazards of student disengagement and the resulting consequences of lower student performance across **(2)________** courses. The latest **(3)________** has altered the education of millions of people around the world. New approaches and improvements in the school system are urgently required. Considering the increasing digital divide, the strategy may exacerbate existing inequality disparities. More than 500 million students, at various levels, around the world were forced to **(4)________** their studies. These changes have caused and will continue to cause some inconvenience, but they will also foster innovation and future reforms inside this education system. During a global Covid-19 pandemic, the 'pile-on effect' of the coronavirus can have long-term consequences for schooling, notably for the most vulnerable. Children, **(5)________** basic, core learning (reading, math, languages, etc.) was weak to begin with, face a significant risk of regression. During Covid-19, millions of children whose right to education has already been violated, particularly girls, are exposed to greater health and well-being hazards (both psychosocial and physical).\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "which",
+      "whose",
+      "whom",
+      "who"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (whose)."
+  }
+]

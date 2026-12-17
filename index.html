@@ -1,0 +1,1283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>BodhiTree — Personal Study Portal</title>
+<meta name="theme-color" content="#059669">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BodhiTree">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="prefetch" href="/warmock/" as="document">
+<link rel="prefetch" href="/math/" as="document">
+<link rel="prefetch" href="/testseries/" as="document">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet"></noscript>
+<!-- Shared Firebase SDK (same project as WARMOCK for 1-login unified sync) -->
+<script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script>
+try {
+  var _rawSt = localStorage.getItem("warbook_silentprep_pro_v2");
+  var _stTheme = _rawSt ? JSON.parse(_rawSt).theme : null;
+  var _btTheme = localStorage.getItem("studyhub_theme_v1");
+  if (_stTheme === "dark" || (!_stTheme && _btTheme === "dark")) {
+    document.documentElement.setAttribute("data-theme", "dark");
+  }
+} catch (_) {}
+</script>
+<style>
+:root {
+  --bg: #f4f7f6;
+  --surface: rgba(255, 255, 255, 0.86);
+  --surface-solid: #ffffff;
+  --surface-alt: #f8fafc;
+  --border: rgba(15, 23, 42, 0.09);
+  --text: #0f172a;
+  --muted: #475569;
+  --soft: #64748b;
+  --emerald: #059669;
+  --emerald-soft: rgba(5, 150, 105, 0.11);
+  --sky: #0284c7;
+  --sky-soft: rgba(2, 132, 199, 0.10);
+  --amber: #d97706;
+  --purple: #7c3aed;
+  --rose: #e11d48;
+}
+[data-theme="dark"] {
+  --bg: #060a12;
+  --surface: rgba(15, 23, 42, 0.80);
+  --surface-solid: #0f172a;
+  --surface-alt: #162033;
+  --border: rgba(148, 163, 184, 0.15);
+  --text: #f8fafc;
+  --muted: #94a3b8;
+  --soft: #64748b;
+  --emerald: #34d399;
+  --emerald-soft: rgba(52, 211, 153, 0.14);
+  --sky: #38bdf8;
+  --sky-soft: rgba(56, 189, 248, 0.14);
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+body {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(16, 185, 129, 0.13) 0%, transparent 42%),
+    radial-gradient(circle at 88% 82%, rgba(2, 132, 199, 0.13) 0%, transparent 46%),
+    radial-gradient(rgba(15, 23, 42, 0.045) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 24px 24px;
+  color: var(--text);
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+[data-theme="dark"] body {
+  background-image:
+    radial-gradient(circle at 14% 10%, rgba(16, 185, 129, 0.16) 0%, transparent 44%),
+    radial-gradient(circle at 86% 80%, rgba(14, 165, 233, 0.18) 0%, transparent 48%),
+    radial-gradient(rgba(148, 163, 184, 0.07) 1px, transparent 1px);
+}
+
+/* Glass Topbar */
+.topbar {
+  position: sticky; top: 0; z-index: 50;
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 12px 16px;
+  background: var(--surface);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border);
+}
+.brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.brand-mark {
+  width: 36px; height: 36px; border-radius: 12px; flex-shrink: 0;
+  background: linear-gradient(135deg, #059669 0%, #0d9488 100%);
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 8px 20px rgba(5, 150, 105, 0.28), inset 0 1px 1px rgba(255, 255, 255, 0.35);
+}
+.brand-mark svg { width: 21px; height: 21px; }
+.brand-name {
+  font-family: 'Outfit', sans-serif; font-size: 19px; font-weight: 900;
+  letter-spacing: -0.01em; line-height: 1.05;
+}
+.brand-sub { font-size: 10.5px; font-weight: 700; color: var(--soft); letter-spacing: 0.02em; margin-top: 1px; }
+
+.top-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.theme-btn {
+  height: 36px; width: 36px; border-radius: 11px;
+  border: 1px solid var(--border);
+  background: var(--surface-solid); color: var(--text);
+  font-size: 15px; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+}
+.auth-btn {
+  height: 36px; padding: 0 14px; border-radius: 11px; border: none;
+  background: linear-gradient(135deg, #059669, #0284c7);
+  color: #ffffff; font-family: 'Outfit', sans-serif; font-size: 13px; font-weight: 800;
+  cursor: pointer; box-shadow: 0 4px 12px rgba(2, 132, 199, 0.24);
+}
+.user-chip {
+  height: 36px; padding: 3px 11px 3px 4px; border-radius: 999px;
+  border: 1px solid var(--border); background: var(--surface-solid);
+  color: var(--text); display: inline-flex; align-items: center; gap: 7px;
+  font-family: 'Plus Jakarta Sans', sans-serif; font-size: 12.5px; font-weight: 800;
+  cursor: pointer; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+}
+.user-av {
+  width: 28px; height: 28px; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center; font-size: 15px;
+}
+
+/* Main Content */
+.wrap {
+  width: 100%; max-width: 560px; margin: 0 auto;
+  padding: 15px 15px 22px;
+  flex: 1; display: flex; flex-direction: column;
+}
+.greet { margin-bottom: 12px; }
+.date-pill {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 5px 11px; border-radius: 999px;
+  background: var(--emerald-soft); color: var(--emerald);
+  font-size: 10.5px; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase;
+  margin-bottom: 9px;
+}
+.date-dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--emerald); box-shadow: 0 0 8px var(--emerald);
+}
+.greet-h1 {
+  font-family: 'Outfit', sans-serif; font-size: 23px; font-weight: 900;
+  letter-spacing: -0.02em; line-height: 1.15; margin: 0 0 4px;
+}
+.greet-sub { font-size: 13px; font-weight: 600; color: var(--muted); margin: 0; }
+
+.section-lbl {
+  font-size: 11px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--soft); margin: 0 0 10px 4px;
+}
+
+/* Compact Aesthetic Portal Tiles */
+.portal-stack { display: flex; flex-direction: column; gap: 11px; }
+.p-tile {
+  position: relative; display: block; color: #ffffff;
+  border-radius: 20px; padding: 14px 15px 13px; overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+.p-tile.wm-theme {
+  background:
+    radial-gradient(circle at 92% 8%, rgba(56, 189, 248, 0.38) 0%, transparent 50%),
+    linear-gradient(135deg, #071b34 0%, #0b3c66 52%, #0284c7 100%);
+  box-shadow: 0 12px 26px rgba(2, 132, 199, 0.20), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+}
+.p-tile.mw-theme {
+  background:
+    radial-gradient(circle at 92% 8%, rgba(52, 211, 153, 0.36) 0%, transparent 50%),
+    linear-gradient(135deg, #062825 0%, #0b4f4a 52%, #059669 100%);
+  box-shadow: 0 12px 26px rgba(5, 150, 105, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+}
+.p-deco {
+  position: absolute; right: -34px; top: -34px;
+  width: 128px; height: 128px; border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  pointer-events: none;
+}
+.p-row {
+  position: relative; z-index: 1;
+  display: flex; align-items: center; gap: 11px;
+  margin-bottom: 11px;
+}
+.p-logo {
+  width: 42px; height: 42px; border-radius: 12px; flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.96); padding: 4px;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.20);
+}
+.p-logo img { width: 100%; height: 100%; object-fit: contain; border-radius: 8px; }
+.p-logo.mw-mark {
+  font-family: 'Outfit', sans-serif; font-size: 20px; font-weight: 900;
+  color: #065f46; letter-spacing: -0.04em; padding: 0;
+}
+.p-info { flex: 1; min-width: 0; }
+.p-head-line { display: flex; align-items: center; gap: 6px; }
+.p-title {
+  font-family: 'Outfit', sans-serif; font-size: 18px; font-weight: 900;
+  letter-spacing: 0.03em; line-height: 1.1; margin: 0;
+}
+.p-dot {
+  width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0;
+  background: #34d399; box-shadow: 0 0 7px #34d399;
+}
+.p-sub {
+  font-size: 11.5px; font-weight: 600; color: rgba(240, 249, 255, 0.84);
+  margin: 3px 0 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.p-open-btn {
+  flex-shrink: 0; text-decoration: none; cursor: pointer;
+  touch-action: manipulation; user-select: none; -webkit-user-select: none;
+  display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  min-width: 78px; padding: 8px 13px; border-radius: 11px;
+  background: #ffffff; font-family: 'Outfit', sans-serif;
+  font-size: 12.5px; font-weight: 800;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+  transition: transform 0.13s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.13s ease, opacity 0.13s ease;
+}
+.p-open-btn:active {
+  transform: scale(0.91);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
+}
+.p-open-btn.opening {
+  transform: scale(0.94);
+  opacity: 0.85;
+  pointer-events: none;
+}
+.wm-theme .p-open-btn { color: #0c4a6e; }
+.mw-theme .p-open-btn { color: #064e3b; }
+.p-strip {
+  position: relative; z-index: 1;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px;
+}
+.p-chip {
+  background: rgba(7, 20, 36, 0.28); border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(6px); border-radius: 10px;
+  padding: 6px 6px; text-align: center;
+  display: flex; align-items: baseline; justify-content: center; gap: 4px;
+}
+.p-cv { font-family: 'Outfit', sans-serif; font-size: 13.5px; font-weight: 900; color: #ffffff; }
+.p-cl { font-size: 10px; font-weight: 700; color: rgba(224, 242, 254, 0.86); }
+.mw-theme .p-cl { color: rgba(209, 250, 229, 0.88); }
+
+/* Modals */
+.modal-bg {
+  position: fixed; inset: 0; z-index: 200;
+  background: rgba(7, 11, 20, 0.62); backdrop-filter: blur(6px);
+  display: none; align-items: center; justify-content: center; padding: 16px;
+}
+.modal-bg.show { display: flex; }
+.modal-card {
+  width: 100%; max-width: 390px;
+  background: var(--surface-solid); border: 1px solid var(--border);
+  border-radius: 24px; padding: 20px; color: var(--text);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+.modal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.modal-title { font-family: 'Outfit', sans-serif; font-size: 19px; font-weight: 900; margin: 0; }
+.close-x {
+  width: 32px; height: 32px; border-radius: 10px; border: 1px solid var(--border);
+  background: var(--surface-alt); color: var(--text); font-size: 15px; cursor: pointer;
+}
+.google-btn {
+  width: 100%; height: 44px; border-radius: 13px; border: 1px solid var(--border);
+  background: var(--surface-alt); color: var(--text);
+  font: inherit; font-size: 14px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center; gap: 9px; cursor: pointer;
+}
+.or-div {
+  display: flex; align-items: center; gap: 10px; margin: 14px 0;
+  font-size: 11px; font-weight: 800; color: var(--soft); text-transform: uppercase;
+}
+.or-div::before, .or-div::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+.inp {
+  width: 100%; height: 42px; padding: 0 13px; border-radius: 12px;
+  border: 1px solid var(--border); background: var(--surface-alt); color: var(--text);
+  font: inherit; font-size: 13.5px; margin-bottom: 10px;
+}
+.primary-btn {
+  width: 100%; height: 43px; border-radius: 13px; border: none;
+  background: linear-gradient(135deg, #059669, #0284c7); color: #ffffff;
+  font-family: 'Outfit', sans-serif; font-size: 14.5px; font-weight: 800; cursor: pointer;
+}
+.sec-btn {
+  width: 100%; height: 40px; border-radius: 12px; border: 1px solid var(--border);
+  background: var(--surface-alt); color: var(--text);
+  font: inherit; font-size: 13px; font-weight: 800; cursor: pointer;
+}
+.danger-btn {
+  width: 100%; height: 40px; border-radius: 12px;
+  border: 1px solid rgba(225, 29, 72, 0.28); background: rgba(225, 29, 72, 0.08);
+  color: var(--rose); font: inherit; font-size: 13px; font-weight: 800; cursor: pointer;
+}
+.err-box {
+  display: none; padding: 9px 11px; border-radius: 11px; margin-bottom: 10px;
+  background: rgba(225, 29, 72, 0.10); color: var(--rose); font-size: 12px; font-weight: 700;
+}
+.err-box.show { display: block; }
+.tabs-mini { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 12px; }
+.tab-mini {
+  height: 36px; border-radius: 10px; border: 1px solid var(--border);
+  background: var(--surface-alt); color: var(--muted); font: inherit; font-size: 12.5px; font-weight: 800; cursor: pointer;
+}
+.tab-mini.active { background: var(--emerald); color: #ffffff; border-color: transparent; }
+
+.prof-top { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.prof-av-lg {
+  width: 54px; height: 54px; border-radius: 18px; font-size: 28px;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.av-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 7px; margin: 10px 0 14px; }
+.av-opt {
+  height: 38px; border-radius: 11px; border: 2px solid transparent;
+  display: flex; align-items: center; justify-content: center; font-size: 19px; cursor: pointer;
+}
+.av-opt.active { border-color: var(--text); transform: scale(1.06); }
+
+.toast {
+  position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(20px);
+  background: #0f172a; color: #f8fafc; padding: 10px 16px; border-radius: 12px;
+  font-size: 12.5px; font-weight: 700; opacity: 0; pointer-events: none; z-index: 300;
+  transition: opacity 0.2s ease, transform 0.2s ease; box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+.foot {
+  margin-top: auto; padding: 24px 8px 8px; text-align: center;
+  font-size: 11.5px; font-weight: 700; letter-spacing: 0.04em; color: var(--soft); opacity: 0.8;
+}
+
+/* Desktop & Laptop Responsive Layout */
+@media (min-width: 768px) {
+  .topbar { padding: 14px 28px; }
+  .wrap { max-width: 920px; padding: 24px 28px 36px; }
+  .greet-h1 { font-size: 28px; }
+  .sync-card { padding: 16px 20px; margin-bottom: 20px; }
+  .sync-grid { gap: 12px; }
+  .sync-kpi { padding: 11px 8px; }
+  .sync-kv { font-size: 19px; }
+  .portal-stack {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .p-tile { padding: 18px 18px 16px; }
+  .p-title { font-size: 19px; }
+}
+@media (hover: hover) and (pointer: fine) {
+  .p-open-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 9px 20px rgba(0, 0, 0, 0.24);
+  }
+  .theme-btn:hover, .user-chip:hover, .auth-btn:hover {
+    filter: brightness(1.04);
+  }
+}
+
+/* Pull-to-Refresh Indicator */
+#bt-ptr-pill {
+  position: fixed; top: 0; left: 50%; width: 42px; height: 42px; margin-left: -21px;
+  border-radius: 50%; background: var(--card, #ffffff);
+  border: 1px solid var(--border, rgba(15, 23, 42, 0.1));
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.16);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 9999; pointer-events: none;
+  transform: translate3d(0, -56px, 0) scale(0.85); opacity: 0;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.18s ease;
+  will-change: transform, opacity;
+}
+#bt-ptr-pill.dragging { transition: none; }
+#bt-ptr-pill svg { width: 22px; height: 22px; color: #059669; transition: transform 0.12s ease; }
+#bt-ptr-pill.ready svg { color: #047857; }
+#bt-ptr-pill.refreshing { transform: translate3d(0, 18px, 0) scale(1); opacity: 1; }
+#bt-ptr-pill.refreshing svg { animation: btPtrSpin 0.7s linear infinite; color: #059669; }
+@keyframes btPtrSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+/* === ANIME AVATAR PICKER & PORTRAIT RING (Synced with WARMOCK) === */
+.user-av {
+  overflow: hidden;
+  padding: 1.5px;
+  box-shadow: 0 0 0 1.5px rgba(99, 102, 241, 0.35), 0 2px 8px rgba(15, 23, 42, 0.16);
+}
+.user-av-img {
+  width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block;
+}
+#profAvLg {
+  overflow: hidden;
+  border-radius: 50% !important;
+  padding: 2.5px;
+  box-shadow: 0 0 0 2.5px rgba(99, 102, 241, 0.28), 0 6px 16px rgba(15, 23, 42, 0.16);
+}
+.prof-av-img {
+  width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block;
+}
+.av-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 8px !important;
+  margin: 10px 0 14px !important;
+  padding: 10px;
+  border-radius: 16px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+}
+.av-opt {
+  height: auto !important;
+  padding: 8px 4px 7px !important;
+  border-radius: 14px !important;
+  border: 2px solid transparent !important;
+  background: transparent !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 5px !important;
+  cursor: pointer;
+  transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+.av-opt.active {
+  border-color: #6366f1 !important;
+  background: rgba(99, 102, 241, 0.08) !important;
+  transform: scale(1.03) !important;
+}
+.av-opt-circle {
+  width: 46px; height: 46px; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: 22px; overflow: hidden;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.14);
+}
+.av-opt-circle img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+}
+.av-opt-name {
+  font-size: 11px; font-weight: 700; color: var(--text);
+  line-height: 1.1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%;
+}
+.av-opt.active .av-opt-name { color: #4f46e5; }
+[data-theme="dark"] .av-opt.active .av-opt-name { color: #a5b4fc; }
+
+
+/* === UNIFIED STUDY PROGRESS BAR (Matches WARMOCK) === */
+.sync-bar {
+  position: relative;
+  height: 7px !important;
+  border-radius: 999px !important;
+  background: rgba(2, 132, 199, 0.14) !important;
+  overflow: visible !important;
+}
+[data-theme="dark"] .sync-bar { background: rgba(56, 189, 248, 0.16) !important; }
+.sync-fill {
+  position: relative;
+  height: 100% !important;
+  min-width: 10px;
+  border-radius: 999px !important;
+  background: linear-gradient(90deg, #0284c7, #0ea5e9, #10b981) !important;
+  transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+.sync-fill::after {
+  content: "";
+  position: absolute;
+  right: -3px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #0ea5e9;
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.22);
+}
+#kpiPct { color: #0284c7 !important; font-weight: 800 !important; }
+[data-theme="dark"] #kpiPct { color: #38bdf8 !important; }
+
+
+/* === COLOR-CODED STUDY PROGRESS KPI BOXES (Matches WARMOCK) === */
+.sync-grid .sync-kpi:nth-child(1) { border: 1.5px solid #bae6fd !important; background: rgba(2, 132, 199, 0.04) !important; }
+.sync-grid .sync-kpi:nth-child(1) .sync-kl { color: #0284c7 !important; font-weight: 800 !important; }
+.sync-grid .sync-kpi:nth-child(2) { border: 1.5px solid #fde68a !important; background: rgba(245, 158, 11, 0.05) !important; }
+.sync-grid .sync-kpi:nth-child(2) .sync-kl { color: #b45309 !important; font-weight: 800 !important; }
+.sync-grid .sync-kpi:nth-child(3) { border: 1.5px solid #a7f3d0 !important; background: rgba(16, 185, 129, 0.05) !important; }
+.sync-grid .sync-kpi:nth-child(3) .sync-kl { color: #047857 !important; font-weight: 800 !important; }
+.sync-grid .sync-kpi:nth-child(4) { border: 1.5px solid #ddd6fe !important; background: rgba(124, 58, 237, 0.05) !important; }
+.sync-grid .sync-kpi:nth-child(4) .sync-kl { color: #6d28d9 !important; font-weight: 800 !important; }
+[data-theme="dark"] .sync-grid .sync-kpi:nth-child(1) { border-color: rgba(56, 189, 248, 0.35) !important; }
+[data-theme="dark"] .sync-grid .sync-kpi:nth-child(1) .sync-kl { color: #38bdf8 !important; }
+[data-theme="dark"] .sync-grid .sync-kpi:nth-child(2) { border-color: rgba(251, 191, 36, 0.35) !important; }
+[data-theme="dark"] .sync-grid .sync-kpi:nth-child(2) .sync-kl { color: #fbbf24 !important; }
+[data-theme="dark"] .sync-grid .sync-kpi:nth-child(3) { border-color: rgba(52, 211, 153, 0.35) !important; }
+[data-theme="dark"] .sync-grid .sync-kpi:nth-child(3) .sync-kl { color: #34d399 !important; }
+[data-theme="dark"] .sync-grid .sync-kpi:nth-child(4) { border-color: rgba(167, 139, 250, 0.35) !important; }
+[data-theme="dark"] .sync-grid .sync-kpi:nth-child(4) .sync-kl { color: #a78bfa !important; }
+#kpiTodayPct { color: #0284c7 !important; font-weight: 800 !important; }
+[data-theme="dark"] #kpiTodayPct { color: #38bdf8 !important; }
+
+
+
+.p-tile.ts-theme {
+  background:
+    radial-gradient(circle at 92% 8%, rgba(129, 140, 248, 0.42) 0%, transparent 50%),
+    linear-gradient(135deg, #171544 0%, #1e3a8a 52%, #2563eb 100%);
+  box-shadow: 0 12px 26px rgba(37, 99, 235, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+}
+.p-logo.ts-mark {
+  font-family: 'Outfit', sans-serif; font-size: 19px; font-weight: 900;
+  color: #1d4ed8; letter-spacing: -0.03em; padding: 0;
+}
+.ts-theme .p-open-btn { color: #1d4ed8; }
+.ts-theme .p-cl { color: rgba(219, 234, 254, 0.90); }
+
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 64 64" fill="none">
+        <path d="M32 8 C22 19 15 29 15 39 C15 48 22 54 32 54 C42 54 49 48 49 39 C49 29 42 19 32 8 Z" fill="#ffffff" opacity="0.96"/>
+        <path d="M32 18 V58 M32 30 L24 25 M32 37 L40 32 M32 44 L24 39" stroke="#059669" stroke-width="3.2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div>
+      <div class="brand-name">BodhiTree</div>
+      <div class="brand-sub">Unified Study Sanctuary</div>
+    </div>
+  </div>
+  <div class="top-right">
+    <button type="button" class="theme-btn" id="themeBtn" aria-label="Toggle theme">🌙</button>
+    <div id="authSlot"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="greet">
+    <div class="date-pill"><span class="date-dot"></span><span id="dateLabel">STUDY PORTAL</span></div>
+    <h1 class="greet-h1" id="greetText">Ready to focus?</h1>
+    <p class="greet-sub" id="greetSub">One account synced across WARMOCK, Math Workout &amp; upcoming portals.</p>
+  </div>
+
+  <div class="section-lbl">Active Portals</div>
+
+  <div class="portal-stack">
+    <section class="p-tile wm-theme" id="wmTile">
+      <div class="p-deco" aria-hidden="true"></div>
+      <div class="p-row">
+        <div class="p-logo"><img src="/warmock/logo.png" alt="WARMOCK"></div>
+        <div class="p-info">
+          <div class="p-head-line">
+            <h2 class="p-title">WARMOCK</h2>
+          </div>
+          <p class="p-sub">SSC CBT Mocks, Instant Mode &amp; Books</p>
+        </div>
+        <a class="p-open-btn" href="/warmock/" id="wmLaunchBtn">Open &rarr;</a>
+      </div>
+      <div class="p-strip">
+        <div class="p-chip"><span class="p-cv">13</span><span class="p-cl">Books</span></div>
+        <div class="p-chip"><span class="p-cv">70K+</span><span class="p-cl">MCQs</span></div>
+        <div class="p-chip"><span class="p-cv">CBT</span><span class="p-cl">&amp; Instant</span></div>
+      </div>
+    </section>
+
+    <section class="p-tile mw-theme" id="mwTile">
+      <div class="p-deco" aria-hidden="true"></div>
+      <div class="p-row">
+        <div class="p-logo"><img src="/math/logo.svg" alt="Math Workout"></div>
+        <div class="p-info">
+          <div class="p-head-line">
+            <h2 class="p-title">MATH WORKOUT</h2>
+          </div>
+          <p class="p-sub">Daily Drills, Speed Blitz &amp; Math Tricks</p>
+        </div>
+        <a class="p-open-btn" href="/math/" id="mwLaunchBtn">Open &rarr;</a>
+      </div>
+      <div class="p-strip">
+        <div class="p-chip"><span class="p-cv" id="mwSolved">0</span><span class="p-cl">Solved</span></div>
+        <div class="p-chip"><span class="p-cv" id="mwWorkouts">0</span><span class="p-cl">Drills</span></div>
+        <div class="p-chip"><span class="p-cv" id="mwBlitz">0</span><span class="p-cl">Blitz</span></div>
+      </div>
+    </section>
+    <section class="p-tile ts-theme" id="tsTile">
+      <div class="p-deco" aria-hidden="true"></div>
+      <div class="p-row">
+        <div class="p-logo"><img src="/testseries/logo.svg" alt="Test Series"></div>
+        <div class="p-info">
+          <div class="p-head-line">
+            <h2 class="p-title">TEST SERIES</h2>
+          </div>
+          <p class="p-sub">Exam-Wise Mocks &amp; Shift-Wise PYQs</p>
+        </div>
+        <a class="p-open-btn" href="/testseries/" id="tsLaunchBtn">Open &rarr;</a>
+      </div>
+      <div class="p-strip">
+        <div class="p-chip"><span class="p-cv">10</span><span class="p-cl">Exams</span></div>
+        <div class="p-chip"><span class="p-cv">243</span><span class="p-cl">Papers</span></div>
+        <div class="p-chip"><span class="p-cv">CBT</span><span class="p-cl">Analysis</span></div>
+      </div>
+    </section>
+
+    
+  </div>
+
+  <footer class="foot">BodhiTree &middot; Unified Cloud Sync Hub</footer>
+</main>
+
+<!-- Auth Modal (Shared Firebase Login with WARMOCK) -->
+<div class="modal-bg" id="authModal">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3 class="modal-title" id="authModalTitle">Sign in to BodhiTree</h3>
+      <button type="button" class="close-x" id="closeAuthBtn">✕</button>
+    </div>
+    <p style="margin:0 0 12px;font-size:12.5px;color:var(--muted);line-height:1.45;">
+      One login syncs your tests, math workouts, streak, bookmarks &amp; profile across <strong>WARMOCK</strong>, <strong>Math Workout</strong> &amp; upcoming portals.
+    </p>
+    <div class="tabs-mini">
+      <button type="button" class="tab-mini active" id="tabLogin">Login</button>
+      <button type="button" class="tab-mini" id="tabSignup">Create Account</button>
+    </div>
+    <div class="err-box" id="authErrBox"></div>
+    <button type="button" class="google-btn" id="googleSignInBtn">
+      <svg width="18" height="18" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C41 35.4 44 30.2 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>
+      Continue with Google
+    </button>
+    <div class="or-div">or email</div>
+    <form id="authForm">
+      <input class="inp" id="authNameIn" type="text" placeholder="Your Name" style="display:none;" autocomplete="name">
+      <input class="inp" id="authEmailIn" type="email" placeholder="Email address" required autocomplete="email">
+      <input class="inp" id="authPassIn" type="password" placeholder="Password (min 6 chars)" required autocomplete="current-password">
+      <button type="submit" class="primary-btn" id="authSubmitBtn">Sign In</button>
+    </form>
+  </div>
+</div>
+
+<!-- Profile & Sync Modal -->
+<div class="modal-bg" id="profModal">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3 class="modal-title">BodhiTree Account</h3>
+      <button type="button" class="close-x" id="closeProfBtn">✕</button>
+    </div>
+    <div class="prof-top">
+      <div class="prof-av-lg" id="profAvLg"></div>
+      <div style="min-width:0;">
+        <div style="font-family:'Outfit',sans-serif;font-size:17px;font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" id="profName"></div>
+        <div style="font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" id="profEmail"></div>
+        <div style="font-size:11.5px;font-weight:800;color:var(--emerald);margin-top:3px;" id="profSyncStatus">Cloud Sync Active</div>
+      </div>
+    </div>
+    <div style="font-size:11px;font-weight:800;color:var(--soft);letter-spacing:0.08em;text-transform:uppercase;">Choose Anime Avatar (Synced with WARMOCK)</div>
+    <div class="av-grid" id="avGrid"></div>
+    <div style="display:flex;flex-direction:column;gap:8px;">
+      <button type="button" class="sec-btn" id="syncNowBtn">↻ Sync Cloud Data Now</button>
+      <button type="button" class="danger-btn" id="signOutBtn">Sign Out of All Portals</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function () {
+  const FIREBASE_CONFIG = {
+    apiKey: "AIzaSyBumBun3NHTRQZ-BGnkHKhKo2TjrZJcTts",
+    authDomain: "mocks-5c176.firebaseapp.com",
+    projectId: "mocks-5c176",
+    storageBucket: "mocks-5c176.firebasestorage.app",
+    messagingSenderId: "647720328329",
+    appId: "1:647720328329:web:35f4afb158937bd084fa58"
+  };
+
+  const STORE_KEY = "warbook_silentprep_pro_v2";
+  const CACHED_USER_KEY = "wm_cached_user_v1";
+  const THEME_KEY = "studyhub_theme_v1";
+  const TODAY = new Date().toISOString().slice(0, 10);
+
+  const USER_AVATARS = [
+    { name: "Gojo", img: "warmock/avatars/anime_1.webp", emoji: "⚡", grad: "linear-gradient(135deg,#06b6d4,#3b82f6)" },
+    { name: "Naruto", img: "warmock/avatars/anime_2.webp", emoji: "🦊", grad: "linear-gradient(135deg,#f59e0b,#ea580c)" },
+    { name: "Itachi", img: "warmock/avatars/anime_3.webp", emoji: "🔥", grad: "linear-gradient(135deg,#dc2626,#7f1d1d)" },
+    { name: "Luffy", img: "warmock/avatars/anime_4.webp", emoji: "👒", grad: "linear-gradient(135deg,#0284c7,#ef4444)" },
+    { name: "Zoro", img: "warmock/avatars/anime_5.webp", emoji: "⚔️", grad: "linear-gradient(135deg,#059669,#0d9488)" },
+    { name: "Tanjiro", img: "warmock/avatars/anime_6.webp", emoji: "🌊", grad: "linear-gradient(135deg,#b91c1c,#10b981)" },
+    { name: "Levi", img: "warmock/avatars/anime_7.webp", emoji: "🦅", grad: "linear-gradient(135deg,#334155,#0f172a)" },
+    { name: "Natsu", img: "warmock/avatars/anime_8.webp", emoji: "🐉", grad: "linear-gradient(135deg,#ec4899,#f97316)" },
+    { name: "Kakashi", img: "warmock/avatars/anime_9.webp", emoji: "🐺", grad: "linear-gradient(135deg,#6366f1,#3b82f6)" },
+    { name: "Lion", emoji: "🦁", grad: "linear-gradient(135deg,#f59e0b,#ea580c)" },
+    { name: "Crown", emoji: "👑", grad: "linear-gradient(135deg,#7e22ce,#ec4899)" },
+    { name: "Rocket", emoji: "🚀", grad: "linear-gradient(135deg,#6d28d9,#0ea5e9)" }
+  ];
+
+  let fbAuth = null, fbDb = null, currentUser = null, cloudUnsub = null;
+  let authResolved = false, authMode = "login";
+  let lastSyncLabel = "Cloud Sync Ready";
+  let cachedUser = (function () {
+    try { const r = localStorage.getItem(CACHED_USER_KEY); return r ? JSON.parse(r) : null; } catch (_) { return null; }
+  })();
+
+  function showToast(msg) {
+    const t = document.getElementById("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(t._tm);
+    t._tm = setTimeout(() => t.classList.remove("show"), 2400);
+  }
+
+  function esc(s) {
+    return String(s || "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  }
+
+  function getUiUser() {
+    return currentUser || (!authResolved ? cachedUser : null);
+  }
+
+  function getDisplayName(u) {
+    u = u || getUiUser();
+    if (!u) return "Aspirant";
+    if (u.displayName && u.displayName.trim()) return u.displayName.trim();
+    if (u.email) return u.email.split("@")[0];
+    return "Aspirant";
+  }
+
+  function getAvatar(u) {
+    try {
+      const c = localStorage.getItem("wb_avatar_idx");
+      if (c !== null && c !== "") {
+        const ci = parseInt(c, 10);
+        if (!isNaN(ci) && ci >= 0 && ci < USER_AVATARS.length) return USER_AVATARS[ci];
+      }
+    } catch (_) {}
+    u = u || getUiUser();
+    const seed = (u && (u.uid || u.email)) || getDisplayName(u) || "WARMOCK";
+    let h = 0;
+    for (let i = 0; i < seed.length; i++) { h = ((h << 5) - h) + seed.charCodeAt(i); h |= 0; }
+    return USER_AVATARS[Math.abs(h) % USER_AVATARS.length];
+  }
+
+  // Greeting & Date
+  function renderGreeting() {
+    const now = new Date();
+    const hr = now.getHours();
+    const u = getUiUser();
+    const first = u ? ", " + getDisplayName(u).split(/\s+/)[0] : "";
+    document.getElementById("greetText").textContent =
+      (hr < 12 ? "Good morning" : hr < 17 ? "Good afternoon" : "Good evening") + first + ".";
+    document.getElementById("dateLabel").textContent =
+      now.toLocaleDateString(undefined, { weekday: "long", month: "short", day: "numeric" }).toUpperCase();
+  }
+
+  // Render Topbar Auth Button (zero flicker on refresh)
+  function renderAuthSlot() {
+    const slot = document.getElementById("authSlot");
+    const u = getUiUser();
+    if (u) {
+      const first = getDisplayName(u).split(/\s+/)[0];
+      const av = getAvatar(u);
+      const avInner = av.img
+        ? `<img src="${av.img}" alt="${esc(av.name || "Avatar")}" class="user-av-img">`
+        : av.emoji;
+      slot.innerHTML = `<button type="button" class="user-chip" id="openProfBtn">
+        <span class="user-av" style="background:${av.grad};">${avInner}</span>
+        <span>${esc(first)}</span>
+      </button>`;
+      document.getElementById("openProfBtn").onclick = openProfModal;
+    } else {
+      slot.innerHTML = `<button type="button" class="auth-btn" id="openAuthBtn">Login</button>`;
+      document.getElementById("openAuthBtn").onclick = openAuthModal;
+    }
+    renderGreeting();
+  }
+
+  // Read Shared WARMOCK Store & Render Live Synced KPIs
+  function loadSharedStore() {
+    try {
+      const raw = localStorage.getItem(STORE_KEY);
+      return raw ? JSON.parse(raw) : {};
+    } catch (_) { return {}; }
+  }
+
+  function renderSyncedStats() {
+    // Render synced Math Workout stats on its portal tile
+    try {
+      const mwRaw = localStorage.getItem("math_workout_state_v1");
+      const mw = mwRaw ? JSON.parse(mwRaw) : {};
+      const elS = document.getElementById("mwSolved");
+      const elW = document.getElementById("mwWorkouts");
+      const elB = document.getElementById("mwBlitz");
+      if (elS) elS.textContent = String(Number(mw.totalSolved) || 0);
+      if (elW) elW.textContent = String(Number(mw.totalWorkouts) || 0);
+      if (elB) elB.textContent = String(Number(mw.blitzBest) || 0);
+    } catch (_) {}
+
+
+  }
+
+  // Non-destructive Cloud -> Local Merge (keeps all WARMOCK data 100% intact)
+  function mergeCloudIntoLocal(d) {
+    if (!d || typeof d !== "object") return;
+    try {
+      const st = loadSharedStore();
+      if (Array.isArray(d.history)) {
+        const localHist = Array.isArray(st.history) ? st.history : [];
+        const byKey = new Map();
+        const hk = h => (h && (h.id || ((h.date || "") + "|" + (h.title || "") + "|" + (h.score || 0)))) || Math.random();
+        localHist.forEach(h => byKey.set(hk(h), h));
+        d.history.forEach(h => { if (h) byKey.set(hk(h), h); });
+        st.history = Array.from(byKey.values()).sort((a, b) => String(b.date || "").localeCompare(String(a.date || ""))).slice(0, 500);
+      }
+      if (d.bookmarks && typeof d.bookmarks === "object") st.bookmarks = Object.assign({}, st.bookmarks || {}, d.bookmarks);
+      if (d.mistakes && typeof d.mistakes === "object") st.mistakes = Object.assign({}, st.mistakes || {}, d.mistakes);
+      if (d.favorites && typeof d.favorites === "object") st.favorites = Object.assign({}, st.favorites || {}, d.favorites);
+      if (typeof d.streak === "number" && d.streak > (st.streak || 0)) st.streak = d.streak;
+      if (d.dailyDate === TODAY && typeof d.dailyCount === "number") {
+        st.dailyDate = TODAY;
+        st.dailyCount = Math.max(Number(st.dailyCount) || 0, d.dailyCount);
+      }
+      if (typeof d.rfDailyTarget === "number" && d.rfDailyTarget >= 10) {
+        localStorage.setItem("rf_daily_target", String(d.rfDailyTarget));
+      }
+      if (typeof d.avatarIdx === "number" && d.avatarIdx >= 0 && d.avatarIdx < USER_AVATARS.length) {
+        localStorage.setItem("wb_avatar_idx", String(d.avatarIdx));
+      }
+      localStorage.setItem(STORE_KEY, JSON.stringify(st));
+      if (d.mathWorkout && typeof d.mathWorkout === "object") {
+        const mwRaw = localStorage.getItem("math_workout_state_v1");
+        const mwLocal = mwRaw ? JSON.parse(mwRaw) : {};
+        const mwC = d.mathWorkout;
+        const merged = Object.assign({}, mwC, mwLocal);
+        merged.streak = Math.max(Number(mwLocal.streak) || 0, Number(mwC.streak) || 0);
+        merged.totalSolved = Math.max(Number(mwLocal.totalSolved) || 0, Number(mwC.totalSolved) || 0);
+        merged.totalWorkouts = Math.max(Number(mwLocal.totalWorkouts) || 0, Number(mwC.totalWorkouts) || 0);
+        merged.bestAccuracy = Math.max(Number(mwLocal.bestAccuracy) || 0, Number(mwC.bestAccuracy) || 0);
+        merged.blitzBest = Math.max(Number(mwLocal.blitzBest) || 0, Number(mwC.blitzBest) || 0);
+        if (Array.isArray(mwC.completedDays) || Array.isArray(mwLocal.completedDays)) {
+          merged.completedDays = Array.from(new Set([...(Array.isArray(mwLocal.completedDays) ? mwLocal.completedDays : []), ...(Array.isArray(mwC.completedDays) ? mwC.completedDays : [])]));
+        }
+        if (Array.isArray(mwC.history) || Array.isArray(mwLocal.history)) {
+          const mMap = new Map();
+          const mhk = h => (h && (h.id || ((h.date || h.timestamp || "") + "|" + (h.mode || h.title || "") + "|" + (h.score || h.correct || 0)))) || Math.random();
+          (Array.isArray(mwLocal.history) ? mwLocal.history : []).forEach(h => { if (h) mMap.set(mhk(h), h); });
+          (Array.isArray(mwC.history) ? mwC.history : []).forEach(h => { if (h) mMap.set(mhk(h), h); });
+          merged.history = Array.from(mMap.values()).slice(0, 200);
+        }
+        localStorage.setItem("math_workout_state_v1", JSON.stringify(merged));
+      }
+    } catch (_) {}
+  }
+
+  function startCloudWatch(user) {
+    if (cloudUnsub) { try { cloudUnsub(); } catch (_) {} cloudUnsub = null; }
+    if (!user || !fbDb) return;
+    cloudUnsub = fbDb.collection("users").doc(user.uid).onSnapshot(doc => {
+      if (doc.exists) {
+        mergeCloudIntoLocal(doc.data() || {});
+      }
+      lastSyncLabel = "Synced " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+      renderAuthSlot();
+      renderSyncedStats();
+      const ps = document.getElementById("profSyncStatus");
+      if (ps) ps.textContent = lastSyncLabel;
+    }, () => {});
+  }
+
+  function syncNow() {
+    if (!currentUser || !fbDb) { showToast("Sign in to sync cloud data."); return; }
+    fbDb.collection("users").doc(currentUser.uid).get().then(doc => {
+      if (doc.exists) mergeCloudIntoLocal(doc.data() || {});
+      lastSyncLabel = "Synced " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+      renderAuthSlot();
+      renderSyncedStats();
+      const ps = document.getElementById("profSyncStatus");
+      if (ps) ps.textContent = lastSyncLabel;
+      showToast("All portals synced!");
+    }).catch(() => showToast("Could not reach cloud sync."));
+  }
+
+  // Firebase Init
+  function initFirebase() {
+    if (fbAuth && fbDb) return;
+    try {
+      if (typeof firebase !== "undefined" && firebase.initializeApp) {
+        if (!firebase.apps.length) firebase.initializeApp(FIREBASE_CONFIG);
+        fbAuth = firebase.auth();
+        fbDb = firebase.firestore();
+        fbAuth.onAuthStateChanged(user => {
+          authResolved = true;
+          currentUser = user || null;
+          try {
+            if (currentUser) {
+              cachedUser = { uid: currentUser.uid || "", displayName: currentUser.displayName || "", email: currentUser.email || "" };
+              localStorage.setItem(CACHED_USER_KEY, JSON.stringify(cachedUser));
+              localStorage.setItem("wm_last_uid_v1", currentUser.uid || "1");
+            } else {
+              const hadLoggedInData = !!localStorage.getItem("wm_last_uid_v1") || !localStorage.getItem("wm_logout_clean_v51");
+              if (hadLoggedInData && typeof clearLocalUserData === "function") {
+                clearLocalUserData();
+                localStorage.removeItem("wm_last_uid_v1");
+                localStorage.setItem("wm_logout_clean_v51", "1");
+              } else {
+                cachedUser = null;
+                localStorage.removeItem(CACHED_USER_KEY);
+              }
+            }
+          } catch (_) {}
+          if (currentUser) startCloudWatch(currentUser);
+          else if (cloudUnsub) { try { cloudUnsub(); } catch (_) {} cloudUnsub = null; }
+          renderAuthSlot();
+          renderSyncedStats();
+        });
+      }
+    } catch (_) {}
+  }
+
+  // Theme Toggle (synced with WARMOCK!)
+  const themeBtn = document.getElementById("themeBtn");
+  function syncThemeBtn() {
+    themeBtn.textContent = document.documentElement.getAttribute("data-theme") === "dark" ? "☀️" : "🌙";
+  }
+  syncThemeBtn();
+  themeBtn.addEventListener("click", () => {
+    const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    if (next === "dark") document.documentElement.setAttribute("data-theme", "dark");
+    else document.documentElement.removeAttribute("data-theme");
+    try {
+      localStorage.setItem(THEME_KEY, next);
+      const st = loadSharedStore();
+      st.theme = next;
+      localStorage.setItem(STORE_KEY, JSON.stringify(st));
+    } catch (_) {}
+    syncThemeBtn();
+  });
+
+  // Modals
+  const authModal = document.getElementById("authModal");
+  const profModal = document.getElementById("profModal");
+  const authErrBox = document.getElementById("authErrBox");
+  function setErr(m) {
+    if (m) { authErrBox.textContent = m; authErrBox.classList.add("show"); }
+    else { authErrBox.textContent = ""; authErrBox.classList.remove("show"); }
+  }
+  function setAuthTab(mode) {
+    authMode = mode;
+    document.getElementById("tabLogin").classList.toggle("active", mode === "login");
+    document.getElementById("tabSignup").classList.toggle("active", mode === "signup");
+    document.getElementById("authNameIn").style.display = mode === "signup" ? "block" : "none";
+    document.getElementById("authSubmitBtn").textContent = mode === "signup" ? "Create Account" : "Sign In";
+    document.getElementById("authModalTitle").textContent = mode === "signup" ? "Create BodhiTree Account" : "Sign in to BodhiTree";
+    setErr("");
+  }
+  function openAuthModal() { setAuthTab("login"); authModal.classList.add("show"); }
+  function openProfModal() {
+    const u = getUiUser();
+    if (!u) { openAuthModal(); return; }
+    const av = getAvatar(u);
+    const lg = document.getElementById("profAvLg");
+    lg.style.background = av.grad;
+    lg.innerHTML = av.img
+      ? `<img src="${av.img}" alt="${esc(av.name || "Avatar")}" class="prof-av-img">`
+      : av.emoji;
+    document.getElementById("profName").textContent = getDisplayName(u);
+    document.getElementById("profEmail").textContent = u.email || "Signed in";
+    document.getElementById("profSyncStatus").textContent = lastSyncLabel;
+    const curIdx = USER_AVATARS.indexOf(av);
+    const grid = document.getElementById("avGrid");
+    grid.innerHTML = USER_AVATARS.map((a, idx) => `
+      <button type="button" class="av-opt ${idx === curIdx ? "active" : ""}" data-av-idx="${idx}">
+        <span class="av-opt-circle" style="background:${a.grad};">${a.img ? `<img src="${a.img}" alt="${esc(a.name)}" loading="lazy">` : a.emoji}</span>
+        <span class="av-opt-name">${esc(a.name)}</span>
+      </button>`
+    ).join("");
+    profModal.classList.add("show");
+  }
+
+  document.getElementById("tabLogin").onclick = () => setAuthTab("login");
+  document.getElementById("tabSignup").onclick = () => setAuthTab("signup");
+  document.getElementById("closeAuthBtn").onclick = () => authModal.classList.remove("show");
+  document.getElementById("closeProfBtn").onclick = () => profModal.classList.remove("show");
+  authModal.onclick = (e) => { if (e.target === authModal) authModal.classList.remove("show"); };
+  profModal.onclick = (e) => { if (e.target === profModal) profModal.classList.remove("show"); };
+
+  document.getElementById("avGrid").onclick = (e) => {
+    const b = e.target.closest("[data-av-idx]");
+    if (!b) return;
+    const idx = parseInt(b.getAttribute("data-av-idx"), 10);
+    try { localStorage.setItem("wb_avatar_idx", String(idx)); } catch (_) {}
+    if (currentUser && fbDb) {
+      fbDb.collection("users").doc(currentUser.uid).set({ avatarIdx: idx }, { merge: true }).catch(() => {});
+    }
+    renderAuthSlot();
+    openProfModal();
+    showToast("Avatar updated across all portals!");
+  };
+
+  document.getElementById("googleSignInBtn").onclick = () => {
+    initFirebase();
+    if (!fbAuth) { setErr("Internet connection required to sign in."); return; }
+    setErr("");
+    const provider = new firebase.auth.GoogleAuthProvider();
+    fbAuth.signInWithPopup(provider).then(() => {
+      authModal.classList.remove("show");
+      showToast("Signed in — synced with WARMOCK!");
+    }).catch(err => {
+      if (err && (err.code === "auth/popup-blocked" || err.code === "auth/operation-not-supported-in-this-environment")) {
+        fbAuth.signInWithRedirect(provider).catch(e2 => setErr((e2 && e2.message) || "Sign-in failed."));
+      } else {
+        setErr((err && err.message) || "Google sign-in failed.");
+      }
+    });
+  };
+
+  document.getElementById("authForm").onsubmit = (e) => {
+    e.preventDefault();
+    initFirebase();
+    if (!fbAuth) { setErr("Internet connection required."); return; }
+    const email = (document.getElementById("authEmailIn").value || "").trim();
+    const pass = document.getElementById("authPassIn").value || "";
+    const name = (document.getElementById("authNameIn").value || "").trim();
+    setErr("");
+    if (authMode === "signup") {
+      fbAuth.createUserWithEmailAndPassword(email, pass).then(cred => {
+        if (name && cred.user && cred.user.updateProfile) {
+          return cred.user.updateProfile({ displayName: name });
+        }
+      }).then(() => {
+        authModal.classList.remove("show");
+        showToast("Account created & synced!");
+      }).catch(err => setErr((err && err.message) || "Sign-up failed."));
+    } else {
+      fbAuth.signInWithEmailAndPassword(email, pass).then(() => {
+        authModal.classList.remove("show");
+        showToast("Signed in — synced with WARMOCK!");
+      }).catch(err => setErr((err && err.message) || "Invalid email or password."));
+    }
+  };
+
+  document.getElementById("syncNowBtn").onclick = syncNow;
+  function clearLocalUserData() {
+    const keys = [
+      STORE_KEY, CACHED_USER_KEY, "math_workout_state_v1",
+      "wb_avatar_idx", "rf_daily_target", "warmock_last_route_v1"
+    ];
+    keys.forEach(k => { try { localStorage.removeItem(k); } catch (_) {} });
+    cachedUser = null;
+    currentUser = null;
+  }
+  document.getElementById("signOutBtn").onclick = async () => {
+    if (!fbAuth) return;
+    try { if (typeof syncNow === "function") await Promise.race([Promise.resolve(syncNow()), new Promise(r => setTimeout(r, 1500))]); } catch (_) {}
+    fbAuth.signOut().then(() => {
+      clearLocalUserData();
+      profModal.classList.remove("show");
+      renderAuthSlot();
+      renderSyncedStats();
+      showToast("Signed out. Local data cleared (safely backed up in cloud).");
+    }).catch(() => {});
+  };
+
+  // Instant button-only navigation with tactile click animation
+  function wirePortalBtn(id, label) {
+    const btn = document.getElementById(id);
+    if (!btn) return;
+    btn.dataset.origHtml = label;
+    btn.addEventListener("click", (e) => {
+      e.preventDefault();
+      if (btn.classList.contains("opening")) return;
+      btn.classList.add("opening");
+      btn.textContent = "Opening...";
+      const dest = btn.getAttribute("href");
+      requestAnimationFrame(() => {
+        window.location.assign(dest);
+      });
+    });
+  }
+  wirePortalBtn("wmLaunchBtn", "Open &rarr;");
+  wirePortalBtn("mwLaunchBtn", "Open &rarr;");
+  wirePortalBtn("tsLaunchBtn", "Open &rarr;");
+
+  // Reset button label if user returns via browser back button (bfcache)
+  window.addEventListener("pageshow", () => {
+    ["wmLaunchBtn", "mwLaunchBtn", "tsLaunchBtn"].forEach(id => {
+      const b = document.getElementById(id);
+      if (b) {
+        b.classList.remove("opening");
+        b.innerHTML = b.dataset.origHtml || "Open &rarr;";
+      }
+    });
+  });
+
+  // Silently warm up both sub-portals in browser cache after initial paint
+  window.addEventListener("load", () => {
+    setTimeout(() => {
+      try {
+        fetch("/warmock/", { credentials: "same-origin" }).catch(() => {});
+        fetch("/math/", { credentials: "same-origin" }).catch(() => {});
+        fetch("/testseries/", { credentials: "same-origin" }).catch(() => {});
+        fetch("/testseries/data/registry.js", { credentials: "same-origin" }).catch(() => {});
+      } catch (_) {}
+    }, 600);
+  }, { once: true });
+
+  // Initial Paint (instant from localStorage, zero flicker)
+  renderAuthSlot();
+  renderSyncedStats();
+  if (document.readyState === "loading") {
+    window.addEventListener("DOMContentLoaded", initFirebase, { once: true });
+  } else {
+    setTimeout(initFirebase, 0);
+  }
+  window.addEventListener("load", initFirebase, { once: true });
+
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+    let _btSwReloaded = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (_btSwReloaded) return;
+      _btSwReloaded = true;
+      window.location.reload();
+    });
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js", { updateViaCache: "none" }).then((reg) => {
+        try { reg.update(); } catch (_) {}
+      }).catch(() => {});
+    });
+  }
+})();
+</script>
+<div id="bt-ptr-pill" aria-hidden="true">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 12a9 9 0 1 1-2.64-6.36"/>
+    <polyline points="21 3 21 9 15 9"/>
+  </svg>
+</div>
+<script>
+/* Pull-to-Refresh for BodhiTree Main Portal (anti-stuck v90) */
+(function () {
+  const pill = document.getElementById("bt-ptr-pill");
+  if (!pill) return;
+  const svg = pill.querySelector("svg");
+  const THRESHOLD = 64, MAX_PULL = 96;
+  let startY = 0, startX = 0, pulling = false, triggered = false, refreshing = false;
+
+  function resetPill(force) {
+    if (refreshing && !force) return;
+    pulling = false;
+    triggered = false;
+    if (force) refreshing = false;
+    pill.classList.remove("dragging", "ready", "refreshing");
+    pill.style.transform = "translate3d(0, -56px, 0) scale(0.85)";
+    pill.style.opacity = "0";
+    if (svg) svg.style.transform = "";
+  }
+
+  function hasScrolledAncestor(el) {
+    let cur = el;
+    while (cur && cur !== document.body && cur !== document.documentElement) {
+      if (cur.scrollTop > 2) {
+        const st = window.getComputedStyle(cur);
+        if (st.overflowY === "auto" || st.overflowY === "scroll") return true;
+      }
+      cur = cur.parentElement;
+    }
+    return false;
+  }
+
+  function canPull(target) {
+    if (refreshing) return false;
+    if (document.querySelector(".modal-bg.show")) return false;
+    if (target && target.closest && target.closest("input, textarea, select")) return false;
+    if ((window.scrollY || document.documentElement.scrollTop || 0) > 2) return false;
+    if (hasScrolledAncestor(target)) return false;
+    return true;
+  }
+
+  document.addEventListener("touchstart", function (e) {
+    if (e.touches.length !== 1) { resetPill(false); return; }
+    if (!canPull(e.target)) { resetPill(false); return; }
+    startY = e.touches[0].clientY;
+    startX = e.touches[0].clientX;
+    pulling = true;
+    triggered = false;
+  }, { passive: true });
+
+  document.addEventListener("touchmove", function (e) {
+    if (!pulling || refreshing) return;
+    if (e.touches.length !== 1) { resetPill(false); return; }
+    const dy = e.touches[0].clientY - startY;
+    const dx = e.touches[0].clientX - startX;
+    if (dy <= 0) {
+      triggered = false;
+      if (pill.classList.contains("dragging")) {
+        pill.classList.remove("dragging", "ready");
+        pill.style.transform = "translate3d(0, -56px, 0) scale(0.85)";
+        pill.style.opacity = "0";
+        if (svg) svg.style.transform = "";
+      }
+      return;
+    }
+    if (!pill.classList.contains("dragging") && Math.abs(dx) > Math.abs(dy) * 0.8) {
+      resetPill(false);
+      return;
+    }
+    if (dy < 10) return;
+    if ((window.scrollY || document.documentElement.scrollTop || 0) > 2) {
+      resetPill(false);
+      return;
+    }
+
+    const pull = Math.min(MAX_PULL, (dy - 10) * 0.48);
+    const progress = Math.min(1, pull / THRESHOLD);
+    pill.classList.add("dragging");
+    pill.style.transform = "translate3d(0, " + (pull - 42) + "px, 0) scale(" + (0.85 + 0.18 * progress) + ")";
+    pill.style.opacity = String(Math.min(1, progress * 1.25));
+    if (svg) svg.style.transform = "rotate(" + Math.round(pull * 4.2) + "deg)";
+
+    if (pull >= THRESHOLD) {
+      if (!triggered) {
+        triggered = true;
+        pill.classList.add("ready");
+        if (navigator.vibrate) { try { navigator.vibrate(12); } catch (_) {} }
+      }
+    } else {
+      triggered = false;
+      pill.classList.remove("ready");
+    }
+  }, { passive: true });
+
+  function endPull() {
+    if (!pulling) {
+      if (!refreshing && pill.classList.contains("dragging")) resetPill(false);
+      return;
+    }
+    pulling = false;
+    pill.classList.remove("dragging");
+    if (triggered && !refreshing) {
+      refreshing = true;
+      pill.classList.add("refreshing");
+      pill.style.transform = "";
+      pill.style.opacity = "";
+      if (svg) svg.style.transform = "";
+      let reloaded = false;
+      const doReload = () => {
+        if (reloaded) return;
+        reloaded = true;
+        window.location.reload();
+      };
+      // Hard 700ms cap so slow network / SW update never hangs the spinner
+      setTimeout(doReload, 700);
+      // Safety reset if browser cancels reload
+      setTimeout(() => resetPill(true), 3000);
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.getRegistration("/")
+          .then((reg) => reg ? reg.update().catch(() => {}) : null)
+          .finally(() => setTimeout(doReload, 180));
+      } else {
+        setTimeout(doReload, 180);
+      }
+    } else {
+      resetPill(false);
+    }
+  }
+
+  document.addEventListener("touchend", endPull, { passive: true });
+  document.addEventListener("touchcancel", () => resetPill(false), { passive: true });
+  window.addEventListener("scroll", () => {
+    if (!refreshing && (window.scrollY || 0) > 2 && pill.classList.contains("dragging")) resetPill(false);
+  }, { passive: true });
+  window.addEventListener("pageshow", () => resetPill(true));
+  document.addEventListener("visibilitychange", () => { if (document.hidden) resetPill(true); });
+})();
+</script>
+
+</body>
+</html>

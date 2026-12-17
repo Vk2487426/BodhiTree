@@ -1,0 +1,1302 @@
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "Which letter cluster will replace the question mark (?) to complete the given series? LAFI, MCGL, ?, OGIR, PIJU",
+    "opts": [
+      "NEIO",
+      "NFIO",
+      "NEHO",
+      "NFHO"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (NEHO)."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "Select the odd group of numbers. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g.13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)",
+    "opts": [
+      "(300 – 30 – 7)",
+      "(1000 – 100 – 10)",
+      "(400 – 40 – 4)",
+      "(500 – 50 – 5)"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ((300 – 30 – 7))."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. ABNC, HGWN, OLFY, VQOJ, ?",
+    "opts": [
+      "CVXU",
+      "CNTD",
+      "CMRQ",
+      "TDMR"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (CVXU)."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "Based on the position in the English alphabetical order, three of the following letter-clusters are alike in some manner and one is different. Select the odd letter-cluster.",
+    "opts": [
+      "OIGE",
+      "WQPN",
+      "SMLJ",
+      "QKJH"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (OIGE)."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_e4c189092805.webp]]",
+    "opts": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (3)."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.) (12, 51, 5) (8, 30, 2)",
+    "opts": [
+      "(13, 10, 7)",
+      "(14, 120, 16)",
+      "(19, 44, 3)",
+      "(11, 51, 6)"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D ((11, 51, 6))."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (4, 9, 16) (25, 36, 49)",
+    "opts": [
+      "(49, 36, 81)",
+      "(1, 16, 49)",
+      "(49, 64, 81)",
+      "(36, 81, 49)"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ((49, 64, 81))."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. BASE : EASB :: MINE : EINM :: CALM : ?",
+    "opts": [
+      "MALC",
+      "AMCL",
+      "MACL",
+      "AMLC"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (MALC)."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "In the following question, select the missing number from the given series. 98, 70, 42, 14, ?, – 42",
+    "opts": [
+      "0",
+      "–14",
+      "–10",
+      "–15"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (–14)."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_43192c1b6cce.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_d2d8355847d7.webp]]",
+      "[[IMG:data/figs/fig_3583eff79236.webp]]",
+      "[[IMG:data/figs/fig_f585873c9cde.webp]]",
+      "[[IMG:data/figs/fig_2efd7f4fcfcd.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘TRIGONOMETRY’ is written as ‘YRTEMOTRIGON’, ‘ACCELERATION’ is written as ‘NOITARACCELE’. How will ‘APPRECIATION’ be written in that language?\n[[IMG:data/figs/cgl22_s28_r_q11_stem.webp]]",
+    "opts": [
+      "NOITAIPAPREC",
+      "NOITAIAPRPEC",
+      "NOITIAAPPREC",
+      "NOITAIAPPREC"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (NOITAIAPPREC)."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements. Statements: I. All N are K. II. All K are P. Conclusion: I. Some P are not K. II. No P is N.\n[[IMG:data/figs/cgl22_s28_r_q12_stem.webp]]",
+    "opts": [
+      "Neither conclusion follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follows",
+      "Only conclusion I follows"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Neither conclusion follows)."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "By Interchanging the given two numbers which of the following equation will be correct? 7 and 3\n[[IMG:data/figs/cgl22_s28_r_q13_stem.webp]]",
+    "opts": [
+      "3 × 2 + 7 – 6 ÷ 3 = 18",
+      "3 ÷ 1 – 7 × 2 + 4 = 8",
+      "3 + 7 × 4 – 6 ÷ 2 = 20",
+      "7 + 3 × 2 – 4 ÷ 1 = 13"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (7 + 3 × 2 – 4 ÷ 1 = 13)."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'LUNGS' is written as ‘OXQJV’ and ‘POWER’ is written as ‘SRZHU’, how will 'ELOQUENT' be written in that language?",
+    "opts": [
+      "FMPRVFOU",
+      "HOQSXHQW",
+      "HORTXHQW",
+      "FMPPRHQW"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (HORTXHQW)."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "Three statements are given followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: All gorillas are bears. All pigs are bears. All bears are tigers. Conclusions: I. All pigs are tigers. II. All tigers are gorillas. III. Some tigers are pigs.",
+    "opts": [
+      "Only conclusions I and III follow",
+      "Only conclusions II and III follow",
+      "Only conclusions I and II follow",
+      "All conclusions follow"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Only conclusions I and III follow)."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Birds : Nest :: Rabbits : ?",
+    "opts": [
+      "Garden",
+      "Cage",
+      "Burrow",
+      "Den"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Burrow)."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_03efb2004bda.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_82f5cec92964.webp]]",
+      "[[IMG:data/figs/fig_b6efcf3ad51f.webp]]",
+      "[[IMG:data/figs/fig_d23761e3d435.webp]]",
+      "[[IMG:data/figs/fig_801d74051b00.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "A @ B means ‘A is the sister of B’. A & B means ‘A is the brother of B’. A # B means ‘A is the wife of B’. A ^ B means ‘A is the mother of B’. A + B means ‘A is the father of B’. If H @ V @ U # W & E ^ X # Z & R ^ S, then which of the following statements is NOT correct?",
+    "opts": [
+      "Z is the maternal grandfather of S.",
+      "U is the sister of H.",
+      "E is the mother-in-law of Z.",
+      "W is the husband of U."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Z is the maternal grandfather of S.)."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_54d21636461d.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_90dc05608331.webp]]",
+      "[[IMG:data/figs/fig_12c51165516d.webp]]",
+      "[[IMG:data/figs/fig_e7e5aa474bdd.webp]]",
+      "[[IMG:data/figs/fig_9805ae161587.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_b48ebd52aeab.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_478f31be204c.webp]]",
+      "[[IMG:data/figs/fig_7be92e0d3123.webp]]",
+      "[[IMG:data/figs/fig_26cf22bf0b0e.webp]]",
+      "[[IMG:data/figs/fig_ce55f9862617.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "After arranging the given words according to dictionary order, which word will come at ‘Third’ position? 1. Telescope 2. Telephone 3. Telegram 4. Telecast 5. Telepath",
+    "opts": [
+      "Telegram",
+      "Telecast",
+      "Telepath",
+      "Telephone"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Telepath)."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "If A – B means that A is the brother of B, A + B means that A is the sister of B, A ÷ B means that A is the father of B then which of the following expression shows that P is the paternal uncle of R?",
+    "opts": [
+      "P + Q ÷ R",
+      "P – Q ÷ R",
+      "P – Q + R",
+      "P ÷ Q – R"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (P – Q ÷ R)."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g., 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed). (52, 10, 41) (46, 18, 50)",
+    "opts": [
+      "(68, 26, 73)",
+      "(41, 17, 36)",
+      "(23, 18, 40)",
+      "(19, 33, 69)"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ((68, 26, 73))."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "Which two signs and two numbers should be interchanged in the following equation to make it correct? 189 ÷ 2 × 30 + 18 – 5 = 159",
+    "opts": [
+      "18 , 30 and ÷ , −",
+      "189 , 30 and + , ÷",
+      "2 , 30 and ÷ , ×",
+      "30 , 18 and − , ×"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (18 , 30 and ÷ , −)."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "Which two signs should be interchanged to make the given equation correct? 108 ÷ 2 * 10 + 70 – 10 = 480\n[[IMG:data/figs/cgl22_s28_r_q25_stem.webp]]",
+    "opts": [
+      "÷ and *",
+      "÷ and –",
+      "+ and *",
+      "+ and –"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (+ and –)."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "What is the structure of the Indian judiciary?",
+    "opts": [
+      "Five-tier",
+      "Four-tier",
+      "Two-tier",
+      "Three-tier"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Four-tier)."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "The group of islands which form part of India and lie to the southeast of Indian mainland in Bay of Bengal is ______.",
+    "opts": [
+      "Andaman and Nicobar islands",
+      "Mannar island",
+      "Maldive islands",
+      "Lakshadweep islands"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Andaman and Nicobar islands)."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "Which of the following climate type is found under the cold climates?",
+    "opts": [
+      "Humid subtropical",
+      "Highland",
+      "Tundra",
+      "Humid continental"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Tundra)."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "Who has taken over as President of Financial Action Task Force in July 2022?",
+    "opts": [
+      "T Raja Kumar",
+      "Ashwani Bhatia",
+      "Sanjiv Kapoor",
+      "Mahesh Verma"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (T Raja Kumar)."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "The Harappan brought Gold from present-day _______ in India.",
+    "opts": [
+      "Telangana",
+      "Karnataka",
+      "Tamil Nadu",
+      "Kerala"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Karnataka)."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "Name the two states in which land reform were successful?",
+    "opts": [
+      "West Bengal and Kerala",
+      "Uttar Pradesh and Bihar",
+      "Maharashtra and Tamil Nadu",
+      "Karnataka and West Bengal"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (West Bengal and Kerala)."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "Quwwat al-Islam mosque and minaret, built during the last decade of the ______ century.",
+    "opts": [
+      "twelth",
+      "thirteenth",
+      "eleventh",
+      "fourteenth"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (twelth)."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "Which festival is celebrated on the last day of the holy month of Ramadan?",
+    "opts": [
+      "Eid-ul-Fitr",
+      "Eid-ul-zuha",
+      "Milad-un-Nabi",
+      "Shab-e-Barat"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Eid-ul-Fitr)."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "According to census 2011, which state has lowest literacy rate in India?",
+    "opts": [
+      "Lakshadweep",
+      "Bihar",
+      "Mizoram",
+      "Uttar Pradesh"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Bihar)."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "Who was the recipient of the National Devdasi Award in 2016?",
+    "opts": [
+      "Prerana Deshpande",
+      "Geeta Kapoor",
+      "Dr Sohini Ray",
+      "R Muthukannammal"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Prerana Deshpande)."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "Which minorities are mentioned in article 30 of the Indian Contituiton?",
+    "opts": [
+      "Cultural and linguistic",
+      "Religious, cultural and linguistic",
+      "Religious and cultural",
+      "Linguistic and religious"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Linguistic and religious)."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "Which enzyme in the pancreatic juice helps in breaking down fats?",
+    "opts": [
+      "Protease",
+      "Amylase",
+      "Lipase",
+      "Pepsin"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Lipase)."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "Ekaharya is the solo artist in which Indian classical dance form?",
+    "opts": [
+      "Mohiniyattam",
+      "Kathak",
+      "Bharatanatyam",
+      "Kuchipudi"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Bharatanatyam)."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "Who took charge as the chairman of The Insurance Regulatory and Development Authority of India in March 2022?",
+    "opts": [
+      "Debasish Panda",
+      "Ashwin Yardi",
+      "Ajay Bhushan Pandey",
+      "Sanjeev Sanyal"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Debasish Panda)."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "What do you call the rate of formation of new organic matter by consumers?",
+    "opts": [
+      "Net productivity",
+      "Primary productivity",
+      "Tertiary productivity",
+      "Secondary productivity"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Secondary productivity)."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "The craftspersons of Bidar were so famed for their inlay work in ______.",
+    "opts": [
+      "Gold and Copper",
+      "Bronze and Silver",
+      "Gold and Bronze",
+      "Copper and Silver"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Copper and Silver)."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "Which of the following is NOT the component of the capital expenditure of the Government?",
+    "opts": [
+      "Interest payments",
+      "Expenditure on the acquisition of land",
+      "Expenditure on the acquisition of machinery",
+      "Expenditure on the acquisition of building"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Interest payments)."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "Where was the FIH Women’s Indoor Hockey World Cup 2015 held?",
+    "opts": [
+      "Berlin, Germany",
+      "Poznan, Poland",
+      "Leipzig, Germany",
+      "Vienna, Austria"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Leipzig, Germany)."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "The Hindu College was established in Banaras in ______.",
+    "opts": [
+      "1771",
+      "1801",
+      "1791",
+      "1781"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (1791)."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "Salamander belongs to which of the following classes?",
+    "opts": [
+      "Reptiles",
+      "Aves",
+      "Amphibian",
+      "Pieces"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Amphibian)."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "In which game/sport is the area of bout called a ring?",
+    "opts": [
+      "Taekwondo",
+      "Judo",
+      "Boxing",
+      "Karate"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Boxing)."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "The mass number of potassium is:",
+    "opts": [
+      "38",
+      "39",
+      "40",
+      "37"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (39)."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "Which of the following has become the first state in the country to get the L-root server?",
+    "opts": [
+      "Maharashtra",
+      "Karnataka",
+      "Rajasthan",
+      "Andhra Pradesh"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Rajasthan)."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "As of April 2022, who among the following musicians is NOT a recipient of the Bharat Ratna?",
+    "opts": [
+      "Zakir Hussain",
+      "Ravi Shankar",
+      "Lata Mangeshkar",
+      "Bismillah Khan"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Zakir Hussain)."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "______ is a city located on the confluence of river Yamuna and Ganga.",
+    "opts": [
+      "Kanpur",
+      "Lucknow",
+      "Allahabad",
+      "Agra"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Allahabad)."
+  },
+  {
+    "n": 51,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_7ebe132fdbfb.webp]]",
+    "opts": [
+      "5 : 3",
+      "3 : 5",
+      "4 : 3",
+      "3 : 4"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (4 : 3)."
+  },
+  {
+    "n": 52,
+    "sec": "General Awareness",
+    "q": "A dealer offers 45% discount on a packet. She offers a further discount of 25% on the reduced price on cash payment. What does a customer has to pay for the packet of ₹2,800, in cash, to avail both discounts?",
+    "opts": [
+      "₹1,230",
+      "₹1,480",
+      "₹1,350",
+      "₹1,155"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (₹1,155)."
+  },
+  {
+    "n": 53,
+    "sec": "General Awareness",
+    "q": "If a : b = 4 : 5 and b : c = 3 : 10, then a : c is:",
+    "opts": [
+      "4 : 10",
+      "6 : 25",
+      "5 : 3",
+      "25 : 6"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (6 : 25)."
+  },
+  {
+    "n": 54,
+    "sec": "General Awareness",
+    "q": "A and B can complete a piece of work in 13 and 17 days respectively. A begins to do the work, and they work alternatively one at a time for one day each. The whole work will be completed in:",
+    "opts": [
+      "[[IMG:data/figs/fig_16fbbb081b68.webp]]",
+      "[[IMG:data/figs/fig_5948381b6b6f.webp]]",
+      "[[IMG:data/figs/fig_f81b879355a1.webp]]",
+      "[[IMG:data/figs/fig_acf6be91afb9.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 55,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_732f937924fc.webp]]",
+    "opts": [
+      "1991 - 92",
+      "1993 - 94",
+      "1994 - 95",
+      "1992 - 93"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (1993 - 94)."
+  },
+  {
+    "n": 56,
+    "sec": "General Awareness",
+    "q": "If 7-digit number 678p37q is divisible by 75 and p is not a composite, then the values of p and q are:",
+    "opts": [
+      "p = 3, q = 5",
+      "p = 2, q = 5",
+      "p = 3, q = 0",
+      "p = 5, q = 5"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (p = 3, q = 5)."
+  },
+  {
+    "n": 57,
+    "sec": "General Awareness",
+    "q": "While finding the average marks of a class, Vikas’s marks were wrongly entered as 98 in place of 89. Due to this error, the average marks of the class were 0.25 more than the actual average. What is the number of students in the class?",
+    "opts": [
+      "32",
+      "38",
+      "36",
+      "34"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (36)."
+  },
+  {
+    "n": 58,
+    "sec": "General Awareness",
+    "q": "A certain sum of money is given at a certain rate for 3 years. Had it been given at 5% higher rate, it would have fetched ₹600 more. Find the sum.",
+    "opts": [
+      "[[IMG:data/figs/fig_80784156e5f3.webp]]",
+      "[[IMG:data/figs/fig_d240b0702b75.webp]]",
+      "[[IMG:data/figs/fig_f13b3fdeb583.webp]]",
+      "[[IMG:data/figs/fig_cb1651beadcf.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 59,
+    "sec": "General Awareness",
+    "q": "There are two circles which touch each other externally. The radius of the first circle with centre O is 17 cm and radius of the second circle with centre A is 7 cm. BC is a direct common tangent to these two circles, where B and C are points on the circles with centres O and A, respectively. The length of BC is:",
+    "opts": [
+      "[[IMG:data/figs/fig_05fe1b332efe.webp]]",
+      "[[IMG:data/figs/fig_2a426825e80a.webp]]",
+      "[[IMG:data/figs/fig_cd82c0ffe101.webp]]",
+      "[[IMG:data/figs/fig_7b12ce9a2924.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 60,
+    "sec": "General Awareness",
+    "q": "In a $\\triangle PRQ$, AB is drawn parallel to QR, cutting sides at A and B where length of PQ = 6cm, length of QR = 8cm and length of QA = 3cm. What is the length of AB?",
+    "opts": [
+      "2.4 cm",
+      "4.2 cm",
+      "5.0 cm",
+      "4.0 cm"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (4.0 cm)."
+  },
+  {
+    "n": 61,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_acb8aaaa1f08.webp]]",
+    "opts": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (1)."
+  },
+  {
+    "n": 62,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_217851026a6c.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_896d49d8fdaf.webp]]",
+      "[[IMG:data/figs/fig_9fe1d38c4395.webp]]",
+      "[[IMG:data/figs/fig_b267fdf9c6ab.webp]]",
+      "[[IMG:data/figs/fig_a35c2b9effde.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 63,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_23b48151c5b2.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_e65dbcd5388e.webp]]",
+      "[[IMG:data/figs/cgl22_s28_q_q13_opt1.webp]]",
+      "[[IMG:data/figs/fig_a29720ab93ff.webp]]",
+      "[[IMG:data/figs/fig_8d473e7570ec.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 64,
+    "sec": "General Awareness",
+    "q": "The pie chart given below shows the number of boys in 8 schools. The total number of boys in all these 8 school is 10,000. Number of boys in a particular school is shown as a percent of total number of boys in all these 8 schools. What is the ratio of total central angle formed by sector C, D and F to the total central angle formed by sector A, G and H?\n[[IMG:data/figs/fig_3270cc11a5be.webp]]",
+    "opts": [
+      "17 : 39",
+      "20 : 43",
+      "44 : 21",
+      "19 : 44"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (20 : 43)."
+  },
+  {
+    "n": 65,
+    "sec": "General Awareness",
+    "q": "A thief stole jewellery from a shop at 8:15 p.m. and left on a bike at a speed of 60 km/h. The police were informed at 8:30 p.m. If the police want to arrest the thief at 9:00 p.m., what should be the minimum speed of the police jeep?",
+    "opts": [
+      "80 km/h",
+      "75 km/h",
+      "60 km/h",
+      "90 km/h"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (90 km/h)."
+  },
+  {
+    "n": 66,
+    "sec": "General Awareness",
+    "q": "If α is an acute angle, tan⁡(4α − $50^\\circ$) = cot ⁡ ($50^\\circ$ − α), then find the value of α (in degrees).",
+    "opts": [
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$60^\\circ$",
+      "$30^\\circ$"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D ($30^\\circ$)."
+  },
+  {
+    "n": 67,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_29a84498175d.webp]]",
+    "opts": [
+      "32",
+      "22",
+      "49",
+      "35"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (35)."
+  },
+  {
+    "n": 68,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_1f154641eaa9.webp]]",
+    "opts": [
+      "82",
+      "76",
+      "78",
+      "86"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (76)."
+  },
+  {
+    "n": 69,
+    "sec": "General Awareness",
+    "q": "Nihit starts a business with ₹700. After 5 months Amit and Patel joined him with ₹300 and ₹400 respectively. At the end of the year, the business gave a profit of ₹627. Find the share of Patel in the profit.",
+    "opts": [
+      "₹127",
+      "₹145",
+      "₹132",
+      "₹156"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (₹132)."
+  },
+  {
+    "n": 70,
+    "sec": "General Awareness",
+    "q": "If , then what is the value of ?",
+    "opts": [
+      "9",
+      "7",
+      "5",
+      "6"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (7)."
+  },
+  {
+    "n": 71,
+    "sec": "General Awareness",
+    "q": "The radius of a circle with centre at O is 6 cm and the central angle of a sector is $40^\\circ$. Find the area of the sector.",
+    "opts": [
+      "[[IMG:data/figs/fig_b45ea4559d92.webp]]",
+      "[[IMG:data/figs/fig_b565207382b2.webp]]",
+      "[[IMG:data/figs/fig_05bd41c8d268.webp]]",
+      "[[IMG:data/figs/fig_4e5c4a6c86fa.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 72,
+    "sec": "General Awareness",
+    "q": "The table given below shows the number of officers working in six companies. What is the ratio of number of officers working in Q to the number of officers working in R?\n[[IMG:data/figs/fig_4c837fa3c1f9.webp]]",
+    "opts": [
+      "7 : 4",
+      "5 : 7",
+      "7 : 5",
+      "6 : 7"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (5 : 7)."
+  },
+  {
+    "n": 73,
+    "sec": "General Awareness",
+    "q": "If the cost of 20 books is equal to the selling price of 18 books, then the gain percentage is:",
+    "opts": [
+      "[[IMG:data/figs/fig_3d93f050dc84.webp]]",
+      "[[IMG:data/figs/fig_b9db9d371e71.webp]]",
+      "[[IMG:data/figs/fig_82ea4edb08bc.webp]]",
+      "[[IMG:data/figs/fig_ed389d54cdf6.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 74,
+    "sec": "General Awareness",
+    "q": "A cuboid of sides 12 cm, 18 cm and 27 cm is melted to form a cube. What is the ratio of the total surface area of the cuboid to that of the cube?",
+    "opts": [
+      "19 : 18",
+      "18 : 17",
+      "17 : 23",
+      "17 : 19"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (19 : 18)."
+  },
+  {
+    "n": 75,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_dbac27512bcd.webp]]",
+    "opts": [
+      "B",
+      "A + B",
+      "A – B",
+      "A"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (A + B)."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Select the correct direct form of the given sentence. Rohan asked me if Rohit still cried",
+    "opts": [
+      "Rohan said to me, “Did Rohit still cry?”",
+      "Rohan said to me, “Has Rohit still cried?”",
+      "Rohan says to me, “Does Rohit still cry?”",
+      "Rohan said to me, “Does Rohit still cry?”"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Rohan said to me, “Does Rohit still cry?”)."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Empty",
+    "opts": [
+      "Vacant",
+      "Filled",
+      "Priceless",
+      "Packed"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Vacant)."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Select the most appropriate collocation to substitute the underlined word in the given sentence. The MNC is about to be bankrupt, according to reliable sources.",
+    "opts": [
+      "go bankrupt",
+      "take bankrupt",
+      "give bankrupt",
+      "come bankrupt"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (go bankrupt)."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nIf there is no need to substitute it, select ‘No substitution’. It __was an horrible day at the office__ for Roy, but he didn’t allow it to spoil his evening plans.",
+    "opts": [
+      "horrible day at the office",
+      "No substitution",
+      "were a horrible day at office",
+      "was a horrible day at the office"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (was a horrible day at the office)."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nMy uncle is a colonel who gets __extremely angry__ over petty issues every now and then.",
+    "opts": [
+      "violent",
+      "heated",
+      "fierce",
+      "furious"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (furious)."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Select the most appropriate collocating word to fill in the blank. There is________traffic every morning.",
+    "opts": [
+      "lengthy",
+      "big",
+      "long",
+      "heavy"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (heavy)."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Identify the most appropriate ANTONYM of the underlined word in the given sentence.\nA balloon __contracts__ when air is blown into it.",
+    "opts": [
+      "Expands",
+      "Repulses",
+      "Controls",
+      "Shrinks"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Expands)."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. One should keep one’s promise.",
+    "opts": [
+      "One should keep their promise.",
+      "Promises should be kept by one.",
+      "One’s promise should be kept by one.",
+      "Promises should be kept."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Promises should be kept.)."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the appropriate adverb for the underlined word in the sentence.\nWe considered __in brief__ the long term solution to the problem.",
+    "opts": [
+      "briefly",
+      "briefless",
+      "brief",
+      "briefness"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (briefly)."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A.On my way to school, I met my uncle who had returned from England. B.Then I invited him to my place. C.He was very pleased to see me and asked about my parents. D.On he asking me about my parents, I told him my father recalls him frequently.",
+    "opts": [
+      "ABCD",
+      "ACDB",
+      "CABD",
+      "BACD"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (ACDB)."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. To keep postponing doing a task later because you’re lazy",
+    "opts": [
+      "Multi-task",
+      "Procrastinate",
+      "Diligent",
+      "Leave"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Procrastinate)."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Select the correct active form of the given sentence. Her wooden almirah has been destroyed by the termites.",
+    "opts": [
+      "The termites could destroy her wooden almirah.",
+      "The termites have destroyed her wooden almirah.",
+      "The termites destroyed her wooden almirah.",
+      "The termites had destroyed her wooden almirah."
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (The termites have destroyed her wooden almirah.)."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "In the given sentence, one word may have been incorrectly spelt. Select the correctly spelt word from the given alternatives. If there is no error, select ‘No error’ as your answer. The staff members were attempting to manoeuvre the board of directors for the abolition of pay disparity",
+    "opts": [
+      "manoeuver",
+      "manouvre",
+      "No error",
+      "manouever"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (No error)."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Choose the correct meaning of the given idiom. Down the tubes",
+    "opts": [
+      "Being informal",
+      "Going to swim",
+      "Failing completely",
+      "Minting money"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Failing completely)."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Wavering",
+    "opts": [
+      "Sickly",
+      "Drenching",
+      "Unconvincing",
+      "Fluctuating"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Fluctuating)."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. APJ Abdul Kalam’s house, located on Mosque Street was within the reach of the famous temple of Rameswaram. It was just________from it.",
+    "opts": [
+      "from pillar to post",
+      "at one’s fingertip",
+      "a stone’s throw away",
+      "at arm’s length"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (a stone’s throw away)."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. The scooter that / I am using / these days is belonging / to my brother.",
+    "opts": [
+      "The scooter that",
+      "I am using",
+      "to my brother",
+      "these days is belonging"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (these days is belonging)."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "Rearrange the parts of the sentence in correct order. The researchers P. decision centers called the orbitofrontal Q. analyzed the electrical activity recorded R. cortex and dorsal anterior cingulate cortex S. from neurons in two of the brain's",
+    "opts": [
+      "QSPR",
+      "PQSR",
+      "RSPQ",
+      "RPQS"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (QSPR)."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word in the following sentence. In the coming millenium, some noticeable technological advancements will be accomplished.",
+    "opts": [
+      "technological",
+      "noticeable",
+      "millenium",
+      "advancements"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (millenium)."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. part",
+    "opts": [
+      "Fragment",
+      "Whole",
+      "Bit",
+      "Joint"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Whole)."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nDeforestation, wildfires and pollution cause animals **(1)________**lose their homes. Animals may be **(2)________** by their surroundings. Most individuals are **(3)________** that they are taking down an animal's home when they cut down trees for wood. Animal **(4)________** is also lost as a result of wildfires. The main causes of an animal becoming **(5)________** are poaching and smuggling. Pollution is extremely harmful to animals and their environments. Animals are interested and try to eat the pollution- causing things. Furthermore, some rivers and natural resources are becoming polluted, forcing animals to relocate.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "to",
+      "through",
+      "of",
+      "from"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (to)."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nDeforestation, wildfires and pollution cause animals **(1)________**lose their homes. Animals may be **(2)________** by their surroundings. Most individuals are **(3)________** that they are taking down an animal's home when they cut down trees for wood. Animal **(4)________** is also lost as a result of wildfires. The main causes of an animal becoming **(5)________** are poaching and smuggling. Pollution is extremely harmful to animals and their environments. Animals are interested and try to eat the pollution- causing things. Furthermore, some rivers and natural resources are becoming polluted, forcing animals to relocate.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "effected",
+      "affected",
+      "obsoleted",
+      "intensified"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (affected)."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nDeforestation, wildfires and pollution cause animals **(1)________**lose their homes. Animals may be **(2)________** by their surroundings. Most individuals are **(3)________** that they are taking down an animal's home when they cut down trees for wood. Animal **(4)________** is also lost as a result of wildfires. The main causes of an animal becoming **(5)________** are poaching and smuggling. Pollution is extremely harmful to animals and their environments. Animals are interested and try to eat the pollution- causing things. Furthermore, some rivers and natural resources are becoming polluted, forcing animals to relocate.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "apprehensive",
+      "unaware",
+      "conscious",
+      "bad"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (unaware)."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nDeforestation, wildfires and pollution cause animals **(1)________**lose their homes. Animals may be **(2)________** by their surroundings. Most individuals are **(3)________** that they are taking down an animal's home when they cut down trees for wood. Animal **(4)________** is also lost as a result of wildfires. The main causes of an animal becoming **(5)________** are poaching and smuggling. Pollution is extremely harmful to animals and their environments. Animals are interested and try to eat the pollution- causing things. Furthermore, some rivers and natural resources are becoming polluted, forcing animals to relocate.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "habitat",
+      "environment",
+      "domain",
+      "husbandry"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (habitat)."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nDeforestation, wildfires and pollution cause animals **(1)________**lose their homes. Animals may be **(2)________** by their surroundings. Most individuals are **(3)________** that they are taking down an animal's home when they cut down trees for wood. Animal **(4)________** is also lost as a result of wildfires. The main causes of an animal becoming **(5)________** are poaching and smuggling. Pollution is extremely harmful to animals and their environments. Animals are interested and try to eat the pollution- causing things. Furthermore, some rivers and natural resources are becoming polluted, forcing animals to relocate.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "destructive",
+      "infused",
+      "endangered",
+      "wild"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (endangered)."
+  }
+]

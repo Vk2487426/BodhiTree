@@ -1,0 +1,1289 @@
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘BLEACHERS’ is coded as ‘63’ and ‘ABACAS’ is coded as ‘42’. How will ‘FIZZY’ be coded in the same language?",
+    "opts": [
+      "44",
+      "45",
+      "35",
+      "52"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (35)."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "How many squares are there in the figure shown below?",
+    "opts": [
+      "11",
+      "14",
+      "12",
+      "13"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (13)."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word) Botany : Plants : : Conchology : ?",
+    "opts": [
+      "Names",
+      "Shells",
+      "Soil",
+      "Fossils"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Shells)."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+    "opts": [
+      "[[IMG:data/figs/fig_f20390889655.webp]]",
+      "[[IMG:data/figs/fig_7cca6b831ca5.webp]]",
+      "[[IMG:data/figs/fig_e62931a22cda.webp]]",
+      "[[IMG:data/figs/fig_df1c7ffe8c39.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "Which of the following letter-clusters will replace the question mark (?) in the given series to make it logically complete? JAL, MDO, PGR, SJU, ?",
+    "opts": [
+      "WNX",
+      "WMX",
+      "VMX",
+      "VMY"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (VMX)."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "64 is related to 4 following a certain logic. Following the same logic, 216 is related to 6. To which of the following is 729 related, following the same logic? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)",
+    "opts": [
+      "11",
+      "13",
+      "7",
+      "9"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (9)."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "Which of the following numbers will replace the question marks (?) in the given series? 61, ?, ?, 73, 79, 83, 89",
+    "opts": [
+      "67, 69",
+      "63, 65",
+      "63, 67",
+      "67, 71"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (67, 71)."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘ZCJV’ is coded as ‘YBIU’ and ‘GKMD’ is coded as ‘FJLC’. How will ‘EYOR’ be coded in that language?",
+    "opts": [
+      "QWMP",
+      "DXNQ",
+      "DWMP",
+      "CXNQ"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (DXNQ)."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "The position of how many letters will remain unchanged if each of the letters in the word ‘SIGNATURE’ is re-arranged in the English alphabetical order from left to right?",
+    "opts": [
+      "Three",
+      "One",
+      "Two",
+      "Four"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (One)."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "Study the given diagram carefully and answer the question that follows. The numbers in different sections indicate the number of persons who can drive different vehicles. What is the difference between the number of persons who can drive all the three vehicles and that of persons who can drive any two of these vehicles?\n[[IMG:data/figs/fig_c711b8200c3f.webp]]",
+    "opts": [
+      "27",
+      "15",
+      "12",
+      "21"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (21)."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "Select the word pair that best represents a similar relationship to the one expressed in the pair of words given below. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word) Love : Harmony",
+    "opts": [
+      "Calm : Sad",
+      "Peace : Bliss",
+      "Rage : Cool",
+      "Anger : Excitement"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Peace : Bliss)."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "Select the correct mirror image of the given figure when the mirror is placed at MN.\n[[IMG:data/figs/fig_f359a4df7c74.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_fc4f8455f70a.webp]]",
+      "[[IMG:data/figs/fig_1bb65c0a2f31.webp]]",
+      "[[IMG:data/figs/fig_a6421a059714.webp]]",
+      "[Figure Option D]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which is the one that DOES NOT belong to that group? (Note: The odd man out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+    "opts": [
+      "HKI",
+      "RUS",
+      "MPN",
+      "QUR"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (QUR)."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "Which number will come in the place of the question mark (?) in the following equation if ‘+’ and ‘−’ are interchanged and ‘×’ and ‘÷’ are interchanged? 7 ÷ 5 − 30 × 6 + 4 = ?",
+    "opts": [
+      "30",
+      "36",
+      "34",
+      "32"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (36)."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series. B_DE_GDGBK_IB_DK",
+    "opts": [
+      "CODB",
+      "CBDO",
+      "CBDP",
+      "OCBD"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (CBDO)."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "In this question, three statements are given, followed by two conclusions numbered I and II. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusion(s) logically follows/follow from the statements. Statements: All grains are cereals. Some cereals are fruits. No fruit is a vegetable. Conclusions: I. All cereals can be vegetables. II. All grains are fruits.",
+    "opts": [
+      "Both Conclusions I and II follow.",
+      "Neither Conclusion I nor II follow.",
+      "Only Conclusion II follows.",
+      "Only Conclusion I follows."
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Neither Conclusion I nor II follow.)."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "7 is related to 40 by certain logic. Following the same logic, 5 is related to 16. To which of the following is 9 related, following the same logic? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "opts": [
+      "72",
+      "70",
+      "48",
+      "54"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (72)."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "What will come in place of the question mark (?) in the following equation, if ‘+’ and ‘–’ are interchanged and ‘×’ and ‘÷’ are interchanged? 1604 × 4 + 87 – 16 ÷ 16 = ?",
+    "opts": [
+      "570",
+      "770",
+      "670",
+      "870"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (570)."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "Select the correct mirror image of the given figure when the mirror is placed at MN.\n[[IMG:data/figs/fig_f359a4df7c74.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_1a842bdf109f.webp]]",
+      "[[IMG:data/figs/fig_5aba8beae44e.webp]]",
+      "[[IMG:data/figs/fig_b4932feb70db.webp]]",
+      "[[IMG:data/figs/fig_f234b93ec0cf.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "Identify the figure from among the given options which when put in place of the question mark (?) will logically complete the series.",
+    "opts": [
+      "[[IMG:data/figs/fig_96591cd93cfd.webp]]",
+      "[[IMG:data/figs/fig_02fbad16ae70.webp]]",
+      "[[IMG:data/figs/fig_872b57becbfc.webp]]",
+      "[[IMG:data/figs/fig_9241dca1b313.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+    "opts": [
+      "[[IMG:data/figs/fig_e5661ad7e5a9.webp]]",
+      "[[IMG:data/figs/fig_af728eb27837.webp]]",
+      "[[IMG:data/figs/fig_2aac6581b01b.webp]]",
+      "[[IMG:data/figs/fig_72386f74dc02.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "Q is the mother of T. R is the husband of P. S is the father of Q. T is the brother of P. How is P related to S?",
+    "opts": [
+      "Daughter’s daughter",
+      "Mother’s mother",
+      "Mother’s father",
+      "Brother’s wife"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Daughter’s daughter)."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "Two different positions of the same dice are given below. Which is the number on the face opposite the face containing 5?",
+    "opts": [
+      "6",
+      "2",
+      "1",
+      "3"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (1)."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "In the following number-pairs, the second number is obtained by applying certain mathematical operations to the first number. Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (26, 114) (47, 198)",
+    "opts": [
+      "(25, 105)",
+      "(18, 74)",
+      "(22, 88)",
+      "(15, 70)"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D ((15, 70))."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "Three of the following numbers are alike in a certain way and one is different. Pick the odd one out. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "opts": [
+      "829",
+      "643",
+      "821",
+      "237"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (237)."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "Gangubai Hangal belonged to the ________.",
+    "opts": [
+      "Gwalior gharana",
+      "Kirana gharana",
+      "Banaras gharana",
+      "Agra gharana"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Kirana gharana)."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "Which of the following districts of India is an example of an industrial district?",
+    "opts": [
+      "Faridabad",
+      "Meerut",
+      "Kota",
+      "Jaipur"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Kota)."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "Which among the following is NOT a classification criterion of drugs?",
+    "opts": [
+      "Chemical structure",
+      "Molecular target",
+      "Behavioural condition",
+      "Pharmacological effect"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Behavioural condition)."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "The Non-Cooperation Movement was called off after which of the following incidents?",
+    "opts": [
+      "Outbreak of the First World War",
+      "Kakori train robbery",
+      "Chauri-Chaura incident",
+      "Komagata Maru incident"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Chauri-Chaura incident)."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "With reference to Ishwar Chandra Vidyasagar, consider the following statements. a) He protested child marriage and polygamy. b) Due to his efforts, the first Hindu Widow Remarriage Act, 1856, was introduced. c) He was primarily known for his scholarship in Persian language. Which of the above statements is/are correct?",
+    "opts": [
+      "a, b, c",
+      "a, b",
+      "a, c",
+      "b, c"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (a, b)."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "What happens when two forces act in the opposite directions on an object?",
+    "opts": [
+      "The net force acting on the object is the difference between the two objects.",
+      "The net force acting on the object is the difference between the two forces.",
+      "The net force acting on the object is the total of the two forces.",
+      "The net force acting on the object is the sum of the two objects."
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (The net force acting on the object is the difference between the two forces.)."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "Which industrial policy marked the beginning of liberalisation in the Indian industry, reducing the restrictions on private companies?",
+    "opts": [
+      "Industrial Policy 1991",
+      "Industrial Policy 1980",
+      "Industrial Policy 1977",
+      "Industrial Policy 1956"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Industrial Policy 1991)."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "The first Indian woman to hold the Under-20 World Wrestling Championship is _________.",
+    "opts": [
+      "Antim Panghal",
+      "Pranati Nayak",
+      "Swati Sanjay",
+      "Hina Khalifa"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Antim Panghal)."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "The name of the strait between the Pacific and Arctic oceans, separating the Chukchi Peninsula of the Russian Far East from the Seward Peninsula of Alaska, is the:",
+    "opts": [
+      "Davis Strait",
+      "Florida Strait",
+      "Bering Strait",
+      "Messina Strait"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Bering Strait)."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "Which Committee identified the existence of legal provisions for implementation of some of the Fundamental Duties?",
+    "opts": [
+      "Justice Mulla Committee",
+      "Justice Verma Committee",
+      "Justice Sapre Committee",
+      "Justice VR Krishna Iyer Committee"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Justice Verma Committee)."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "‘Ungalil Oruvan’ (One Among You) is the autobiography of which of the following chief ministers?",
+    "opts": [
+      "MK Stalin",
+      "K Chandrashekhar Rao",
+      "Basavaraj Bommai",
+      "Pinarayi Vijayan"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (MK Stalin)."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "Which of the following articles of the Indian constitution deals with the parliament and it's proceedings?",
+    "opts": [
+      "Article 51A",
+      "Article 36 to 51",
+      "Article 79 to 122",
+      "Article 12 to 35"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Article 79 to 122)."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "What was India's annual exponential growth rate as per the 2011 Census?",
+    "opts": [
+      "1.10%",
+      "1.64%",
+      "4.34%",
+      "3.54%"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (1.64%)."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "The Kuchipudi dance belongs to which of the following states?",
+    "opts": [
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Madhya Pradesh",
+      "Manipur"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Andhra Pradesh)."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "Which of the following is a saturated hydrocarbon?",
+    "opts": [
+      "C3H8",
+      "C6H6",
+      "C2H4",
+      "C4H8"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (C3H8)."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "The final match of IPL 2023 was hosted by which of the following cities?",
+    "opts": [
+      "Bengaluru",
+      "Chennai",
+      "Mumbai",
+      "Ahmedabad"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Ahmedabad)."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "Which of the following Rajiv Gandhi National Sadbhavana Awards was conferred on Ustad Amjad Ali Khan?",
+    "opts": [
+      "20th",
+      "19th",
+      "21st",
+      "18th"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (21st)."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "A large number of words are derived from the word ‘Go’ meaning cow. A wealthy person was known as ________ in Vedic times.",
+    "opts": [
+      "Gomat",
+      "Gotra",
+      "Gabaksha",
+      "Gaveshana"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Gomat)."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "In which state of India is the Chandra Prabha Wildlife Sanctuary located?",
+    "opts": [
+      "Bihar",
+      "Gujarat",
+      "Uttar Pradesh",
+      "Madhya Pradesh"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Uttar Pradesh)."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "Which of the following is a correct statement?",
+    "opts": [
+      "National Income is GNP at FC.",
+      "National Income is NDP at MP.",
+      "National Income is GDP at MP.",
+      "National Income is NNP at FC."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (National Income is NNP at FC.)."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "Who among the following famous badminton players won Swiss Open 2022?",
+    "opts": [
+      "Jwala Gutta",
+      "Aparna Popat",
+      "Saina Nehwal",
+      "PV Sindhu"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (PV Sindhu)."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "The _________ portal is a platform provided by the Govt. of India for famers to attain any information related to agriculture.",
+    "opts": [
+      "Cropland",
+      "Farmer’s",
+      "Agricultural",
+      "Cultivation"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Farmer’s)."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "What is iGOT launched by the Government of India in April 2020?",
+    "opts": [
+      "Online training portal for COVID-19 management",
+      "Online portal for scholarships to single girl child",
+      "Online portal for digital payments",
+      "Online portal for social security schemes"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Online training portal for COVID-19 management)."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "The Pratiharas who first had their capital at Bhinmal gained prominence during the rule of:",
+    "opts": [
+      "Nagabhatta I",
+      "Nagarjuna",
+      "Devpala",
+      "Kanishka"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Nagabhatta I)."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "In India, Teachers’ Day is celebrated annually on September 5 to mark the birthday of:",
+    "opts": [
+      "APJ Abdul Kalam",
+      "Sardar Vallabhbhai Patel",
+      "Sarvepalli Radhakrishnan",
+      "Subash Chandra Bose"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Sarvepalli Radhakrishnan)."
+  },
+  {
+    "n": 51,
+    "sec": "General Awareness",
+    "q": "Ramu lent ₹3,000 to Raju and a certain sum to Ravi at the same time and at the same rate of simple interest of 8% per annum. After 5 years, he received a sum of ₹1,600 from Raju and Ravi together as interest. Find the sum lent to Ravi.",
+    "opts": [
+      "₹1,000",
+      "₹1,250",
+      "₹1,200",
+      "₹1,500"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (₹1,000)."
+  },
+  {
+    "n": 52,
+    "sec": "General Awareness",
+    "q": "If two straight lines are coinciding with each other, then the number of points of intersection is/are:",
+    "opts": [
+      "infinitely many points of intersection",
+      "finite number of point of intersection",
+      "no points of intersection",
+      "unique point of intersection"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (infinitely many points of intersection)."
+  },
+  {
+    "n": 53,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_2857a0a79b01.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_fa23bc1d65d2.webp]]",
+      "[[IMG:data/figs/fig_768406f9c1f0.webp]]",
+      "[[IMG:data/figs/fig_080a542a37da.webp]]",
+      "[[IMG:data/figs/fig_88f96b420aa6.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 54,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_506b081060ec.webp]]",
+    "opts": [
+      "14.63%",
+      "15.63%",
+      "15.78%",
+      "14.34%"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (15.63%)."
+  },
+  {
+    "n": 55,
+    "sec": "General Awareness",
+    "q": "One year ago, the age of B was twice that of A. After 9 years, if the ratio of the ages of B and A would be 4 ∶ 3, then the sum of their present ages is _____ years.",
+    "opts": [
+      "30",
+      "15",
+      "17",
+      "21"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (17)."
+  },
+  {
+    "n": 56,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_b22701b73888.webp]]",
+    "opts": [
+      "25%",
+      "30%",
+      "20%",
+      "40%"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (20%)."
+  },
+  {
+    "n": 57,
+    "sec": "General Awareness",
+    "q": "Study the given pie chart carefully and answer the question that follows. The given pie chart depicts the expenditure incurred towards different hobby classes of an institute. If the total expenditure is ₹10,70,000, then find the central angle of the sector representing ‘drawing’.\n[[IMG:data/figs/fig_6c27d233b69d.webp]]",
+    "opts": [
+      "$19^\\circ$",
+      "$90^\\circ$",
+      "$68.4^\\circ$",
+      "$70^\\circ$"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ($68.4^\\circ$)."
+  },
+  {
+    "n": 58,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_2b5e546b8540.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_5f07de801b07.webp]]",
+      "[[IMG:data/figs/sopt_f905f4933156.webp]]",
+      "[[IMG:data/figs/fig_3b3ea61f21df.webp]]",
+      "[[IMG:data/figs/sopt_be83ff50f790.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 59,
+    "sec": "General Awareness",
+    "q": "The ratio of the length, the breadth, and the height of a solid cuboid is given as 3 : 2 : 1, and the breadth of this cuboid is given as 12 cm. Find the volume (in cm3 ) of the cuboid.",
+    "opts": [
+      "1250",
+      "1296",
+      "1200",
+      "1500"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (1296)."
+  },
+  {
+    "n": 60,
+    "sec": "General Awareness",
+    "q": "The angles of a triangle are in the ratio 1 : 2 : 3. The difference in the largest and smallest angle is (in degrees):",
+    "opts": [
+      "60",
+      "15",
+      "45",
+      "30"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (60)."
+  },
+  {
+    "n": 61,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_c4aec8650ae8.webp]]",
+    "opts": [
+      "[[IMG:data/figs/sopt_35c77606af29.webp]]",
+      "[[IMG:data/figs/sopt_cb38e802a620.webp]]",
+      "[[IMG:data/figs/sopt_cc243ee9e1c1.webp]]",
+      "[[IMG:data/figs/sopt_0956a5e0982d.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 62,
+    "sec": "General Awareness",
+    "q": "The ratio of two numbers is 2 : 5 and their difference is 210. The smaller number is ____________.",
+    "opts": [
+      "60",
+      "150",
+      "140",
+      "350"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (140)."
+  },
+  {
+    "n": 63,
+    "sec": "General Awareness",
+    "q": "If the market price of a bag is 25% above the cost price, and a discount of 18% is declared on it, then find the gain percentage.",
+    "opts": [
+      "1.5%",
+      "2.0%",
+      "3.0%",
+      "2.5%"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (2.5%)."
+  },
+  {
+    "n": 64,
+    "sec": "General Awareness",
+    "q": "The given pie-chart shows the data on A, B, O, and AB blood groups of 240 donors. Study the chart and answer the question that follows. What is the ratio of the average donors of blood groups ‘A’, ‘O’, and ‘AB’ to the donors of blood group ‘B’?",
+    "opts": [
+      "3 : 4",
+      "4 : 3",
+      "2 : 3",
+      "1 : 3"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (2 : 3)."
+  },
+  {
+    "n": 65,
+    "sec": "General Awareness",
+    "q": "Pipe A can fill a cistern in 4 hours and Pipe B can fill the same cistern in 5 hours. Pipe C can empty a full cistern in 3 hours. If all three pipes are opened together, then the time (in minutes) taken to fill the tank is: (round to the nearest minute)",
+    "opts": [
+      "625",
+      "445",
+      "800",
+      "514"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (514)."
+  },
+  {
+    "n": 66,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_4eddf55ccdf8.webp]]",
+    "opts": [
+      "6.75",
+      "6.25",
+      "5.25",
+      "5.75"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (6.75)."
+  },
+  {
+    "n": 67,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_4b7e71ca2716.webp]]",
+    "opts": [
+      "0",
+      "3",
+      "2",
+      "1"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (0)."
+  },
+  {
+    "n": 68,
+    "sec": "General Awareness",
+    "q": "The income of a person is ₹16,500, and his expenditure is ₹12,000. Next year, his income increases by 24% but his expenditure decreases by 10%. The percentage increase (rounded off to the nearest integer) in his savings is:",
+    "opts": [
+      "90%",
+      "120%",
+      "115%",
+      "95%"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (115%)."
+  },
+  {
+    "n": 69,
+    "sec": "General Awareness",
+    "q": "Let ABC be a triangle. If the mid-points of AB, BC and AC are D, E and F, respectively, then ∆DEF is NOT congruent to _____.",
+    "opts": [
+      "∆BDE",
+      "∆ECF",
+      "∆ADF",
+      "∆ABC"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (∆ABC)."
+  },
+  {
+    "n": 70,
+    "sec": "General Awareness",
+    "q": "If 436P5 is divisible by 3, then the largest value of P is:",
+    "opts": [
+      "12",
+      "6",
+      "8",
+      "9"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (9)."
+  },
+  {
+    "n": 71,
+    "sec": "General Awareness",
+    "q": "Which composite number can divide the sum of the first 12 natural numbers?",
+    "opts": [
+      "6",
+      "12",
+      "4",
+      "8"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (6)."
+  },
+  {
+    "n": 72,
+    "sec": "General Awareness",
+    "q": "A line cuts two concentric circles. The length of chords formed by this line on the circles is 6 cm and 18 cm. Find the difference in the squares of the radii of two circles.",
+    "opts": [
+      "90",
+      "120",
+      "60",
+      "72"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (72)."
+  },
+  {
+    "n": 73,
+    "sec": "General Awareness",
+    "q": "A class of 30 students appeared in a test. The average score of 12 students is 62, and that of the rest is 78. What is the average score of the class?",
+    "opts": [
+      "72.6",
+      "69.6",
+      "70.6",
+      "71.6"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (71.6)."
+  },
+  {
+    "n": 74,
+    "sec": "General Awareness",
+    "q": "A policeman is chasing a thief at a speed of 82 km/h. The thief is 1300 m away and is running at a speed of 64 km/h. In how much time will the policeman catch the thief if both are riding on bikes?",
+    "opts": [
+      "350 sec",
+      "260 sec",
+      "250 sec",
+      "300 sec"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (260 sec)."
+  },
+  {
+    "n": 75,
+    "sec": "General Awareness",
+    "q": "The given sentence is divided into four segments. Select the option that has the segment with a grammatical error. Jerry driving / home late / when the incident / took place.",
+    "opts": [
+      "took place.",
+      "when the incident",
+      "Jerry driving",
+      "home late"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Jerry driving)."
+  },
+  {
+    "n": 76,
+    "sec": "General Awareness",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Possession",
+      "Unfourseen",
+      "Referred",
+      "Weather"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Unfourseen)."
+  },
+  {
+    "n": 77,
+    "sec": "General Awareness",
+    "q": "Select the most appropriate synonym of the given word. Evoke",
+    "opts": [
+      "Induce",
+      "Abandon",
+      "Divert",
+      "Reduce"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Induce)."
+  },
+  {
+    "n": 78,
+    "sec": "General Awareness",
+    "q": "Select the most appropriate synonym of the word in brackets to fill in the blanks. The soldiers spent long period ________ (convalescing).",
+    "opts": [
+      "attacking",
+      "travelling",
+      "recovering",
+      "ailing"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (recovering)."
+  },
+  {
+    "n": 79,
+    "sec": "General Awareness",
+    "q": "Select the correctly spelled sentence.",
+    "opts": [
+      "The restaurant serves delicious meals.",
+      "The resturaunt serves delisious meals.",
+      "The resturant serves deliscious meals.",
+      "The resteraunt serves delicious meals."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (The restaurant serves delicious meals.)."
+  },
+  {
+    "n": 80,
+    "sec": "General Awareness",
+    "q": "Select the most appropriate ANTONYM of the given word. Intelligible",
+    "opts": [
+      "Scriptable",
+      "Embezzle",
+      "Incoherent",
+      "Deliberate"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Incoherent)."
+  },
+  {
+    "n": 81,
+    "sec": "General Awareness",
+    "q": "The following sentence has been divided into four segments. Identify the segment that contains a grammatical error. The lions became violently / when the visitors / started throwing / stones at them.",
+    "opts": [
+      "stones at them.",
+      "The lions became violently",
+      "started throwing",
+      "when the visitors"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (The lions became violently)."
+  },
+  {
+    "n": 82,
+    "sec": "General Awareness",
+    "q": "Select the word which means the same as the group of words given. Essence or main point of any passage, lecture or book",
+    "opts": [
+      "Gist",
+      "Significance",
+      "Meaning",
+      "Heart"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Gist)."
+  },
+  {
+    "n": 83,
+    "sec": "General Awareness",
+    "q": "Select the most appropriate synonym of the given word. Grotesque",
+    "opts": [
+      "Shameful",
+      "Comely",
+      "Ugly",
+      "Spontaneous"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Ugly)."
+  },
+  {
+    "n": 84,
+    "sec": "General Awareness",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence. Arushya purchased the most good of all the suits kept in the shop.",
+    "opts": [
+      "the goods",
+      "the best",
+      "the more good",
+      "the good"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (the best)."
+  },
+  {
+    "n": 85,
+    "sec": "General Awareness",
+    "q": "Select the most appropriate synonym of the given word. Loving",
+    "opts": [
+      "Subordinate",
+      "Affectionate",
+      "Rejuvenate",
+      "Offish"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Affectionate)."
+  },
+  {
+    "n": 86,
+    "sec": "General Awareness",
+    "q": "Select the option that can be used as a one-word substitute for the underlined group of words. We, as human beings, have a tendency of believing in the things that can be seen and touched.",
+    "opts": [
+      "impalpable",
+      "spiritual",
+      "inexpressible",
+      "tangible"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (tangible)."
+  },
+  {
+    "n": 87,
+    "sec": "General Awareness",
+    "q": "Select the most appropriate idiom to fill in the blank. After months of dedication and effort, I finally completed the marathon. I can really _______________ for this accomplishment.",
+    "opts": [
+      "eat like a horse",
+      "up a creek without a paddle",
+      "blow hot and cold",
+      "pat myself on the back"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (pat myself on the back)."
+  },
+  {
+    "n": 88,
+    "sec": "General Awareness",
+    "q": "Select the most appropriate meaning of the underlined idiom in the following sentence. The leader of the Legislative Assembly won the hearts of the members through his maiden speech during the session in state council.",
+    "opts": [
+      "final speech",
+      "closure speech",
+      "first speech",
+      "logical speech"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (first speech)."
+  },
+  {
+    "n": 89,
+    "sec": "General Awareness",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence. Even if you’ve never heard his name, you’ve probably met someone with his words tattooed in their skin or heard them sung at a music concert.",
+    "opts": [
+      "tattooed through their skin",
+      "tattooed until their skin",
+      "tattooed overdoing their skin",
+      "tattooed on their skin"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (tattooed on their skin)."
+  },
+  {
+    "n": 90,
+    "sec": "General Awareness",
+    "q": "Parts of a sentence are given below in jumbled order. Arrange the parts in the correct order to form a meaningful sentence. A. at the same time giving happiness to the poor B. by providing them with food, clothes, money or grain C. festivals in India are celebrated to share happiness D. by being in the presence of the members of the family and",
+    "opts": [
+      "ACBD",
+      "CBAD",
+      "CABD",
+      "CDAB"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (CDAB)."
+  },
+  {
+    "n": 91,
+    "sec": "General Awareness",
+    "q": "Select the option that expresses the given sentence in passive voice. The chef prepares the meal with great care.",
+    "opts": [
+      "The meal was prepared with great care by the chef.",
+      "The meal will be prepared with great care by the chef.",
+      "The meal is prepared with great care by the chef.",
+      "The meal has been prepared with great care by the chef."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (The meal is prepared with great care by the chef.)."
+  },
+  {
+    "n": 92,
+    "sec": "General Awareness",
+    "q": "Select the most appropriate synonym of the given word. Necessary",
+    "opts": [
+      "Potential",
+      "Essential",
+      "Existential",
+      "Spatial"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Essential)."
+  },
+  {
+    "n": 93,
+    "sec": "General Awareness",
+    "q": "Select the option that expresses the following sentence in active voice. The novels of Dickens are being read by Mayank.",
+    "opts": [
+      "Mayank is reading the novels of Dickens.",
+      "Mayank has been reading the novels of Dickens.",
+      "Mayank was reading the novels of Dickens.",
+      "Mayank had been reading the novels of Dickens."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Mayank is reading the novels of Dickens.)."
+  },
+  {
+    "n": 94,
+    "sec": "General Awareness",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. Fear of snakes",
+    "opts": [
+      "Claustrophobia",
+      "Syngenesophobia",
+      "Xenophobia",
+      "Ophidiophobia"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Ophidiophobia)."
+  },
+  {
+    "n": 95,
+    "sec": "General Awareness",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nIn the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option, in the questions that follow, to fill in each blank. Listening starts with hearing but goes **(1)________**. Hearing, in other words, is necessary, but is not a sufficient **(2)________** for listening. Listening involves hearing with attention. Listening is a process that **(3)________** concentration. While listening, one should also be observant. In other words, listening has to do with the ears, **(4)________** with the eyes and the mind. Listening is to be understood as the total process that involves hearing with attention, being observant and making interpretations. Good communication is essentially a/an **(5)________** process.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "towards",
+      "across",
+      "beyond",
+      "throughout"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (beyond)."
+  },
+  {
+    "n": 96,
+    "sec": "General Awareness",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nIn the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option, in the questions that follow, to fill in each blank. Listening starts with hearing but goes **(1)________**. Hearing, in other words, is necessary, but is not a sufficient **(2)________** for listening. Listening involves hearing with attention. Listening is a process that **(3)________** concentration. While listening, one should also be observant. In other words, listening has to do with the ears, **(4)________** with the eyes and the mind. Listening is to be understood as the total process that involves hearing with attention, being observant and making interpretations. Good communication is essentially a/an **(5)________** process.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "place",
+      "decorum",
+      "condition",
+      "scenario"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (condition)."
+  },
+  {
+    "n": 97,
+    "sec": "General Awareness",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nIn the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option, in the questions that follow, to fill in each blank. Listening starts with hearing but goes **(1)________**. Hearing, in other words, is necessary, but is not a sufficient **(2)________** for listening. Listening involves hearing with attention. Listening is a process that **(3)________** concentration. While listening, one should also be observant. In other words, listening has to do with the ears, **(4)________** with the eyes and the mind. Listening is to be understood as the total process that involves hearing with attention, being observant and making interpretations. Good communication is essentially a/an **(5)________** process.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "calls for",
+      "disposes of",
+      "takes for",
+      "brings up"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (calls for)."
+  },
+  {
+    "n": 98,
+    "sec": "General Awareness",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nIn the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option, in the questions that follow, to fill in each blank. Listening starts with hearing but goes **(1)________**. Hearing, in other words, is necessary, but is not a sufficient **(2)________** for listening. Listening involves hearing with attention. Listening is a process that **(3)________** concentration. While listening, one should also be observant. In other words, listening has to do with the ears, **(4)________** with the eyes and the mind. Listening is to be understood as the total process that involves hearing with attention, being observant and making interpretations. Good communication is essentially a/an **(5)________** process.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "although",
+      "rather",
+      "as well as",
+      "yet"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (as well as)."
+  },
+  {
+    "n": 99,
+    "sec": "General Awareness",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nIn the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option, in the questions that follow, to fill in each blank. Listening starts with hearing but goes **(1)________**. Hearing, in other words, is necessary, but is not a sufficient **(2)________** for listening. Listening involves hearing with attention. Listening is a process that **(3)________** concentration. While listening, one should also be observant. In other words, listening has to do with the ears, **(4)________** with the eyes and the mind. Listening is to be understood as the total process that involves hearing with attention, being observant and making interpretations. Good communication is essentially a/an **(5)________** process.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "onerous",
+      "obnoxious",
+      "interactive",
+      "pecuniary"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (interactive)."
+  }
+]

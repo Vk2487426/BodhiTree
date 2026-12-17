@@ -1,0 +1,1302 @@
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are NOT related in the same way as are the numbers of the following sets. (4, 5, 82) (6, 11, 314) (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.)",
+    "opts": [
+      "(9, 8, 290)",
+      "(7, 10, 298)",
+      "(11, 9, 560)",
+      "(13, 15, 788)"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ((11, 9, 560))."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (7, 5, 16) (12, 10, 36)",
+    "opts": [
+      "(8, 7, 59)",
+      "(8, 7, 7)",
+      "(9, 8, 12)",
+      "(10, 9, 144)"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B ((8, 7, 7))."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_f8490feae38b.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_9b943f95ab06.webp]]",
+      "[[IMG:data/figs/fig_39da7d818b05.webp]]",
+      "[[IMG:data/figs/fig_f9f7475675b3.webp]]",
+      "[[IMG:data/figs/fig_ebb6c7f3a0d0.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? ALW, GEY, MXA, SQC, YJE, ?",
+    "opts": [
+      "DBI",
+      "ECG",
+      "EBH",
+      "DCH"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (ECG)."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'TURNIP' is coded as VNRUWU and 'DAIKON' is coded as TTOLCE. How will 'RADISH' be coded in the same language?",
+    "opts": [
+      "NXMGCS",
+      "NXNHCS",
+      "CYMGDP",
+      "MXNHCS"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (NXMGCS)."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "Which of the following interchange of numbers and signs would make the given equation correct? 24 × 9 + 6 ÷ 24 – 18 = 22",
+    "opts": [
+      "6 and 18, ÷ and ×",
+      "24 and 6, × and +",
+      "18 and 22, + and –",
+      "6 and 9, ÷ and +"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (6 and 9, ÷ and +)."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "Three of the following four letter-clusters are alike in a certain way and one is different. Pick the odd one out.",
+    "opts": [
+      "CHLP",
+      "PUXZ",
+      "TYBD",
+      "SXAC"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (CHLP)."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_2a9958f08a79.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_ff7bfe1ef52e.webp]]",
+      "[[IMG:data/figs/fig_8e10039bf3d3.webp]]",
+      "[[IMG:data/figs/fig_aa2cf56cd7e2.webp]]",
+      "[[IMG:data/figs/fig_21d645170d8d.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? 15, 17, ? , 33, 47, 65",
+    "opts": [
+      "30",
+      "23",
+      "21",
+      "20"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (23)."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "Which of the following interchanges of signs and numbers would make the given equation correct? 25 - 10 ÷ 5 + 15 × 30 = 55",
+    "opts": [
+      "+ and −, 5 and 10",
+      "× and −, 15 and 10",
+      "× and ÷, 30 and 25",
+      "÷ and +, 15 and 10"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (× and −, 15 and 10)."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "Select the Venn diagram that best illustrates the relationship between the following classes. Swimming, Running, Sports\n[[IMG:data/figs/fig_094d63534968.webp]]\n[[IMG:data/figs/fig_bf43aecdc154.webp]]\n[[IMG:data/figs/fig_e235fb5c90b3.webp]]\n[[IMG:data/figs/fig_ea1e976e356f.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_0bf14865693b.webp]]",
+      "[[IMG:data/figs/fig_69c78d6bc096.webp]]",
+      "[[IMG:data/figs/fig_ef2ed603c805.webp]]",
+      "[[IMG:data/figs/fig_26f9815bfe29.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "Select the correct mirror image of the given figure when the mirror is placed at AB.\n[[IMG:data/figs/fig_79e6fc59d978.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_393542a365a3.webp]]",
+      "[[IMG:data/figs/fig_d5088a6494c0.webp]]",
+      "[[IMG:data/figs/fig_d438bcff0b06.webp]]",
+      "[[IMG:data/figs/fig_720c23a554ae.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (194, 14, 4) (527, 23, 5)",
+    "opts": [
+      "(2, 2, 2)",
+      "(63, 8, 3)",
+      "(10, 6, 5)",
+      "(8, 3, 2)"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ((2, 2, 2))."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair.",
+    "opts": [
+      "(8, 20)",
+      "(27, 37)",
+      "(64, 61)",
+      "(125, 91)"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ((8, 20))."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "Three different positions of the same dice are shown. Find the number on the face opposite to the face showing ‘3’.\n[[IMG:data/figs/cgl23_s16_r_q15_stem.webp]]",
+    "opts": [
+      "6",
+      "1",
+      "5",
+      "4"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (1)."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that, when placed from left to right in the given blanks, will complete the letter series. N O P _ Q N O _ I Q N _ P H Q _ O P G _",
+    "opts": [
+      "P J O N O",
+      "P J N O Q",
+      "J P O N Q",
+      "J P Q N O"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (J P O N Q)."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'GINGER' is coded as LZCKGF and 'GARLIC' is coded as WDHOYF. How will 'CLOVES' be coded in the same language?",
+    "opts": [
+      "NYYLJB",
+      "MZQLIB",
+      "NYQLJB",
+      "MZRLJB"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (MZRLJB)."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. 1. Mistaken 2. Missing 3. Mistyped 4. Mistrust 5. Mission 6. Mistress",
+    "opts": [
+      "2, 5, 1, 4, 6, 3",
+      "2, 5, 1, 6, 4, 3",
+      "2, 5, 6, 4, 3, 1",
+      "5, 2, 1, 6, 4, 3"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (2, 5, 1, 6, 4, 3)."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "Rahul attended a competition, wherein his mother’s paternal grandfather’s only son’s only granddaughter was fighting against the clock. How is the person in the competition related to Rahul?",
+    "opts": [
+      "Mother",
+      "Maternal grandmother",
+      "Sister",
+      "Daughter"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Sister)."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "In a certain code language, “ENVOY” is written as “DMUNX” and “CHECK” is written as “BGDBJ”. How will “ANGLE” be written in that language?",
+    "opts": [
+      "YNEJC",
+      "ZMFKD",
+      "YLDJD",
+      "ZNDID"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (ZMFKD)."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_c4c43f310b69.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_9077fea15243.webp]]",
+      "[[IMG:data/figs/fig_7de52531bff1.webp]]",
+      "[[IMG:data/figs/fig_8198a8f4f83e.webp]]",
+      "[[IMG:data/figs/fig_36ad81bf4955.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g., 13 – Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (62, 5, 8) (87,7,11)",
+    "opts": [
+      "(6, 87, 12)",
+      "(5, 72, 10)",
+      "(112, 8, 15)",
+      "(77, 4, 14)"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ((112, 8, 15))."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_6ff48b57b51c.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_9779d851e848.webp]]",
+      "[[IMG:data/figs/fig_7595b0a4000c.webp]]",
+      "[[IMG:data/figs/fig_23fbb01ac1b2.webp]]",
+      "[[IMG:data/figs/fig_3e00210fbbd8.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "Select the Venn diagram that best illustrates the relationship between the following classes. Dialect, Language, Communication\n[[IMG:data/figs/fig_094d63534968.webp]]\n[[IMG:data/figs/fig_bf43aecdc154.webp]]\n[[IMG:data/figs/fig_e235fb5c90b3.webp]]\n[[IMG:data/figs/fig_ea1e976e356f.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_03e4112d1c3c.webp]]",
+      "[[IMG:data/figs/fig_4047c776b5cb.webp]]",
+      "[[IMG:data/figs/fig_0146152e721a.webp]]",
+      "[[IMG:data/figs/fig_2516247b3a32.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "उस विकल्प का चयन करें जो तीसरे शब्द से उसी प्रकार संबंधित है जिस प्रकार दू सरा शब्द पहले शब्द से संबंधित है। (शब्दों को अर्थपूर्ण अंग्रेजी/ हिन्दी शब्दों के रूप में माना जाना चाहिए और इन्हें शब्द में अक्षरों की संख्या/व्यंजनों की संख्या/स्वरों की संख्या के आधार पर एक-दू सरे से संबद्ध नहीं किया जाना चाहिए।) डॉक्टर : अस्पताल :: वकील : ?\n[[IMG:data/figs/cgl23_s16_r_q25_stem.webp]]",
+    "opts": [
+      "कोर्ट",
+      "मंदिर",
+      "मकान",
+      "स्कू ल"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (कोर्ट)."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "The art of decoration, called Pietra dura became popular during whose reign?",
+    "opts": [
+      "Jahangir",
+      "Sher Shah Suri",
+      "Akbar",
+      "Shah Jahan"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Shah Jahan)."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "Jamda folk dance is associated with which Indian state?",
+    "opts": [
+      "Jharkhand",
+      "Maharashtra",
+      "Assam",
+      "Manipur"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Jharkhand)."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "Which state ranks first with a total length of 31.2 thousand km of rivers and canals, which is about 17% of the total length of rivers and canals in the country?",
+    "opts": [
+      "Kerala",
+      "Uttar Pradesh",
+      "West Bengal",
+      "Madhya Pradesh"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Uttar Pradesh)."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "Who administers oath of office to the Vice President of India?",
+    "opts": [
+      "The Chief Justice of India",
+      "The Speaker of Lok Sabha",
+      "The President of India",
+      "The Prime Minister of India"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (The President of India)."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "Which pioneer scientist used radio waves to transmit signals over distances of several kilometres in the 1890s?",
+    "opts": [
+      "Paul Langevin",
+      "Michael Faraday",
+      "Pierre Weiss",
+      "Guglielmo Marconi"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Guglielmo Marconi)."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "Who among the following personalities is associated with the musical instrument Mandolin?",
+    "opts": [
+      "MS Gopalkrishnan",
+      "U Srinivas",
+      "Brij Bhushan Kabra",
+      "Vishwa Mohan Bhat"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (U Srinivas)."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "Vajira Chitrasena of Sri Lanka was conferred the Padma Shri award 2020 for which of the following?",
+    "opts": [
+      "Enriching India-Sri Lanka ties through Indian classical music",
+      "Enriching India- Sri Lanka ties through social work",
+      "Enriching India- Sri Lanka ties through education",
+      "Enriching India-Sri Lanka ties through Indian classical dance"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Enriching India-Sri Lanka ties through Indian classical dance)."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "The Constitution (Scheduled Castes and Scheduled Tribes) Order (Second Amendment) Bill, 2022 was passed by the Parliament. This is pertaining to the state of ________.",
+    "opts": [
+      "Andhra Pradesh",
+      "Uttar Pradesh",
+      "Kerala",
+      "Jammu and Kashmir"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Uttar Pradesh)."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "Which autonomous body was operationalised under the Ministry of Surface Transport in 1995?",
+    "opts": [
+      "National Highways Authority of India (NHAI)",
+      "Centre for Railway Information System (CRIS)",
+      "Inland Waterways Authority of India (IWAI)",
+      "Border Roads Organization (BRO)"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (National Highways Authority of India (NHAI))."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "In which year was the 1st winter edition of the Olympic Games organised?",
+    "opts": [
+      "1926",
+      "1922",
+      "1924",
+      "1920"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (1924)."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "The Prime Minister Atmanirbhar Swasth Bharat Yojana was announced in which year‘s Union Budget?",
+    "opts": [
+      "2018 -19",
+      "2020- 20",
+      "2021-22",
+      "2019- 20"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (2021-22)."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "Which of the following states organises ‘Lokrang’, a five-day festival, beginning every year on 26 January?",
+    "opts": [
+      "Madhya Pradesh",
+      "Himachal Pradesh",
+      "Arunachal Pradesh",
+      "Uttar Pradesh"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Madhya Pradesh)."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "Which of the following committees recommended for the inclusion of fundamental duties in the Constitution of India?",
+    "opts": [
+      "Rajamannar Committee",
+      "Balwant Rai Mehta Committee",
+      "Swaran Singh Committee",
+      "Sarkaria Commission"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Swaran Singh Committee)."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "The capital of Vajji Mahajanapada was ______.",
+    "opts": [
+      "Pataliputra",
+      "Champa",
+      "Vaishali",
+      "Koshala"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Vaishali)."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "In December 2022, India’s Pension Fund Regulatory and Development Authority (PFRDA) has recommended the federal government to introduce a pension scheme like UK pension scheme for the country's ________________.",
+    "opts": [
+      "paramedics",
+      "farmers",
+      "textile workers",
+      "gig workers"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (gig workers)."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "Which of the following pair of compound – boiling point is correct? I. Chloroform – 334K II. Methane – 111K",
+    "opts": [
+      "Only I",
+      "Both I and II",
+      "Neither I nor II",
+      "Only II"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Both I and II)."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "In 1908, _________ and Prafulla Chaki threw a bomb at a carriage that was occupied, they believed, by Kingsford, the unpopular judge of Muzzafarpur.",
+    "opts": [
+      "Bhagat Singh",
+      "Jaitndranath Bose",
+      "Rajguru",
+      "Khudiram Bose"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Khudiram Bose)."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "The slogan of which census of India was ‘Our Census, Our Future’?",
+    "opts": [
+      "1991",
+      "2001",
+      "1981",
+      "2011"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (2011)."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "Pepperonil, ethyl acetate, butyraldehyde and nitrate are some common adulterants used in:",
+    "opts": [
+      "honey",
+      "spices",
+      "oils",
+      "ice cream"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (ice cream)."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "\"India House\", a revolutionary organisation, was established by Shyamji Krishna Varma in ________ for the spread of Indian Nationalism.",
+    "opts": [
+      "London",
+      "San Francisco",
+      "Singapore",
+      "Paris"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (London)."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "Why is PC Mahalanobis’ name talked about in the context of Five-Year Plans?",
+    "opts": [
+      "He was the finance minister during the First Five-Year Plan period.",
+      "He was the chairman of the Planning Commission.",
+      "He established the Institute of Economic Growth.",
+      "He conceptualised the framework for the Second Five-Year Plan."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (He conceptualised the framework for the Second Five-Year Plan.)."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "Hindustan Copper Limited (HCL) was incorporated in the year ______.",
+    "opts": [
+      "1963",
+      "1967",
+      "1981",
+      "1972"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (1967)."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "Micro credit or micro finance is a novel approach to bank with poor. In this approach bank credit is extended to the poor through ________.",
+    "opts": [
+      "self-help groups",
+      "RBI",
+      "anganwadees",
+      "co-operative credit societies"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (self-help groups)."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "Which from the following is a phylum of animals found in fresh water ponds, lakes and swamps provides setae or parapodia for locomotion?",
+    "opts": [
+      "Annelida",
+      "Platyhelminthes",
+      "Porifera",
+      "Ctenophora"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Annelida)."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "Which Grand Slam tournament was played between 17 to 30 January 2022?",
+    "opts": [
+      "Australian Open",
+      "Wimbledon open",
+      "US Open",
+      "French Open"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Australian Open)."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "If the price of petrol increased by 7%, then by what percentage should the consumption be decreased by the consumer, if the expenditure on petrol remains unchanged?",
+    "opts": [
+      "[[IMG:data/figs/fig_39e528089881.webp]]",
+      "[[IMG:data/figs/fig_3ecb684f23e8.webp]]",
+      "[[IMG:data/figs/fig_9e2faf9cc2e4.webp]]",
+      "[[IMG:data/figs/fig_77a852be5571.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_5f39dd26b68a.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_de5a46e3350c.webp]]",
+      "[[IMG:data/figs/fig_98cf90ba83a0.webp]]",
+      "0",
+      "[[IMG:data/figs/fig_24f0e422249c.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "When m is divided by 7, the remainder is 5. When 3m is divided by 7, the remainder is:",
+    "opts": [
+      "3",
+      "2",
+      "1",
+      "0"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (1)."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "14 persons can build a house in 60 days. How long will it take 30 persons to build the same house, provided that they all work at the same rate?",
+    "opts": [
+      "30 days",
+      "32 days",
+      "28 days",
+      "56 days"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (28 days)."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "The following figure shows the different expenses that are incurred in manufacturing toys. If the total expenditure is ₹3,00,000, then how much expenditure was incurred on Material Cost and Selling Expenses (in ₹)?\n[[IMG:data/figs/fig_e406613421d6.webp]]",
+    "opts": [
+      "84000",
+      "1,29,000",
+      "1,20,000",
+      "1,15,000"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (1,29,000)."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "If the surface area of a cube is 5046 cm2, then the volume of the cube is:",
+    "opts": [
+      "25145 cm3",
+      "24389 cm3",
+      "22812 cm3",
+      "26189 cm3"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (24389 cm3)."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "The distance between the centres of two circles of radii 2 cm and 6 cm is 5 cm. Find the length of the direct common tangent.",
+    "opts": [
+      "6 cm",
+      "3 cm",
+      "9 cm",
+      "5/2 cm"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (3 cm)."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "Which number among 98984, 98992, 98998 and 99008 is NOT divisible by 8?",
+    "opts": [
+      "98992",
+      "99008",
+      "98984",
+      "98998"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (98998)."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_25389e9a0b47.webp]]",
+    "opts": [
+      "200m",
+      "256m",
+      "225m",
+      "240m"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (256m)."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "The mid points of AB and AC of a ∆ABC are X and Y, respectively. If BC + XY = 18 units, then the value of BC – XY is:",
+    "opts": [
+      "4 cm",
+      "12 cm",
+      "6 cm",
+      "8 cm"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (6 cm)."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_98a8daf4d4cc.webp]]",
+    "opts": [
+      "[[IMG:data/figs/sopt_5fc347b3f41b.webp]]",
+      "[[IMG:data/figs/sopt_7cce55afe7b3.webp]]",
+      "[[IMG:data/figs/sopt_da36cffc8b63.webp]]",
+      "[[IMG:data/figs/fig_d82901574277.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "Study the given bar graph carefully and answer the following question. What is the ratio of the number of companies with more demand than production to the number of companies with more production than demand?\n[[IMG:data/figs/fig_bac4eaa69f27.webp]]",
+    "opts": [
+      "$4 : 3$",
+      "$3 : 5$",
+      "$3 : 2$",
+      "$2 : 3$"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ($3 : 2$)."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_b195306a4bc5.webp]]",
+    "opts": [
+      "$63^\\circ$",
+      "$65^\\circ$",
+      "$56^\\circ$",
+      "$59^\\circ$"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ($56^\\circ$)."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_91848806f2c0.webp]]",
+    "opts": [
+      "640",
+      "560",
+      "480",
+      "720"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (560)."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_3b41bea6706d.webp]]",
+    "opts": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (2)."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "(N+15) persons, each working for 9 hours a day, can complete 36% of a work in 8 days. (N+9) persons can complete the remaining work in 20 days, if each of them works for 7 hours per day. Determine the value of N.",
+    "opts": [
+      "50",
+      "52",
+      "55",
+      "64"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (55)."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_0bdbdf8db4de.webp]]",
+    "opts": [
+      "[[IMG:data/figs/sopt_8eedf4bd89be.webp]]",
+      "[[IMG:data/figs/sopt_3eeaccbe18cd.webp]]",
+      "[[IMG:data/figs/sopt_a0e603410c8b.webp]]",
+      "[[IMG:data/figs/fig_b4e54dace271.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "Two numbers are, respectively, 17% and 50% more than a third number. The ratio of the two numbers is:",
+    "opts": [
+      "[[IMG:data/figs/fig_a579009052f8.webp]]",
+      "[[IMG:data/figs/fig_7af579745db1.webp]]",
+      "[[IMG:data/figs/fig_9ee9c11b7151.webp]]",
+      "[[IMG:data/figs/fig_a1c0868bc9d5.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "Aditya buys 300 mangoes for ₹1,100. Some of these mangoes are rotten and are thrown away. He sells the remaining mangoes at ₹5 each and makes a profit of ₹150. Find the percentage of mangoes thrown away.",
+    "opts": [
+      "[[IMG:data/figs/fig_460058c25574.webp]]",
+      "[[IMG:data/figs/fig_3f2d92592d0e.webp]]",
+      "[[IMG:data/figs/fig_33051ebb2a23.webp]]",
+      "[[IMG:data/figs/fig_d78ec87cb3af.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "A sum of money at a fixed rate of simple interest amounts to ₹1,630 in 3 years and to ₹1,708 in 4 years. Find the sum (in ₹).",
+    "opts": [
+      "1296",
+      "1396",
+      "1132",
+      "1448"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (1396)."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "The average of 8 numbers is 18. If one of the numbers is excluded, the average becomes 20. Find the excluded number.",
+    "opts": [
+      "4",
+      "10",
+      "8",
+      "6"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (4)."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "A dealer marks an article 60% above the cost price and sells it to a customer allowing two successive discounts of 10% and 20% on the marked price. If he gains ₹1,064 in the transaction, the cost price (in ₹) of the article is:",
+    "opts": [
+      "7200",
+      "8400",
+      "7000",
+      "6300"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (7000)."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "The cube of the sum of two given numbers is 1728, while the product of the two given numbers is 32. Find the sum of the cubes of the two given numbers.",
+    "opts": [
+      "260",
+      "512",
+      "640",
+      "576"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (576)."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "12 men can complete a work in 10 days. How many more men are required to complete the work in 6 days?",
+    "opts": [
+      "20",
+      "8",
+      "24",
+      "10"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (8)."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "चोर एक पुलिसकर्मी को 300 m की दू री से देखकर 10 km/h की चाल से भागना शुरू करता है। पुलिसकर्मी तुरंत 12 km/h की चाल से पीछा करता है और चोर पकड़ा जाता है। चोर द्वारा कितनी दू री तय की गई?",
+    "opts": [
+      "2.5 km",
+      "3.2 km",
+      "2 km",
+      "1.5 km"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (1.5 km)."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word.\n__Trivial__ issues have always interested our boss.",
+    "opts": [
+      "Significant",
+      "Common",
+      "Fierce",
+      "Hopeful"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Significant)."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Parts of the following sentence have been underlined and given as options.\nSelect the option that contains an error. The Dutta company __has not being__ making new school bags since the lockdown commenced.",
+    "opts": [
+      "has not",
+      "since",
+      "being",
+      "commenced"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (being)."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. So the problems of India should not be viewed as the failure of this great nation. B. The uniqueness of this nation lies in its unity in diversity due to which there are problems here and there at times. C. India, a very large country with many religions, many mini-cultures and many languages, has been achieving success in all fields. D. But even small countries with monolithic societies have more problems than this second largest country.",
+    "opts": [
+      "DBAC",
+      "CADB",
+      "CBDA",
+      "BDAC"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (CBDA)."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given phrase. Forsaken or neglected child who has no home and spends most of his/her time on the streets",
+    "opts": [
+      "Miscreant",
+      "Vulnerable",
+      "Fugitive",
+      "Waif"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Waif)."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. A person who enjoys doing dangerous things, in a way that other people may think is stupid.",
+    "opts": [
+      "Daredevil",
+      "Cavalier",
+      "Gallant",
+      "Lunatic"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Daredevil)."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Select the sentence that is free from spelling errors.",
+    "opts": [
+      "One needs to abide by certain instructions in every socity.",
+      "One needs to adide by certain instructions in every society.",
+      "One needs to abide by certain instructions in every society.",
+      "One needs to abide by certain instructiones in every society."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (One needs to abide by certain instructions in every society.)."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Identify the idiom/phrase that can best substitute the underlined segment.\nI’m going to be __in trouble__ if I don’t submit my homework to the teacher.",
+    "opts": [
+      "the lion’s share",
+      "up the creek",
+      "off base",
+      "a devil’s advocate"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (up the creek)."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. The doctor _________ two tablets per day.",
+    "opts": [
+      "prescribed",
+      "ordered",
+      "proposed",
+      "advised"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (prescribed)."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the underlined word.\nIt was due to __treacherous__ leaders that he decided to leave the party.",
+    "opts": [
+      "Ravenous",
+      "Transient",
+      "Disloyal",
+      "Devoted"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Disloyal)."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "The following sentence has been divided into three segments, A, B, C. One of them may contain a grammatical error. Select the segment that contains the error, from the given options. If you don’t find any error, mark ‘No error’ as your answer. It was (A) / by a chance (B) / he saw a movie in a theatre (C).",
+    "opts": [
+      "A",
+      "No error",
+      "C",
+      "B"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (B)."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Select the most appropriate word which is nearest in meaning to the underlined word.\nOne should __follow__ the role models in life.",
+    "opts": [
+      "Cherish",
+      "Reward",
+      "Emulate",
+      "Admire"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Emulate)."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. The ruler of the community had already passed a decree against that decision.",
+    "opts": [
+      "A decree had already been passed by the ruler of the community against that decision.",
+      "A decree was already being passed by the ruler of the community against that decision.",
+      "A decree was already passed by the ruler of the community against that decision.",
+      "A decree had already passed by the ruler of the community against that decision."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (A decree had already been passed by the ruler of the community against that decision.)."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. The olive tree grows slowly yet lives a long time. B.The normal lifespan of an olive tree is 300-400 years, but olive trees as ancient as 3000 years have been discovered. C.The olive is a well-known Mediterranean-native evergreen tree whose fruit and oil are used in cuisine and cooking. D.As a result, the olive tree is known as the ‘immortal tree’ in mythology and botany.",
+    "opts": [
+      "ABCD",
+      "DBCA",
+      "CDAB",
+      "CABD"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (CABD)."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word Partial",
+    "opts": [
+      "Prejudiced",
+      "Unjust",
+      "Unbiased",
+      "Doubtful"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Unbiased)."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. Go back to the drawing board",
+    "opts": [
+      "Start over",
+      "Mediate a task",
+      "Accomplish a task",
+      "Leave a work unfinished"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Start over)."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the capitalised word in the given sentence. Taking a BRISK walk can often induce a feeling of well-being.",
+    "opts": [
+      "Quick",
+      "Late night",
+      "Dusky",
+      "Slow"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Slow)."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word.\nTo __abate__ her listlessness, she went for a long walk in the country.",
+    "opts": [
+      "increase",
+      "sustain",
+      "lessen",
+      "subside"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (increase)."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "Parts of the following sentence have been underlined and given as options.\nSelect the option that contains a spelling error. Most hobbies are to some extent constructive, but that they may be useful is of secondary significance, and that they may be lucreative is a minor __consideration__.",
+    "opts": [
+      "lucreative",
+      "constructive",
+      "significance",
+      "consideration"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (lucreative)."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Select the option that express the given sentence in active voice. The article had not been posted by Mr. Gupta.",
+    "opts": [
+      "Mr. Gupta still had not posted the article.",
+      "Mr. Gupta had not posted the article.",
+      "Mr. Gupta have not been posted the article.",
+      "Mr. Gupta has not posted the article."
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Mr. Gupta had not posted the article.)."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nGovind is improving his communication skills with a view to __become__ a journalist.",
+    "opts": [
+      "achieving",
+      "form into",
+      "making",
+      "becoming"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (becoming)."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWhen he was in college, a famous poet made a useful distinction for him. He had drunk **(1)________** in the poet's company to be compelled to describe to him a poem he was **(2)________** of. It would be a monologue of sorts, the self-contemplation of a student on a summer afternoon who is reading Euphuise. The poem itself would be a subtle **(3)________** of euphuisms, translating the heat, the day, the student's concerns, into symmetrical posies; translating even his **(4)________** and boredom with that famously foolish book into a euphuism. The poet nodded his big head in a sympathetic, rhythmic way as this was **(5)________** to him, then told him that there are two kinds of poems. There is the kind you write; there is the kind you talk about in bars. Both kinds have value and both are poems; but it's fatal to confuse them.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "many",
+      "since",
+      "far",
+      "enough"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (enough)."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWhen he was in college, a famous poet made a useful distinction for him. He had drunk **(1)________** in the poet's company to be compelled to describe to him a poem he was **(2)________** of. It would be a monologue of sorts, the self-contemplation of a student on a summer afternoon who is reading Euphuise. The poem itself would be a subtle **(3)________** of euphuisms, translating the heat, the day, the student's concerns, into symmetrical posies; translating even his **(4)________** and boredom with that famously foolish book into a euphuism. The poet nodded his big head in a sympathetic, rhythmic way as this was **(5)________** to him, then told him that there are two kinds of poems. There is the kind you write; there is the kind you talk about in bars. Both kinds have value and both are poems; but it's fatal to confuse them.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "straying",
+      "drying",
+      "marking",
+      "thinking"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (thinking)."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWhen he was in college, a famous poet made a useful distinction for him. He had drunk **(1)________** in the poet's company to be compelled to describe to him a poem he was **(2)________** of. It would be a monologue of sorts, the self-contemplation of a student on a summer afternoon who is reading Euphuise. The poem itself would be a subtle **(3)________** of euphuisms, translating the heat, the day, the student's concerns, into symmetrical posies; translating even his **(4)________** and boredom with that famously foolish book into a euphuism. The poet nodded his big head in a sympathetic, rhythmic way as this was **(5)________** to him, then told him that there are two kinds of poems. There is the kind you write; there is the kind you talk about in bars. Both kinds have value and both are poems; but it's fatal to confuse them.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "plains",
+      "races",
+      "series",
+      "credits"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (series)."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWhen he was in college, a famous poet made a useful distinction for him. He had drunk **(1)________** in the poet's company to be compelled to describe to him a poem he was **(2)________** of. It would be a monologue of sorts, the self-contemplation of a student on a summer afternoon who is reading Euphuise. The poem itself would be a subtle **(3)________** of euphuisms, translating the heat, the day, the student's concerns, into symmetrical posies; translating even his **(4)________** and boredom with that famously foolish book into a euphuism. The poet nodded his big head in a sympathetic, rhythmic way as this was **(5)________** to him, then told him that there are two kinds of poems. There is the kind you write; there is the kind you talk about in bars. Both kinds have value and both are poems; but it's fatal to confuse them.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "haven",
+      "contempt",
+      "weightage",
+      "stay"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (contempt)."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWhen he was in college, a famous poet made a useful distinction for him. He had drunk **(1)________** in the poet's company to be compelled to describe to him a poem he was **(2)________** of. It would be a monologue of sorts, the self-contemplation of a student on a summer afternoon who is reading Euphuise. The poem itself would be a subtle **(3)________** of euphuisms, translating the heat, the day, the student's concerns, into symmetrical posies; translating even his **(4)________** and boredom with that famously foolish book into a euphuism. The poet nodded his big head in a sympathetic, rhythmic way as this was **(5)________** to him, then told him that there are two kinds of poems. There is the kind you write; there is the kind you talk about in bars. Both kinds have value and both are poems; but it's fatal to confuse them.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "explained",
+      "raised",
+      "sprang",
+      "theorised"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (explained)."
+  }
+]

@@ -1,0 +1,1302 @@
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "Identify the figure given in the options which when put in place of ‘?’ will logically complete the series.\n[[IMG:data/figs/fig_5e7246b03533.webp]]\n[[IMG:data/figs/fig_f0642a4cb9b3.webp]]\n[[IMG:data/figs/fig_088a2c721b70.webp]]\n[[IMG:data/figs/fig_ce2f0ebc2e6b.webp]]\n[[IMG:data/figs/fig_1be307d99233.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_70d911079f17.webp]]",
+      "[[IMG:data/figs/fig_405da3f05e1f.webp]]",
+      "[[IMG:data/figs/fig_fa4dff8c0d96.webp]]",
+      "[[IMG:data/figs/fig_d43d4ecf5022.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "34 is related to 191 by certain logic. Following the same logic, 56 is related to 301. To which of the following is 63 related, following the same logic? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "opts": [
+      "340",
+      "386",
+      "336",
+      "319"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (336)."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘A + B’ means ‘A is the mother of B’; ‘A − B’ means ‘A is the brother of B’; ‘A × B’ means ‘A is the wife of B’ and ‘A ÷ B’ means ‘A is the father of B’. Based on the above, how is 5 related to 2 if ‘5 ÷ 1 × 3 ÷ 4 − 2’?",
+    "opts": [
+      "Father’s mother",
+      "Father’s father",
+      "Mother’s mother",
+      "Mother’s father"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Mother’s father)."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "27 is related to 119 following a certain logic. Following the same logic, 33 is related to 143. To which of the following is 42 related, following the same logic? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "opts": [
+      "153",
+      "188",
+      "179",
+      "162"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (179)."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "Four letter-clusters have been given, out of which three are alike in some manner and one is different. Select the letter- cluster that is different. Note: The odd one out is not based on the number of consonants/vowels or their position in the letter cluster.",
+    "opts": [
+      "HLJ",
+      "GIK",
+      "LPN",
+      "BFD"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (GIK)."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "What will come in place of ‘?’ in the following equation, if ‘+’ and ‘–‘ are interchanged and ‘×’ and ‘÷’ are interchanged? 63 × 9 + 21 – 4 ÷ 5 = ?",
+    "opts": [
+      "4",
+      "7",
+      "6",
+      "5"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (6)."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "Identify the figure given in the options which when put in place of ? will logically complete the series.\n[[IMG:data/figs/cgl24_s17_r_q07_stem.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_08158708bce9.webp]]",
+      "[[IMG:data/figs/fig_3f0d3523ec84.webp]]",
+      "[[IMG:data/figs/fig_196a20fc7e22.webp]]",
+      "[[IMG:data/figs/fig_d6fe502c05dc.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "Select the number from among the given options that can replace the question mark (?) in the following series. 949, 1006, 1066, 1129, 1195, ?",
+    "opts": [
+      "1233",
+      "1264",
+      "1244",
+      "1254"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (1264)."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "In this question, three statements are given, followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: All computers are printers. Some printers are laptops. All laptops are mobiles. Conclusions: I.Some printers are computers. II.Some laptops are printers. III. Some mobiles are laptops.",
+    "opts": [
+      "Only conclusion III follows.",
+      "Only conclusions II and III follow.",
+      "All the conclusions follow.",
+      "Only conclusions I and III follow."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (All the conclusions follow.)."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "‘ACKO’ is related to ‘ZXPL’ in a certain way based on the English alphabetical order. In the same way, ‘HIND’ is related to ‘SRMW’. To which of the following is ‘PUKE’ related, following the same logic?",
+    "opts": [
+      "JGQW",
+      "JGPW",
+      "LFQV",
+      "KFPV"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (KFPV)."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘What you think you become’ is written as ‘Fe Mo Su Ta Za’ and ‘What you think you achieve’ is written as ‘Mo Su Te Fe Za’. How will ‘achieve’ be written in that language?",
+    "opts": [
+      "Za",
+      "Mo",
+      "Te",
+      "Fe"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Te)."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "‘Noise’ is related to ‘Silence’ in the same way as ‘Light’ is related to ‘________’.",
+    "opts": [
+      "Radiant",
+      "Warmth",
+      "Brightness",
+      "Darkness"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Darkness)."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? EQBY, GPDX, ?, KNHV, MMJU",
+    "opts": [
+      "IOFW",
+      "IPFW",
+      "HOFW",
+      "IOEW"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (IOFW)."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "Select the number that will come in the place of the question mark(?), if ‘+’ and ‘ – ‘ are interchanged and ‘×’ and ‘÷’ are interchanged 31 ÷ 3 – 186 × 6 + 17 = ?",
+    "opts": [
+      "103",
+      "96",
+      "118",
+      "107"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (107)."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance from commonly known facts. You have to decide which conclusion/s logically follow/s from the given statements. Statements: Some telephones are curtains. All curtains are lamps. No lamps is books. Conclusions: (I) All lamps are telephones. (II) No books is lamps.",
+    "opts": [
+      "Only conclusion (I) is follow",
+      "Only conclusion (II) is follow",
+      "Neither conclusion (I) nor (II) is follow",
+      "Both conclusions (I) and (II) are follow"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Only conclusion (II) is follow)."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "How many squares are there in the given figure?\n[[IMG:data/figs/fig_7c2c9e300430.webp]]",
+    "opts": [
+      "17",
+      "20",
+      "18",
+      "19"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (20)."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "The same operation(s) are followed in all the given number pairs except one. Find that odd number pair. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "opts": [
+      "40 : 52",
+      "45 : 54",
+      "35 : 42",
+      "55 : 66"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (40 : 52)."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "A paper is folded and cut as shown below. How will it appear when unfolded?\n[[IMG:data/figs/cgl24_s17_r_q18_stem.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_956aa70f9b09.webp]]",
+      "[[IMG:data/figs/cgl24_s17_r_q18_opt1.webp]]",
+      "[[IMG:data/figs/fig_dfe5e54f91f3.webp]]",
+      "[[IMG:data/figs/fig_f0b9bd36a0d0.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘TIDE’ is coded as ‘9457’ and ‘DENT’ is coded as ‘7593’. What is the code for ‘N’ in that language?",
+    "opts": [
+      "5",
+      "7",
+      "3",
+      "9"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (3)."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "Each of the letters in the word ‘LASTING’ is arranged in the English alphabetical order. How many letters are there in the English alphabetical series between the letter which is second from the left end and the one which is fourth from the right end in the new letter-cluster thus formed?",
+    "opts": [
+      "Five",
+      "Six",
+      "Three",
+      "Four"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Four)."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "A transparent sheet with a pattern is given in the following figure. Identify from amongst the options as to how the pattern would appear when the transparent sheet is folded at the middle horizontal line.\n[[IMG:data/figs/fig_87d1aa7f9589.webp]]\n[[IMG:data/figs/fig_ba6e8a892d98.webp]]\n[[IMG:data/figs/fig_03a36a8aa9d7.webp]]\n[[IMG:data/figs/fig_1b0ee377d343.webp]]\n[[IMG:data/figs/fig_95b082d3164d.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_03a36a8aa9d7.webp]]",
+      "[[IMG:data/figs/fig_1b0ee377d343.webp]]",
+      "[[IMG:data/figs/fig_95b082d3164d.webp]]",
+      "[[IMG:data/figs/fig_ba6e8a892d98.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "Select the option figure in which the given figure (X) is embedded (rotation is NOT allowed).\n[[IMG:data/figs/fig_8707c7cd2bc0.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_69ae4b5235f8.webp]]",
+      "[[IMG:data/figs/fig_a3101eec8400.webp]]",
+      "[[IMG:data/figs/fig_3801fb6c28d9.webp]]",
+      "[[IMG:data/figs/fig_fb7208920374.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that when placed from left to right in the blanks below will complete the given letter series. M N _ O J K M _ Q O J K _ N Q _ J K M N Q O _ K M N",
+    "opts": [
+      "QMNJO",
+      "QNJMO",
+      "QNMJO",
+      "QNMOJ"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (QNMOJ)."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "Select the option in which the numbers share the same relationship as that shared by the given pair of numbers. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/deleting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) 8 : 79 6 : 51",
+    "opts": [
+      "9 : 96",
+      "5 : 39",
+      "4 : 32",
+      "7 : 62"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (9 : 96)."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "Select the option figure in which the given figure (X) is embedded (rotation is NOT allowed).\n[[IMG:data/figs/cgl24_s17_r_q25_stem.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_c7967ad3c0b7.webp]]",
+      "[[IMG:data/figs/fig_ae2d0f2b70ff.webp]]",
+      "[[IMG:data/figs/fig_34ff64a2b3d3.webp]]",
+      "[[IMG:data/figs/fig_e299e620e0ce.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "Which of the following countries has the highest Hindu population after India?",
+    "opts": [
+      "Bhutan",
+      "Sri Lanka",
+      "Myanmar",
+      "Nepal"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Nepal)."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "Which of the following statements about the aims of National Mission for Sustainable Agriculture (NMSA) of India is/are correct? 1.To make agriculture more productive. 2.To make agriculture more sustainable. 3.To promote organic farming.",
+    "opts": [
+      "Only 1 is correct.",
+      "Only 2 and 3 are correct.",
+      "1, 2 and 3 are correct.",
+      "Only 1 and 2 are correct."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (1, 2 and 3 are correct.)."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "Who among the following sports persons is designated as brand ambassador for Nikshay Mitra, an initiative under Pradhan Mantri TB Mukt Bharat Abhiyaan by Ministry of Health and Family welfare of GOI in November 2022?",
+    "opts": [
+      "Mary Kom",
+      "Abhinav Bindra",
+      "Pullela Gopichand",
+      "Deepa Malik"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Deepa Malik)."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "What is subtracted from GDP to arrive at NDP?",
+    "opts": [
+      "Subsidies",
+      "Depreciation",
+      "Net indirect taxes",
+      "Net factor income from abroad"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Depreciation)."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "Indira PP Bora is a Padma Shri Awardee 2020 for her contribution to which Indian classical dance?",
+    "opts": [
+      "Sattriya",
+      "Kathak",
+      "Kuchipudi",
+      "Bharatanatyam"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Sattriya)."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "Follow On is related to which of the following cricket formats?",
+    "opts": [
+      "Only T20 matches",
+      "Only Test Matches",
+      "Only One Day matches",
+      "Both test and One-day matches"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Only Test Matches)."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "Which of the following is NOT a halogen gas?",
+    "opts": [
+      "F",
+      "He",
+      "Cl",
+      "Br"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (He)."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "Which of the following articles from Directive Principles of state policy mentions about organization of Village Panchayats?",
+    "opts": [
+      "Article 38",
+      "Article 42",
+      "Article 40",
+      "Article 36"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Article 40)."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "Who among the following is a Sarod player popularly known as ‘Sarod Samrat’?",
+    "opts": [
+      "Pandit Kishan Maharaj",
+      "Pandit Ravi Shankar",
+      "Ustad Amjad Ali Khan Bangash",
+      "Pandit Shivkumar Sharma"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Ustad Amjad Ali Khan Bangash)."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "Who among the following rulers built five astronomical observatories at different places in north India?",
+    "opts": [
+      "Sawai Mansingh",
+      "Maharana Pratap",
+      "Sawai Jaisingh II",
+      "Madho Singh"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Sawai Jaisingh II)."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "Which of the following festivals is celebrated in Madhya Pradesh?",
+    "opts": [
+      "Thaipusam Festival",
+      "Jaisalmer Desert Festival",
+      "Bihu Festival",
+      "Khajuraho Dance Festival"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Khajuraho Dance Festival)."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "Deimachus who was a Greek ambassador came to India during the reign of the Mauryan king, _________.",
+    "opts": [
+      "Shatadhanvan",
+      "Bindusara",
+      "Ashoka",
+      "Chandragupta Maurya"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Bindusara)."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "Which of the following does NOT belong to the category of Porifera?",
+    "opts": [
+      "Hydra",
+      "Sycon",
+      "Spongilla",
+      "Euplectella"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Hydra)."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "Which is a serious contagious bacterial infection that usually affects the mucous membranes of the nose and throat?",
+    "opts": [
+      "Meningococcal",
+      "Diphtheria",
+      "Shigellosis",
+      "Chlamydia"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Diphtheria)."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "The Maharashtra Bhushan was conferred upon _________________ in the year 2002.",
+    "opts": [
+      "Pandit Ravi Shankar",
+      "Pandit Bhimsen Joshi",
+      "Pandit Jasraj",
+      "Pandit Hari Prasad Chaurasia"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Pandit Bhimsen Joshi)."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "Which article of the Constitution of India lays down that it shall be the duty of the Advocate-General to give advice to the Government of the State upon legal matters?",
+    "opts": [
+      "Article 168",
+      "Article 165",
+      "Article 167",
+      "Article 166"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Article 165)."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "What is the tenure of office for the Chief Election Commissioner?",
+    "opts": [
+      "6 years or up to the age of 65 years",
+      "5 years or up to the age of 65 years",
+      "5 years or up to the age of 60 years",
+      "6 years or up to the age of 60 years"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (6 years or up to the age of 65 years)."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "What was a significant negative environmental impact of the Green Revolution?",
+    "opts": [
+      "Deforestation",
+      "Soil degradation",
+      "Increase in air pollution",
+      "Ozone layer depletion"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Soil degradation)."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "Which of the following peninsular rivers falls into the Arabian Sea?",
+    "opts": [
+      "Mahanadi river",
+      "Krishna river",
+      "Sabarmati river",
+      "Godavari river"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Sabarmati river)."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "In the ancient temple of Mahadev at Mahabaleshwar, the spout emerging from the mouth of a cow statue is the source of which river basin?",
+    "opts": [
+      "Kaveri",
+      "Krishna",
+      "Godavari",
+      "Narmada"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Krishna)."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "Which of the following animals was the emblem of the Chola dynasty?",
+    "opts": [
+      "Wolf",
+      "Horse",
+      "Elephant",
+      "Tiger"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Tiger)."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "Samata Sainik Dal was formed in 1927 by whom among the following personalities?",
+    "opts": [
+      "Savitribai Phule",
+      "BR Ambedkar",
+      "Mahatma Gandhi",
+      "Narayana Guru"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (BR Ambedkar)."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "On 29th October 2020, the Ministry of Science and Technology launched the SERB-POWER Scheme. What is the objective of the scheme?",
+    "opts": [
+      "To allow reservation for women in the Parliament and Judiciary",
+      "To strengthen the solar programme of India with France",
+      "To mitigate gender disparity in science and engineering research funding in various academic programmes and laboratories",
+      "To allow reservation for women in the Ministry of Science and Technology"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (To mitigate gender disparity in science and engineering research funding in various academic programmes and laboratories)."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "Which of the following was the mascot of the Khelo India University Games 2022?",
+    "opts": [
+      "Bheema",
+      "Moga",
+      "Jitu",
+      "Saavaj"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Jitu)."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_085b70621fe3.webp]]",
+    "opts": [
+      "40",
+      "72",
+      "53",
+      "25"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (40)."
+  },
+  {
+    "n": 51,
+    "sec": "General Awareness",
+    "q": "Study the following table and answer the question that follows. Expenditures of a Company (in Lakh Rupees) Per Annum over Different Heads in the Given Years The total amount of bonus paid by the company during the given period is approximately what percentage of the total amount of salary paid during this period? (Rounded off to the nearest integer.)\n[[IMG:data/figs/fig_c33e6cecc08c.webp]]",
+    "opts": [
+      "2%",
+      "1.5%",
+      "2.5%",
+      "1%"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (1%)."
+  },
+  {
+    "n": 52,
+    "sec": "General Awareness",
+    "q": "Two candidates contested in an election. 80% of the voters cast their votes, out of which 5% of the polled votes were invalid. The winning candidate got 70% of valid votes and won by a majority of 36,480 votes. Find the total number of voters.",
+    "opts": [
+      "1,15,000",
+      "1,20,000",
+      "1,25,000",
+      "1,18,000"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (1,20,000)."
+  },
+  {
+    "n": 53,
+    "sec": "General Awareness",
+    "q": "The given bar graph shows the actual production and targeted production of electric cars from 2019 to 2022. Study the given bar graph and answer the question that follows. What is the ratio of the total targeted production of cars in2021 and2022 tothe actual production of cars from 2019 to 2022 taken together?\n[[IMG:data/figs/fig_f7a01b978d68.webp]]",
+    "opts": [
+      "32 : 25",
+      "25 : 36",
+      "36 : 25",
+      "25 : 32"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (25 : 32)."
+  },
+  {
+    "n": 54,
+    "sec": "General Awareness",
+    "q": "M and N are, respectively, the centres of two circles of radii 12 cm and 8 cm. QR is the common tangent to the circles. If MN = 16 cm, then what will be the length of QR?",
+    "opts": [
+      "[[IMG:data/figs/fig_0493bc8de52b.webp]]",
+      "[[IMG:data/figs/fig_7abbe2bf9a1e.webp]]",
+      "[[IMG:data/figs/fig_52d707dc99b2.webp]]",
+      "[[IMG:data/figs/fig_66b27562211b.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 55,
+    "sec": "General Awareness",
+    "q": "Simplify the following.",
+    "opts": [
+      "[[IMG:data/figs/fig_73eac85bc2d0.webp]]",
+      "[[IMG:data/figs/fig_6db552bc4eb0.webp]]",
+      "[[IMG:data/figs/fig_addc0f362b43.webp]]",
+      "[[IMG:data/figs/fig_77d9c526f326.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 56,
+    "sec": "General Awareness",
+    "q": "A group of 30 students appeared in a test. The average score of 12 students is 62, and that of the rest is 76. What is the average score of the group?",
+    "opts": [
+      "71.4",
+      "68.4",
+      "69.4",
+      "70.4"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (70.4)."
+  },
+  {
+    "n": 57,
+    "sec": "General Awareness",
+    "q": "AB and CD are two parallel chords drawn in a circle with centre O. The distance between the two chords is 21 cm. If the lengths of AB and CD are 24 cm and 18 cm, respectively, then the radius of the circle is equal to:",
+    "opts": [
+      "15 cm",
+      "20 cm",
+      "18 cm",
+      "24 cm"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (15 cm)."
+  },
+  {
+    "n": 58,
+    "sec": "General Awareness",
+    "q": "A cistern can be filled by two pipes in 8 minutes and 10 minutes, separately. Both the pipes are opened together for a certain time, but due to an obstruction, only 5/8 of the full quantity of water flowed through the former pipe and 3/5 through the latter pipe. However, the obstruction was suddenly removed, and the cistern was filled in 3 minutes from that moment. How long did it take before the full flow began?",
+    "opts": [
+      "[[IMG:data/figs/fig_57b413b806de.webp]]",
+      "[[IMG:data/figs/fig_943f62ed863b.webp]]",
+      "[[IMG:data/figs/fig_f9a2ae2e6e6e.webp]]",
+      "[[IMG:data/figs/fig_1f36a89c52f5.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 59,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_5d288aff7abb.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_3214c9f74ba8.webp]]",
+      "[[IMG:data/figs/fig_4724fc8a9b9c.webp]]",
+      "[[IMG:data/figs/fig_66826c90d258.webp]]",
+      "[[IMG:data/figs/sopt_1ca8ef147256.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 60,
+    "sec": "General Awareness",
+    "q": "For what value of k, the system of equations 4x + 12y + 36 = 0 and 5x + ky + 45 = 0 has an infinite number of solutions?",
+    "opts": [
+      "20",
+      "25",
+      "22",
+      "15"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (15)."
+  },
+  {
+    "n": 61,
+    "sec": "General Awareness",
+    "q": "A motorboat takes 18 hours to go downstream, and it takes 36 hours to return the same distance. Find the ratio of the speed of the boat in still water to the speed of the stream.",
+    "opts": [
+      "3 : 1",
+      "2 : 3",
+      "2 : 1",
+      "3 : 2"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (3 : 1)."
+  },
+  {
+    "n": 62,
+    "sec": "General Awareness",
+    "q": "In right-angled triangle ABC, $\\angle C$=90, CM is perpendicular on AB. If AB = 18 cm and BM = 6 cm, then find the length of CM.",
+    "opts": [
+      "6$\\sqrt{2}$ cm",
+      "4$\\sqrt{2}$ cm",
+      "7$\\sqrt{2}$ cm",
+      "2$\\sqrt{2}$ cm"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (6$\\sqrt{2}$ cm)."
+  },
+  {
+    "n": 63,
+    "sec": "General Awareness",
+    "q": "Find the least value of x for which 57x716 is divisible by 9.",
+    "opts": [
+      "1",
+      "9",
+      "0",
+      "8"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (1)."
+  },
+  {
+    "n": 64,
+    "sec": "General Awareness",
+    "q": "In a rhombus PQRS, O is any interior point such that OP = OR. What is the degree measure of $\\angle SOQ$?",
+    "opts": [
+      "$120^\\circ$",
+      "$180^\\circ$",
+      "$240^\\circ$",
+      "$200^\\circ$"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B ($180^\\circ$)."
+  },
+  {
+    "n": 65,
+    "sec": "General Awareness",
+    "q": "A shopkeeper allows 40% discount on his goods. He further gives 20% discount. What is the single discount equivalent to these two successive discounts?",
+    "opts": [
+      "62%",
+      "52%",
+      "60%",
+      "50%"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (52%)."
+  },
+  {
+    "n": 66,
+    "sec": "General Awareness",
+    "q": "The following table shows the categorisation of 100 students based on their marks in Physics and Chemistry in an examination. If a minimum of 40% marks in Chemistry is required to pursue higher studies in Chemistry, how many students will be eligible to pursue higher studies in Chemistry?\n[[IMG:data/figs/fig_a346395e0ff1.webp]]",
+    "opts": [
+      "66",
+      "25",
+      "45",
+      "21"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (66)."
+  },
+  {
+    "n": 67,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_50968697a707.webp]]",
+    "opts": [
+      "b + 3c = 2a",
+      "2a + b = 3c",
+      "2a + 3c = b",
+      "b + 3c = −2a"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (b + 3c = −2a)."
+  },
+  {
+    "n": 68,
+    "sec": "General Awareness",
+    "q": "An article passing through two hands is sold at a total profit of 40% of the original cost price. If the first dealer makes a profit of 30%, then the profit percentage made by the second dealer is:",
+    "opts": [
+      "[[IMG:data/figs/fig_8cf28ee1faa4.webp]]",
+      "[[IMG:data/figs/fig_8d27ab91030d.webp]]",
+      "[[IMG:data/figs/fig_8991d6d81e4e.webp]]",
+      "[[IMG:data/figs/fig_b9988e72032f.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 69,
+    "sec": "General Awareness",
+    "q": "In a company, the ratio of men and women is 5 : 3, respectively. When 150 additional women are employed in the company, the ratio becomes 5 : 4. How many men are employed in the company?",
+    "opts": [
+      "850",
+      "750",
+      "550",
+      "950"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (750)."
+  },
+  {
+    "n": 70,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_c945ee0f2769.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_fa272a378c1d.webp]]",
+      "[[IMG:data/figs/fig_011f2b803003.webp]]",
+      "[[IMG:data/figs/fig_fe3190123442.webp]]",
+      "[[IMG:data/figs/fig_7f91ce68c8d2.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 71,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_976ad4791824.webp]]",
+    "opts": [
+      "−1",
+      "1",
+      "2",
+      "0"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (−1)."
+  },
+  {
+    "n": 72,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_7a6153e31139.webp]]",
+    "opts": [
+      "3",
+      "1",
+      "2",
+      "4"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (3)."
+  },
+  {
+    "n": 73,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_35eb2e8385ee.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_a3a899ef3982.webp]]",
+      "[[IMG:data/figs/fig_4335fc268429.webp]]",
+      "[[IMG:data/figs/fig_59e45c059f0e.webp]]",
+      "[[IMG:data/figs/fig_759ba965fb75.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 74,
+    "sec": "General Awareness",
+    "q": "The table shows the production of different types of bikes (in thousands). The number of years, in which the production of bikes of type C is less than the average production of type A bikes over the years is\n[[IMG:data/figs/fig_682c472c3eb7.webp]]",
+    "opts": [
+      "4%",
+      "3%",
+      "1%",
+      "2%"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (2%)."
+  },
+  {
+    "n": 75,
+    "sec": "General Awareness",
+    "q": "If the height and diameter of a cylinder are 12 cm and 28 cm, respectively, then find the ratio of the total surface area to the curved surface area.",
+    "opts": [
+      "13 : 5",
+      "10 : 3",
+      "13 : 6",
+      "11 : 6"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (13 : 6)."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the following idiom. To bring to light",
+    "opts": [
+      "To engage in conversation",
+      "To lighten",
+      "To disclose",
+      "To disengage"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (To disclose)."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Parts of a sentence are given below in jumbled order. Arrange the parts in the correct order to form a meaningful sentence. (a) false news websites (b) spreading propaganda about politics (c) thrive because the advertisements and politicians (d) and social networking sites (e) make a lot of money",
+    "opts": [
+      "aecbd",
+      "adcbe",
+      "adecb",
+      "aedcb"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (adcbe)."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Parts of a sentence are given below in jumbled order. Arrange the parts in the correct order to form a meaningful sentence. P) willing to go Q) is not R) my son S) camping",
+    "opts": [
+      "RQPS",
+      "SPRQ",
+      "PQRS",
+      "QRSP"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (RQPS)."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Select the most appropriate homophone to fill in the blank. The ointment will help to _____ the wound.",
+    "opts": [
+      "he’ll",
+      "heel",
+      "heal",
+      "kneel"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (heal)."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Attack",
+    "opts": [
+      "Ambush",
+      "Defence",
+      "Production",
+      "Engagement"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Defence)."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. It was as simple as announcing what you have in your store or the services you offer in your premises. B. Over the years, advertising has evolved into a major industry that goes beyond informing to persuading and influencing. C. Advertising was initially meant to make people aware of the goods available in the market. D. It is a form of brainwashing consumers.",
+    "opts": [
+      "BADC",
+      "ADBC",
+      "DABC",
+      "CABD"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (CABD)."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word.\nWe should plan our actions __judiciously__ before going to war.",
+    "opts": [
+      "Irreverent",
+      "Irrational",
+      "Irrelevant",
+      "Irritatingly"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Irrational)."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Select the sentence that has a grammatical error.",
+    "opts": [
+      "It is said that Joseph was not ready to go to war.",
+      "Karl Marx was a renowned social scientist.",
+      "Indian force are known for their loyalty and integrity.",
+      "It is impossible to wake Christine up in the morning."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Indian force are known for their loyalty and integrity.)."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the correct meaning of the underlined idiom in the following sentence.\nRina __pulled a long face__ since her husband had not bought her a diamond necklace on their anniversary.",
+    "opts": [
+      "To be euphoric",
+      "To be ecstatic",
+      "To look saddened",
+      "To be electrified"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (To look saddened)."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "Select the correct spelling to fill in the blank. The thought of eating half-cooked food under compulsion fills me with _____.",
+    "opts": [
+      "ripugnance",
+      "repegnance",
+      "repugnance",
+      "repugnence"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (repugnance)."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word from the given sentence . The resturant offers a wide variety of dishes.",
+    "opts": [
+      "variety",
+      "resturant",
+      "dishes",
+      "offers"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (resturant)."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. They are building a new hospital in the city.",
+    "opts": [
+      "A new hospital was built in the city by them.",
+      "A new hospital has been built in the city by them.",
+      "A new hospital will be built in the city by them.",
+      "A new hospital is being built in the city by them."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (A new hospital is being built in the city by them.)."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Select the most appropriate option to substitute the underlined part of the given sentence. If there is no need to substitute it, select ‘No substitution’. As the rulers of the planet, humans like to think that it is the largest creatures that will emerge victorious from the struggle for survival.",
+    "opts": [
+      "No substitution",
+      "it is the most large creatures",
+      "they are a largest creature",
+      "they are the largest creatures"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (they are the largest creatures)."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Select the most appropriate option to substitute the underlined segment in the given sentence. Experts acknowledged that some counterfeiting of document techniques are virtually impossible to detect.",
+    "opts": [
+      "fiasco",
+      "forgery",
+      "impromptu",
+      "frenzy"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (forgery)."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. They have built a new bridge across the river.",
+    "opts": [
+      "A new bridge has been built across the river by them.",
+      "A new bridge by them has been built across the river.",
+      "A new bridge has built across the river by them.",
+      "The river has been built a new bridge by them."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (A new bridge has been built across the river by them.)."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the word in the brackets to fill in the blank. The chef requires ______ vegetables for the salad. [stale]",
+    "opts": [
+      "green",
+      "fresh",
+      "cut",
+      "leafy"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (fresh)."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word in the sentence given below.\nI __refuse__ to let anything come in the way of my dreams.",
+    "opts": [
+      "repress",
+      "balk",
+      "accord",
+      "permit"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (permit)."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains an error. The principal gave up / the prizes to / the winners on / Republic Day.",
+    "opts": [
+      "The principal gave up",
+      "the winners on",
+      "the prizes to",
+      "Republic Day"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (The principal gave up)."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the underlined group of words in the following sentence.\nAlmost immediately, they heard the __high shrill piercing cry__ of tires on the side road.",
+    "opts": [
+      "beseech",
+      "creche",
+      "screech",
+      "bleach"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (screech)."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Synthetic",
+    "opts": [
+      "Artificial",
+      "Imitation",
+      "Processed",
+      "Natural"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Natural)."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe adverse **(1)________** of climate change and environmental degradation are increasingly driving human mobility the world over, particularly in countries with high exposure and low **(2)________** capacity. While most climate-related mobility currently occurs within countries, desperation and deteriorating environments can also compel people to seek a livelihood elsewhere through **(3)________** migration. While climate change negatively impacts everyone, everywhere, those already in vulnerable situations due to geography, poverty, gender, age, disability, origin, or other status, including migrant women who **(4)________** climate-sensitive livelihoods, and children who are less able to survive extreme weather events, are at the greatest risk of suffering harm. It is **(5)________** to recognise this reality and take meaningful action to protect the human rights of those most affected by climate change, including migrants.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "renounce",
+      "affects",
+      "effects",
+      "practice"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (effects)."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe adverse **(1)________** of climate change and environmental degradation are increasingly driving human mobility the world over, particularly in countries with high exposure and low **(2)________** capacity. While most climate-related mobility currently occurs within countries, desperation and deteriorating environments can also compel people to seek a livelihood elsewhere through **(3)________** migration. While climate change negatively impacts everyone, everywhere, those already in vulnerable situations due to geography, poverty, gender, age, disability, origin, or other status, including migrant women who **(4)________** climate-sensitive livelihoods, and children who are less able to survive extreme weather events, are at the greatest risk of suffering harm. It is **(5)________** to recognise this reality and take meaningful action to protect the human rights of those most affected by climate change, including migrants.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "adaptive",
+      "adoptive",
+      "minimum",
+      "affective"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (adaptive)."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe adverse **(1)________** of climate change and environmental degradation are increasingly driving human mobility the world over, particularly in countries with high exposure and low **(2)________** capacity. While most climate-related mobility currently occurs within countries, desperation and deteriorating environments can also compel people to seek a livelihood elsewhere through **(3)________** migration. While climate change negatively impacts everyone, everywhere, those already in vulnerable situations due to geography, poverty, gender, age, disability, origin, or other status, including migrant women who **(4)________** climate-sensitive livelihoods, and children who are less able to survive extreme weather events, are at the greatest risk of suffering harm. It is **(5)________** to recognise this reality and take meaningful action to protect the human rights of those most affected by climate change, including migrants.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "regard",
+      "fast",
+      "fixate",
+      "irregular"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (irregular)."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe adverse **(1)________** of climate change and environmental degradation are increasingly driving human mobility the world over, particularly in countries with high exposure and low **(2)________** capacity. While most climate-related mobility currently occurs within countries, desperation and deteriorating environments can also compel people to seek a livelihood elsewhere through **(3)________** migration. While climate change negatively impacts everyone, everywhere, those already in vulnerable situations due to geography, poverty, gender, age, disability, origin, or other status, including migrant women who **(4)________** climate-sensitive livelihoods, and children who are less able to survive extreme weather events, are at the greatest risk of suffering harm. It is **(5)________** to recognise this reality and take meaningful action to protect the human rights of those most affected by climate change, including migrants.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "depend from",
+      "depend at",
+      "depend on",
+      "depend in"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (depend on)."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe adverse **(1)________** of climate change and environmental degradation are increasingly driving human mobility the world over, particularly in countries with high exposure and low **(2)________** capacity. While most climate-related mobility currently occurs within countries, desperation and deteriorating environments can also compel people to seek a livelihood elsewhere through **(3)________** migration. While climate change negatively impacts everyone, everywhere, those already in vulnerable situations due to geography, poverty, gender, age, disability, origin, or other status, including migrant women who **(4)________** climate-sensitive livelihoods, and children who are less able to survive extreme weather events, are at the greatest risk of suffering harm. It is **(5)________** to recognise this reality and take meaningful action to protect the human rights of those most affected by climate change, including migrants.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "optional",
+      "secondary",
+      "resistant",
+      "imperative"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (imperative)."
+  }
+]

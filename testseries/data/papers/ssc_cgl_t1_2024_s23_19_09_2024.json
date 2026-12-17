@@ -1,0 +1,1302 @@
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "Each vowel in the word ‘ISOLATED’ is changed to the following letter in the English alphabetical order and each consonant is changed to the preceding letter in the English alphabetical order. How many letters are there in the English alphabetical order between the letter which is the third from the left end and the second from the left end in the group of letters thus formed?",
+    "opts": [
+      "Four",
+      "One",
+      "Three",
+      "Two"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (One)."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that when sequentially placed from left to right in the blanks below will complete the letter series. _ B _ _ _ A L _ _ L _ _",
+    "opts": [
+      "LALBBABA",
+      "BBALLBAA",
+      "LBAALLBA",
+      "BLABBALL"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (LALBBABA)."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "In a certain code, 'it is raining' is coded as 'dy po ko', 'is raining now' is coded as 'po jo ko' and 'is now it' is coded as 'po jo dy'. (All the codes are two-letter codes only.) What is the code for 'raining'?\n[[IMG:data/figs/cgl24_s23_r_q03_stem.webp]]",
+    "opts": [
+      "ko",
+      "po",
+      "jo",
+      "dy"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (ko)."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "Six letters X, T, S, M, R and O are written on different faces of a dice. Two positions of this dice are shown in the figures below. Find the letter on the face opposite to R.\n[[IMG:data/figs/cgl24_s23_r_q04_stem.webp]]",
+    "opts": [
+      "S",
+      "O",
+      "T",
+      "M"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (S)."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "The second number in the given number-pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) is/are followed in all the number-pairs, except one. Find that odd number-pair. (NOTE: The relation should be found without breaking down the numbers into its constituent digits)\n[[IMG:data/figs/cgl24_s23_r_q05_stem.webp]]",
+    "opts": [
+      "784 : 961",
+      "1764 : 1849",
+      "1156 : 1225",
+      "1521 : 1600"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (784 : 961)."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "Select the word-pair that best represents a similar relationship to the one expressed in the pair of words given below. (The words must be considered as meaningful English words and must NOT be related to each other based on the number of letters/number of consonants/vowels in the word) New Zealand : Wellington\n[[IMG:data/figs/cgl24_s23_r_q06_stem.webp]]",
+    "opts": [
+      "Egypt : Tunis",
+      "South Korea : Suwon Si",
+      "China : Hong Kong",
+      "Ethiopia : Addis Ababa"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Ethiopia : Addis Ababa)."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘toys are gadgets’ is coded as ‘dj sq ty’ and ‘gadgets are machines’ is coded as ‘mp ty dj’. What is code for ‘gadgets’ in that language?",
+    "opts": [
+      "either ‘ty’ or ‘mp’",
+      "either ‘ty’ or ‘dj’",
+      "dj",
+      "sq"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (either ‘ty’ or ‘dj’)."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "Four letter-clusters have been given, out of which three are alike in some manner and one is different. Select the one that is different. Note :The odd one out is not based on the number of consonants/vowels or their position in the letter cluster",
+    "opts": [
+      "LKM",
+      "XYW",
+      "TSU",
+      "HGI"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (XYW)."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "What will come in place of the question mark (?) in the following equation if ‘+’ and ‘×’ are interchanged and ‘–’ and ‘÷’ are interchanged? 16 − 2 × 42 + 13 ÷ 12 = ?",
+    "opts": [
+      "560",
+      "542",
+      "950",
+      "762"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (542)."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "Select the number from among the given options that can replace the question mark (?) in the following series. 625, 382, 301, 274, 265, ?",
+    "opts": [
+      "258",
+      "248",
+      "262",
+      "260"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (262)."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "In this question, three statements are given, followed by two conclusions numbered I and II. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusion(s) logically follows/follow from the statements. Statements: All teachers are dancers. All dancers are engineers. Some engineers are beautiful. Conclusions: I. All teachers are beautiful. II. Some dancers are beautiful.",
+    "opts": [
+      "Both conclusions I and II follow.",
+      "Neither conclusion I nor II follows.",
+      "Only conclusion II follows.",
+      "Only conclusion I follows."
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Neither conclusion I nor II follows.)."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "How many semicircles are there in the given figure?\n[[IMG:data/figs/fig_5161d63fbb64.webp]]",
+    "opts": [
+      "6",
+      "5",
+      "8",
+      "7"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (7)."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'A ! B' means ‘A is the father of B’, 'A & B' means ‘A is the brother of B’, 'A * B' means ‘A is the wife of B’ and 'A # B' means ‘A is the daughter of B’. Which of the following means that S is the husband's brother's wife of M?",
+    "opts": [
+      "S & F * J ! I # M",
+      "S * F & J ! I # M",
+      "S & F ! J * I # M",
+      "S & F # J ! I * M"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (S * F & J ! I # M)."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "Select the option in which the numbers share the same relationship as that shared by the given pair of numbers. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/deleting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) 13 : 55 23 : 105",
+    "opts": [
+      "11 : 51",
+      "29 : 113",
+      "7 : 26",
+      "31 : 145"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (31 : 145)."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "Select the figure from among the given option that can replace the question mark (?) in the following series.\n[[IMG:data/figs/cgl24_s23_r_q15_stem.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_7e49b9b010d6.webp]]",
+      "[[IMG:data/figs/fig_41c4c72a0616.webp]]",
+      "[[IMG:data/figs/fig_0ebad9bba5e6.webp]]",
+      "[[IMG:data/figs/fig_6232d996d1a0.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.\n[[IMG:data/figs/fig_f359a4df7c74.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_26b5f390ce4f.webp]]",
+      "[[IMG:data/figs/fig_3d3c08128912.webp]]",
+      "[[IMG:data/figs/fig_849e4dbd0869.webp]]",
+      "[[IMG:data/figs/fig_23f35921a1b0.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'MAIN' is written as 'OHBL' and 'MAIL' is written as 'MHBL'. How will 'MANY’ be written in that language?",
+    "opts": [
+      "ZLMB",
+      "ZMBL",
+      "ZBLM",
+      "ZMLB"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (ZMBL)."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "Identify the figure given in the options which when put in place of the question mark (?) will logically complete the series?\n[[IMG:data/figs/fig_5e7246b03533.webp]]\n[[IMG:data/figs/fig_f0642a4cb9b3.webp]]\n[[IMG:data/figs/fig_088a2c721b70.webp]]\n[[IMG:data/figs/fig_ce2f0ebc2e6b.webp]]\n[[IMG:data/figs/fig_1be307d99233.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_9f1492a13383.webp]]",
+      "[[IMG:data/figs/fig_f24b2f0748c6.webp]]",
+      "[[IMG:data/figs/fig_6d06fc0a7267.webp]]",
+      "[[IMG:data/figs/fig_f3036fd5c921.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "97 is related to 49 following a certain logic. Following the same logic, 115 is related to 58. To which of the following is 133 related to, following the same logic? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "opts": [
+      "82",
+      "64",
+      "67",
+      "89"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (67)."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_601ed888af15.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_9f6c955c8ade.webp]]",
+      "[[IMG:data/figs/fig_adca744599a7.webp]]",
+      "[[IMG:data/figs/fig_a6729ada420f.webp]]",
+      "[[IMG:data/figs/fig_d605ab57cf07.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "‘NQRP’ is related to ‘RUVT’ in a certain way based on the English alphabetical order. In the same way, ‘DGLF’ is related to ‘HKPJ’. To which of the following is ‘KCUM’ related, following the same logic?",
+    "opts": [
+      "OGYQ",
+      "PGZR",
+      "OHZQ",
+      "PHYR"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (OGYQ)."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "Select the correct combination of mathematical signs to sequentially place from left to right in the blanks below to balance the given equation. 8 _ 27 _ 9 _ 6 _ 5 = 0",
+    "opts": [
+      "÷, +, −, +",
+      "+, ÷, −, −",
+      "−, ÷, +, +",
+      "−, +, ÷, +"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (+, ÷, −, −)."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "13 is related to 119 following a certain logic. Following the same logic, 9 is related to 31. To which of the following is 8 related, following the same logic? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "opts": [
+      "14",
+      "10",
+      "27",
+      "24"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (14)."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? ABNI, DAQH, ?, JYWF",
+    "opts": [
+      "GZTG",
+      "TGZG",
+      "CAYG",
+      "GTZG"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (GZTG)."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "A cube is constructed by folding the given sheet along the lines shown. In the cube so formed, what would be the word on the opposite side of ‘Ball’?\n[[IMG:data/figs/cgl24_s23_r_q25_stem.webp]]",
+    "opts": [
+      "Field",
+      "Goal",
+      "Stick",
+      "Bat"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Field)."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "______ is the provision of small credit to those who would have no other access to financial services.",
+    "opts": [
+      "Microloan",
+      "Microfinance",
+      "Homeloan",
+      "Pradhan Mantri Awas Yojana"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Microfinance)."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "The variation between a high air temperature and a low temperature that occurs during the same day is called _______ temperature.",
+    "opts": [
+      "diurnal",
+      "annual",
+      "wet bulb",
+      "durian"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (diurnal)."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "Agricultural shot is a term used in which of the following sports?",
+    "opts": [
+      "Lawn Tennis",
+      "Cricket",
+      "Football",
+      "Table Tennis"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Cricket)."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "In peninsular India, which of the following kingdoms was the local power that ruled over northern Maharashtra and Vidarbha?",
+    "opts": [
+      "Vakatakas",
+      "Maukharis",
+      "Maitrakas",
+      "Chalukyas"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Vakatakas)."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "Which of the following is the best definition of ecological efficiency?",
+    "opts": [
+      "The amount of energy utilised at different trophic levels in a food chain",
+      "The amount of energy stored at different trophic levels in a food chain",
+      "The ratio between the mass and the energy flow at different trophic levels in a food chain",
+      "The ratio between energy flows at different points in a food chain"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (The ratio between energy flows at different points in a food chain)."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "Articles 245 to 255 in Part XI of the Indian Constitution deal with the ____________.",
+    "opts": [
+      "emergency provisions",
+      "financial relations between the Centre and the states",
+      "legislative relations between the Centre and the states",
+      "tribunals"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (legislative relations between the Centre and the states)."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "In which group of states does the Luni River flow?",
+    "opts": [
+      "Bihar and West Bengal",
+      "Andhra Pradesh and Telangana",
+      "Rajasthan and Gujarat",
+      "Maharashtra and Karnataka"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Rajasthan and Gujarat)."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "Which state Chief Minister launched the 'Kaushalya Matritva Yojana' in 2022, which provides financial assistance of ₹5,000 to women giving birth to a second girl child for safe motherhood?",
+    "opts": [
+      "Gujarat",
+      "Uttar Pradesh",
+      "Rajasthan",
+      "Chhattisgarh"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Chhattisgarh)."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "For a chemical reaction with rise in temperature by $10^\\circ$, the rate constant becomes nearly ____________________.",
+    "opts": [
+      "Double",
+      "Triple",
+      "one-fourth",
+      "half"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Double)."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "In which of the following years was VD Savarkar sent to Andaman Jail by the British?",
+    "opts": [
+      "1910",
+      "1922",
+      "1923",
+      "1911"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (1911)."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "What is the disinvestment target of the Finance Ministry for the year 2023-24?",
+    "opts": [
+      "₹54,000 crore",
+      "₹53,000 crore",
+      "₹50,000 crore",
+      "₹51,000 crore"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (₹51,000 crore)."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "Pandwani singer Usha Barle was conferred with which of the following awards by the Government of India in 2023?",
+    "opts": [
+      "Padma Vibhushan",
+      "Bharat Ratna",
+      "Padma Bhushan",
+      "Padma Shri"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Padma Shri)."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "Which of the following is an example of prokaryotic cells?",
+    "opts": [
+      "Plasmodium",
+      "Leishmania",
+      "Yeast",
+      "Bacteria"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Bacteria)."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "As per Mendeleev’s prediction, atomic mass of eka-aluminium was:",
+    "opts": [
+      "100",
+      "44",
+      "72",
+      "68"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (68)."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "Which Indian musician and sitar player is the founder of the National Orchestra of India ?",
+    "opts": [
+      "Ravi Shankar",
+      "Shahid Parvez Khan",
+      "Kishan Maharaj",
+      "Ayyagari Syamasundaram"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Ravi Shankar)."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "Which of the following commissions/committees identified the existence of legal provisions for implementation of some of the Fundamental Duties?",
+    "opts": [
+      "Vasantrao Naik Committee",
+      "Sarkaria Commission",
+      "Rajamannar Commission",
+      "Justice Verma Committee"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Justice Verma Committee)."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "Where was the first official summit of the Non-Aligned movement held?",
+    "opts": [
+      "India",
+      "Yugoslavia",
+      "New York",
+      "Egypt"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Yugoslavia)."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "Gandharva Mahavidyalaya, which was founded by Pandit Vinaya Chandra Maudgalya, is located at ________.",
+    "opts": [
+      "New Delhi",
+      "Pune",
+      "Kolkata",
+      "Mumbai"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (New Delhi)."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "Which of the following documents provides a framework, rules and regulations for setting up public and private industries in India?",
+    "opts": [
+      "Industrial policy",
+      "Annual report of the trade union",
+      "Company’s financial statement",
+      "Union Budget"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Industrial policy)."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "In chess, which of the following may only move forward to the unoccupied square immediately in front of it?",
+    "opts": [
+      "The Bishop",
+      "The Queen",
+      "The Pawn",
+      "The Rook"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (The Pawn)."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "Mulayam Singh Yadav, who passed away in October 2022, served as the Chief Minister of which state?",
+    "opts": [
+      "Madhya Pradesh",
+      "Gujarat",
+      "Uttar Pradesh",
+      "Bihar"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Uttar Pradesh)."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "Which is the joint digital skills initiative for employability through digital skills by National Career Service and Microsoft India?",
+    "opts": [
+      "Digisaksham",
+      "Vidyadaan",
+      "Shiksha Vani",
+      "Swayam"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Digisaksham)."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "In which of the following states is Me-dam-me-phi festival primarily celebrated?",
+    "opts": [
+      "Bihar",
+      "Assam",
+      "Nagaland",
+      "Odisha"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Assam)."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "Which of the following is an example of joint sector industry?",
+    "opts": [
+      "Bharat Heavy Electricals Limited",
+      "Oil India Limited",
+      "Tata Iron and Steel Company",
+      "Steel Authority of India Limited"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Oil India Limited)."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "In 10th century India, Queen Didda became the ruler of which of the following regions of north India?",
+    "opts": [
+      "Kannauj",
+      "Malwa",
+      "Delhi",
+      "Kashmir"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Kashmir)."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_a93031398929.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_07eaa9ed3440.webp]]",
+      "[[IMG:data/figs/fig_d29c1c034f76.webp]]",
+      "[[IMG:data/figs/fig_1585e80088b0.webp]]",
+      "[[IMG:data/figs/fig_f1d9561cbd99.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "The radius of the circle is 10 cm and the perpendicular distance from the chord to the centre is 6 cm. The length of the chord is:",
+    "opts": [
+      "16 cm",
+      "12 cm",
+      "14 cm",
+      "18 cm"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (16 cm)."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "Simplify the following expression.",
+    "opts": [
+      "16",
+      "4",
+      "8",
+      "12"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (12)."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_467404859674.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_6f8031b4ac88.webp]]",
+      "[[IMG:data/figs/fig_bf15b914e582.webp]]",
+      "[[IMG:data/figs/fig_7a2f2fc9fa42.webp]]",
+      "[[IMG:data/figs/fig_af2ff6e48626.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "A shopkeeper sells rice at the rate of ₹44 per kg whose cost price is ₹40 per kg. Not satisfied with this, he tries to increase his profit by removing 200 grams of rice from each packet. What is the shopkeeper’s overall gain percentage?",
+    "opts": [
+      "[[IMG:data/figs/fig_32febb6d76af.webp]]",
+      "[[IMG:data/figs/fig_145a0e783069.webp]]",
+      "[[IMG:data/figs/fig_7334992d88bb.webp]]",
+      "[[IMG:data/figs/fig_41e2f4b9872d.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "The following bar graph shows the sales of a company (in₹ crore) in different years. Study the graph and answer the question. The mean of the highest and lowest sales (in₹ crore) is:\n[[IMG:data/figs/fig_4e58fbcd8a53.webp]]",
+    "opts": [
+      "326.7",
+      "394.5",
+      "484.2",
+      "412.3"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (394.5)."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "Three years ago, the age of a person was six times the age of his younger brother. Eight years later, the age of the person will be three years less than twice the age of his younger brother. Find the present ages of the person and his younger brother.",
+    "opts": [
+      "15 years and 5 years",
+      "5 years and 15 years",
+      "12 years and 4 years",
+      "4 years and 12 years"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (15 years and 5 years)."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "An article marked for ₹275 is sold at 5% discount. The seller still gains 4.5%. What did he pay for it?",
+    "opts": [
+      "₹250",
+      "₹125",
+      "₹200",
+      "₹225"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (₹250)."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "PQ and RS are common tangents to two circles intersecting at A and B. A and B, when produced on both the sides, meet the tangents PQ and RS at X and Y, respectively. If AB = 3 cm and XY = 5 cm, then PQ is ________.",
+    "opts": [
+      "5 cm",
+      "3 cm",
+      "6 cm",
+      "4 cm"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (4 cm)."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "At a school building, there is an overhead tank. To fill this tank 50 buckets of water are required. Assume that the capacity of the bucket is reduced to two-fifth of the present. How many buckets of water are required to fill the same tank?",
+    "opts": [
+      "62.5",
+      "20",
+      "125",
+      "60"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (125)."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_f9a1a3103f78.webp]]",
+    "opts": [
+      "$8 : 7$",
+      "$7 : 5$",
+      "$5 : 8$",
+      "$3 : 7$"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ($8 : 7$)."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "A and B can do a work in 12 days and 16 days, respectively. If they work together for 6 days, then the fraction of the work left is _________.",
+    "opts": [
+      "[[IMG:data/figs/fig_b00594d829a6.webp]]",
+      "[[IMG:data/figs/fig_cd700c4e8854.webp]]",
+      "[[IMG:data/figs/fig_0070384b48cc.webp]]",
+      "[[IMG:data/figs/fig_c4dc3712b7a9.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "A quadrilateral PQRS is inscribed in a circle of centre O, such that PQ is a diameter and . Find the value of .",
+    "opts": [
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$40^\\circ$",
+      "$50^\\circ$"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ($30^\\circ$)."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "The base radius of a circular cylinder is 10.5 cm. If the area of its curved surface is 792 cm2, then what is the volume of the cylinder?",
+    "opts": [
+      "4185 cm3",
+      "4518 cm3",
+      "4152 cm3",
+      "4158 cm3"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (4158 cm3)."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_a579a6bb425d.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_c8a0a303f0bd.webp]]",
+      "[[IMG:data/figs/fig_90816c29f526.webp]]",
+      "[[IMG:data/figs/fig_fcc64a80a1bc.webp]]",
+      "[[IMG:data/figs/fig_487c7eafb154.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "The sum of the ages of 6 children born at the interval of two years each is 90 years. What is the age (in years) of the eldest child?",
+    "opts": [
+      "14",
+      "20",
+      "16",
+      "10"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (20)."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "A sum of ₹1,456, when invested for ten years, amounts to ₹2,366 on maturity. Find the rate of simple interest per annum that was to be paid on the sum invested.",
+    "opts": [
+      "5.75%",
+      "6.5%",
+      "6.25%",
+      "6.15%"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (6.25%)."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_22bb20dd49c5.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_78594d55544a.webp]]",
+      "[[IMG:data/figs/fig_f48c23e243a6.webp]]",
+      "[[IMG:data/figs/fig_497b6f4a5b18.webp]]",
+      "[[IMG:data/figs/fig_feae60b2a322.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_897e67ef1ea5.webp]]",
+    "opts": [
+      "[[IMG:data/figs/sopt_5c96d724cef9.webp]]",
+      "sin32°",
+      "[Figure Option C]",
+      "[[IMG:data/figs/fig_3e86c775f11e.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "The average score of a batsman in twenty matches is 15 and in twenty-five other matches is 24. Find the average score in all the forty-five matches.",
+    "opts": [
+      "21",
+      "20",
+      "19.5",
+      "22"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (20)."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_3066c54c8b47.webp]]",
+    "opts": [
+      "280",
+      "298",
+      "240",
+      "295"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (280)."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "A thief is spotted by a policeman from a distance of 200 metres. When the policeman starts the chase, the thief also starts running. If the speed of the thief is 9 km/h and that of the policeman 10 km/h, how far will the thief have to run before he is overtaken?",
+    "opts": [
+      "1.2 km",
+      "1.4 km",
+      "1.8 km",
+      "1.6 km"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (1.8 km)."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "From the given numbers A, B, C and D, which number is NOT divisible by 11? A = 712712 B = 177210 C = 64614 D = 756148",
+    "opts": [
+      "C",
+      "D",
+      "B",
+      "A"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (D)."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "The price of an item is increased twice successively. The final price is ₹2,295 and initial price was ₹1,000. The percentage increment the second time was twice the percentage increment the first time. By what percentage was the price increased the second time?",
+    "opts": [
+      "35%",
+      "65%",
+      "70%",
+      "25%"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (70%)."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "$\\triangle ABC$ and $\\triangle DEF$ are two triangles such that $\\triangle ABC$≅$\\triangle FDE$. If AB=17 cm, $\\angle B = 52^\\circ$ and $\\angle A = 95^\\circ$, then which of the following options is true?",
+    "opts": [
+      "DE=17 cm,$\\angle F = 33^\\circ$",
+      "DF=17 cm,$\\angle E = 33^\\circ$",
+      "DE=17 cm,$\\angle E = 33^\\circ$",
+      "DF=17 cm,$\\angle D = 33^\\circ$"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (DF=17 cm,$\\angle E = 33^\\circ$)."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "The following sentence has been divided into three segments. One of them may contain an error. Select the option that has the segment with the error. If you don’t find any error, select ‘No error’ as your answer. Mr. Ali’s shop / is further to / the hospital.",
+    "opts": [
+      "is further to",
+      "No error",
+      "Mr. Ali’s shop",
+      "the hospital."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (is further to)."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the underlined word in the given sentence.\nShe is a very __creative__ artist and one can see that in her paintings.",
+    "opts": [
+      "Innovative",
+      "Likeable",
+      "Pedantic",
+      "Good"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Innovative)."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Parts of a sentence are given below in jumbled order. Arrange the parts in the correct order to form a meaningful sentence. (A) a lot (B) my daily routine (C) i have missed (D) since my retirement (E) at the workplace",
+    "opts": [
+      "CBEAD",
+      "BACED",
+      "BEADC",
+      "BADEC"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (CBEAD)."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Identity the most appropriate ANTONYM of the underlined word in the following sentence.\nI love the __stunning__ view of the mountain.",
+    "opts": [
+      "Toxic",
+      "Superfluous",
+      "Smashing",
+      "Mundane"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Mundane)."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Select the option that expresses the following sentence in active voice. The concert tickets were bought by my friend",
+    "opts": [
+      "My friend has bought the concert tickets.",
+      "My friend bought the concert tickets.",
+      "My friend buys the concert tickets.",
+      "My friend is buying the concert tickets."
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (My friend bought the concert tickets.)."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Identify from the given options the word which is similar in meaning to the following word. Morbid",
+    "opts": [
+      "Blithe",
+      "Gloomy",
+      "Grand",
+      "Bet"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Gloomy)."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the underlined idiom/phrase.\nI had heard of __henpecked husbands__ and now, I felt that I saw one.",
+    "opts": [
+      "Controlling husband",
+      "Bossy husbands",
+      "Oppressed husband",
+      "Dominating husbands"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Oppressed husband)."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a spelling error. Big Data has inandated / the education industry. / It has transformed it / by leaps and bounds.",
+    "opts": [
+      "It has transformed it",
+      "by leaps and bounds",
+      "the education industry",
+      "Big Data has inandated"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Big Data has inandated)."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Hinder",
+    "opts": [
+      "Praise",
+      "Facilitate",
+      "Joy",
+      "Block"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Facilitate)."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Inevitable",
+    "opts": [
+      "Inexorable",
+      "Clear",
+      "Avoidable",
+      "Confident"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Avoidable)."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. The statistical study of human populations.",
+    "opts": [
+      "Photography",
+      "Palaeography",
+      "Astronomy",
+      "Demography"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Demography)."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Parts of the following sentence have been given as options. Select the option that contains an error. It rain a lot in this part of the country.",
+    "opts": [
+      "of the country",
+      "It rain",
+      "a lot",
+      "in this part"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (It rain)."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Parts of a sentence are given below in jumbled order. Arrange the parts in the correct order to form a meaningful sentence. A. all the plants and animals of today B. it is written that Brahma is the God of creation C. and it is He who has made D. in the book of Hindu mythology",
+    "opts": [
+      "DACB",
+      "DBCA",
+      "DCBA",
+      "CABD"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (DBCA)."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Select the correctly spelled sentence.",
+    "opts": [
+      "The athlete’s achievements are impressive.",
+      "The athlete's acheivements are impressive.",
+      "The athlete’s achievements are imprressive.",
+      "The athletees achievements are impressive."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (The athlete’s achievements are impressive.)."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. Inayat did not greet her.",
+    "opts": [
+      "She was not going to be greeted by Inayat.",
+      "She was not at all greeted by Inayat.",
+      "She was not greeted by Inayat.",
+      "She was not being greeted by Inayat."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (She was not greeted by Inayat.)."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nShe was foolish enough to think that she __be completely safe__ now.",
+    "opts": [
+      "has being completely safe",
+      "have been completely safe",
+      "is completely safe",
+      "were completely safe"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (is completely safe)."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the underlined group of words.\nIn industries, it is very common to observe that people show __undue favour to one’s own relative during the hiring process__.",
+    "opts": [
+      "nepotism",
+      "racism",
+      "liberalism",
+      "communism"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (nepotism)."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "Select the most appropriate idiom that can substitute the underlined segment in the given sentence.\nRoshan, it’s time for you to give your speech to the whole school, __wishing you luck to do well__.",
+    "opts": [
+      "down in the dumps",
+      "break a leg",
+      "high five",
+      "hands down"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (break a leg)."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the underlined word.\nIt takes time to __adapt__ to a new environment.",
+    "opts": [
+      "Apply",
+      "Adjust",
+      "Understand",
+      "Control"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Adjust)."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. One who tends to look at the dark side of things",
+    "opts": [
+      "Dynamist",
+      "Polemist",
+      "Optimist",
+      "Pessimist"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Pessimist)."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nRecently, the **(1)________** of heart-attacks in young Indians **(2)________** increased tremendously. Doctors are surprised to note that young men and women with seemingly healthy lifestyle are suffering deadly heart attacks. **(3)________** diet and exercise play a **(4)________** role in a person’s overall wellbeing, mental health is also a valuable factor. The **(5)________** urban lifestyle is causing anxiety and depression in young Indians which may be a major factor behind the increased numbers.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "amount",
+      "number",
+      "percent",
+      "height"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (number)."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nRecently, the **(1)________** of heart-attacks in young Indians **(2)________** increased tremendously. Doctors are surprised to note that young men and women with seemingly healthy lifestyle are suffering deadly heart attacks. **(3)________** diet and exercise play a **(4)________** role in a person’s overall wellbeing, mental health is also a valuable factor. The **(5)________** urban lifestyle is causing anxiety and depression in young Indians which may be a major factor behind the increased numbers.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "have been",
+      "had",
+      "has",
+      "have"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (has)."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nRecently, the **(1)________** of heart-attacks in young Indians **(2)________** increased tremendously. Doctors are surprised to note that young men and women with seemingly healthy lifestyle are suffering deadly heart attacks. **(3)________** diet and exercise play a **(4)________** role in a person’s overall wellbeing, mental health is also a valuable factor. The **(5)________** urban lifestyle is causing anxiety and depression in young Indians which may be a major factor behind the increased numbers.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "Since",
+      "Although",
+      "In spite of",
+      "However"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Although)."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nRecently, the **(1)________** of heart-attacks in young Indians **(2)________** increased tremendously. Doctors are surprised to note that young men and women with seemingly healthy lifestyle are suffering deadly heart attacks. **(3)________** diet and exercise play a **(4)________** role in a person’s overall wellbeing, mental health is also a valuable factor. The **(5)________** urban lifestyle is causing anxiety and depression in young Indians which may be a major factor behind the increased numbers.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "historic",
+      "epic",
+      "monumental",
+      "increased"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (monumental)."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nRecently, the **(1)________** of heart-attacks in young Indians **(2)________** increased tremendously. Doctors are surprised to note that young men and women with seemingly healthy lifestyle are suffering deadly heart attacks. **(3)________** diet and exercise play a **(4)________** role in a person’s overall wellbeing, mental health is also a valuable factor. The **(5)________** urban lifestyle is causing anxiety and depression in young Indians which may be a major factor behind the increased numbers.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "fast-paced",
+      "cosmic",
+      "rapidly",
+      "wilderness"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (fast-paced)."
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "name": "WARMOCK \u2014 SSC CBT Test Series",
+  "short_name": "WARMOCK",
+  "description": "SSC CBT Mock Test Portal with WarBook 2.0, Book Mocks, Custom Sets & Cloud Sync",
+  "start_url": "/warmock/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0284c7",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "scope": "/warmock/"
+}

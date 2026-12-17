@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="tsBg" x1="10" y1="8" x2="118" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="55%" stop-color="#1e40af"/>
+      <stop offset="100%" stop-color="#171544"/>
+    </linearGradient>
+    <linearGradient id="tsGold" x1="36" y1="22" x2="96" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="tsCyan" x1="24" y1="68" x2="104" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#tsBg)"/>
+  <rect x="6" y="6" width="116" height="116" rx="26" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2.5"/>
+  <!-- Shield outline -->
+  <path d="M64 18L98 30v28c0 24-14.5 41.5-34 50-19.5-8.5-34-26-34-50V30L64 18z" fill="#ffffff" fill-opacity="0.11" stroke="#93c5fd" stroke-opacity="0.45" stroke-width="2.2"/>
+  <!-- Ranking Bars -->
+  <rect x="38" y="68" width="13" height="24" rx="4.5" fill="url(#tsCyan)"/>
+  <rect x="57.5" y="54" width="13" height="38" rx="4.5" fill="#ffffff"/>
+  <rect x="77" y="42" width="13" height="50" rx="4.5" fill="url(#tsGold)"/>
+  <!-- Rising CBT Checkmark -->
+  <path d="M36 52l14-12 12 7 25-21" stroke="#34d399" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="87" cy="26" r="5" fill="#34d399"/>
+</svg>

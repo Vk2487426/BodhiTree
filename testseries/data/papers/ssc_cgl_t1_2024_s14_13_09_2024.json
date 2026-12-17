@@ -1,0 +1,1289 @@
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters which, when sequentially placed from left to right in the blanks below, will complete the letter series. f h _ h _ g f _ h g _ h _ f f _ g _ h _ f",
+    "opts": [
+      "g h f h g f f g",
+      "g h f h g h f g",
+      "g h f f g h f g",
+      "g h f h g h h g"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (g h f h g h h g)."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? RLYV, PJWT, NHUR, ? , JDQN",
+    "opts": [
+      "LFTP",
+      "LGTP",
+      "LGSP",
+      "LFSP"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (LFSP)."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘A + B’ means ‘A is the mother of B’, ‘A – B’ means ‘A is the father of B’, ‘A ₹ B’ means ‘A is the son of B’, ‘A % B’ means ‘A is the sister of B’, ‘A / B’ means ‘A is the wife of B’ and ‘A * B’ means ‘A is the husband of B’. Which of the following means P is the Son's wife of T? i. T / B – K * P + O ii. T + K * P + B % O iii. K * P + B % T + P iv. P + T * K + B % O",
+    "opts": [
+      "Only i",
+      "Both i and ii",
+      "iii and iv",
+      "Only ii"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Both i and ii)."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "Select the triad in which the numbers are related to each other in the same way as the numbers in the following triads. 16-40-100 8-20-50 (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "opts": [
+      "12-30-120",
+      "18-50-110",
+      "22-74-185",
+      "24-60-150"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (24-60-150)."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "Six symbols %, &, ?, +, ₹ and @ are written on different faces of a dice. Two positions of this dice are shown in the figure below. Find the symbol on the face opposite to the one having @.\n[[IMG:data/figs/fig_f0de45722547.webp]]",
+    "opts": [
+      "₹",
+      "&",
+      "%",
+      "?"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (?)."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements: Some Toys are Plastic. Some Plastic are Metal. No Metal is Chemical. Conclusions: (I) Some Chemicals are Plastic. (II) No Toy is a Chemical.",
+    "opts": [
+      "Both conclusions (I) and (II) follow.",
+      "Only conclusion (II) follows.",
+      "Neither conclusion (I) nor (II) follows.",
+      "Only conclusion (I) follows."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Neither conclusion (I) nor (II) follows.)."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "Select the triad in which the numbers are related to each other in the same way as are the numbers of the given triads. (148, 126, 104), (98, 76, 54) (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)",
+    "opts": [
+      "(157, 135, 113)",
+      "(149, 137, 115)",
+      "(128, 104, 82)",
+      "(134, 102, 90)"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ((157, 135, 113))."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "The sequence of folding a paper and the manner in which the folded paper is cut is shown in the following figures. How would this paper look when unfolded?",
+    "opts": [
+      "[[IMG:data/figs/fig_115628a40119.webp]]",
+      "[[IMG:data/figs/fig_cdece80642a1.webp]]",
+      "[[IMG:data/figs/fig_9e4338cb5be6.webp]]",
+      "[[IMG:data/figs/fig_ce8fd96b6cdb.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "The position of how many letters will remain unchanged if each of the letters in the word ‘SIGHTED’ is arranged in the English alphabetical order?",
+    "opts": [
+      "None",
+      "One",
+      "Three",
+      "Two"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Two)."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "Read the given statements and conclusions carefully. You have to take the given statements to be true if they seem to be at variance from commonly known facts. You have to decide which conclusion(s) logically follow(s) from the given statements. Statements: All fruit are sour. Some sour are vegetables. Some vegetables are green. Conclusions: (I) All vegetables are sour. (II) Some sour are green.",
+    "opts": [
+      "Only conclusion (II) follows",
+      "Neither conclusion (I) nor (II) follows",
+      "Only conclusion (I) follows",
+      "Both conclusions (I) and (II) follow"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Neither conclusion (I) nor (II) follows)."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "What should come in place of the question mark (?) in the given series? 9 17 33 65 129 ?",
+    "opts": [
+      "259",
+      "254",
+      "257",
+      "258"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (257)."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+    "opts": [
+      "[[IMG:data/figs/fig_07e0c64abd12.webp]]",
+      "[[IMG:data/figs/fig_c40d4e6bc815.webp]]",
+      "[[IMG:data/figs/fig_8fa423b5cc83.webp]]",
+      "[[IMG:data/figs/fig_fd06b9935715.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "A paper is folded and cut as shown below. How will it appear when unfolded?",
+    "opts": [
+      "[[IMG:data/figs/fig_b40035af742b.webp]]",
+      "[[IMG:data/figs/fig_66fe3e81c442.webp]]",
+      "[[IMG:data/figs/fig_03162932d7ac.webp]]",
+      "[[IMG:data/figs/fig_d87eada5080e.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘RETAINED’ is written as ‘ENIATERD’ and ‘MATURITY’ is written as ‘TIRUTAMY’. How will ‘FIREWALL’ be written in that language?",
+    "opts": [
+      "LAWEFIFR",
+      "LAWERIFL",
+      "FLLAWERI",
+      "FLIREWAL"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (LAWERIFL)."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'GLOBAL' is written as '221714272817', 'FOREST' is written as '23141124109', how will 'IMPACT' be written in that language?",
+    "opts": [
+      "20161327259",
+      "20161328269",
+      "18141126247",
+      "20161226259"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (20161328269)."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "Three of the following four number-pairs are alike in a certain way and thus form a group. Which number-pair does NOT belong to that group? (NOTE: The relation should be found without breaking down the numbers into its constituent digits)",
+    "opts": [
+      "83, 97",
+      "73, 79",
+      "61,71",
+      "31, 41"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (73, 79)."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "What will come in place of the question mark (?) in the following equation, if ‘+’ and ‘–’ are interchanged and ‘×’ and ‘÷’ are interchanged? 107 + 2028 × 6 – 427 ÷ 7 = ?",
+    "opts": [
+      "2758",
+      "2268",
+      "2785",
+      "2578"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (2758)."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "Based on the position in the English alphabetical order, three of the following letter-clusters are alike in some manner and one is different. Select the odd letter-cluster. Note: The odd one out is not based on the number of consonants/vowels or their position in the letter cluster.",
+    "opts": [
+      "SVXZ",
+      "EHJK",
+      "YBDE",
+      "TWYZ"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (SVXZ)."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "‘Vacant’ is related to ‘Empty’ in the same way as ‘Crowd’ is related to ‘________’.",
+    "opts": [
+      "Throes",
+      "Loner",
+      "Throng",
+      "Disband"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Throng)."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth term in the same way as the second term is related to the first term and the fourth term is related to the third term. READER : ERZWRE :: SERIAL : ESIRLA :: JINGLE : ?",
+    "opts": [
+      "IJGNEL",
+      "JIMTEL",
+      "JIGNEL",
+      "IJMTEL"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (IJMTEL)."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "What is the number of triangles in the following figure?\n[[IMG:data/figs/fig_15d9db20be22.webp]]",
+    "opts": [
+      "9",
+      "8",
+      "6",
+      "7"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (8)."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "Select the option figure that will replace the question mark (?) in the figure given below to complete the pattern.\n[[IMG:data/figs/fig_d62998ed424f.webp]]\n[[IMG:data/figs/fig_977d67245c77.webp]]\n[[IMG:data/figs/fig_b5b4718261af.webp]]\n[[IMG:data/figs/fig_ca2ecacdd3f9.webp]]\n[[IMG:data/figs/fig_eac39a9aee47.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_4b436c902e78.webp]]",
+      "[[IMG:data/figs/fig_0f8e0f140d5e.webp]]",
+      "[[IMG:data/figs/fig_079fcd47570e.webp]]",
+      "[[IMG:data/figs/fig_d2c04caa42d3.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the third figure in the same way as the second figure is related to the first figure. Follow the analogy- Figure 1 : Figure 2 :: Figure 3 : ?",
+    "opts": [
+      "[[IMG:data/figs/fig_403fb6b2d8dc.webp]]",
+      "[[IMG:data/figs/fig_935c8c9ffacf.webp]]",
+      "[[IMG:data/figs/fig_445c9206c427.webp]]",
+      "[[IMG:data/figs/fig_63132870ffa6.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "What will come in place of the question mark (?) in the following equation, if ‘×’ is replaced by ‘÷’, ‘÷’ is replaced by ‘+’, ‘+’ is replaced by ‘×’ and ‘−’ remains unchanged? 42 × 3 ÷ 4 + 9 − 17 = ?",
+    "opts": [
+      "23",
+      "33",
+      "29",
+      "30"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (33)."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "16 is related to 30 following a certain logic. Following the same logic, 81 is related to 110. To which of the following is 49 related, following the same logic? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "opts": [
+      "64",
+      "60",
+      "72",
+      "90"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (72)."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "After the fall of the Guptas, different kingdoms emerged in various parts of India. Among them, the Maukharis emerged in which of the following areas?",
+    "opts": [
+      "Thanesar",
+      "Kunnur",
+      "Valabhi",
+      "Kannauj"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Kannauj)."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "Which of the following nations won the ICC World Test Championship, defeating India, in 2023?",
+    "opts": [
+      "New Zealand",
+      "Australia",
+      "South Africa",
+      "England"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Australia)."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "Presently, which of the following countries is NOT a beneficiary of India's Duty-Free Tariff Preference (DFTP) Scheme?",
+    "opts": [
+      "Rwanda",
+      "Burundi",
+      "Myanmar",
+      "Angola"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Angola)."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "Which of the following Articles deals with the composition of the Rajya Sabha?",
+    "opts": [
+      "Article 76",
+      "Article 80",
+      "Article 84",
+      "Article 92"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Article 80)."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "The birth anniversary of Mahatma Gandhi is celebrated as the national festival of India. In which of the following years was Gandhi ji born?",
+    "opts": [
+      "1885",
+      "1869",
+      "1890",
+      "1877"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (1869)."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "What kind of phyllotaxy was examined in the Guava plant?",
+    "opts": [
+      "Superimposed",
+      "Whorled",
+      "Alternate",
+      "Opposite"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Opposite)."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "The Nandi Award for Best Male Playback Singer was instituted by which state in the year 1977?",
+    "opts": [
+      "Gujarat",
+      "Andhra Pradesh",
+      "Tripura",
+      "Maharashtra"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Andhra Pradesh)."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "Indian Olympic Association was established in which of the following years?",
+    "opts": [
+      "1927",
+      "1931",
+      "1933",
+      "1929"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (1927)."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "Which of the following is a public sector industry?",
+    "opts": [
+      "BHEL",
+      "Reliance",
+      "Tata",
+      "Adani"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (BHEL)."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "Which of following is NOT a device of parliamentary proceedings?",
+    "opts": [
+      "Half-an-hour discussion",
+      "Zero-hour discussion",
+      "Two-hour (short) discussion",
+      "Full-day discussion"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Full-day discussion)."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "Which of the following rivers marks the eastern-most boundary of the Himalayas?",
+    "opts": [
+      "Kali",
+      "Teesta",
+      "Satluj",
+      "Brahmaputra"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Brahmaputra)."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "What is the empirically fitted relationship between the rate of change of money, wage, and rate of unemployment known as?",
+    "opts": [
+      "Friedman’s model",
+      "Keynesian model",
+      "Baumol hypothesis",
+      "Philips curve"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Philips curve)."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "Which of the following is India’s national academy of dance?",
+    "opts": [
+      "Lalit Kala Akademi",
+      "Centre for Cultural Resources and Training",
+      "Centre for Indian Classical Dances",
+      "Sangeet Natak Akademi"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Sangeet Natak Akademi)."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "Padma Bhushan awardee, Ustad Sabri Khan played which of the following musical instruments?",
+    "opts": [
+      "Sarod",
+      "Santoor",
+      "Tabla",
+      "Sarangi"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Sarangi)."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "Transition elements are the elements that are found in Groups 3-12 of the modern periodic table, that constitute the _____.",
+    "opts": [
+      "d-block",
+      "s-block",
+      "p-block",
+      "f-block"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (d-block)."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "A small object is placed on the focus on the left side of a convex lens. Where will be the image formed?",
+    "opts": [
+      "At the centre on the right side of the lens.",
+      "At infinity on the left side of the lens.",
+      "At infinity on the right side of the lens.",
+      "At the focus on the right side of the lens."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (At infinity on the right side of the lens.)."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "One of the greatest of Chola ruler Rajaraja I ruled from 985 AD to ______.",
+    "opts": [
+      "1015 AD",
+      "1017 AD",
+      "1014 AD",
+      "1018 AD"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (1014 AD)."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "Who asked James Rennel to prepare the map of Hindustan?",
+    "opts": [
+      "Lord Ripen",
+      "Warren Hastings",
+      "Lord Dalhousie",
+      "Robert Clive"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Robert Clive)."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "Who among the following is appointed as the new Chairman of Pension Fund Regulatory and Development Authority (PFRDA) in March 2023?",
+    "opts": [
+      "Supratim Bandopadhyay",
+      "Shasikanta Das",
+      "Mamta Shankar",
+      "Deepak Mohanty"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Deepak Mohanty)."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "Indian National Army was formed in which of the following countries?",
+    "opts": [
+      "Singapore",
+      "Germany",
+      "London",
+      "Japan"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Singapore)."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "Match the following neighbouring countries with their official languages correctly.",
+    "opts": [
+      "1-c, 2-a, 3-b, 4-d",
+      "1-c, 2-a, 3-d, 4-b",
+      "1-c, 2-d, 3-a, 4-b",
+      "1-a, 2-c, 3-d, 4-b"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (1-c, 2-a, 3-d, 4-b)."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "Which Article in the fundamental duty applies, when a construction worker takes his 8-year son to the site rather than sending him to school?",
+    "opts": [
+      "Article 51A (h)",
+      "Article 51A (k)",
+      "Article 51A (j)",
+      "Article 51A (i)"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Article 51A (k))."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "Exfoliation is a form of _________.",
+    "opts": [
+      "physical weathering",
+      "chemical weathering",
+      "mass wasting",
+      "biochemical weathering"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (physical weathering)."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "Which Bill was passed by the Parliament, in July 2021, to help in the availability of working capital for the micro, small and medium enterprises sector?",
+    "opts": [
+      "The Essential Commodities (Amendment) Bill, 2020",
+      "The Minerals Laws (Amendment) Bill, 2020",
+      "The Factoring Regulation (Amendment) Bill, 2021",
+      "The Insolvency and Bankruptcy Code (Amendment) Bill, 2021"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (The Factoring Regulation (Amendment) Bill, 2021)."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "Identify the structural formula for magnesium hydroxide.",
+    "opts": [
+      "MgOH",
+      "MgO2",
+      "Mg2H2",
+      "Mg(OH)2"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Mg(OH)2)."
+  },
+  {
+    "n": 51,
+    "sec": "General Awareness",
+    "q": "The following table indicates the number of students studying in three subjects in four colleges. What is the ratio of the total number of students studying in the Physics to that of studying in Mathematics in all four colleges taken together?\n[[IMG:data/figs/fig_fdebcc9c7dd2.webp]]",
+    "opts": [
+      "781 : 585",
+      "775 : 601",
+      "576 : 731",
+      "776 : 603"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (776 : 603)."
+  },
+  {
+    "n": 52,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_2297a9d83ad6.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_006f9542111e.webp]]",
+      "[[IMG:data/figs/fig_41e33484bc45.webp]]",
+      "[[IMG:data/figs/fig_68ace9388695.webp]]",
+      "[[IMG:data/figs/fig_687624e8abef.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 53,
+    "sec": "General Awareness",
+    "q": "The given pie-chart shows the percentage distribution of runs scored by a batsman in a test innings. Study the chart and answer the question that follows. If the batsman has scored a total of 440 runs, how many runs did he score by hitting fours?",
+    "opts": [
+      "88",
+      "172",
+      "224",
+      "132"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (132)."
+  },
+  {
+    "n": 54,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_fa7ad6766196.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_5c0e0aa01cba.webp]]",
+      "[[IMG:data/figs/sopt_30fe309172b7.webp]]",
+      "[[IMG:data/figs/fig_faac364e11a0.webp]]",
+      "[[IMG:data/figs/fig_35c90d5a8738.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 55,
+    "sec": "General Awareness",
+    "q": "What is the volume in cubic units of a cylinder with a height equal to the diameter and a radius is 4 units?",
+    "opts": [
+      "[[IMG:data/figs/fig_3482ed3df366.webp]]",
+      "[Figure Option B]",
+      "[[IMG:data/figs/fig_b8a215939cd8.webp]]",
+      "[[IMG:data/figs/fig_b7b217dbbc0f.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 56,
+    "sec": "General Awareness",
+    "q": "A trader owes a merchant ₹9,810 due in 1 year, but the trader wants to settle the account after 6 months. If the rate of simple interest is 9% per annum, how much cash (in ₹) should he pay?",
+    "opts": [
+      "9,550",
+      "9,450",
+      "9,540",
+      "9,405"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (9,405)."
+  },
+  {
+    "n": 57,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_1085ba993c0c.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_8610991c9ed3.webp]]",
+      "[[IMG:data/figs/fig_d82682e1f5fc.webp]]",
+      "[[IMG:data/figs/fig_ba871a95fdee.webp]]",
+      "[[IMG:data/figs/fig_4bf6b8253816.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 58,
+    "sec": "General Awareness",
+    "q": "A circle's centre is connected to its 50 cm long chord by a perpendicular that is 21 cm long. Find the circle's radius.",
+    "opts": [
+      "[[IMG:data/figs/fig_58794affb210.webp]]",
+      "[[IMG:data/figs/fig_a9881c6d8d0f.webp]]",
+      "[[IMG:data/figs/fig_b1b3871bd2c9.webp]]",
+      "[[IMG:data/figs/fig_79af91b72561.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 59,
+    "sec": "General Awareness",
+    "q": "The radius of the circle is 8 cm. The distance of a point lying outside the circle from the centre is 17 cm. The length of the tangent drawn from the outside point to the circle is:",
+    "opts": [
+      "18 cm",
+      "15 cm",
+      "16 cm",
+      "19 cm"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (15 cm)."
+  },
+  {
+    "n": 60,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_83500007b2f7.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_b3d880ca0f76.webp]]",
+      "[[IMG:data/figs/fig_d579b82de169.webp]]",
+      "[[IMG:data/figs/fig_adb632d08481.webp]]",
+      "[[IMG:data/figs/fig_7fd026fdf870.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 61,
+    "sec": "General Awareness",
+    "q": "If , then find the value of",
+    "opts": [
+      "[[IMG:data/figs/sopt_fb45f208f6db.webp]]",
+      "[[IMG:data/figs/sopt_7ac9421906eb.webp]]",
+      "[[IMG:data/figs/sopt_4c6cc71a9bdf.webp]]",
+      "[[IMG:data/figs/sopt_d808a8942175.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 62,
+    "sec": "General Awareness",
+    "q": "The given table shows the number of runs scored in IPL matches by four Indian batsmen in a particular year. What is the total number of runs scored by all four batsmen?\n[[IMG:data/figs/fig_43e140acf727.webp]]",
+    "opts": [
+      "3270",
+      "2900",
+      "3760",
+      "3300"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (3270)."
+  },
+  {
+    "n": 63,
+    "sec": "General Awareness",
+    "q": "2 varieties of tea powders worth ₹250/kg and ₹300/kg are mixed with a third variety of tea powder in the ratio 1 : 1 : 2. If the mixture is worth ₹350/kg, find the price of the third variety tea powder.",
+    "opts": [
+      "₹450/kg",
+      "₹400/kg",
+      "₹425/kg",
+      "₹500/kg"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (₹425/kg)."
+  },
+  {
+    "n": 64,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_65f19190691e.webp]]",
+    "opts": [
+      "[[IMG:data/figs/sopt_02b5ecb8b479.webp]]",
+      "[[IMG:data/figs/sopt_24fa709d6e11.webp]]",
+      "[[IMG:data/figs/sopt_981d58b9cc5c.webp]]",
+      "[[IMG:data/figs/sopt_76c7b4337a92.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 65,
+    "sec": "General Awareness",
+    "q": "A discount series of 10% and 16% on an invoice is the same as a single discount of:",
+    "opts": [
+      "24.4%",
+      "22.4%",
+      "21.4%",
+      "23.4%"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (24.4%)."
+  },
+  {
+    "n": 66,
+    "sec": "General Awareness",
+    "q": "ABC is an equilateral triangle. P, Q and R are the mid-points of sides AB, BC and CA, respectively. If the length of the side of the triangle ABC is 11 cm, then the area of is:",
+    "opts": [
+      "[[IMG:data/figs/fig_60d2a56fdb8e.webp]]",
+      "[[IMG:data/figs/fig_dbca7248f64c.webp]]",
+      "[[IMG:data/figs/fig_4d24cb14519d.webp]]",
+      "[[IMG:data/figs/fig_13de78c9f524.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 67,
+    "sec": "General Awareness",
+    "q": "P and Q start running in opposite directions on a circular track from the same point. If their speeds are 10 m/s and 8 m/s, respectively, then after what time will they meet if the length of the track is 1620 m?",
+    "opts": [
+      "110 seconds",
+      "70 seconds",
+      "120 seconds",
+      "90 seconds"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (90 seconds)."
+  },
+  {
+    "n": 68,
+    "sec": "General Awareness",
+    "q": "Simplify",
+    "opts": [
+      "[[IMG:data/figs/fig_ba53acd7aafa.webp]]",
+      "[[IMG:data/figs/fig_d0091e9cbeae.webp]]",
+      "[[IMG:data/figs/fig_25fbdc848d3e.webp]]",
+      "[[IMG:data/figs/fig_18fa0c07d7a6.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 69,
+    "sec": "General Awareness",
+    "q": "Two different quantities of the same solution having ingredients A and B are stored in two different containers. In the first container, there are 252 litre of A and 441 litre of B. In the second container, the total quantity of the solution was 1188 litre. How much of the solution in the second container was made up of ingredient B?",
+    "opts": [
+      "765 litre",
+      "756 litre",
+      "752 litre",
+      "760 litre"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (756 litre)."
+  },
+  {
+    "n": 70,
+    "sec": "General Awareness",
+    "q": "P and Q are two fixed points 10 cm apart, and R is a point on PQ such that PR = 6 cm. By what percentage is the length of QR decreased when the length of PR is increased by 5%?",
+    "opts": [
+      "8.5%",
+      "7.5%",
+      "7%",
+      "8%"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (7.5%)."
+  },
+  {
+    "n": 71,
+    "sec": "General Awareness",
+    "q": "The given graph represents the data on the ages of various children. Study the given graph and answer the question that follows. What is the difference between the mean and mode of the ages?\n[[IMG:data/figs/fig_a51a9464fd7e.webp]]",
+    "opts": [
+      "2",
+      "0.5",
+      "1",
+      "0"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (0)."
+  },
+  {
+    "n": 72,
+    "sec": "General Awareness",
+    "q": "Ramesh sells rice at ₹36 per kg, which he purchased for ₹30 per kg. Moreover, he gives only 800 g of rice instead of 1 kg while selling. Find the actual profit percentage of Ramesh.",
+    "opts": [
+      "[[IMG:data/figs/sopt_c712de94df48.webp]]",
+      "[[IMG:data/figs/fig_a989ad7643f2.webp]]",
+      "[[IMG:data/figs/sopt_01b8bbe0d1b9.webp]]",
+      "[[IMG:data/figs/fig_3f2dfe4c0aba.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 73,
+    "sec": "General Awareness",
+    "q": "Which digits should come in the place of x and y, respectively, if the number 62684xy is divisible by both 8 and 5?",
+    "opts": [
+      "5 and 0",
+      "4 and 0",
+      "2 and 0",
+      "0 and 5"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (4 and 0)."
+  },
+  {
+    "n": 74,
+    "sec": "General Awareness",
+    "q": "For which of the following values of a and b do the given equations, have NO solution? x - ay = 2 - a (1 - a)x + 6y = a + b",
+    "opts": [
+      "a = -3,b $\\ne$ 1",
+      "a = 3,b $\\ne$-1",
+      "a = -3,b $\\ne$ -1",
+      "a = 3,b $\\ne$ 1"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (a = 3,b $\\ne$-1)."
+  },
+  {
+    "n": 75,
+    "sec": "English",
+    "q": "Parts of the following sentence have been given as options. Select the option that contains an error. I have the hundred reasons to not attend the meeting tomorrow.",
+    "opts": [
+      "I have the hundred reasons",
+      "the meeting",
+      "tomorrow",
+      "to not attend"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (I have the hundred reasons)."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the word in brackets to fill in the blank. Sheila ________ (failed) all her classes.",
+    "opts": [
+      "passed",
+      "flunked",
+      "fizzled",
+      "flopped"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (passed)."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the underlined idiom.\nAll his friends admired him because he was a __straight shooter__.",
+    "opts": [
+      "Excellent shooter",
+      "Complicated and confusing person",
+      "Miserly and pessimistic individual",
+      "A thoroughly upright straightforward person"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (A thoroughly upright straightforward person)."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. a large, flat area surrounded by seats used for sports or entertainment",
+    "opts": [
+      "Senate",
+      "Arena",
+      "Department",
+      "Garden"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Arena)."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. After I retire, I started a second career / as a writer and published several books / which allowed me to share my stories / and insights with a wider audience.",
+    "opts": [
+      "and insights with a wider audience",
+      "After I retire, I started a second career",
+      "as a writer and published several books",
+      "which allowed me to share my stories"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (After I retire, I started a second career)."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Celebrate",
+    "opts": [
+      "Daunt",
+      "Rejoice",
+      "Bitch",
+      "Assure"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Rejoice)."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Select the most appropriate homophone to fill in the blank. The ____________ was decorated with candles and chocolates everywhere.",
+    "opts": [
+      "flour",
+      "flower",
+      "floor",
+      "flor"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (floor)."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word",
+    "opts": [
+      "Tangiable",
+      "Terracotta",
+      "Tertial",
+      "Terracide"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Tangiable)."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Occurence",
+      "Harassment",
+      "Supersede",
+      "Exaggerate"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Occurence)."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the word in the brackets to fill in the blank. She ________ the target by an inch and lost the gold medal. [hit]",
+    "opts": [
+      "touched",
+      "bashed",
+      "missed",
+      "cleaned"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (missed)."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. A period of ten years",
+    "opts": [
+      "Century",
+      "Decade",
+      "Biennium",
+      "lustrum"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Decade)."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the underlined idiom.\nMy uncle lives in New York, so I only see him __once in a blue moon__.",
+    "opts": [
+      "Not very often",
+      "Monthly",
+      "Weekly",
+      "Very often"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Not very often)."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. One who eats a lot",
+    "opts": [
+      "Chauffeur",
+      "Steward",
+      "Glutton",
+      "Chef"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Glutton)."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word.\nI was __happy__ to know that Sheila passed her final exams.",
+    "opts": [
+      "Sad",
+      "Joyful",
+      "upbeat",
+      "Excited"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Sad)."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Select the most appropriate synonym for the underlined word in the given sentence.\nOne of Ram’s __leisure__ activities is tennis.",
+    "opts": [
+      "Main",
+      "Lead",
+      "Languish",
+      "Recreation"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Recreation)."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Select the most appropriate option to substitute the underlined word segment in the given sentence.\nThe wedding was __put on__ until January.",
+    "opts": [
+      "put in",
+      "put off",
+      "put down",
+      "put up"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (put off)."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. The children have made the box.",
+    "opts": [
+      "The box is being made by the children.",
+      "Children had made the box.",
+      "The box had been made by the children.",
+      "The box has been made by the children."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (The box has been made by the children.)."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "Parts of a sentence are given below in jumbled order. Arrange the parts in the correct order to form a meaningful sentence. A. The upper part of the river B. Continuous rain on C. Week, there had been D. During the previous",
+    "opts": [
+      "DBAC",
+      "DCBA",
+      "ADCB",
+      "ABCD"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (DCBA)."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. They are organising a concert for charity.",
+    "opts": [
+      "A concert is being organised by them for charity.",
+      "They are organising a charity concert.",
+      "They are being organised a concert for charity.",
+      "A concert for charity is organising by them."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (A concert is being organised by them for charity.)."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Given below are four jumbled sentences. Select the option that gives their correct logical sequence. A. When we connect this design with a wire, electricity flows. B. These metal strips were put in a sulphuric acid solution. C. He made two strips of different metals. D. Alessandro Volta discovered electric battery.",
+    "opts": [
+      "CBDA",
+      "DCBA",
+      "BCDA",
+      "ACDB"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (DCBA)."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nEarthquake is the **(1)________** breaking and displacement of substantial portions of the earth's outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides **(2)________** by earthquakes can cause significant destruction and loss of life. Tsunamis are a **(3)________** of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many **(4)________** and injuries are caused by falling debris and the fall of structures. The **(5)________** of an earthquake relies on how much and how far rock cracks and shifts.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "innovative",
+      "expansive",
+      "deliberate",
+      "abrupt"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (abrupt)."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nEarthquake is the **(1)________** breaking and displacement of substantial portions of the earth's outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides **(2)________** by earthquakes can cause significant destruction and loss of life. Tsunamis are a **(3)________** of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many **(4)________** and injuries are caused by falling debris and the fall of structures. The **(5)________** of an earthquake relies on how much and how far rock cracks and shifts.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "triggered",
+      "subdued",
+      "blocked",
+      "prevented"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (triggered)."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nEarthquake is the **(1)________** breaking and displacement of substantial portions of the earth's outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides **(2)________** by earthquakes can cause significant destruction and loss of life. Tsunamis are a **(3)________** of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many **(4)________** and injuries are caused by falling debris and the fall of structures. The **(5)________** of an earthquake relies on how much and how far rock cracks and shifts.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "interruption",
+      "arrest",
+      "disorder",
+      "succession"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (succession)."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nEarthquake is the **(1)________** breaking and displacement of substantial portions of the earth's outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides **(2)________** by earthquakes can cause significant destruction and loss of life. Tsunamis are a **(3)________** of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many **(4)________** and injuries are caused by falling debris and the fall of structures. The **(5)________** of an earthquake relies on how much and how far rock cracks and shifts.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "survival",
+      "fatalities",
+      "durability",
+      "viability"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (fatalities)."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nEarthquake is the **(1)________** breaking and displacement of substantial portions of the earth's outer rocky crust. During an earthquake, rock disturbances can cause rivers to change their flow. Landslides **(2)________** by earthquakes can cause significant destruction and loss of life. Tsunamis are a **(3)________** of damaging waves caused by large earthquakes that occur under the ocean. Earthquakes rarely directly kill anyone. Many **(4)________** and injuries are caused by falling debris and the fall of structures. The **(5)________** of an earthquake relies on how much and how far rock cracks and shifts.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "depth",
+      "corpse",
+      "discipline",
+      "magnitude"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (magnitude)."
+  }
+]

@@ -1,0 +1,1303 @@
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘TURKEY’ is written as ‘76911525’. How will ‘BREATH’ be written in that language?",
+    "opts": [
+      "218526208",
+      "259221208",
+      "259221197",
+      "251841208"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (259221208)."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster. PDK : QFN :: SJQ : ?",
+    "opts": [
+      "TLT",
+      "TMS",
+      "ULS",
+      "UNT"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (TLT)."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "Select the number from among the given options that can replace the question mark (?) in the following series. 45, 68, 99, ?, 187, 246, 313",
+    "opts": [
+      "117",
+      "105",
+      "166",
+      "140"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (140)."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "Study the given matrix carefully and select the number from among the given options that can replace the question mark (?) in it. 6 18 42 5 15 ? 7 36 61",
+    "opts": [
+      "53",
+      "45",
+      "30",
+      "25"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (30)."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_f5f3ed09d075.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_f7c950ebdc66.webp]]",
+      "[[IMG:data/figs/fig_def0b1eea944.webp]]",
+      "[[IMG:data/figs/fig_6facb25d93f9.webp]]",
+      "[[IMG:data/figs/fig_c53e9b4519f0.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_eeec99c98dc3.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_69ab3e9218fc.webp]]",
+      "[[IMG:data/figs/fig_2cb4ab3fd2c2.webp]]",
+      "[[IMG:data/figs/fig_37f537bca5d8.webp]]",
+      "[[IMG:data/figs/fig_3976959b6a1f.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "If ‘A’ denotes ‘addition’, ‘B’ denotes ‘multiplication’, ‘C’ denotes ‘subtraction’ and ‘D’ denotes ‘division’, then what will be the value of the following expression? 8 B (4 A 5) C (99 A 27) D 14 A 5 B (112 D 16)",
+    "opts": [
+      "98",
+      "107",
+      "85",
+      "116"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (98)."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'do or die' is written as 'su ru ko', 'let us do it' is written as 'ko mo yo zu' and 'this or that' is written as 'ga tu ru'. How will 'die' be written in that language?",
+    "opts": [
+      "ru",
+      "ku",
+      "ko",
+      "su"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (su)."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "‘A % B’ means ‘A is the sister of B’. ‘A $ B’ means ‘A is the brother of B’. ‘A @ B’ means ‘A is the son of B’. ‘A & B’ means ‘A is the mother of B’. If ‘R % T & Z $ S @ V @ C % Y’, then which of the following statements is NOT correct?",
+    "opts": [
+      "C is the paternal grandmother of Z.",
+      "T is the daughter of C.",
+      "V is the father of Z.",
+      "T is the mother of S."
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (T is the daughter of C.)."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "If 90% of a number is 621, what will be 50% of 20% of that number?",
+    "opts": [
+      "74",
+      "54",
+      "69",
+      "79"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (69)."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘SANCTION’ is written as ‘TZOBUHPM’. How will ‘TELEVISE’ be written in that language?",
+    "opts": [
+      "SFKGUHRD",
+      "UDNDWGTF",
+      "UDMDWHTD",
+      "UDMDUHTF"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (UDMDWHTD)."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "Six houses, A, B, C, D, E and F, are situated in a colony. D is 60 m south of E. F is 40 m south of B. A is 30 m north of E. F is 50 m east of A. C is 50 m west of B. Find the location of C with reference to A.",
+    "opts": [
+      "40 m south",
+      "30 m east",
+      "50 m north",
+      "40 m north"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (40 m north)."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "Select the number from among the given options that can replace the question mark (?) in the following series. 17, 16, 32, 29, 116, ?",
+    "opts": [
+      "81",
+      "121",
+      "111",
+      "71"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (111)."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "Four letter-clusters have been given, out of which three are alike in some manner and one is different. Select the one that is different.",
+    "opts": [
+      "EPA",
+      "UFQ",
+      "RCN",
+      "YJB"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (YJB)."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series. KMTC, EVOM, OQXG, IZSQ, ?",
+    "opts": [
+      "TVBK",
+      "SVCK",
+      "SUBK",
+      "SUCL"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (SUBK)."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "Select the option in which the two numbers are related in the same way as are the two numbers of the following number- pair. 14 : 450",
+    "opts": [
+      "30 : 902",
+      "22 : 490",
+      "31 : 961",
+      "18 : 722"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (18 : 722)."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_e659887ca5c9.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_b078798a74d0.webp]]",
+      "[[IMG:data/figs/fig_2f312dd1164e.webp]]",
+      "[[IMG:data/figs/fig_456890da4357.webp]]",
+      "[[IMG:data/figs/fig_1634f0ccbdbe.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "Which two signs should be interchanged to make the given equation correct? 32 + 24 × 4 ÷ 16 – 64 = 90",
+    "opts": [
+      "+ and ×",
+      "÷ and +",
+      "+ and –",
+      "÷ and ×"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (+ and –)."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_3cdbb5719e53.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_a618568df36e.webp]]",
+      "[[IMG:data/figs/fig_68d571b0da56.webp]]",
+      "[[IMG:data/figs/fig_82deedf1daa3.webp]]",
+      "[[IMG:data/figs/fig_a426131e9f56.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_856792669450.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_27078c29a886.webp]]",
+      "[[IMG:data/figs/fig_36ebdd85b8f4.webp]]",
+      "[[IMG:data/figs/fig_653c8f038d9d.webp]]",
+      "[[IMG:data/figs/fig_c153f94762bb.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_5dc15858703b.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_1f9b6790d028.webp]]",
+      "[[IMG:data/figs/fig_4a88691c57ae.webp]]",
+      "[[IMG:data/figs/fig_207275caced6.webp]]",
+      "[[IMG:data/figs/fig_80dc0a405a8b.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "Select the correct option that indicates the arrangement of the given words in the order in which they appear in an English dictionary. 1. Junketeered 2. Junction 3. Junketers 4. Junketeering 5. Junctures",
+    "opts": [
+      "2, 5, 4, 3, 1",
+      "2, 5, 1, 4, 3",
+      "2, 5, 3, 1, 4",
+      "1, 4, 2, 3, 5"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (2, 5, 1, 4, 3)."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_adace2780d02.webp]]",
+    "opts": [
+      "[[IMG:data/figs/sopt_6aafa9b7a710.webp]]",
+      "[[IMG:data/figs/sopt_cd9fa8bbb3cd.webp]]",
+      "[[IMG:data/figs/sopt_196fd97f8ca3.webp]]",
+      "[[IMG:data/figs/sopt_c0a6a486a5d0.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements: Some printers are coolers. No cooler is a telephone. All machines are telephones. Conclusions: I. Some printers are machines. II. No machine is a cooler.",
+    "opts": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Both the conclusions follow"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Only conclusion II follows)."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "Select the combination of letters that when sequentially placed in the blanks of the given series, will complete the series. S P _ _ _ P S T S _ _ _ S P S _",
+    "opts": [
+      "T S S P T S S",
+      "P S T S P T T",
+      "P S S P P S S",
+      "S T S P S T T"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (S T S P S T T)."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "In which of the following Indian states will you find the Buxa Fort?",
+    "opts": [
+      "West Bengal",
+      "Tamil Nadu",
+      "Karnataka",
+      "Odisha"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (West Bengal)."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "Odisha has set ______ as the target year for providing 100% functional household tap water connections in every rural household.",
+    "opts": [
+      "2022–23",
+      "2024–25",
+      "2025–26",
+      "2023–24"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (2023–24)."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "Which bank is referred to as ‘The lender of last resort’?",
+    "opts": [
+      "World Bank",
+      "State Bank",
+      "Dena Bank",
+      "Central Bank"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Central Bank)."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "Which of the following cities will be known as ‘the sports city of India’ from February 2021?",
+    "opts": [
+      "Gurugram",
+      "Ahmedabad",
+      "Hyderabad",
+      "Bengaluru"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Ahmedabad)."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "Justice NV Ramana, appointed as the 48th Chief Justice of India, hails from which of the following states?",
+    "opts": [
+      "Maharashtra",
+      "Karnataka",
+      "Andhra Pradesh",
+      "Kerala"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Andhra Pradesh)."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "The efforts of Siddhendra Yogi have brought glory to the dance form called ______.",
+    "opts": [
+      "Kuchipudi",
+      "Mohiniyattam",
+      "Kathakali",
+      "Bharatanatyam"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Kuchipudi)."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "The idea of having a provision for a Bicameral Parliament in the Constitution of India was borrowed from the ______ Constitution.",
+    "opts": [
+      "Canadian",
+      "British",
+      "Irish",
+      "French"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (British)."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "The Right of Children to Free and Compulsory Education Act 2009 is an Act of Parliament which came into force in:",
+    "opts": [
+      "2009",
+      "2010",
+      "2011",
+      "2012"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (2010)."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "A ______ tank is an underground chamber made of concrete, fiberglass, or plastic through which domestic wastewater (sewage) flows for basic treatment.",
+    "opts": [
+      "septic",
+      "soap",
+      "pressure",
+      "flush"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (septic)."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "______ was conferred the honorary rank of General of the Nepali Army in November 2020.",
+    "opts": [
+      "General Bipin Rawat",
+      "Admiral Karambir Singh",
+      "Air Chief Marshal RKS Bhadauria",
+      "General MM Naravane"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (General MM Naravane)."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "As per the Union Budget 2021-22, the government plans to continue on the path of fiscal consolidation, achieving a fiscal deficit level below 4.5% of GDP by ______.",
+    "opts": [
+      "2025-26",
+      "2022-23",
+      "2023-24",
+      "2024-25"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (2025-26)."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "Why is water fluoridation, which is the controlled adjustment of fluoride to public water supply, done?",
+    "opts": [
+      "To prevent tooth decay",
+      "To prevent eye disease",
+      "To prevent vitamin deficiency",
+      "To prevent bone disease"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (To prevent tooth decay)."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "Who among the following is the author of the book ‘Social Harmony’?",
+    "opts": [
+      "Narendra Modi",
+      "HD Deve Gowda",
+      "Manmohan Singh",
+      "PV Narsimha Rao"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Narendra Modi)."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "The number of deaths during the first 28 completed days of life per 1000 live births in a given year or period is defined as ______.",
+    "opts": [
+      "neonatal mortality rate",
+      "age-specific mortality rate",
+      "crude mortality rate",
+      "infant mortality rate"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (neonatal mortality rate)."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "Splashing the mud and racing across the fields, the roaring buffalos raced by a man are typical sights for which of the following festivals of Karnataka?",
+    "opts": [
+      "Karaga",
+      "Mahamastakabhisheka",
+      "Kambala",
+      "Pattadakal"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Kambala)."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "Which two kings fought in the Battle of Hydaspes?",
+    "opts": [
+      "Chandragupta and Dhana Nanda",
+      "Ashoka and Mahapadmanabha",
+      "Alexander and Porus",
+      "Mihirakula and Yasodharman"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Alexander and Porus)."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "The pilgrimage sites of Nasik, Triyambak and Bhadrachalam lie on the banks of which of the following rivers?",
+    "opts": [
+      "Krishna",
+      "Godavari",
+      "Narmada",
+      "Brahmaputra"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Godavari)."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "Under which of the following rulers did Delhi first became a capital?",
+    "opts": [
+      "Tomara Rajputs",
+      "Khilji Dynasty",
+      "Iltutmish Dynasty",
+      "Chauhans of Ajmer"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Tomara Rajputs)."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "Poor sanitation conditions may NOT be the likely reason behind which of the following diseases/conditions?",
+    "opts": [
+      "Cholera",
+      "Arthritis",
+      "Typhoid",
+      "Polio"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Arthritis)."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "As per the Economic Survey 2020–21, net FPI (Foreign Portfolio Investment) recorded an all-time monthly high of US₹9.8 billion in ______.",
+    "opts": [
+      "November 2020",
+      "September 2020",
+      "December 2020",
+      "October 2020"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (November 2020)."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "Which of the following statements is/are correct regarding the mountains? I- Mountains may be arranged in a line known as range. II-The Aravali range in India is one of the oldest fold mountain systems in the world. III- Mt. Kilimanjaro in South America is an example of Volcanic Mountain",
+    "opts": [
+      "Only II",
+      "I, II and III",
+      "Only I and II",
+      "Only I"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Only I and II)."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "______ is the first woman hockey player to receive the Rajiv Gandhi Khel Ratna Award.",
+    "opts": [
+      "Sharmila Devi",
+      "Vandana Katariya",
+      "Nikki Pradhan",
+      "Rani Rampal"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Rani Rampal)."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "______ refers to a sanitation system in which toilets collect human excreta in sealable, removable cartridges that are transported to treatment facilities.",
+    "opts": [
+      "Container-Based sanitation",
+      "Dry sanitation",
+      "Community-led total sanitation",
+      "Ecological sanitation"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Container-Based sanitation)."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "How many female members were part of the Constituent Assembly that framed the Constitution of India?",
+    "opts": [
+      "10",
+      "14",
+      "12",
+      "15"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (15)."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "Which of the following is an example of monosaccharides? A. Fructose B. Sucrose C. Starch D. Glucose",
+    "opts": [
+      "Both A and D",
+      "Only C",
+      "Only B",
+      "Both B and C"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Both A and D)."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_c8ad0903a8d9.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_e4bf6a96ffb9.webp]]",
+      "[[IMG:data/figs/fig_53f98f687df4.webp]]",
+      "[[IMG:data/figs/fig_a6dbc130912e.webp]]",
+      "[[IMG:data/figs/fig_f764e65ffc45.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_63bd1acfecd9.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_c9289fbe2350.webp]]",
+      "[[IMG:data/figs/fig_be0fc519df1b.webp]]",
+      "[[IMG:data/figs/fig_bbb9bfa2930f.webp]]",
+      "[[IMG:data/figs/fig_79e5ee3623bb.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_ff80eb1e0f77.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_ab56dcdb2969.webp]]",
+      "[[IMG:data/figs/fig_bc43cf1012a3.webp]]",
+      "[[IMG:data/figs/fig_84dce6a7c0b2.webp]]",
+      "[[IMG:data/figs/fig_61a20c614fec.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_3771ee7e3caf.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_9a6f7abba935.webp]]",
+      "[[IMG:data/figs/fig_53f98f687df4.webp]]",
+      "[[IMG:data/figs/fig_d2fcff4b948a.webp]]",
+      "[[IMG:data/figs/fig_59523f487344.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "[Official SSC Discrepancy Question — Q.5 (Quant)]",
+    "opts": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "ans": 0,
+    "bonus": true,
+    "exp": "Official SSC Notice: Discrepancy was found in this question/answer key. SSC officially awarded Full Bonus Marks to all candidates in this shift (automatically credited in your score)."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_d31b7ee6e76b.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_767cfadc848c.webp]]",
+      "[[IMG:data/figs/fig_12361b0041fd.webp]]",
+      "[[IMG:data/figs/fig_8532fbb6a93b.webp]]",
+      "[[IMG:data/figs/fig_33d051b7c809.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_9074e80f924d.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_688917b4223f.webp]]",
+      "[[IMG:data/figs/fig_78bd815ec3c4.webp]]",
+      "[[IMG:data/figs/fig_5cff43c4ff54.webp]]",
+      "[[IMG:data/figs/fig_5eab98b4a5ab.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_92e7f5b077fb.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_097b82faecf1.webp]]",
+      "[[IMG:data/figs/fig_921f250be5a6.webp]]",
+      "[[IMG:data/figs/fig_5cff43c4ff54.webp]]",
+      "[[IMG:data/figs/fig_af8eafc26af5.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_dee53c3f9688.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_9c4368f60481.webp]]",
+      "[[IMG:data/figs/fig_133fcf491a2c.webp]]",
+      "[[IMG:data/figs/fig_2e24475e56d9.webp]]",
+      "[[IMG:data/figs/fig_26d0ac93ab5a.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_d4db58622fa6.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_068b11ced2ec.webp]]",
+      "[[IMG:data/figs/fig_79b0667b6399.webp]]",
+      "[[IMG:data/figs/fig_649d475eee79.webp]]",
+      "[[IMG:data/figs/fig_9e1b27855edc.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_373cc4262f5e.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_106176d5daff.webp]]",
+      "[[IMG:data/figs/fig_5c7e0cdd3039.webp]]",
+      "[[IMG:data/figs/fig_0b7dbcf432a9.webp]]",
+      "[[IMG:data/figs/fig_3498fe695b84.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_498ef5653907.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_1b689e7754cb.webp]]",
+      "[[IMG:data/figs/fig_774c38cfe7d9.webp]]",
+      "[[IMG:data/figs/fig_cb8128bb55ab.webp]]",
+      "[[IMG:data/figs/fig_1c008aba1d6e.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_a2be3415a5b0.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_1b689e7754cb.webp]]",
+      "[[IMG:data/figs/fig_774c38cfe7d9.webp]]",
+      "[[IMG:data/figs/fig_cb8128bb55ab.webp]]",
+      "[[IMG:data/figs/fig_1c008aba1d6e.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_0ca483837e92.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_a6dbc130912e.webp]]",
+      "[[IMG:data/figs/fig_e4bf6a96ffb9.webp]]",
+      "[[IMG:data/figs/fig_c905fc2bffba.webp]]",
+      "[[IMG:data/figs/fig_825ed0edc7d2.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_425388549410.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_f1ab12ec1ae2.webp]]",
+      "[[IMG:data/figs/fig_be09a8f4abbf.webp]]",
+      "[[IMG:data/figs/fig_236a437b9950.webp]]",
+      "[[IMG:data/figs/fig_ab42bb06fe53.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_536507601edd.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_9ae3bef41280.webp]]",
+      "[[IMG:data/figs/fig_2612388f7d3e.webp]]",
+      "[[IMG:data/figs/fig_38dbb256a2ad.webp]]",
+      "[[IMG:data/figs/fig_e550fa64cd74.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_c9f270436d9d.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_cb1a609d4e52.webp]]",
+      "[[IMG:data/figs/fig_0515e9e5b6c0.webp]]",
+      "[[IMG:data/figs/fig_806e633a6d04.webp]]",
+      "[[IMG:data/figs/fig_32794bf3afee.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_38e7cca8d315.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_0b1ef62a6b7a.webp]]",
+      "[[IMG:data/figs/fig_306132df23e0.webp]]",
+      "[[IMG:data/figs/fig_e8eb718b95d0.webp]]",
+      "[[IMG:data/figs/fig_101cd8ba679a.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_0b398f7e28b3.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_f8e85e5674c8.webp]]",
+      "[[IMG:data/figs/fig_a80ba78fca08.webp]]",
+      "[[IMG:data/figs/fig_0b3ff37e2bde.webp]]",
+      "[[IMG:data/figs/fig_25313017169e.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_50739e4f7b2b.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_c23454259a7f.webp]]",
+      "[[IMG:data/figs/fig_991c91bd12d8.webp]]",
+      "[[IMG:data/figs/fig_e6c0c73c9924.webp]]",
+      "[[IMG:data/figs/fig_18bd8be07378.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_eb9537b40476.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_ed887d98b2eb.webp]]",
+      "[[IMG:data/figs/fig_4e5fa0050b9e.webp]]",
+      "[[IMG:data/figs/fig_ca82d4ef8d5a.webp]]",
+      "[[IMG:data/figs/fig_18bd8be07378.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_7cd432e0258c.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_c35efd3cb481.webp]]",
+      "[[IMG:data/figs/fig_91afc9d1c369.webp]]",
+      "[[IMG:data/figs/fig_c32304c184bc.webp]]",
+      "[[IMG:data/figs/fig_98655872d519.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_fdffee291391.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_e1688aeb57de.webp]]",
+      "[[IMG:data/figs/fig_e92d2393b23e.webp]]",
+      "[[IMG:data/figs/fig_c32304c184bc.webp]]",
+      "[[IMG:data/figs/fig_52cb6bd2c3cc.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_e616946a0b95.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_4790665b9e91.webp]]",
+      "[[IMG:data/figs/fig_7a92ea1cfae2.webp]]",
+      "[[IMG:data/figs/fig_020dfa4e0412.webp]]",
+      "[[IMG:data/figs/fig_825cc9dfa883.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_eed69298cb63.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_42c75cfd4c7a.webp]]",
+      "[[IMG:data/figs/fig_b3346691d5fb.webp]]",
+      "[[IMG:data/figs/fig_71c1a49d1855.webp]]",
+      "[[IMG:data/figs/fig_76e63e13ef4d.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. Your name / precedes before mine / in the / admission list.",
+    "opts": [
+      "precedes before mine",
+      "Your name",
+      "admission list",
+      "in the"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (precedes before mine)."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. A sound that cannot be heard",
+    "opts": [
+      "Inedible",
+      "Inaudible",
+      "Audible",
+      "Indelible"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Inaudible)."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in active voice. How many candidates had been interviewed by him before lunch?",
+    "opts": [
+      "How many candidates was he interviewing before lunch?",
+      "How many candidates had he interviewed before lunch?",
+      "How many candidates has he interviewed before lunch?",
+      "How many candidates did he interview before lunch?"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (How many candidates had he interviewed before lunch?)."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. It is not worth / having the trouble / to write to him / as he never replies.",
+    "opts": [
+      "It is not worth",
+      "as he never replies",
+      "having the trouble",
+      "to write to him"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (having the trouble)."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Camaraderie",
+    "opts": [
+      "Dislike",
+      "Amity",
+      "Friendship",
+      "Companionship"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Dislike)."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Given below are four jumbled sentences. Select the option that gives their correct order. A. Our amusements have little zest if we engage in them in solitude. B. Friendship increases happiness and diminishes misery. C. It doubles our joys and divides our grief. D. When we do well, it is delightful to have friends who are pleased with our success.",
+    "opts": [
+      "ABDC",
+      "BCDA",
+      "CBAD",
+      "DACB"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (BCDA)."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in active voice. Trumpets are being blown by the soldiers to announce the victory.",
+    "opts": [
+      "The soldiers blow the trumpets to announce the victory.",
+      "The soldiers are blowing the trumpets to announce the victory.",
+      "The soldiers blew the trumpets to announce the victory.",
+      "The soldiers were blowing the trumpets to announce the victory."
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (The soldiers are blowing the trumpets to announce the victory.)."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. The recently hike / in the price of petroleum products / will hit / household budgets severely.",
+    "opts": [
+      "will hit",
+      "The recently hike",
+      "household budgets severely",
+      "in the price of petroleum products"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (The recently hike)."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. A glass container to keep fish",
+    "opts": [
+      "Vase",
+      "Aquarium",
+      "Beaker",
+      "Atrium"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Aquarium)."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Criticise",
+    "opts": [
+      "Forgive",
+      "Praise",
+      "Disappoint",
+      "Prevent"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Praise)."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nIf there is no need to substitute it, select ‘No substitution required’. The student __apologised the teacher__ for the delay in submitting the assignment.",
+    "opts": [
+      "is apologising the teacher",
+      "has apologised the teacher",
+      "No substitution required",
+      "apologised to the teacher"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (apologised to the teacher)."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Imminent",
+    "opts": [
+      "Impending",
+      "Ignorant",
+      "Distant",
+      "Unyielding"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Impending)."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Select the correctly spelt word.",
+    "opts": [
+      "Cansel",
+      "Prepair",
+      "Recieive",
+      "Weird"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Weird)."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. No sooner did / the child start crying / then the mother / hugged him.",
+    "opts": [
+      "No sooner did",
+      "the child start crying",
+      "then the mother",
+      "hugged him"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (then the mother)."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. Their idea of a holiday ______ at a luxury resort.",
+    "opts": [
+      "is relaxing",
+      "is to relaxing",
+      "is relax",
+      "is relaxed"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (is relaxing)."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "Select the option that gives the most appropriate meaning of the underlined idiom.\nIt is good to __take into account__ all the important factors before making a decision.",
+    "opts": [
+      "consider",
+      "select",
+      "leave",
+      "control"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (consider)."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in indirect speech. She said, “The stars are shining brightly tonight.”",
+    "opts": [
+      "She asked if the stars were shining brightly that night.",
+      "She said the stars were shining brightly tonight.",
+      "She said the stars are shining brightly tonight.",
+      "She said that the stars were shining brightly that night."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (She said that the stars were shining brightly that night.)."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nIf there is no need to substitute it, select ‘No substitution required’. Computer crime __have been in the news since__ the nineteen eighties.",
+    "opts": [
+      "has been in the news from",
+      "No substitution required",
+      "has been on the news since",
+      "has been in the news since"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (has been in the news since)."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Smooth",
+    "opts": [
+      "Flat",
+      "Rough",
+      "Uneven",
+      "Broken"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Flat)."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Select the option that gives the most appropriate meaning of the underlined idiom.\nI am working on too many projects. I think I __have bitten off more than I can chew__.",
+    "opts": [
+      "To find work dull",
+      "To be happy to multitask",
+      "To take on more than one can handle",
+      "Not able to finish work"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (To take on more than one can handle)."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nHow should one read a story to a child? Usually, a personality or character of the story **(1)________** the child’s interest the most. **(2)________**, use different voices **(3)________** each character or act out various **(4)________** from the story, to bring life to those characters. **(5)________** out parts from the story will make story sessions fun and memorable for the kids.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "caught",
+      "catch",
+      "has caught",
+      "catches"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (catches)."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nHow should one read a story to a child? Usually, a personality or character of the story **(1)________** the child’s interest the most. **(2)________**, use different voices **(3)________** each character or act out various **(4)________** from the story, to bring life to those characters. **(5)________** out parts from the story will make story sessions fun and memorable for the kids.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "So",
+      "However",
+      "Either",
+      "Also"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (So)."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nHow should one read a story to a child? Usually, a personality or character of the story **(1)________** the child’s interest the most. **(2)________**, use different voices **(3)________** each character or act out various **(4)________** from the story, to bring life to those characters. **(5)________** out parts from the story will make story sessions fun and memorable for the kids.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "by",
+      "from",
+      "with",
+      "for"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (for)."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nHow should one read a story to a child? Usually, a personality or character of the story **(1)________** the child’s interest the most. **(2)________**, use different voices **(3)________** each character or act out various **(4)________** from the story, to bring life to those characters. **(5)________** out parts from the story will make story sessions fun and memorable for the kids.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "parts",
+      "words",
+      "sheets",
+      "pages"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (parts)."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nHow should one read a story to a child? Usually, a personality or character of the story **(1)________** the child’s interest the most. **(2)________**, use different voices **(3)________** each character or act out various **(4)________** from the story, to bring life to those characters. **(5)________** out parts from the story will make story sessions fun and memorable for the kids.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "Acting",
+      "Telling",
+      "Asking",
+      "Saying"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Acting)."
+  }
+]

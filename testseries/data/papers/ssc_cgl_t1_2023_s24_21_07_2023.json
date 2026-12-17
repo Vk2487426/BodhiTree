@@ -1,0 +1,1302 @@
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "Select the option figure which is embedded in the given figure (rotation is NOT allowed).\n[[IMG:data/figs/fig_648e75403b14.webp]]\n[[IMG:data/figs/fig_1c0c69876661.webp]]\n[[IMG:data/figs/fig_b366c6045a37.webp]]\n[[IMG:data/figs/fig_f2ece36f369b.webp]]\n[[IMG:data/figs/fig_3cbee25a7c1c.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_0c8f39f09d1d.webp]]",
+      "[[IMG:data/figs/fig_633c4871347c.webp]]",
+      "[[IMG:data/figs/fig_745c71c7999e.webp]]",
+      "[[IMG:data/figs/fig_7d1f395cd354.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_53cf9de0f23a.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_6f831a98eaf2.webp]]",
+      "[[IMG:data/figs/fig_e6840920368a.webp]]",
+      "[[IMG:data/figs/fig_dded75e765a3.webp]]",
+      "[[IMG:data/figs/fig_668ef2aa76a7.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. XPF : DLV :: VAN : FAN :: ERY : ?",
+    "opts": [
+      "WIC",
+      "WJC",
+      "VJC",
+      "VIC"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (WJC)."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "Select the Venn diagram that best illustrates the relationship between the following classes. Laptops, Electronics, Microwave ovens\n[[IMG:data/figs/fig_094d63534968.webp]]\n[[IMG:data/figs/fig_bf43aecdc154.webp]]\n[[IMG:data/figs/fig_e235fb5c90b3.webp]]\n[[IMG:data/figs/fig_ea1e976e356f.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_0d81ca51a4b9.webp]]",
+      "[[IMG:data/figs/fig_33ddff76a5ee.webp]]",
+      "[[IMG:data/figs/fig_5b0e5646d1bd.webp]]",
+      "[[IMG:data/figs/fig_7b8827d8841d.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. GOOD : IMQB :: CARE : EYTC :: SAVE : ?",
+    "opts": [
+      "UYXC",
+      "UYTG",
+      "UXXC",
+      "QCTG"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (UYXC)."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (189, 148, 107) (206, 165, 124) (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed)\n[[IMG:data/figs/cgl23_s24_r_q06_stem.webp]]",
+    "opts": [
+      "(108, 67, 26)",
+      "(76, 46, 26)",
+      "(121, 85, 45)",
+      "(84, 67, 39)"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ((108, 67, 26))."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "Select the correct combination of mathematical signs to sequentially replace the * signs and to balance the given equation. 25 * 82 * 12 * 6 * 8 * 91",
+    "opts": [
+      "−, ×, +, ÷, =",
+      "×, +, ÷, −, =",
+      "÷, +, −, ×, =",
+      "+, −, ÷, ×, ="
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (+, −, ÷, ×, =)."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? XLO, VOM, TRK, RUI, ?",
+    "opts": [
+      "SXH",
+      "QXG",
+      "PXG",
+      "PXH"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (PXG)."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair.",
+    "opts": [
+      "(4, 320)",
+      "(5, 430)",
+      "(2, 24)",
+      "(3, 108)"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B ((5, 430))."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "Select the Venn diagram that best represents the relationship between the following classes. Woman, Humans, Lions\n[[IMG:data/figs/fig_cafffd5518aa.webp]]\n[[IMG:data/figs/fig_c11bd5fb7b14.webp]]\n[[IMG:data/figs/fig_b54ea12f3f9c.webp]]\n[[IMG:data/figs/fig_1fd73d3886b6.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_b295b2255c84.webp]]",
+      "[[IMG:data/figs/fig_f81dee53a9c2.webp]]",
+      "[[IMG:data/figs/fig_aa4231977120.webp]]",
+      "[[IMG:data/figs/fig_0c27399177c2.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "Select the correct mirror image of the given figure when the mirror is placed at AB.\n[[IMG:data/figs/fig_79e6fc59d978.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_937e7d0a3fba.webp]]",
+      "[[IMG:data/figs/fig_0f85b6038584.webp]]",
+      "[[IMG:data/figs/fig_eef95da0622b.webp]]",
+      "[[IMG:data/figs/fig_b60ba7d9c309.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "Which number should replace the question mark (?) in the following number series? 32, 54, 98, 186, ?, 714",
+    "opts": [
+      "450",
+      "362",
+      "354",
+      "452"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (362)."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_6dbc6c07b129.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_3edec498b657.webp]]",
+      "[[IMG:data/figs/fig_696a7a409478.webp]]",
+      "[[IMG:data/figs/cgl23_s24_r_q13_opt2.webp]]",
+      "[[IMG:data/figs/fig_995a79b58baa.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "In a certain code language, “FABRIC” is written as “GZCQJB” and “ BITTER” is written as “CHUSFQ”. How will “ANIMAL” be written in that language?",
+    "opts": [
+      "BMJLBK",
+      "ANINCL",
+      "CMIMBJ",
+      "CNJMCL"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (BMJLBK)."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g., 13 – Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (34, 12, 10) (56, 17, 22)",
+    "opts": [
+      "(56, 19, 8)",
+      "(46, 19, 8)",
+      "(46, 49, 8)",
+      "(46, 19, 18)"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B ((46, 19, 8))."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_c1ca42559218.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_9357807c20ce.webp]]",
+      "[[IMG:data/figs/fig_3cc603ba5df2.webp]]",
+      "[[IMG:data/figs/fig_09332e4ee640.webp]]",
+      "[[IMG:data/figs/fig_65bc84c14f2f.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (4, 1024, 64) (225, 81, 135)",
+    "opts": [
+      "(30, 676, 78)",
+      "(27, 125, 15)",
+      "(64, 256, 512)",
+      "(49, 841, 203)"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D ((49, 841, 203))."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. YO_LECT_OPL_C_YOP_ _CTYOPLE_T",
+    "opts": [
+      "PYECTLE",
+      "PEYTLCE",
+      "PYETLEC",
+      "PEYTELC"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (PYETLEC)."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. 1. Deficient 2. Derived 3. Designed 4. Destined 5. Destination",
+    "opts": [
+      "1,3,2,5,4",
+      "1,2,4,3,5",
+      "1,2,3,5,4",
+      "1,2,5,3,4"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (1,2,3,5,4)."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (36, 24, 65) (40, 54, 19)",
+    "opts": [
+      "(30, 14, 56)",
+      "(13, 8, 98)",
+      "(20, 18, 16)",
+      "(10, 21, 321)"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ((20, 18, 16))."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_99243426902c.webp]]",
+    "opts": [
+      "÷, ×, +, =, −",
+      "÷, ×, =, +, +",
+      "+, =, ÷, ×, +",
+      "÷, ×, −, =, ×"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (÷, ×, +, =, −)."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. PLATE : FVDPU :: SPOON : OQRTX :: KNIFE : ?",
+    "opts": [
+      "FHLRP",
+      "FGJOL",
+      "GHKPM",
+      "EFINK"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (FHLRP)."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_fbc78aa8b4b1.webp]]",
+    "opts": [
+      "R",
+      "N",
+      "P",
+      "M"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (R)."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "Looking at the family picture, Amit said, “He is my wife’s father’s son’s only sister’s father-in-law.’ How is the person in the photo related to Amit?",
+    "opts": [
+      "Wife’s brother",
+      "Father-in-law",
+      "Son",
+      "Father"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Father)."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘travel for fun’ is coded as ‘dv pa vi’; ‘fun will begin’ is coded as ‘cr dv em’ and ‘will travel today’ is coded as ‘vi cr hz’. (All the codes are two-letter codes only.) How will ‘for today’ be coded in that language?",
+    "opts": [
+      "hz pa",
+      "dv hz",
+      "pa em",
+      "cr dv"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (hz pa)."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "What is the percentage share of agricultural workers in India as per Census 2011?",
+    "opts": [
+      "54.6%",
+      "44.6%",
+      "64.6%",
+      "55.6%"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (54.6%)."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "In 2021, which State Government was in the news for planning to set up a Vedic Education and Sanskar Board to revive the knowledge of Sanskrit scriptures and Vedas?",
+    "opts": [
+      "Punjab",
+      "Meghalaya",
+      "Kerala",
+      "Rajasthan"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Rajasthan)."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "Who founded the independent State of Bengal?",
+    "opts": [
+      "Murshid Quli Khan",
+      "Shuja-ud-Din",
+      "Alivardi khan",
+      "Sarafraz Khan"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Murshid Quli Khan)."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "The ________ National Voters’ Day was celebrated across the country on 25th January 2023, with President of India Droupadi Murmu gracing the national level event held at New Delhi.",
+    "opts": [
+      "13th",
+      "11th",
+      "12th",
+      "10th"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (13th)."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "Noted dancer Birju Maharaj bagged the Filmfare award for best Choreographer for which film in 2016?",
+    "opts": [
+      "Bajirao Mastani",
+      "Mohenjo Daro",
+      "Befikre",
+      "Dangal"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Bajirao Mastani)."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "Where was the first All India Kisan Sabha formed?",
+    "opts": [
+      "Delhi",
+      "Lahore",
+      "Lucknow",
+      "Amritsar"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Lucknow)."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "Which of the Five-Year Plans was prepared and launched by DP Dhar?",
+    "opts": [
+      "Seventh Five-Year Plan",
+      "Fifth Five-Year Plan",
+      "Fourth Five-Year Plan",
+      "Sixth Five-Year Plan"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Fifth Five-Year Plan)."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "Who introduced the system of Dagh and Huliyah and cash payment to soldiers in the Delhi sultanate?",
+    "opts": [
+      "Firuz Shah Tughluq",
+      "Ghiyasuddin Tughluq",
+      "Jalaluddin Khalji",
+      "Alauddin Khalji"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Alauddin Khalji)."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "U Srinivas is a famous player of which of the following instruments?",
+    "opts": [
+      "Mandolin",
+      "Violin",
+      "Sitar",
+      "Guitar"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Mandolin)."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "_________ expenditure and _________receipts are shown by the government budget.",
+    "opts": [
+      "Estimated; actual",
+      "Actual; actual",
+      "Actual; estimated",
+      "Estimated; estimated"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Estimated; estimated)."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "Which state government launched ‘Kaushalya Matritva Yojana’ in March 2022?",
+    "opts": [
+      "Madhya Pradesh",
+      "Uttar Pradesh",
+      "Haryana",
+      "Chhattisgarh"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Chhattisgarh)."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "In which of the following Vedas was Dasarajna war (the war of ten kings) mentioned?",
+    "opts": [
+      "Samaveda",
+      "Atharvaveda",
+      "Yajurveda",
+      "Rigveda"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Rigveda)."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "Which sector has the highest percentage share of goods exports in the annual GDP (at current prices) for the year 2020-21?",
+    "opts": [
+      "Electronic Goods",
+      "Engineering Goods",
+      "Organic and Inorganic Chemicals",
+      "Drugs and Pharmaceuticals"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Engineering Goods)."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "Which of the following lines is NOT related to kabaddi?",
+    "opts": [
+      "Baulk line",
+      "Attack line",
+      "End line",
+      "Bonus line"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Attack line)."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "What is the name of a metallic radioactive transuranic element with atomic number 101 in the actinide series, discovered in 1955?",
+    "opts": [
+      "Seaborgium",
+      "Rutherfordium",
+      "Nobelium",
+      "Mendelevium"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Mendelevium)."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "Identify the animal that does NOT have bilateral symmetry.",
+    "opts": [
+      "Cnidarian",
+      "Arthropoda",
+      "Molluscs",
+      "Annelida"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Cnidarian)."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "Who found an empirical relationship between the half-life of alpha decay and the energy of the emitted alpha particles in 1911?",
+    "opts": [
+      "Geiger and Nuttall",
+      "Soddy and Aston",
+      "Fermi and Meitner",
+      "Chadwick and Lawrence"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Geiger and Nuttall)."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "Who was the Chairman of the Fifteenth Finance Commission of India?",
+    "opts": [
+      "Vijay Kelkar",
+      "YV Reddy",
+      "AK Chanda",
+      "NK Singh"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (NK Singh)."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "The principal _________ reserves are in Neyveli in Tamil Nadu.",
+    "opts": [
+      "iron ore",
+      "lignite",
+      "bauxite",
+      "copper"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (lignite)."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "Which of the following pairs is INCORRECTLY matched?",
+    "opts": [
+      "Cushing’s syndrome – Cortisol",
+      "Diabetes – Insulin",
+      "Goitre – Thyroxin",
+      "Acromegaly – Adrenaline"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Acromegaly – Adrenaline)."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "The length of the pitch in cricket is______",
+    "opts": [
+      "24 yards",
+      "22 yards",
+      "18 yards",
+      "20 yards"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (22 yards)."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "Which of the following rivers is INCORRECTLY matched with its respective place of origin?",
+    "opts": [
+      "Mahanadi - Sihawa Mountain",
+      "Ganga - Gangotri glacier",
+      "Sutlej - Dal Lake",
+      "Godavari - Trimbakeshwar"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Sutlej - Dal Lake)."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "The Sirpur National Dance and Music Festival is organised every year in which Indian state?",
+    "opts": [
+      "Jharkhand",
+      "Uttar Pradesh",
+      "Madhya Pradesh",
+      "Chhattisgarh"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Chhattisgarh)."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "Nati is a folk dance from which of the following states of India?",
+    "opts": [
+      "Nagaland",
+      "Kerala",
+      "Andhra Pradesh",
+      "Himachal Pradesh"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Himachal Pradesh)."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "Which of the following pairs is correctly matched?",
+    "opts": [
+      "Article 14 – Abolition of untouchability",
+      "Article 19 – Protection of certain rights regarding freedom of speech",
+      "Article 15 – Right against exploitation",
+      "Article 17 - Abolition of titles"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Article 19 – Protection of certain rights regarding freedom of speech)."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "What is the smallest number which can be added to 9454351626 so that it becomes divisible by 11?",
+    "opts": [
+      "4",
+      "1",
+      "5",
+      "6"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (6)."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_408da6f930da.webp]]",
+    "opts": [
+      "$20^\\circ$",
+      "$40^\\circ$",
+      "$60^\\circ$",
+      "$80^\\circ$"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ($20^\\circ$)."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "College P has 180 students scoring average marks of 88 and college Q has 320 students scoring average marks of 72. Find the average marks of both the colleges together.",
+    "opts": [
+      "77.76",
+      "75.25",
+      "82.00",
+      "80.00"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (77.76)."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_aa4f1d813955.webp]]",
+    "opts": [
+      "54%",
+      "53%",
+      "52%",
+      "56%"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (54%)."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "Find the value of a to make 6234a6 divisible by 9.",
+    "opts": [
+      "10",
+      "6",
+      "8",
+      "7"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (6)."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_475a0eefcf9e.webp]]",
+    "opts": [
+      "1456",
+      "432",
+      "1584",
+      "304"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (1456)."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_d82b32559a1b.webp]]",
+    "opts": [
+      "34 cm3",
+      "44 cm3",
+      "45.34 cm3",
+      "41.28 cm3"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (41.28 cm3)."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "PQR is a triangle right angled at Q and PQ : QR = 3 : 4. What is the value of sin P + sin⁡Q + sin ⁡ R?",
+    "opts": [
+      "[[IMG:data/figs/sopt_2c182d87424e.webp]]",
+      "[[IMG:data/figs/fig_6689f3e7574e.webp]]",
+      "[[IMG:data/figs/sopt_1dea56ede813.webp]]",
+      "[[IMG:data/figs/sopt_163e33fdc832.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "A shop provides flat 50% discount on one shirt, while another shop provides two successive discounts of 30% and 30%. If the difference in the bill is ₹43, then find the cost of the shirt.",
+    "opts": [
+      "[[IMG:data/figs/fig_f427f56f6356.webp]]",
+      "[[IMG:data/figs/fig_cc39df735082.webp]]",
+      "[[IMG:data/figs/fig_e23217a44420.webp]]",
+      "[[IMG:data/figs/fig_b0a5ed9b93ef.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_746b65e0f947.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_8ad7bccd4537.webp]]",
+      "[[IMG:data/figs/fig_3ba36f4ee766.webp]]",
+      "[[IMG:data/figs/fig_55b87ecd231d.webp]]",
+      "[[IMG:data/figs/fig_a88ab3c98d08.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_8be0c3f98e22.webp]]",
+    "opts": [
+      "11790.625 cm2",
+      "11780.625 cm2",
+      "11796.625 cm2",
+      "11786.625 cm2"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (11790.625 cm2)."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "Ajeet works 4 times as fast as Sohan. If Sohan can complete a work in 20 days independently, the number of days in which Ajeet and Sohan can together finish the work is:",
+    "opts": [
+      "5",
+      "3",
+      "2",
+      "4"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (4)."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "A is 40% more efficient than B. How much time will they take to work together to complete a job, which A alone could have done in 31 days?",
+    "opts": [
+      "[[IMG:data/figs/fig_8b16bd2580f1.webp]]",
+      "[[IMG:data/figs/fig_db7f923a44e8.webp]]",
+      "[[IMG:data/figs/fig_2d7968ac87ea.webp]]",
+      "[[IMG:data/figs/fig_1c01d79594d3.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "Which of the following statements is FALSE?",
+    "opts": [
+      "If two triangles are congruent, then one of them can be superimposed on the other triangle.",
+      "Two triangles are congruent if the size and shape of the triangles may or may not be equal.",
+      "SAS an SSS are both conditions of congruency of triangles.",
+      "If two angles and the included side of one triangle is equal to two angles and the included side of other triangle, then the triangles are congruent."
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Two triangles are congruent if the size and shape of the triangles may or may not be equal.)."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "A car travels the first 160 km at a speed of 64 km/h and the next 160 km at a speed of 80 km/hr What is the average speed for the first 320 km of the tour?",
+    "opts": [
+      "66 km/h",
+      "71.11 km/h",
+      "70 km/h",
+      "75.32 km/h"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (71.11 km/h)."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "Ramlal marks up his goods by 40% and gives a discount of 10%. What is his net profit percentage?",
+    "opts": [
+      "[[IMG:data/figs/fig_6f5a9aed5179.webp]]",
+      "[[IMG:data/figs/fig_26a946eb8c8e.webp]]",
+      "[[IMG:data/figs/fig_fdf8f6e5fe2c.webp]]",
+      "[[IMG:data/figs/fig_bf27a3e97fb4.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_e2d146cc9374.webp]]",
+    "opts": [
+      "625",
+      "541",
+      "375",
+      "833"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (625)."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "Anil and Tirath drove between two points A and B 192 km apart. Anil started the journey from point A at 8:20 a.m.; drove at a speed of 64 km/h; reached point B and immediately returned to A at the same speed. Tirath started the journey from point A at 9:50 a.m.; drove at a speed of 96 km/h; reached point B and immediately returned to A at the same speed. At what time did Anil and Tirath first meet each other?",
+    "opts": [
+      "11:28 a.m.",
+      "11:33 a.m.",
+      "11:38 a.m.",
+      "11:43 a.m."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (11:38 a.m.)."
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "If (a − b) = 1, then what is the value of (a3 − b3)?",
+    "opts": [
+      "[[IMG:data/figs/fig_7fe963224124.webp]]",
+      "[[IMG:data/figs/fig_be228f4de9e8.webp]]",
+      "[[IMG:data/figs/fig_2e4e4d2a8a7e.webp]]",
+      "[[IMG:data/figs/fig_ff02956f1663.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "A shopkeeper bought 20 chairs for ₹18,000. On selling them he had a gain equal to the selling price of four chairs. What is the selling price of each chair?",
+    "opts": [
+      "₹1,200",
+      "₹1,175",
+      "₹1,250",
+      "₹1,125"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (₹1,125)."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_3afce7df9426.webp]]",
+    "opts": [
+      "tan t - sin t",
+      "tan t . sec t",
+      "4tan t . sin t",
+      "tan t + sin t"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (tan t . sec t)."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "R wants to deposit ₹80,000 in the bank for a year. In his account, the bank gives 12% simple annual interest but charges ₹3,000 as a processing fee for the account. What would be his percentage earnings in the account?",
+    "opts": [
+      "[[IMG:data/figs/fig_c1c774940ba6.webp]]",
+      "[[IMG:data/figs/fig_d87b3ae16049.webp]]",
+      "[[IMG:data/figs/fig_fe66584fc3a5.webp]]",
+      "[[IMG:data/figs/fig_88629a67b7a0.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "If 28 : 98 :: 98 : y, find the value of y.",
+    "opts": [
+      "338",
+      "343",
+      "348",
+      "333"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (343)."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "If 8 $\\cot A$ = 7, find $\\sin A$.",
+    "opts": [
+      "[[IMG:data/figs/fig_bddd93b8eb67.webp]]",
+      "[[IMG:data/figs/sopt_56c02761465c.webp]]",
+      "[[IMG:data/figs/fig_a7d033ef89ba.webp]]",
+      "[[IMG:data/figs/sopt_c1a5e1d5e96c.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "A can do a piece of work in 8 days, while B can do it in 18 days. In how many days will the work be completed if they both work on alternate days starting with B?",
+    "opts": [
+      "[[IMG:data/figs/fig_f7bcc125fa8b.webp]]",
+      "[[IMG:data/figs/fig_0a000977ac1d.webp]]",
+      "[[IMG:data/figs/fig_c74666506b5c.webp]]",
+      "[[IMG:data/figs/fig_9e6b7b09d803.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. Does Sneha not lick the butter?",
+    "opts": [
+      "Was Sneha not licking the butter?",
+      "Sneha does not lick the butter?",
+      "Is the butter not licked by Sneha?",
+      "Is the butter being licked by Sneha?"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Is the butter not licked by Sneha?)."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the most appropriate synonym to substitute the underlined word.\nThe crowd __cheered__ the cricketer.",
+    "opts": [
+      "Encouraged",
+      "Dropped",
+      "Distracted",
+      "Attracted"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Encouraged)."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. Rover would not swallow the pill.",
+    "opts": [
+      "The pill would not be swallow by Rover.",
+      "The pill would not be swallowed by Rover.",
+      "The pill would not swallowed by Rover.",
+      "The pill would not be swallowing by Rover."
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (The pill would not be swallowed by Rover.)."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nIf there is no need to substitute it, select ‘No substitution’. The moon is Earth’s only natural satellite and __the nearby large__ celestial body.",
+    "opts": [
+      "the nearly large",
+      "the nearest large",
+      "the near largest",
+      "No substitution"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (the nearest large)."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Misanthropic",
+    "opts": [
+      "Antisocial",
+      "Philanthropic",
+      "Humanitarian",
+      "Sociable"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Antisocial)."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. Place where grains are stored.",
+    "opts": [
+      "Tannery",
+      "Granary",
+      "Mint",
+      "Pantry"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Granary)."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Select the most appropriate synonym to substitute the underlined word.\nMy mother said to me that she had gone through a very strict and traditional __education__.",
+    "opts": [
+      "pedagogy",
+      "analogy",
+      "mythology",
+      "demagogy"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (pedagogy)."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. Hit the jackpot",
+    "opts": [
+      "Gaining a big success",
+      "Receiving a reward",
+      "Harm the opportunity",
+      "Found a piece of gold"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Gaining a big success)."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Fill in the blank with the most appropriate ANTONYM of the word given in the brackets. She was wearing a __________ new outfit. (expensive)",
+    "opts": [
+      "costly",
+      "premium",
+      "cheap",
+      "precious"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (cheap)."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Lament",
+    "opts": [
+      "Regret",
+      "Celebrate",
+      "Deplore",
+      "Decry"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Celebrate)."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Select the sentence that uses the given idiom correctly. Cut corners",
+    "opts": [
+      "I always make sure to cut corners when I'm driving to save time.",
+      "The artist cut corners on the painting, and it ended up looking unfinished.",
+      "He cut corners on his homework and got a bad grade.",
+      "I cut corners to finish my project on time, and my boss praised me for my hard work."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (He cut corners on his homework and got a bad grade.)."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word.\nOne should not __yell__ at children.",
+    "opts": [
+      "Indemnify",
+      "Notify",
+      "Terrorise",
+      "Whisper"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Whisper)."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Select the grammatically correct sentence.",
+    "opts": [
+      "The decision to change an hospital saved the life of the daughter of the doctor.",
+      "A decision to change a hospital saved the life of the daughter of the doctor.",
+      "The decision to change the hospital saved the life of the daughter of the doctor.",
+      "The decision to change a hospital saved an life of the daughter of the doctor."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (The decision to change the hospital saved the life of the daughter of the doctor.)."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. A big clumsy often slow-witted person",
+    "opts": [
+      "Slouch",
+      "Chump",
+      "Oaf",
+      "Ape"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Oaf)."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given word. Termagant",
+    "opts": [
+      "Overscrupulous about minute details",
+      "A magnet with strong polarity",
+      "One who speaks many languages",
+      "A violent, overbearing, turbulent, brawling, quarrelsome woman"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (A violent, overbearing, turbulent, brawling, quarrelsome woman)."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Wajes",
+      "Stretch",
+      "Wearily",
+      "Refusal"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Wajes)."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. One who cannot hear.",
+    "opts": [
+      "Deaf",
+      "Dumb",
+      "Illegible",
+      "Inaudible"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Deaf)."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. If / it will rain, / we will have / a tough time.",
+    "opts": [
+      "we will have",
+      "it will rain",
+      "if",
+      "a tough time"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (it will rain)."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nThis compartment is reserved for __military person__.",
+    "opts": [
+      "military personnel",
+      "military members",
+      "military personal",
+      "military personality"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (military personnel)."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Correct the sentence with the appropriate form of the underline verb. Parents should tell their children to exercise great care when crossed busy roads.",
+    "opts": [
+      "has been crossing",
+      "cross",
+      "crossing",
+      "has crossed"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (crossing)."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nMoney does not come from trees, as my grandmother used to say; But seeing it **(1)________** from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically **(2)________** around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first **(3)________** in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A ‘data terminal’ is all an ATM is. A point where data can be entered or retrieved via a link to the ‘Boss-in- Charge’, a large computer known as a host processor, is referred to as a ‘data terminal’. Many of these terminals are connected to this host processor, which is spread out **(4)________** the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a ‘leased line connection’ with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in-charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, **(5)________** on the bank and the number of customers it serves.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "discover",
+      "emerge",
+      "create",
+      "grow"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (emerge)."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nMoney does not come from trees, as my grandmother used to say; But seeing it **(1)________** from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically **(2)________** around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first **(3)________** in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A ‘data terminal’ is all an ATM is. A point where data can be entered or retrieved via a link to the ‘Boss-in- Charge’, a large computer known as a host processor, is referred to as a ‘data terminal’. Many of these terminals are connected to this host processor, which is spread out **(4)________** the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a ‘leased line connection’ with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in-charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, **(5)________** on the bank and the number of customers it serves.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "operate",
+      "control",
+      "conduct",
+      "employ"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (operate)."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nMoney does not come from trees, as my grandmother used to say; But seeing it **(1)________** from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically **(2)________** around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first **(3)________** in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A ‘data terminal’ is all an ATM is. A point where data can be entered or retrieved via a link to the ‘Boss-in- Charge’, a large computer known as a host processor, is referred to as a ‘data terminal’. Many of these terminals are connected to this host processor, which is spread out **(4)________** the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a ‘leased line connection’ with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in-charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, **(5)________** on the bank and the number of customers it serves.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "proposed",
+      "ordered",
+      "filed",
+      "preferred"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (proposed)."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nMoney does not come from trees, as my grandmother used to say; But seeing it **(1)________** from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically **(2)________** around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first **(3)________** in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A ‘data terminal’ is all an ATM is. A point where data can be entered or retrieved via a link to the ‘Boss-in- Charge’, a large computer known as a host processor, is referred to as a ‘data terminal’. Many of these terminals are connected to this host processor, which is spread out **(4)________** the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a ‘leased line connection’ with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in-charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, **(5)________** on the bank and the number of customers it serves.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "across",
+      "behind",
+      "beside",
+      "for"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (across)."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nMoney does not come from trees, as my grandmother used to say; But seeing it **(1)________** from machines would shock her! Slip a card into a machine, press a couple of buttons and find new and fresh notes carrying out of a space this is a standard undertaking today. Today, ATMs, or automated teller machines, can be found in most towns and cities. You are able to withdraw cash at any time, day or night, because they typically **(2)________** around the clock. In 1968, Don Wetzel, along with Tom Barnes and George Chastan, developed the first modern and successful ATM in the United States. Although the ATM concept was first **(3)________** in 1968, a functional prototype was constructed in 1969, and Docutel was granted a patent in 1973. A ‘data terminal’ is all an ATM is. A point where data can be entered or retrieved via a link to the ‘Boss-in- Charge’, a large computer known as a host processor, is referred to as a ‘data terminal’. Many of these terminals are connected to this host processor, which is spread out **(4)________** the city or country. Usually, the host processor belongs to the bank. If it is a dial-up device, it connects to the various terminals via a modem and telephone line. Alternately, the host processor may establish a ‘leased line connection’ with all ATMs. This indicates that a modem is not required to dial into a single telephone line that is solely dedicated to the host processor. This line can only be used by you. It is always accessible to the boss-in-charge for his or her exclusive use. These exclusive lines are expensive, but they are useful in areas where daily transactions are extremely high. The host processor connects to the ATMs via either a dial-up or leased line connection, **(5)________** on the bank and the number of customers it serves.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "resting",
+      "depending",
+      "drooping",
+      "turning"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (depending)."
+  }
+]

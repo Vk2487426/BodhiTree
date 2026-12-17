@@ -1,0 +1,1302 @@
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. 1. Circulate 2. Circuit 3. Citrus 4. Cinnamon 5. Circular 6. Citizen",
+    "opts": [
+      "4, 2, 5, 1, 6, 3",
+      "4, 2, 1, 5, 6, 3",
+      "2, 1, 5, 4, 3, 6",
+      "4, 5, 2, 1, 6, 3"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (4, 2, 5, 1, 6, 3)."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.\n[[IMG:data/figs/fig_79e6fc59d978.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_2238a248dda1.webp]]",
+      "[[IMG:data/figs/fig_9ad3d31f123b.webp]]",
+      "[[IMG:data/figs/fig_dff8064b625a.webp]]",
+      "[[IMG:data/figs/fig_bb8c190711a0.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. BUP_ESH_UPL_SHB_PLES_BU_LE_H",
+    "opts": [
+      "LBEUPSH",
+      "LBEPUSH",
+      "LBEHUSP",
+      "LBEUHPS"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (LBEUHPS)."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 3125 : 25 :: 1600 : 20 :: 675 : ?",
+    "opts": [
+      "18",
+      "20",
+      "10",
+      "15"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (15)."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "मिश्का का कहना है कि वह अपने भाई की नानी की इकलौती संतान की तलाश में है। वह किसकी तलाश कर रही है?",
+    "opts": [
+      "खुद मिश्का",
+      "पुत्र",
+      "माता",
+      "दादी"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (माता)."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_28f7e4af4f1d.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_da7facbdbb97.webp]]",
+      "[[IMG:data/figs/fig_8678fb69b7a0.webp]]",
+      "[[IMG:data/figs/fig_47f67f1295f0.webp]]",
+      "[[IMG:data/figs/fig_6430ce396138.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) X-Ray : Radiologist :: Skin : ?",
+    "opts": [
+      "Dermatologist",
+      "Physiotherapist",
+      "Ophthalmologist",
+      "Radiologist"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Dermatologist)."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "उस शब्द-युग्म का चयन कीजिए जो निम्नलिखित शब्दों के युग्म में दर्शाए गए संबंध के समान सबसे श्रेष्ठ संबंध का निरूपण करता है। (शब्दों को अर्थपूर्ण हिंदी शब्दों के रूप में माना जाना चाहिए और इन्हें शब्द में अक्षरों की संख्या / व्यंजन / स्वरों की संख्या के आधार पर एक दू सरे से संबद्ध नहीं किया जाना चाहिए) घोड़ी : फ़ॉल (Foal)",
+    "opts": [
+      "मुर्गी : मुर्गा",
+      "कु त्‍ ता : चूहा",
+      "भेड़ : पिल्‍ ला (Pup)",
+      "बिल्‍ ली : किटन (Kitten)"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (बिल्‍ ली : किटन (Kitten))."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "Three statements are given followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: Some seeds are fruits. Some fruits are jams. All jams are desserts. Conclusions: I. Some jams are seeds. II. Some desserts are jams. III. Some fruits are desserts.",
+    "opts": [
+      "Only conclusions II and III follow",
+      "All conclusions follow",
+      "Only conclusions I and II follow",
+      "Only conclusions I and III follow"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Only conclusions II and III follow)."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘BIND’ is coded as ‘9214’ and ‘DRIB’ is coded as ‘4109’. What is the code for ‘N’ in the given code language?",
+    "opts": [
+      "4",
+      "1",
+      "9",
+      "2"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (2)."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'TELEVISION' is written as 'UDMDWKQKMP' and 'PUNISHMENT' is written as 'QTOHTJKGLV'. How will 'HELICOPTER' be written in that language?",
+    "opts": [
+      "IDMHDQNVCT",
+      "IDMHDQVCNT",
+      "IDMHDQCVNT",
+      "IDMHQDVNCT"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (IDMHDQNVCT)."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (50, 60, 2000) (20, 30, 200)",
+    "opts": [
+      "(31, 10, 48)",
+      "(20, 10, 200)",
+      "(21, 11, 11)",
+      "(80, 90, 6500)"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ((21, 11, 11))."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 5 : 127 :: 9 : ? :: 7 : 247",
+    "opts": [
+      "470",
+      "471",
+      "407",
+      "417"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (407)."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "Which two signs should be interchanged to make the given equation correct? 13 × 6 + 24 ÷ 6 – 17 = 91\n[[IMG:data/figs/cgl23_s33_r_q14_stem.webp]]",
+    "opts": [
+      "÷ and ×",
+      "+ and –",
+      "+ and ×",
+      "÷ and +"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (+ and –)."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_a0bc44ca86db.webp]]",
+    "opts": [
+      "Shoes, Watches, Goggles",
+      "Spectacles, Pens, Diaries",
+      "Reptiles, Snakes, Lizards",
+      "Daughter, Son, Brother"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Reptiles, Snakes, Lizards)."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? 8, 14, ? , 44, 68, 98, 134",
+    "opts": [
+      "20",
+      "26",
+      "36",
+      "28"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (26)."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding/substracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (3, 10, 26) (4, 17, 42)",
+    "opts": [
+      "(6, 37, 86)",
+      "(7, 50, 141)",
+      "(5, 26, 64)",
+      "(8, 64, 154)"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ((6, 37, 86))."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "Select the option figure which is embedded in the given figure (Rotation is NOT allowed).\n[[IMG:data/figs/fig_648e75403b14.webp]]\n[[IMG:data/figs/fig_1c0c69876661.webp]]\n[[IMG:data/figs/fig_b366c6045a37.webp]]\n[[IMG:data/figs/fig_f2ece36f369b.webp]]\n[[IMG:data/figs/fig_3cbee25a7c1c.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_66c0662ba94e.webp]]",
+      "[[IMG:data/figs/fig_56eb617942ce.webp]]",
+      "[[IMG:data/figs/fig_587ee906963d.webp]]",
+      "[[IMG:data/figs/fig_02c67e6735a1.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "Three of the following four letter-clusters are alike in a certain way and one is different. Pick the odd one out. DGJM NQTW TWZC HIJK",
+    "opts": [
+      "HIJK",
+      "DGJM",
+      "TWZC",
+      "NQTW"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (HIJK)."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "Which two numbers and two signs should be interchanged in the following equation to make it correct? 4 + 2 ÷ 7 + 8 × 9 = 25",
+    "opts": [
+      "4 and 9, + and ×",
+      "4 and 7, ÷ and ×",
+      "4 and 9, ÷ and ×",
+      "4 and 7, + and ×"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (4 and 9, ÷ and ×)."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_05e64290cdf9.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_402004e14876.webp]]",
+      "[[IMG:data/figs/fig_c35985b7536e.webp]]",
+      "[[IMG:data/figs/fig_86d65d7dbd49.webp]]",
+      "[[IMG:data/figs/fig_7fded3d342df.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_e316aca7c5f8.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_35d2d3e2674f.webp]]",
+      "[[IMG:data/figs/fig_c85ca7b9ac0d.webp]]",
+      "[[IMG:data/figs/fig_fc49d7c1bf51.webp]]",
+      "[[IMG:data/figs/fig_8f0435dffa04.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "Which of the following letter-clusters will replace the question mark (?) in the given series to make it logically complete? ZXV, TRP, NLJ, HFD, ?",
+    "opts": [
+      "BZX",
+      "BXZ",
+      "XZB",
+      "ZXB"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (BZX)."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_af437f3aaaff.webp]]",
+    "opts": [
+      "6",
+      "1",
+      "5",
+      "2"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (2)."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair.\n[[IMG:data/figs/cgl23_s33_r_q25_stem.webp]]",
+    "opts": [
+      "(6, 216)",
+      "(7, 252)",
+      "(8, 392)",
+      "(5, 80)"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ((6, 216))."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "Which was the first petrochemical company in India?",
+    "opts": [
+      "Gas Authority of India Limited",
+      "Haldia Petrochemicals Limited",
+      "Indian Petrochemicals Corporation Limited",
+      "National Organic Chemical Industry Limited"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Indian Petrochemicals Corporation Limited)."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "Karsondas Mulji and Dadoba Pandurang were associated with ________, which worked against evils like caste system and encouraged widow remarriage.",
+    "opts": [
+      "Paramahansa Mandali",
+      "Arya samaj",
+      "Ramkrishna Mission",
+      "Brahmo Samaj"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Paramahansa Mandali)."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "The first Paralympic games were held in:",
+    "opts": [
+      "Tokyo",
+      "Rome",
+      "Sydney",
+      "Beijing"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Rome)."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "In January 2023, Union Minister of Education and Skill Development and Entrepreneurship Dharmendra Pradhan along with Minister for Railways, Communications, Electronics & Information Technology, Ashwini Vaishnaw successfully tested ‘BharOS’, a made-in-India mobile operating system developed by ________.",
+    "opts": [
+      "IIT Kharagpur",
+      "IIT Madras",
+      "IIT Kanpur",
+      "IIT Mumbai"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (IIT Madras)."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "Aner, Panzara and Waghur are the tributaries of which river?",
+    "opts": [
+      "Kaveri",
+      "Godavari",
+      "Mahanadi",
+      "Tapi"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Tapi)."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "What was the prime target of the first five-year plan of India?",
+    "opts": [
+      "Development of industries",
+      "Development of ports",
+      "Development of agriculture",
+      "Development of infrastructure"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Development of agriculture)."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "Which of the following statements is FALSE?",
+    "opts": [
+      "Valine is a non-essential amino acid, and it is synthesised in the human body.",
+      "Histidine plays an important role in growth, repair of damaged tissues and making of blood cells.",
+      "Histidine is an essential alpha amino acid and works towards growth and tissue repair.",
+      "Lysine plays an important role in normal growth and muscle turnover."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Valine is a non-essential amino acid, and it is synthesised in the human body.)."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "In September 2021,the Pension Fund Regulatory and Development Authority (PFRDA) increased the entry age for the National Pension System (NPS) from_______ to ______.",
+    "opts": [
+      "60 years; 65 years",
+      "65 years; 70 years",
+      "62 years; 70 years",
+      "62 years; 65 years"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (65 years; 70 years)."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "Who among the following was the founder of the Bahmani Sultanate, who took the title of Bahman Shah after his accession to the throne?",
+    "opts": [
+      "Daud Shah",
+      "Muhammad Shah",
+      "Ghiyas ud din Tahmatan Shah",
+      "Alauddin Hasan"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Alauddin Hasan)."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "The main (chief) social unit of the Aryans was ______.",
+    "opts": [
+      "Jana",
+      "Gana",
+      "Parishad",
+      "Rajan"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Jana)."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "Which of the following is the largest lake in India?",
+    "opts": [
+      "Vembanad Lake",
+      "Shivaji Sagar Lake",
+      "Chilika Lake",
+      "Indira Sagar lake"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Vembanad Lake)."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "Kathak is found in three distinct forms, called ‘gharanas’, named after the cities where the Kathak dance tradition evolved. Name those three cities.",
+    "opts": [
+      "Banaras, Ayodhya, Lucknow",
+      "Jaipur, Benaras, Lucknow",
+      "Prayagraj, Thiruvananthpuram, Surat",
+      "Ayodhya, Prayagraj, Jaipur"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Jaipur, Benaras, Lucknow)."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "In 2021,which financial institution entered into a collaboration with Google India Pvt Ltd (GIPL) for piloting a social impact lending programme with financial assistance up to ₹1 crore at subsidised interest rates?",
+    "opts": [
+      "SIDBI",
+      "NABARD",
+      "IFCI",
+      "IIFCL"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (SIDBI)."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_11222573a54f.webp]]",
+    "opts": [
+      "1-a, 2-c, 3-b",
+      "1-b, 2-a, 3-c",
+      "1-c, 2-b, 3-a",
+      "1-a, 2-b, 3-c"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (1-a, 2-b, 3-c)."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "Indian Olympic Association (IOA) was formed in the year ______.",
+    "opts": [
+      "1926",
+      "1929",
+      "1930",
+      "1927"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (1927)."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "Padma Bhushan awardee, Alarmel Velli, who is renowned for Bharatanatyam, is also an exponent of which of the following dance forms?",
+    "opts": [
+      "Kathak",
+      "Odissi",
+      "Kathakali",
+      "Kuchipudi"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Odissi)."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "In a particular trophi level, how is the standing crop measured?",
+    "opts": [
+      "As pyramid of energy",
+      "As gross productivity",
+      "As net productivity",
+      "As biomass"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (As biomass)."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "Aruna Sairam, T M Krishna and Gayathri Girish are associated with which form of music?",
+    "opts": [
+      "Carnatic Music",
+      "Pop Music",
+      "Hindustani Classical Music",
+      "Jazz Music"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Carnatic Music)."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "When was a comprehensive despatch on education called Wood’s despatch on education sent?",
+    "opts": [
+      "1858",
+      "1854",
+      "1833",
+      "1813"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (1854)."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "In 1808, whose work provided a physical picture of how compounds are formed by the combination of two or more different types of atoms?",
+    "opts": [
+      "Niels Bohr",
+      "Joseph J Thomson",
+      "George Zweig",
+      "John Dalton"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (John Dalton)."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "Which of the following can make provisions for Ancillary powers of the Supreme Court?",
+    "opts": [
+      "Minister of Law & Justice",
+      "Law Commission of India",
+      "President of India",
+      "Parliament of India"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Parliament of India)."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "Which of the following is NOT one of the scheduled public sector banks in India?",
+    "opts": [
+      "Canara Bank",
+      "Indian Overseas Bank",
+      "UCO Bank",
+      "Bandhan Bank"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Bandhan Bank)."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "Which edition of India International Trade Fair (IITF) took place in the year 2021?",
+    "opts": [
+      "39th",
+      "41st",
+      "38th",
+      "40th"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (40th)."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "Part 3 of the Indian Constitution enlists how many groups of Fundamental Rights?",
+    "opts": [
+      "4",
+      "6",
+      "7",
+      "5"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (6)."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "In the early nineteenth century, who demonstrated that there are fourteen space lattices, or regularly repeating arrangements of points in space, that differ in symmetry and geometry?",
+    "opts": [
+      "Charles Frank",
+      "Jerome Karle",
+      "Auguste Bravais",
+      "William Bragg"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Auguste Bravais)."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "A policeman saw a thief at a distance of 400 m. The thief started running at a speed of 10 km/h and the policeman chased him at a speed of 12 km/h in the same direction. At what distance from the starting point will the policeman catch the thief?",
+    "opts": [
+      "2.8 km",
+      "2.4 km",
+      "3 km",
+      "2 km"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (2.4 km)."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "A four-digits number abba is divisible by 4 and a<b. How many such numbers are there?",
+    "opts": [
+      "8",
+      "6",
+      "12",
+      "10"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (8)."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "R’s weighing machine shows 400 gm when the actual weight is 350 gm. The cost price of almonds is ₹880 per kg and packets of 200 gm are made using the faulty machine. What should be the selling price (in ₹) of each packet to get a profit of 25%?",
+    "opts": [
+      "182.50",
+      "192.50",
+      "197.50",
+      "175.50"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (192.50)."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "4 men’s work is equal to 6 women’s work, and 4 women’s work is equal to 6 boys’ work. A boy can finish the work in 60 days. In how many days can the work be finished by a man and a woman together?",
+    "opts": [
+      "12",
+      "16",
+      "20",
+      "24"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (16)."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "At what rate percent per annum simple interest, a sum of money triples itself in 16 years?",
+    "opts": [
+      "[[IMG:data/figs/fig_e0406ec67285.webp]]",
+      "[[IMG:data/figs/fig_660bb0dbaf42.webp]]",
+      "[[IMG:data/figs/fig_7701f06bf975.webp]]",
+      "[[IMG:data/figs/fig_6ee1ee16f188.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_b22284121086.webp]]",
+    "opts": [
+      "48 cm",
+      "12 cm",
+      "27 cm",
+      "30 cm"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (27 cm)."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_8936281922df.webp]]",
+    "opts": [
+      "62",
+      "64",
+      "68",
+      "66"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (66)."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_804301f30677.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_d87583bbaaaf.webp]]",
+      "[[IMG:data/figs/fig_a6fa1346ade5.webp]]",
+      "[[IMG:data/figs/fig_b74e9ff64775.webp]]",
+      "[[IMG:data/figs/fig_d59bb5dd05f9.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "Which of the following is the least? 12% of 625 15% of 555 10% of 720 9% of 845",
+    "opts": [
+      "10% of 720",
+      "15% of 555",
+      "9% of 845",
+      "12% of 625"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (10% of 720)."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "The value of cosec $30^\\circ$ − cos $60^\\circ$ is:",
+    "opts": [
+      "[[IMG:data/figs/fig_c92358a2426f.webp]]",
+      "[[IMG:data/figs/fig_6b35d75ec665.webp]]",
+      "[[IMG:data/figs/fig_bf77fc33e514.webp]]",
+      "[[IMG:data/figs/fig_1b0953ea4fa9.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "Find the value of the given expression. 1755 ÷ 39 × (8 − 28 ÷ 4) − 2",
+    "opts": [
+      "−315",
+      "43",
+      "−45",
+      "270"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (43)."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "A boat goes 20 km upstream and 44 km downstream in 8 hours. In 5 hours, it goes 15 km upstream and 22 km downstream. Determine the speed of the boat in still water.",
+    "opts": [
+      "8 km/h",
+      "7 km/h",
+      "10 km/h",
+      "6 km/h"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (8 km/h)."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_bd08eceecf1c.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_e75b677492b8.webp]]",
+      "[[IMG:data/figs/fig_59a1b47952e5.webp]]",
+      "[[IMG:data/figs/fig_207376fdeb37.webp]]",
+      "[[IMG:data/figs/fig_ca5d5809e6ab.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "The following table shows the percentage of population of five states below poverty line and the proportion of males and females below and above poverty line. If the population of State B and State C is 6,000 each, then what is the total number of females below poverty line in these two states?\n[[IMG:data/figs/fig_a0ca2f92aa05.webp]]",
+    "opts": [
+      "740",
+      "750",
+      "780",
+      "720"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (780)."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_393a02be1200.webp]]",
+    "opts": [
+      "$95^\\circ$",
+      "$110^\\circ$",
+      "$100^\\circ$",
+      "$115^\\circ$"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D ($115^\\circ$)."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_67309c8aabc9.webp]]",
+    "opts": [
+      "3960 cm2",
+      "3820 cm2",
+      "3880 cm2",
+      "4020 cm2"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (3960 cm2)."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "Which of the following sets of lengths (in cm) will give three sides of an obtuse-angled triangle?",
+    "opts": [
+      "18, 65, 67",
+      "16, 63, 65",
+      "15, 62, 64",
+      "17, 64, 66"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (15, 62, 64)."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_5c95b94ff53d.webp]]",
+    "opts": [
+      "9",
+      "7",
+      "10",
+      "8"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (10)."
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "A group of men decided to do a job in 11 days but 16 men left the work after each day. The work, as a result, got completed in 15 days. How many men were there initially in the group?",
+    "opts": [
+      "480",
+      "450",
+      "400",
+      "420"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (420)."
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_96b901be4f59.webp]]",
+    "opts": [
+      "2",
+      "1",
+      "sin⁡A",
+      "cos⁡A"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (cos⁡A)."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "A shopkeeper sells his goods by allowing 18% discount and still earns 30% profit. If he sells his goods by allowing 12% discount on the marked price, then what will be his profit percentage (correct to 2 decimal places)?",
+    "opts": [
+      "[[IMG:data/figs/fig_f983aec8568b.webp]]",
+      "[[IMG:data/figs/fig_e2e7c7a32fe8.webp]]",
+      "[[IMG:data/figs/fig_850865638a6f.webp]]",
+      "[[IMG:data/figs/fig_d813adce3e4e.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "A vessel is filled with liquid, 5 parts of which are water and 11 parts syrup. What part of the mixture must be drawn off and replaced with water so that the mixture may be syrup and water in the ratio 3 : 2?",
+    "opts": [
+      "[[IMG:data/figs/fig_05057e13f0fa.webp]]",
+      "[[IMG:data/figs/fig_303213f028d5.webp]]",
+      "[Figure Option C]",
+      "[[IMG:data/figs/fig_73bdec25572a.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "A thief steals an item and escapes, running at 20 km/h. A policeman arrives at the spot of the crime after 6 minutes and immediately starts chasing the thief. 24 minutes after the policeman started to chase the thief, there is still a gap of 400 m between the two. At what distance from the spot of crime would the policeman catch up with the thief, and what is the speed at which the policeman ran?",
+    "opts": [
+      "15 km; 25 km/h",
+      "14.4 km; 24 km/h",
+      "10 km; 25 km/h",
+      "12 km; 24 km/h"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (12 km; 24 km/h)."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "There are two circles that touch each other externally. Radius of the first circle with centre O is 12 cm. Radius of the second circle with centre A is 8 cm. Find the length of their common tangent BC.",
+    "opts": [
+      "[[IMG:data/figs/fig_dac955ab6c69.webp]]",
+      "[[IMG:data/figs/fig_93ebd636a9aa.webp]]",
+      "[[IMG:data/figs/fig_fb44cf418d15.webp]]",
+      "[[IMG:data/figs/fig_5678928390f9.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "Ravi initially used to save 20% of his monthly income. Recently his monthly income was raised by 25%. His nominal savings also went up by 5%. What percentage of his present nominal income does Ravi currently save?",
+    "opts": [
+      "[[IMG:data/figs/fig_f05d25f38ea6.webp]]",
+      "[[IMG:data/figs/fig_28612d2f456e.webp]]",
+      "[[IMG:data/figs/fig_d6178e437ecc.webp]]",
+      "[[IMG:data/figs/fig_adefe45278ba.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in active voice. Those four pages were torn by Jack.",
+    "opts": [
+      "Jack tore those four pages.",
+      "Jack tear these four pages.",
+      "Jack tears those four pages.",
+      "Jack tore these four pages."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Jack tore those four pages.)."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word.\nWe lived a very __frugal__ life during our childhood.",
+    "opts": [
+      "Severe",
+      "Weary",
+      "Reckless",
+      "Extravagant"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Extravagant)."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word.\nThe professor's lectures are very conventional and so __tedious__.",
+    "opts": [
+      "Idle",
+      "Interesting",
+      "Boring",
+      "Informative"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Interesting)."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. The farmers are harvesting the crops.",
+    "opts": [
+      "The crops are being harvested by the farmers.",
+      "The crops are been harvested by the farmers.",
+      "The crops are harvested by farmers.",
+      "The crops have been harvested by the farmers."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (The crops are being harvested by the farmers.)."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. In Catholic, Eastern Orthodox, Anglican, Oriental Orthodox and Lutheran teaching, all of their faithful departed in heaven are considered saints, although some are deemed deserving of more praise or emulation. B. In religious belief, a saint is a person who is viewed as possessing an uncommon degree of holiness, similarity, or proximity to God. C. The term saint, however, is used differently depending on the setting and denomination. D. Some saints receive official ecclesiastical recognition and, as a result, a public cult of veneration through the process of canonisation in the Catholic Church or glorification in the Eastern Orthodox Church.",
+    "opts": [
+      "BCDA",
+      "BDAC",
+      "BCAD",
+      "CBDA"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (BCAD)."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Select the sentence that contains no spelling errors.",
+    "opts": [
+      "The children playing in the kindergarten almost broke the window of the principal’s car.",
+      "The children playing in the kindergarden allmost broke the window of the principle’s car.",
+      "The childrens playing in the kindergarten almost broke the window of the principal’s car.",
+      "The childrens playing in the kindergarden allmost broke the window of the principal’s car."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (The children playing in the kindergarten almost broke the window of the principal’s car.)."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word in the given sentence.\nOne may __accomplish__ many things by a little effort.",
+    "opts": [
+      "Retain",
+      "Miss",
+      "Execute",
+      "Qualify"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Miss)."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the highlighted word in the given sentence. A strong man is a mediator between divine and mortal fate.",
+    "opts": [
+      "Delightful",
+      "Sincere",
+      "Lethal",
+      "Overjoyed"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Lethal)."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the most appropriate idiomatic expression to fill in the blank. Anita keeps on repeating that she is innocent, but there is ___________.",
+    "opts": [
+      "no pulling up of the socks",
+      "no smoke without fire",
+      "no rubbing of the shoulders",
+      "no love lost between"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (no smoke without fire)."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. Android began in 2003 as a project of the American technology company Android Inc., to develop an operating system for digital cameras. B. In 2004, the project changed to become an operating system for smartphones. C. Android is an operating system for cellular telephones and tablet computers. D. In 2005, Android Inc. was bought by the American search engine company Google Inc. that transformed the OS into what it is today.",
+    "opts": [
+      "BADC",
+      "CABD",
+      "ABDC",
+      "DCAB"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (CABD)."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blanks. Soon after the doctor gave her the next ______ of the medicine, the patient began to ______.",
+    "opts": [
+      "doze, dose",
+      "dose, doze",
+      "dose, dozed",
+      "dosed, doze"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (dose, doze)."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Select the option that contains a grammatical error in the underlined portion.\n__When Mrs. Sinha came to see Varanasi__ in 2019, Nupur has already been teaching there for five years.",
+    "opts": [
+      "When Mrs. Sinha came to see Varanasi in 2019, Nupur has already been teaching there for five years.",
+      "When Mrs. Sinha came to see Varanasi in 2019, Nupur has already been teaching there for five years.",
+      "When Mrs. Sinha came to see Varanasi in 2019, Nupur has already been teaching there for five years.",
+      "When Mrs. Sinha came to see Varanasi in 2019, Nupur has already been teaching there for five years."
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (When Mrs. Sinha came to see Varanasi in 2019, Nupur has already been teaching there for five years.)."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Select the most appropriate option to substitute the underlined segment in the given sentence.\nThere is a charm __on the midnight air__ which all cannot experience.",
+    "opts": [
+      "in the midnight air",
+      "over the midnight air",
+      "under the midnight air",
+      "around the midnight air"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (in the midnight air)."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Parts of the following sentence have been given as options. Select the option that contains an error. She is in an hurry to meet her brother.",
+    "opts": [
+      "She is in",
+      "her brother",
+      "to meet",
+      "an hurry"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (an hurry)."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. Which cannot be read.",
+    "opts": [
+      "Invisible",
+      "Illiterate",
+      "Illegible",
+      "Inaudible"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Illegible)."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word to fill in the blank. While most friends persuaded him to choose the career, there were a few who _________ him from doing so.",
+    "opts": [
+      "dissuaded",
+      "bombarded",
+      "evaded",
+      "situated"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (dissuaded)."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. India has an upbeat vision of a liberal, nonviolent, relatively pluralistic democracy with non-threatening global leadership. B. Epics from mythologies like the Mahabharata and Ramayana are likened to classic Greek works like the Odyssey and Iliad and between 1 and 1000 AD, India was lauded as the ‘Golden Bird’ for its GDP, which was higher than China at the time. C. Luminaries like Mahatma Gandhi and Rabindranath Tagore, as well as the arts of literature, music, dance, the software industry, Ayurveda, etc., generate a staggering array of soft power assets that highlight India's appeal to the world's population. D. With Ashoka, Buddha, and Gandhi serving as the primary leaders, Indians are known for their core values of respect, harmony, and fraternity.",
+    "opts": [
+      "ABDC",
+      "BCDA",
+      "ACDB",
+      "CBAD"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (ACDB)."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. Shakuntala Devi was born on 4th November 1929. In her childhood she ________to school.",
+    "opts": [
+      "ever been",
+      "had never been",
+      "went never",
+      "never gone"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (had never been)."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Preservation",
+      "Perseverance",
+      "Prefferance",
+      "Preponderance"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Prefferance)."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Select the option that can substitute the underlined segment with the correct idiom.\nAfter finishing this assignment, the employees __make it a day__.",
+    "opts": [
+      "consider it a day",
+      "call it a day",
+      "stop it a day",
+      "ring it a day"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (call it a day)."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWe know infinitely **(1)________** about the wealthy people of Egypt than we do about the ordinary people, as most monuments were made for the rich. Houses in which ordinary Egyptian lived have not been preserved, and when most people died they were **(2)________** in simple graves. Most of our traditional sources of information **(3)________** the Old Kingdom are monuments of the rich **(4)________** pyramids and tombs. Even papyri come mainly from pyramid temples. **(5)________** this does not mean that death was the Egyptians’ only preoccupation.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "many",
+      "most",
+      "more",
+      "much"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (more)."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWe know infinitely **(1)________** about the wealthy people of Egypt than we do about the ordinary people, as most monuments were made for the rich. Houses in which ordinary Egyptian lived have not been preserved, and when most people died they were **(2)________** in simple graves. Most of our traditional sources of information **(3)________** the Old Kingdom are monuments of the rich **(4)________** pyramids and tombs. Even papyri come mainly from pyramid temples. **(5)________** this does not mean that death was the Egyptians’ only preoccupation.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "buried",
+      "burying",
+      "buries",
+      "bury"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (buried)."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWe know infinitely **(1)________** about the wealthy people of Egypt than we do about the ordinary people, as most monuments were made for the rich. Houses in which ordinary Egyptian lived have not been preserved, and when most people died they were **(2)________** in simple graves. Most of our traditional sources of information **(3)________** the Old Kingdom are monuments of the rich **(4)________** pyramids and tombs. Even papyri come mainly from pyramid temples. **(5)________** this does not mean that death was the Egyptians’ only preoccupation.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "at",
+      "about",
+      "off",
+      "on"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (about)."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWe know infinitely **(1)________** about the wealthy people of Egypt than we do about the ordinary people, as most monuments were made for the rich. Houses in which ordinary Egyptian lived have not been preserved, and when most people died they were **(2)________** in simple graves. Most of our traditional sources of information **(3)________** the Old Kingdom are monuments of the rich **(4)________** pyramids and tombs. Even papyri come mainly from pyramid temples. **(5)________** this does not mean that death was the Egyptians’ only preoccupation.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "thus",
+      "such",
+      "as",
+      "like"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (like)."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWe know infinitely **(1)________** about the wealthy people of Egypt than we do about the ordinary people, as most monuments were made for the rich. Houses in which ordinary Egyptian lived have not been preserved, and when most people died they were **(2)________** in simple graves. Most of our traditional sources of information **(3)________** the Old Kingdom are monuments of the rich **(4)________** pyramids and tombs. Even papyri come mainly from pyramid temples. **(5)________** this does not mean that death was the Egyptians’ only preoccupation.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "Yet",
+      "Then",
+      "Moreover",
+      "But"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (But)."
+  }
+]

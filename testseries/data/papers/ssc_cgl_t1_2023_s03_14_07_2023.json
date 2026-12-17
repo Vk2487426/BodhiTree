@@ -1,0 +1,1302 @@
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "Select the correct combination of mathematical signs to sequentially replace the * signs and balance the given equation. 86 * 54 * 34 * 68 * 2 * 33",
+    "opts": [
+      "×, ÷, ×, −, =",
+      "÷, −, +, ×, =",
+      "+, ÷, ×, −, =",
+      "−, +, ÷, ×, ="
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (−, +, ÷, ×, =)."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE:Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (82, 35, 78) (18, 27, 30)",
+    "opts": [
+      "(15, 36, 38)",
+      "(20, 25, 32)",
+      "(27, 33, 40)",
+      "(21, 27, 24)"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ((27, 33, 40))."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "The second number in the given number-pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) is/are followed in all the number-pairs, except one. Find that odd number-pair. (NOTE: The relation should be found without breaking down the numbers into its constituent digits)",
+    "opts": [
+      "6903 : 2582",
+      "6571 : 2448",
+      "8247 : 3926",
+      "6286 : 1965"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (6571 : 2448)."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "Select the correct mirror image of the given figure when the mirror is placed at AB.\n[[IMG:data/figs/fig_79e6fc59d978.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_bf28bb9ff6cc.webp]]",
+      "[[IMG:data/figs/fig_d8a3055a8b4d.webp]]",
+      "[[IMG:data/figs/fig_618e64e81310.webp]]",
+      "[[IMG:data/figs/fig_26c6d7f8a7b8.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "Three of the following four letter-clusters are alike in a certain way and one is different. Select the one that is different.",
+    "opts": [
+      "ACGI",
+      "KMOQ",
+      "DFJL",
+      "HJNP"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (KMOQ)."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 864 : 12 :: 1372 : 14 :: 2048 : ?",
+    "opts": [
+      "18",
+      "14",
+      "16",
+      "12"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (16)."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that, when placed from left to right in the following blanks, will complete the letter-series. L T K _ H L _ _ J H _ V _ J H L _ K _ H",
+    "opts": [
+      "I U K M K W J",
+      "I U K L K W J",
+      "J U K L K X J",
+      "J U K L K W J"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (J U K L K W J)."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (3, 9, 30) (10, 3, 33)",
+    "opts": [
+      "(9, 7, 98)",
+      "(8, 8, 74)",
+      "(12, 3, 39)",
+      "(6, 9, 40)"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ((12, 3, 39))."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_cea85b98b4a6.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_6799a3cdde85.webp]]",
+      "[[IMG:data/figs/fig_ff197a25856a.webp]]",
+      "[[IMG:data/figs/sopt_93747aa74171.webp]]",
+      "[[IMG:data/figs/fig_443f6177d369.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘PLANT’ is written as ‘NRDVP’ and ‘SCORE’ is written as ‘EURGT’. How will ‘GRIND’ be written in that language?",
+    "opts": [
+      "SHLGQ",
+      "TILFP",
+      "ITLPF",
+      "UJKEO"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (TILFP)."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘ZEAL’ is coded as ‘9476’ and ‘LAME’ is coded as ‘8694’. What is the code for ‘M’ in the given code language?",
+    "opts": [
+      "4",
+      "9",
+      "6",
+      "8"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (8)."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "If ‘+’ means ‘subtraction’, ‘−’ means ‘multiplication’, ‘÷’ means ‘addition’ and ‘×’ means ‘division’, then what is the value of the following expression? 11 − 14 + 9 × 3 ÷ 104",
+    "opts": [
+      "269",
+      "271",
+      "245",
+      "255"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (255)."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_4ef1df7f0157.webp]]",
+    "opts": [
+      "Black",
+      "Yellow",
+      "Green",
+      "White"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Black)."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_5ef936eb6431.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_35e221206d3e.webp]]",
+      "[[IMG:data/figs/fig_e5dfbf967940.webp]]",
+      "[[IMG:data/figs/fig_559571b3307c.webp]]",
+      "[[IMG:data/figs/fig_c2989a5a4a72.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "If, ‘C @ S’ means ‘C is the father of S’, ‘C * S’ means ‘C is the brother of S’, ‘C # S’ means ‘C is the sister of S’, ‘C ₹ S’ means ‘C is the daughter of S’, ‘C = S’ means ‘C is the mother of S’, then how is Z related to Q in the following expression? Q ₹ R @ S * T ₹ Z",
+    "opts": [
+      "Sister",
+      "Mother",
+      "Daughter",
+      "Brother’s wife"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Mother)."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. MOC: MKW ::SEL: GUN :: DKR:?",
+    "opts": [
+      "VOH",
+      "VNG",
+      "VOG",
+      "VNH"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (VOH)."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (12 , 8 , 80) (16 , 10 , 131)",
+    "opts": [
+      "(9, 6, 54)",
+      "(11, 5, 55)",
+      "(14, 12, 126)",
+      "(13, 4, 160)"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ((9, 6, 54))."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "In this question, three statements are given, followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follows/follow from the statements. Statements: All balls are flowers. All flowers are plates. Some plates are cups. Conclusions: I. Some flowers are balls. II. Some plates are flowers. III. All cups are plates.",
+    "opts": [
+      "Only conclusion III follows.",
+      "Only conclusion II follows.",
+      "Only conclusion I follows.",
+      "Only conclusions I and II follow."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Only conclusions I and II follow.)."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. 1. Pancakes 2. Pandemic 3. Panicked 4. Pancreas 5. Panorama 6. Panther",
+    "opts": [
+      "1, 4, 2, 3, 6, 5",
+      "2, 1, 4, 3, 6, 5",
+      "4, 1, 2, 3, 5, 6",
+      "1, 4, 2, 3, 5, 6"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (1, 4, 2, 3, 5, 6)."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. R _ _ ODRMN _ _ _ MN _ DR _ NO_",
+    "opts": [
+      "MNODRODM",
+      "MNODROMD",
+      "NMODROMD",
+      "MNDOROMD"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (MNODROMD)."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? PGLT, RHNU, TIPV, VJRW, ?",
+    "opts": [
+      "WKUX",
+      "XKTX",
+      "XLTX",
+      "WXKT"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (XKTX)."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. First row- 8, 28, 53 Second row- 7, 25, 47 Third row- 13, 43, ? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed)",
+    "opts": [
+      "95",
+      "93",
+      "83",
+      "85"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (83)."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "उस विकल्प का चयन कीजिए जो तीसरे शब्द से उसी प्रकार संबंधित है जिस प्रकार दू सरा शब्द पहले शब्द से संबंधित है। (शब्दों को अर्थपूर्ण हिंदी शब्दों के रूप में माना जाना चाहिए और शब्द में अक्षरों/व्यंजनों/स्वरों की संख्या के आधार पर एक दू सरे से संबंधित नहीं किया जाना चाहिए) पायल : टखना :: कं गन : ?",
+    "opts": [
+      "कमर",
+      "कलाई",
+      "कान",
+      "गरदन"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (कलाई)."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_5c0ed15dc2eb.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_b4ebfc508647.webp]]",
+      "[[IMG:data/figs/fig_35b5c0312a10.webp]]",
+      "[[IMG:data/figs/fig_ccd315803e65.webp]]",
+      "[[IMG:data/figs/fig_0808c7ef986c.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_7629ea501188.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_5e8fed9d060e.webp]]",
+      "[[IMG:data/figs/fig_8f9a434e436a.webp]]",
+      "[[IMG:data/figs/fig_1360ccbd8681.webp]]",
+      "[[IMG:data/figs/fig_2b9c3069c763.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 26,
+    "sec": "Reasoning",
+    "q": "Which of the following sitar players was awarded the Bharat Ratna in the year 1999?",
+    "opts": [
+      "Bhupen Hazarika",
+      "Pandit Ravishankar",
+      "Pandit Bhimsen Joshi",
+      "Hariprasad Chourasia"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Pandit Ravishankar)."
+  },
+  {
+    "n": 27,
+    "sec": "Reasoning",
+    "q": "Which of the following groups of states recorded very high population growth rate during 2001-2011 Census of India?",
+    "opts": [
+      "West Bengal, Meghalaya, Bihar",
+      "Bihar, Haryana, Meghalaya",
+      "Bihar, Rajasthan, Sikkim",
+      "Meghalaya, Arunachal Pradesh, Bihar"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Meghalaya, Arunachal Pradesh, Bihar)."
+  },
+  {
+    "n": 28,
+    "sec": "Reasoning",
+    "q": "The Shailendra kings who founded their empire in South-east Asia in the 8th Century AD were the followers of _________.",
+    "opts": [
+      "Hinduism",
+      "Buddhism",
+      "Shaivism",
+      "Jainism"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Buddhism)."
+  },
+  {
+    "n": 29,
+    "sec": "Reasoning",
+    "q": "Which waterway provides connectivity with mainland India through the India-Bangladesh Protocol route?",
+    "opts": [
+      "NW-2",
+      "NW-15",
+      "NW-10",
+      "NW-83"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (NW-2)."
+  },
+  {
+    "n": 30,
+    "sec": "Reasoning",
+    "q": "In 2021, the Indian men's cricket team defeated Australia at the Gabba stadium in a Test match becoming the only cricket team to defeat Australia in Brisbane since ________.",
+    "opts": [
+      "1996",
+      "1988",
+      "1990",
+      "1992"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (1988)."
+  },
+  {
+    "n": 31,
+    "sec": "Reasoning",
+    "q": "MUDRA is a financial institution set up by the Government of India for the development and refinancing of micro unit enterprises. The full form of MUDRA is:",
+    "opts": [
+      "Medium Units Development & Refinance Agency",
+      "Micro Urban Development & Refinance Agency",
+      "Micro Units Development & Refinance Agency",
+      "Micro Finance Usage Development & Refinance Agent"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Micro Units Development & Refinance Agency)."
+  },
+  {
+    "n": 32,
+    "sec": "Reasoning",
+    "q": "भारत का प्रथम विधि अधिकारी कौन होता है?",
+    "opts": [
+      "कानून मंत्री",
+      "भारत के मुख्य न्यायाधीश",
+      "भारत के महान्यायवादी",
+      "राज्य के महाधिवक्ता"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (भारत के महान्यायवादी)."
+  },
+  {
+    "n": 33,
+    "sec": "Reasoning",
+    "q": "________ announced the bifurcation of the British Indian Empire into a secular India and Islamic Pakistan.",
+    "opts": [
+      "Lord Curzon",
+      "Lord Ripon",
+      "Lord Dalhousie",
+      "Lord Louis Mountbatten"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Lord Louis Mountbatten)."
+  },
+  {
+    "n": 34,
+    "sec": "Reasoning",
+    "q": "The suitability of post tensioning is good for:",
+    "opts": [
+      "edge spans",
+      "break spans",
+      "longs spans",
+      "end spans"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (longs spans)."
+  },
+  {
+    "n": 35,
+    "sec": "Reasoning",
+    "q": "From which Latin word is the s block element calcium derived?",
+    "opts": [
+      "Calum",
+      "Calcio",
+      "Coleus",
+      "Calx"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Calx)."
+  },
+  {
+    "n": 36,
+    "sec": "Reasoning",
+    "q": "Whom among the following players is associated with Javelin throw?",
+    "opts": [
+      "Saurabh Chaudhary",
+      "Manika Batra",
+      "Pankaj Advani",
+      "Neeraj Chopra"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Neeraj Chopra)."
+  },
+  {
+    "n": 37,
+    "sec": "Reasoning",
+    "q": "India has been ranked ______ in the Medical Tourism Index (MTI) for 2020-21 out of 46 destinations by the Medical Tourism Association.",
+    "opts": [
+      "20th",
+      "5th",
+      "10th",
+      "15th"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (10th)."
+  },
+  {
+    "n": 38,
+    "sec": "Reasoning",
+    "q": "Ambubachi Mela (Fair) is held in which of the temples of North-East India?",
+    "opts": [
+      "Kamakhya",
+      "Bhuvaneswari",
+      "Dakshineswar Kali",
+      "Billeswar"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Kamakhya)."
+  },
+  {
+    "n": 39,
+    "sec": "Reasoning",
+    "q": "Arrange the following Development Financial Institutions (DFI) in the correct chronological order, according to the year they were set up. (i) Industrial Credit and Investment Corporation of India (ICICI) (ii) Industrial Development Bank of India (IDBI) (iii) Industrial Finance Corporation of India (IFCI)",
+    "opts": [
+      "(i)-(iii)-(ii)",
+      "(iii)-(i)-(ii)",
+      "(ii)-(i)-(iii)",
+      "(i)-(ii)-(iii)"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B ((iii)-(i)-(ii))."
+  },
+  {
+    "n": 40,
+    "sec": "Reasoning",
+    "q": "Who among the following performing artists bagged the best actress award for Meena Gurjari in 1975?",
+    "opts": [
+      "Mallika Sarabhai",
+      "Sitara Devi",
+      "Sonal Masingh",
+      "Shovana Narayana"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Mallika Sarabhai)."
+  },
+  {
+    "n": 41,
+    "sec": "Reasoning",
+    "q": "Who among the following was the chief guest at India's 74th Republic Day celebrations?",
+    "opts": [
+      "Jair Bolsonaro",
+      "François Hollande",
+      "Cyril Ramaphosa",
+      "Abdel Fattah El-Sisi"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Abdel Fattah El-Sisi)."
+  },
+  {
+    "n": 42,
+    "sec": "Reasoning",
+    "q": "Which of the following is NOT a type of rock?",
+    "opts": [
+      "Trace rock",
+      "Sedimentary rock",
+      "Metamorphic rock",
+      "Igneous rock"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Trace rock)."
+  },
+  {
+    "n": 43,
+    "sec": "Reasoning",
+    "q": "When was the Secretary of State for India made responsible for the Government of British India by bringing about changes in the Home Government?",
+    "opts": [
+      "1813",
+      "1857",
+      "1833",
+      "1858"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (1858)."
+  },
+  {
+    "n": 44,
+    "sec": "Reasoning",
+    "q": "The first Paralympic games were held in which year?",
+    "opts": [
+      "1964",
+      "1962",
+      "1961",
+      "1960"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (1960)."
+  },
+  {
+    "n": 45,
+    "sec": "Reasoning",
+    "q": "The Fundamental Duties were added to the Constitution of India by the ____ Amendment.",
+    "opts": [
+      "42nd",
+      "73rd",
+      "44th",
+      "34th"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (42nd)."
+  },
+  {
+    "n": 46,
+    "sec": "Reasoning",
+    "q": "The Japfu range, which is 3,014 meters high, is located in which state?",
+    "opts": [
+      "Assam",
+      "Arunachal Pradesh",
+      "Meghalaya",
+      "Nagaland"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Nagaland)."
+  },
+  {
+    "n": 47,
+    "sec": "Reasoning",
+    "q": "Urmila Satyanarayanan is an exponent of which Indian classical dance form?",
+    "opts": [
+      "Manipuri",
+      "Kathak",
+      "Bharatanatyam",
+      "Sattriya"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Bharatanatyam)."
+  },
+  {
+    "n": 48,
+    "sec": "Reasoning",
+    "q": "प्रारंभिक वैदिक काल में धनवान व्यक्ति को ______ के रूप में जाना जाता था।",
+    "opts": [
+      "गोमत",
+      "रवि",
+      "गवेष्णा",
+      "दुहित्री"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (गोमत)."
+  },
+  {
+    "n": 49,
+    "sec": "Reasoning",
+    "q": "Which of the following cells are found in the liver of mammals?",
+    "opts": [
+      "Purkinje cells",
+      "Microglial cells",
+      "Kupffer cells",
+      "Sensory cells"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Kupffer cells)."
+  },
+  {
+    "n": 50,
+    "sec": "Reasoning",
+    "q": "Which Vitamin D analogue is used to treat hypoparathyroidism, refractory rickets and familial hypophosphatemia?",
+    "opts": [
+      "Tacalcitol",
+      "Retinol",
+      "Ergocalciferol",
+      "Tocopherol"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Ergocalciferol)."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_1be1ec4f8d7c.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_b8b5ac6eea54.webp]]",
+      "[[IMG:data/figs/fig_70cd5646412b.webp]]",
+      "[[IMG:data/figs/fig_f2e84248f6ec.webp]]",
+      "[[IMG:data/figs/fig_67dc7d59b19f.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_db22bf6d0dd0.webp]]",
+    "opts": [
+      "300",
+      "200",
+      "400",
+      "500"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (400)."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "A man invests a total sum of ₹10,000 in a company. A part of the sum was invested at 10% simple interest per annum and the remaining part at 15% simple interest per annum. If the total interest accrued to him in two years equals ₹2,400, the sum invested at 15% simple interest per annum is:",
+    "opts": [
+      "₹6,000",
+      "₹5,000",
+      "₹4,000",
+      "₹8,000"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (₹4,000)."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_a05f291169d5.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_8148c98cc9e6.webp]]",
+      "[[IMG:data/figs/fig_14ea3299bbb3.webp]]",
+      "[[IMG:data/figs/fig_54acc2fbf69a.webp]]",
+      "[[IMG:data/figs/fig_529ce2f507fd.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "In an election between three candidates, Arjun, Bhaskar and Saral contested for a post. Arjun got 50% votes more than Saral, and Saral got 2% votes less than Bhaskar. The difference between the votes of Bhaskar and Saral is 1296. What is the half of the difference between the votes of Arjun and Bhaskar?",
+    "opts": [
+      "13988",
+      "7766",
+      "15228",
+      "3888"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (15228)."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "An inlet pipe can fill an empty tank in 140 hours while an outlet pipe drains a completely-filled tank in 63 hours. If 8 inlet pipes and y outlet pipes are opened simultaneously, when the tank is empty, then the tank gets completely filled in 105 hours. Find the value of y.",
+    "opts": [
+      "4",
+      "2",
+      "1",
+      "3"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (3)."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_dc0c087f1c2b.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_36f6bb99580b.webp]]",
+      "[[IMG:data/figs/fig_2ca10f70df28.webp]]",
+      "[[IMG:data/figs/fig_e347674083ef.webp]]",
+      "[[IMG:data/figs/fig_e02940f99067.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "Solve the following expression. [7 + 30 ÷ 6 − (6 + 6) + 7]",
+    "opts": [
+      "7",
+      "5",
+      "6",
+      "4"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (7)."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "The current ages of Sudhir and Ashish are in the ratio 5 : 7. Twelve years ago, the ratio of their ages was 1 : 2. What will be the age of Sudhir after five years from now?",
+    "opts": [
+      "25 years",
+      "33 years",
+      "28 years",
+      "20 years"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (25 years)."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "A trader allows a 20% trade discount and a 30% cash discount. If the list price is ₹1,200, then the selling price (in ₹) is:",
+    "opts": [
+      "720",
+      "762",
+      "672",
+      "627"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (672)."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "A and B have some toffees. If A gives one toffee to B, then they have equal number of toffees. If B gives one toffee to A, then the toffees with A are double with B. The total number of toffees with A and B are ________.",
+    "opts": [
+      "12",
+      "15",
+      "14",
+      "10"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (12)."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "In an office, a typing work can be finished by Monika in 6 hours, Anita in 8 hours and Manju in 5 hours if they work alone. How much time (in hours) will they take if they work together?",
+    "opts": [
+      "[[IMG:data/figs/fig_2a7e90628af4.webp]]",
+      "[[IMG:data/figs/fig_39dc91398c42.webp]]",
+      "[[IMG:data/figs/fig_12d8eebf4a4e.webp]]",
+      "[[IMG:data/figs/fig_5de9f78f5344.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "What is the central angle corresponding to the sector indicating the expenses incurred on Health?",
+    "opts": [
+      "$54^\\circ$",
+      "$108^\\circ$",
+      "$72^\\circ$",
+      "$110^\\circ$"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B ($108^\\circ$)."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "A dealer professing to sell his goods at cost price uses 950 grams weight for 1 kg. His gain percentage is: ( rounded off to two decimal places)",
+    "opts": [
+      "[[IMG:data/figs/fig_f2974077cd19.webp]]",
+      "[[IMG:data/figs/fig_7c3cce3e7dc3.webp]]",
+      "[[IMG:data/figs/fig_d202d1c9ce73.webp]]",
+      "[[IMG:data/figs/fig_0ed2b5c9ecdf.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_78c883068b16.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_ae8b46a57a56.webp]]",
+      "[[IMG:data/figs/fig_018869e70b22.webp]]",
+      "[[IMG:data/figs/fig_d3c179fcc4db.webp]]",
+      "[[IMG:data/figs/fig_2fc440089b8c.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "Which of the following statements is INCORRECT?",
+    "opts": [
+      "Tangent is perpendicular to the radius of the circle at the point of contact.",
+      "Tangent is a line touching only one point of the circle.",
+      "If a chord is extended outside the circle on both ends then it is called secant.",
+      "A line which intersects two distinct points of a circle is called tangent."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (A line which intersects two distinct points of a circle is called tangent.)."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "AB is the diameter of a circle with centre O. P be a point on it. If $\\angle AOP = 95^\\circ$, then $\\angle OBP$ = _________.",
+    "opts": [
+      "$47.5^\\circ$",
+      "$45.5^\\circ$",
+      "$55.5^\\circ$",
+      "$57.5^\\circ$"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ($47.5^\\circ$)."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "Virat can complete a work in 30 days and Daniel is 60% more efficient than Virat to complete the same work. Find the total time taken by Daniel to complete the work.",
+    "opts": [
+      "[[IMG:data/figs/fig_db1e71388e35.webp]]",
+      "[[IMG:data/figs/fig_3ff9d5cafd43.webp]]",
+      "[[IMG:data/figs/fig_277a86f45736.webp]]",
+      "[[IMG:data/figs/fig_c4e0365e6cb5.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "Jehangir had to cover a distance of 90 km in an hour. During the first 25 minutes he travelled at a speed of 15.2 metres per second. How many metres did Jehangir cover per second during the remaining period to reach his destination just on time?",
+    "opts": [
+      "30.8",
+      "32",
+      "32.5",
+      "31.2"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (32)."
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "A’s efficiency is twice that of B's. A can work only for 8 hours a day while B can work for 12 hours a day. If A can finish a work in 12 days, in how many days can B finish the same work?",
+    "opts": [
+      "12",
+      "16",
+      "10",
+      "8"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (16)."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "Two friends P and Q simultaneously start running from same point around a circular track. They run in the same direction. P runs at 6 m/sec and Q runs at b m/sec. If they cross each other at exactly two points on the circular track and b is a natural number less than 6, then how many values can b take?",
+    "opts": [
+      "3",
+      "2",
+      "1",
+      "4"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (1)."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_dbf63538cb61.webp]]",
+    "opts": [
+      "103682",
+      "113682",
+      "103862",
+      "103882"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (103682)."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "The volume of a cone is 73920 cm3 . If the height of the cone is 160cm, then find the diameter of its base.",
+    "opts": [
+      "22cm",
+      "42cm",
+      "21cm",
+      "40cm"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (42cm)."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_114d1345a3b8.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_36d44d1ab5c2.webp]]",
+      "[[IMG:data/figs/fig_7e023b688627.webp]]",
+      "[[IMG:data/figs/fig_df6e0780ee2c.webp]]",
+      "[[IMG:data/figs/fig_c76e53b473c2.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "The average of 36 numbers was found to be 45. Later, it was detected that 84 was misread as 48. Find the correct average of the given numbers.",
+    "opts": [
+      "46",
+      "58",
+      "48",
+      "56"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (46)."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the word given in brackets to fill in the blank. The gradual ____________(curtail) in the expenditures made them tensed.",
+    "opts": [
+      "innate",
+      "insinuate",
+      "indent",
+      "increase"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (increase)."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Appraoch",
+      "Bureau",
+      "Reliance",
+      "Opportunity"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Appraoch)."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. Who stole my tickets?",
+    "opts": [
+      "My tickets were stolen by who?",
+      "My tickets got stolen by who?",
+      "My tickets was stolen by whom?",
+      "By whom were my tickets stolen?"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (By whom were my tickets stolen?)."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Abound",
+    "opts": [
+      "Adequate",
+      "Flourish",
+      "Increase",
+      "Succeed"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Flourish)."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. A person who hates and avoids other people",
+    "opts": [
+      "Pervert",
+      "Misanthrope",
+      "Masochist",
+      "Hermit"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Misanthrope)."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A.Through a subtle analysis, Woolf raises certain concerns regarding discrimination against women in a male-dominated society. B.It’s also against the need for freedom of expression in women, and the right to human dignity and equality. C.In ‘Shakespeare’s Sister’, Virginia Woolf explores the plight of women in society in England during the 15th and 16th centuries. D.It is against the denial of education to the girl-child and violence against women.",
+    "opts": [
+      "ADBC",
+      "DCBA",
+      "BACD",
+      "CADB"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (CADB)."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word in the given sentence.\nThe thief was caught with a __spurious__ Picasso painting.",
+    "opts": [
+      "Stolen",
+      "Authentic",
+      "Splendid",
+      "Fake"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Authentic)."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nIf there is no need to substitute it, select ‘No substitution’. The __frog adopts itself__ to live both in water and on land.",
+    "opts": [
+      "frog adapts itself",
+      "No substitution",
+      "frog alters itself",
+      "frog adepts itself"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (frog adapts itself)."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. The little boy called up his best friend on his birthday.",
+    "opts": [
+      "His best friend was being called up by the little boy on his birthday.",
+      "His best friend was called up by the little boy on his birthday.",
+      "His best friend is called up by the little boy on his birthday.",
+      "His best friend has been called up by the little boy on his birthday."
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (His best friend was called up by the little boy on his birthday.)."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Insidious",
+    "opts": [
+      "Secure",
+      "Protected",
+      "Safe",
+      "Harmful"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Harmful)."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Parts of the following sentence have been given as options. Select the option that contains an error. An lion is the most ferocious of all animals.",
+    "opts": [
+      "is the most",
+      "An lion",
+      "all animals.",
+      "ferocious of"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (An lion)."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. A place where coins, medals, or tokens are made",
+    "opts": [
+      "Monastery",
+      "Mint",
+      "Hutch",
+      "Hangar"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Mint)."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. A person who abandons religion",
+    "opts": [
+      "Atheist",
+      "Egotist",
+      "Priest",
+      "Apostate"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Apostate)."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. Kiran had a short ________ as a writer.",
+    "opts": [
+      "carrier",
+      "caress",
+      "career",
+      "carer"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (career)."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nIf there is no need to substitute it, select ‘No substitution’. We all should __help each other__.",
+    "opts": [
+      "No substitution",
+      "help each one",
+      "help mutually",
+      "help one another"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (help one another)."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. Darshan wished he hadn’t / went to the theme park / in the first place.",
+    "opts": [
+      "Darshan wished he hadn’t",
+      "No error",
+      "went to the theme park",
+      "in the first place"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (went to the theme park)."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word in the given sentence.\nIsrael has been a __staunch__ ally of the United States.",
+    "opts": [
+      "Resolute",
+      "Confused",
+      "Careless",
+      "Unsteady"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Unsteady)."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "Select the appropriate idiom to fill in the blank. The police have not yet been able to solve the case; it seems to be ____________.",
+    "opts": [
+      "in a pink",
+      "turning over a new leaf",
+      "a hard nut to crack",
+      "in a nutshell"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (a hard nut to crack)."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Identify the option that rectifies the underlined spelling error in the given sentence.\nThe boys of our class have reported that considerable progress in the __implimentation__ of their policies has been made.",
+    "opts": [
+      "implimantation",
+      "Implementation",
+      "Implimentation",
+      "Implemantation"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Implementation)."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. To bell the cat",
+    "opts": [
+      "To love cats",
+      "To feed pets",
+      "To face risk",
+      "To play with kids"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (To face risk)."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nGlobal warming is one of the biggest environmental **(1)________** facing the world today. The primary cause of global warming is the **(2)________** of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth's temperature to rise. The **(3)________** effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented **(4)________** to reduce greenhouse gas emissions. However, individuals can also play a role in **(5)________** global warming by making small changes to their daily habits, such as reducing their energy consumption and driving less.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "consequences",
+      "challenges",
+      "benefits",
+      "opportunities"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (challenges)."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nGlobal warming is one of the biggest environmental **(1)________** facing the world today. The primary cause of global warming is the **(2)________** of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth's temperature to rise. The **(3)________** effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented **(4)________** to reduce greenhouse gas emissions. However, individuals can also play a role in **(5)________** global warming by making small changes to their daily habits, such as reducing their energy consumption and driving less.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "absorption",
+      "reflection",
+      "conduction",
+      "emission"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (emission)."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nGlobal warming is one of the biggest environmental **(1)________** facing the world today. The primary cause of global warming is the **(2)________** of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth's temperature to rise. The **(3)________** effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented **(4)________** to reduce greenhouse gas emissions. However, individuals can also play a role in **(5)________** global warming by making small changes to their daily habits, such as reducing their energy consumption and driving less.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "negative",
+      "positive",
+      "neutral",
+      "negligible"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (negative)."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nGlobal warming is one of the biggest environmental **(1)________** facing the world today. The primary cause of global warming is the **(2)________** of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth's temperature to rise. The **(3)________** effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented **(4)________** to reduce greenhouse gas emissions. However, individuals can also play a role in **(5)________** global warming by making small changes to their daily habits, such as reducing their energy consumption and driving less.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "sanctions",
+      "restrictions",
+      "subsidies",
+      "policies"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (policies)."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nGlobal warming is one of the biggest environmental **(1)________** facing the world today. The primary cause of global warming is the **(2)________** of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth's temperature to rise. The **(3)________** effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented **(4)________** to reduce greenhouse gas emissions. However, individuals can also play a role in **(5)________** global warming by making small changes to their daily habits, such as reducing their energy consumption and driving less.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "mitigating",
+      "expanding",
+      "sustaining",
+      "exacerbating"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (mitigating)."
+  }
+]

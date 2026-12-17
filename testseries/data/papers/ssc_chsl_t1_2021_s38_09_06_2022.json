@@ -1,0 +1,1302 @@
+[
+  {
+    "n": 1,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. The students / and the teachers / worked hardly / to make the event a success.",
+    "opts": [
+      "and their teachers",
+      "The students",
+      "to make the event a success",
+      "worked hardly"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (worked hardly)."
+  },
+  {
+    "n": 2,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. Hit the sack",
+    "opts": [
+      "Complete the assignment",
+      "Confirm the target",
+      "Go to sleep",
+      "Miss the mark"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Go to sleep)."
+  },
+  {
+    "n": 3,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word in the following sentence.\nYou can sleep here but this bed is __squalid__ and wet.",
+    "opts": [
+      "uncomfortable",
+      "disorderly",
+      "painful",
+      "clean"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (clean)."
+  },
+  {
+    "n": 4,
+    "sec": "English",
+    "q": "Select the option that will improve the underlined part of the given sentence.\nI __guessed her feelings__ when she started crying.",
+    "opts": [
+      "estimated her reactions",
+      "estimated her emotions",
+      "estimated her rejoinders",
+      "estimated her ripostes"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (estimated her emotions)."
+  },
+  {
+    "n": 5,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. Be under a cloud",
+    "opts": [
+      "To be untrustworthy",
+      "To have a hidden talent",
+      "To be very happy",
+      "To be gloomy"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (To be untrustworthy)."
+  },
+  {
+    "n": 6,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word in the following sentence. You have made only perfunctory attempts to understand me!",
+    "opts": [
+      "basic",
+      "casual",
+      "careful",
+      "adamant"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (careful)."
+  },
+  {
+    "n": 7,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. In queer street",
+    "opts": [
+      "Among scoundrels",
+      "In prison",
+      "In debt",
+      "Lost your way"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (In debt)."
+  },
+  {
+    "n": 8,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence. Who is talking in the phone?",
+    "opts": [
+      "with",
+      "at",
+      "on",
+      "for"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (on)."
+  },
+  {
+    "n": 9,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. When we got / to the train station, / the Rajdhani Express / had already been leaving.",
+    "opts": [
+      "When we got",
+      "to the train station",
+      "had already been leaving",
+      "the Rajdhani Express"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (had already been leaving)."
+  },
+  {
+    "n": 10,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Athiest",
+      "Loquacity",
+      "Intrepid",
+      "Affluence"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Athiest)."
+  },
+  {
+    "n": 11,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the underlined group of words.\nRaman is finding it difficult to adjust as he __has come to a different country from his own country for settling__",
+    "opts": [
+      "Globetrotter",
+      "Pilgrim",
+      "Immigrant",
+      "Gypsy"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Immigrant)."
+  },
+  {
+    "n": 12,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Hiatus",
+      "Hallucinate",
+      "Sacrilage",
+      "Launderette"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Sacrilage)."
+  },
+  {
+    "n": 13,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Defile",
+    "opts": [
+      "Labor",
+      "Particularize",
+      "Regularize",
+      "Purify"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Purify)."
+  },
+  {
+    "n": 14,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank Tagore and Gandhi were undoubtedly the two outstanding and _________ figures of India in the first half of twentieth century.",
+    "opts": [
+      "resuming",
+      "appreciating",
+      "activating",
+      "dominating"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (dominating)."
+  },
+  {
+    "n": 15,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Scaleable",
+      "Effervescent",
+      "Efficient",
+      "Unorganised"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Scaleable)."
+  },
+  {
+    "n": 16,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Exorcise",
+    "opts": [
+      "Expect",
+      "Introduce",
+      "Expel",
+      "Invent"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Expel)."
+  },
+  {
+    "n": 17,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A.They also resolved to impose restrictions on the Russian central bank's ability to access and deploy the country's 'war chest' of an estimated ₹630 billion in foreign exchange reserves. B.Saturday's announcement by the US, the UK and European allies, including France and Germany, of a raft of 'further restrictive economic measures' to increase the costs on Russia for its invasion of Ukraine has just raised the risks of a more widespread economic fallout from this war. C.The immediate impact of these moves on Russia's economy and financial markets have manifested in a sharp depreciation in the value of the Rouble. D.With a view to further isolating Russia from the international financial system, the Western allies decided to block 'selected' Russian banks from the SWIFT messaging system that banks and financial institutions use to validate and complete international payment transactions.",
+    "opts": [
+      "BDAC",
+      "ABCD",
+      "DBAC",
+      "BACD"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (BDAC)."
+  },
+  {
+    "n": 18,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Imprisonment",
+    "opts": [
+      "Inarch",
+      "Imputation",
+      "Incapacitation",
+      "Incarceration"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Incarceration)."
+  },
+  {
+    "n": 19,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. His friends arranged for the ambulance and took him immediately to the hospital.",
+    "opts": [
+      "His friends would have arranged for the ambulance and taken him immediately to the hospital.",
+      "The ambulance arranged for his friends and took him immediately to the hospital.",
+      "His friends were arranged for the ambulance and taken him immediately to the hospital.",
+      "The ambulance was arranged for by his friends and he was immediately taken to the hospital."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (The ambulance was arranged for by his friends and he was immediately taken to the hospital.)."
+  },
+  {
+    "n": 20,
+    "sec": "English",
+    "q": "Complete the collocation. When we met first it was very difficult to ______ the ice.",
+    "opts": [
+      "smash",
+      "burst",
+      "shatter",
+      "break"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (break)."
+  },
+  {
+    "n": 21,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe Union Budget, 2018-19, has proposed to treat school education holistically without **(1)________** from pre-nursery to Class 12. Samagra Shiksha - an overarching programme for the school education sector extending from pre-school to class 12 has been, therefore, **(2)________** with the broader goal of improving school effectiveness measured in terms of equal opportunities **(3)________** schooling and equitable learning outcomes. The Goal SDG-4.1 states that, “By 2030, ensure that all boys and girls complete free, equitable and quality primary and secondary education **(4)________** to relevant and effective learning outcomes”. Further the SDG 4.5 states that, “By 2030, eliminate gender **(5)________** in education and ensure equal access to all levels of education and vocational training for the vulnerable, including persons with disabilities, indigenous peoples and children in vulnerable situations”.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "agreement",
+      "segmentation",
+      "attachment",
+      "accord"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (segmentation)."
+  },
+  {
+    "n": 22,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe Union Budget, 2018-19, has proposed to treat school education holistically without **(1)________** from pre-nursery to Class 12. Samagra Shiksha - an overarching programme for the school education sector extending from pre-school to class 12 has been, therefore, **(2)________** with the broader goal of improving school effectiveness measured in terms of equal opportunities **(3)________** schooling and equitable learning outcomes. The Goal SDG-4.1 states that, “By 2030, ensure that all boys and girls complete free, equitable and quality primary and secondary education **(4)________** to relevant and effective learning outcomes”. Further the SDG 4.5 states that, “By 2030, eliminate gender **(5)________** in education and ensure equal access to all levels of education and vocational training for the vulnerable, including persons with disabilities, indigenous peoples and children in vulnerable situations”.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "prepared",
+      "preparing",
+      "prepare",
+      "prepares"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (prepared)."
+  },
+  {
+    "n": 23,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe Union Budget, 2018-19, has proposed to treat school education holistically without **(1)________** from pre-nursery to Class 12. Samagra Shiksha - an overarching programme for the school education sector extending from pre-school to class 12 has been, therefore, **(2)________** with the broader goal of improving school effectiveness measured in terms of equal opportunities **(3)________** schooling and equitable learning outcomes. The Goal SDG-4.1 states that, “By 2030, ensure that all boys and girls complete free, equitable and quality primary and secondary education **(4)________** to relevant and effective learning outcomes”. Further the SDG 4.5 states that, “By 2030, eliminate gender **(5)________** in education and ensure equal access to all levels of education and vocational training for the vulnerable, including persons with disabilities, indigenous peoples and children in vulnerable situations”.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "at",
+      "on",
+      "for",
+      "to"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (for)."
+  },
+  {
+    "n": 24,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe Union Budget, 2018-19, has proposed to treat school education holistically without **(1)________** from pre-nursery to Class 12. Samagra Shiksha - an overarching programme for the school education sector extending from pre-school to class 12 has been, therefore, **(2)________** with the broader goal of improving school effectiveness measured in terms of equal opportunities **(3)________** schooling and equitable learning outcomes. The Goal SDG-4.1 states that, “By 2030, ensure that all boys and girls complete free, equitable and quality primary and secondary education **(4)________** to relevant and effective learning outcomes”. Further the SDG 4.5 states that, “By 2030, eliminate gender **(5)________** in education and ensure equal access to all levels of education and vocational training for the vulnerable, including persons with disabilities, indigenous peoples and children in vulnerable situations”.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "to be leading",
+      "leads",
+      "leading",
+      "lead"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (leading)."
+  },
+  {
+    "n": 25,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe Union Budget, 2018-19, has proposed to treat school education holistically without **(1)________** from pre-nursery to Class 12. Samagra Shiksha - an overarching programme for the school education sector extending from pre-school to class 12 has been, therefore, **(2)________** with the broader goal of improving school effectiveness measured in terms of equal opportunities **(3)________** schooling and equitable learning outcomes. The Goal SDG-4.1 states that, “By 2030, ensure that all boys and girls complete free, equitable and quality primary and secondary education **(4)________** to relevant and effective learning outcomes”. Further the SDG 4.5 states that, “By 2030, eliminate gender **(5)________** in education and ensure equal access to all levels of education and vocational training for the vulnerable, including persons with disabilities, indigenous peoples and children in vulnerable situations”.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "agreement",
+      "similarity",
+      "harmony",
+      "disparities"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (disparities)."
+  },
+  {
+    "n": 26,
+    "sec": "Reasoning",
+    "q": "Select the correct combination of mathematical signs to replace the * signs and to balance the given equation. 79 * 2 * 58 * 2 * 14 * 143",
+    "opts": [
+      "–, +, ÷, ×, =",
+      "÷, ×, +, –, =",
+      "×, –, ÷, +, =",
+      "÷, ×, –, +, ="
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (×, –, ÷, +, =)."
+  },
+  {
+    "n": 27,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_c934a90e2024.webp]]",
+    "opts": [
+      "P",
+      "U",
+      "S",
+      "R"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (U)."
+  },
+  {
+    "n": 28,
+    "sec": "Reasoning",
+    "q": "Two statements are given followed by two conclusions numbered I and II. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: All sparrows are peacocks. Some peacocks are birds. Conclusions: I. All birds are sparrow. II. Some sparrows are not birds.",
+    "opts": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Neither conclusion I nor II follows",
+      "Both conclusions I and II follow"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Neither conclusion I nor II follows)."
+  },
+  {
+    "n": 29,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 34 : 169 :: 42 : 209 :: 28 : ?",
+    "opts": [
+      "129",
+      "109",
+      "139",
+      "119"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (139)."
+  },
+  {
+    "n": 30,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_d36af84bc45b.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_3073eac904b8.webp]]",
+      "[[IMG:data/figs/fig_e8dd27c9c97c.webp]]",
+      "[[IMG:data/figs/fig_c9b499974fa8.webp]]",
+      "[[IMG:data/figs/fig_fd364ff5236d.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 31,
+    "sec": "Reasoning",
+    "q": "Which letter-cluster will replace the question mark (?) to complete the given series? AXUV, ?, YZWT, XAXS, WBYR",
+    "opts": [
+      "BZVW",
+      "CZSV",
+      "XWUV",
+      "ZYVU"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (ZYVU)."
+  },
+  {
+    "n": 32,
+    "sec": "Reasoning",
+    "q": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs except one. Find that odd number pair.",
+    "opts": [
+      "3569 : 9653",
+      "1786 : 6871",
+      "2437 : 7342",
+      "4328 : 8324"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (4328 : 8324)."
+  },
+  {
+    "n": 33,
+    "sec": "Reasoning",
+    "q": "In a certain code language, “SUIT” is written as “SITU”, and “CUTE” is written as “CTEU”. How will “WASH” be written in that language?",
+    "opts": [
+      "WSHA",
+      "WSAH",
+      "HAWS",
+      "WHAS"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (WSHA)."
+  },
+  {
+    "n": 34,
+    "sec": "Reasoning",
+    "q": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. First row: 58,−28,−90 Second row: −17, 21,−12 Third row: −8,−7, ? (NOTE: Operations should be performed on the whole numbers, without breaking down the number into its constituent digits. For example, 13 – Operations on 13 such as adding/deleting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "opts": [
+      "−40",
+      "−35",
+      "38",
+      "45"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (45)."
+  },
+  {
+    "n": 35,
+    "sec": "Reasoning",
+    "q": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. First row: 32, 51, 33 Second row: 28, 33, 25 Third row: 16, 27, ? (NOTE: Operations should be performed on the whole numbers, without breaking down the number into its constituent digits. For example, 13 – Operations on 13 such as adding/deleting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "opts": [
+      "19",
+      "18",
+      "15",
+      "17"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (17)."
+  },
+  {
+    "n": 36,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_601a9cfd7d79.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_50472bae6acd.webp]]",
+      "[[IMG:data/figs/fig_472f60acab73.webp]]",
+      "[[IMG:data/figs/fig_6c870dc4153c.webp]]",
+      "[[IMG:data/figs/fig_ef95cd4581c1.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 37,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. 1. Hypocrisy 2. Hilarious 3. Humidity 4. Highlight 5. Hallucinate",
+    "opts": [
+      "5,4,3,2,1",
+      "5,3,4,2,1",
+      "5,4,2,3,1",
+      "5,2,4,3,1"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (5,4,2,3,1)."
+  },
+  {
+    "n": 38,
+    "sec": "Reasoning",
+    "q": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs except one. Find that odd number pair.",
+    "opts": [
+      "9876 : 30",
+      "2834 : 18",
+      "3427 : 16",
+      "8671 : 22"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (2834 : 18)."
+  },
+  {
+    "n": 39,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'you can do' is written as 'mat hat pat', 'They can work' is written as 'rat pat ant' and 'they do think' is written as 'ant hat cat'. How will 'Think' be written in that language?",
+    "opts": [
+      "pat",
+      "cat",
+      "mat",
+      "ant"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (cat)."
+  },
+  {
+    "n": 40,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth term in the same way as the second term is related to the first term and fourth term related to third term. 7689 : 120 :: 6178 : 88 :: 3284 : ?",
+    "opts": [
+      "69",
+      "70",
+      "75",
+      "68"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (68)."
+  },
+  {
+    "n": 41,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_3ff3f0db6efb.webp]]",
+    "opts": [
+      "V",
+      "Z",
+      "W",
+      "Y"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (W)."
+  },
+  {
+    "n": 42,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. p _ r _ p o _ p o r b _ o _ p o r b _ o r",
+    "opts": [
+      "o b r p r o",
+      "o b p p o p",
+      "o b r p r p",
+      "o b o p r p"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (o b r p r p)."
+  },
+  {
+    "n": 43,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth term in the same way as the second term is related to the first term and fourth term is related to third term. PLANK : RMDOM :: TABLE : VBEMG :: ZEBRA : ?",
+    "opts": [
+      "BFESC",
+      "CEFSC",
+      "BEFSC",
+      "CFESC"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (BFESC)."
+  },
+  {
+    "n": 44,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the third term in the same way as the second term is related to the first term and the sixth term is related to the fifth term. 8 : 48 :: 19 : ? :: 16 : 112",
+    "opts": [
+      "136",
+      "142",
+      "145",
+      "138"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (136)."
+  },
+  {
+    "n": 45,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_6ce671c110b6.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_02f0ee3f8e81.webp]]",
+      "[[IMG:data/figs/fig_e1cc86a22e4e.webp]]",
+      "[[IMG:data/figs/fig_3d7566d70c59.webp]]",
+      "[[IMG:data/figs/fig_203adafc279c.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 46,
+    "sec": "Reasoning",
+    "q": "Select the correct combination of mathematical signs to replace the * signs and to balance the given equation. 14*11*97*67*10",
+    "opts": [
+      "×,−,=,+",
+      "+,−,=,×",
+      "+,=,−,×",
+      "×,−,=,−"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (×,−,=,−)."
+  },
+  {
+    "n": 47,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_9a9e79cbc65f.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_c77d6acc22ed.webp]]",
+      "[[IMG:data/figs/fig_02a0eed572f6.webp]]",
+      "[[IMG:data/figs/fig_2354673fde0f.webp]]",
+      "[[IMG:data/figs/fig_4a0483e7b40d.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 48,
+    "sec": "Reasoning",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? 9, 12, 21, 36, 57, 84, ?",
+    "opts": [
+      "117",
+      "172",
+      "171",
+      "127"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (117)."
+  },
+  {
+    "n": 49,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'PIZZA' is written as 'PZZIA' and 'CHEESE' is written as 'CSEEHE'. How will 'PASTA' be written in that language?",
+    "opts": [
+      "PTSAA",
+      "PTASA",
+      "PTSTA",
+      "PSTAA"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (PTSAA)."
+  },
+  {
+    "n": 50,
+    "sec": "Reasoning",
+    "q": "If 31 August 2000 was Friday, then what was the day of the week on 31 August 2009?",
+    "opts": [
+      "Tuesday",
+      "Monday",
+      "Friday",
+      "Wednesday"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Tuesday)."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "By using faulty weight, a shopkeeper cheats to the extent of 6% while buying and selling rice. Find his gain percentage (rounded to two decimal places).",
+    "opts": [
+      "11.25%",
+      "12.77%",
+      "13.65%",
+      "14.66%"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (12.77%)."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "A shopkeeper sold an article for ₹1,326 after allowing a discount of 15% on its marked price. Find the marked price of the article.",
+    "opts": [
+      "₹1,153",
+      "₹1,525",
+      "₹1,560",
+      "₹1,650"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (₹1,560)."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_e83f8df2d211.webp]]",
+    "opts": [
+      "March",
+      "June",
+      "January",
+      "May"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (January)."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "On a sum of money, when invested for 2 years, compound interest and simple interest are ₹300 and ₹250, respectively. For both simple and compound interests the rate of interest per annum is the same, and for compound interest, interest is compounded annually. Find the rate of interest per annum.",
+    "opts": [
+      "10%",
+      "20%",
+      "40%",
+      "30%"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (40%)."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_96605d3987eb.webp]]",
+    "opts": [
+      "₹12,000",
+      "₹10,000",
+      "₹15,000",
+      "₹20,000"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (₹10,000)."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "Gopal travels from A to B at the speed of 5km/h, from B to C at 10 km/h, and from C to D at 15 km/h. If AB = BC = CD, then find Gopal’s average speed.",
+    "opts": [
+      "[[IMG:data/figs/fig_ccf60dfe480c.webp]]",
+      "[[IMG:data/figs/fig_67014fdebcd0.webp]]",
+      "[[IMG:data/figs/fig_ecc7117715de.webp]]",
+      "[[IMG:data/figs/fig_ddfc1cc0eb64.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "The radius of a roller is 14 cm and its length 20 cm. It takes 235 complete revolutions to move once over to level a playground. Find the area of the playground.(Use $\\pi$=22/7)",
+    "opts": [
+      "[[IMG:data/figs/fig_89ac73dfeeb6.webp]]",
+      "[[IMG:data/figs/fig_4e7ded7929bd.webp]]",
+      "[[IMG:data/figs/fig_141431f25e9a.webp]]",
+      "[[IMG:data/figs/fig_2605a063ef11.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_c943b7855633.webp]]",
+    "opts": [
+      "2",
+      "4",
+      "8",
+      "1"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (8)."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "Riya runs 3/2 times as fast as Prerna. In a race, if Riya gives a lead of 100 m to Prerna, find the distance Riya has to run before both of them meet.",
+    "opts": [
+      "265 m",
+      "240 m",
+      "315 m",
+      "300 m"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (300 m)."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "Find the total surface area of a cylinder with diameter of base 28 cm and height 70 cm. (Take $\\pi$=22/7)",
+    "opts": [
+      "7392 cm2",
+      "8000 cm2",
+      "7932 cm2",
+      "7300 cm2"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (7392 cm2)."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "The expenditure of a company increases by 25%, then increases by 30%, then further decreases by 20%.The overall percentage change in expenditure is:",
+    "opts": [
+      "30",
+      "10",
+      "34",
+      "22"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (30)."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "In a circle, AB and CD are two diameters which are perpendicular to each other. Find the length of chord AC.",
+    "opts": [
+      "[[IMG:data/figs/fig_1b12f214f68e.webp]]",
+      "[[IMG:data/figs/fig_8f2aa3533a54.webp]]",
+      "[[IMG:data/figs/fig_4093464e1d98.webp]]",
+      "[[IMG:data/figs/fig_5d3aad8fbd85.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "In a right circular cone, the radius of the base is 14 cm and the height is 48 cm. A cross-section is made through the midpoint of the height parallel to the base. The volume of the upper portion is: (Take $\\pi$=22/7)",
+    "opts": [
+      "1120 cm3",
+      "1102 cm3",
+      "1442 cm3",
+      "1232 cm3"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (1232 cm3)."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "The difference between a discount of 35% and two successive discounts of 20% and 20% on a certain bill, was ₹22. Find the amount of the bill.",
+    "opts": [
+      "₹2,000",
+      "₹2,800",
+      "₹2,200",
+      "₹3,200"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (₹2,200)."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "There is a continuous growth in the population of a village at the rate of 5% per annum. If its present population is 18522, what was the population of the village 3 years ago?",
+    "opts": [
+      "16000",
+      "17500",
+      "17200",
+      "16400"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (16000)."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "P, Q and R are batsmen. The ratio of the runs scored by them in a certain match was P ∶ Q = 16 : 17 and Q : R = 15 ∶ 16. At the end of the match, they scored a total of 956 runs. The number of runs scored by R is (nearest to an integer):",
+    "opts": [
+      "440",
+      "335",
+      "339",
+      "430"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (339)."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "Simplify the following: 50% of [6 – {15 – [6 + 8 ÷ (5 – 3)] + 2}]",
+    "opts": [
+      "4",
+      "1.5",
+      "12.5",
+      "200"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (1.5)."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_2a508a17eb4d.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_60dad9c147a1.webp]]",
+      "[[IMG:data/figs/fig_6c25d2f6282a.webp]]",
+      "[[IMG:data/figs/fig_f0da8e8169e4.webp]]",
+      "[[IMG:data/figs/chsl21_s38_q68_opt3.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "If 15 boys earn ₹900 in 5 days, then how much will 20 boys earn in 7 days?",
+    "opts": [
+      "₹1,680",
+      "₹1,580",
+      "₹1,650",
+      "₹1,540"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (₹1,680)."
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "Find the greatest possible value of (a + b) for which the 8-digit number 143b203a is divisible by 15.",
+    "opts": [
+      "14",
+      "15",
+      "17",
+      "16"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (14)."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "If (x + 2) and (x − 3) are the factors of x2 + k1x + k2 , then:",
+    "opts": [
+      "k1 = 1 and k2 = 6",
+      "k1 = −1 and k2 = −6",
+      "k1 = −1 and k2 = 6",
+      "k1 = 1 and k2 = −6"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (k1 = −1 and k2 = −6)."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_93e9c6dff452.webp]]",
+    "opts": [
+      "Geography",
+      "Maths",
+      "Chemistry",
+      "Physics"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Geography)."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "While selling to the retailer, a company allows 30% discount on the marked price of its products. If the retailer sells those products at marked price, his profit per cent will be ________.",
+    "opts": [
+      "[[IMG:data/figs/fig_d8d5de142a25.webp]]",
+      "[[IMG:data/figs/fig_b46bc4afbfbd.webp]]",
+      "[[IMG:data/figs/fig_5c5710e71568.webp]]",
+      "[[IMG:data/figs/fig_20f8f40c280b.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "If α is an acute angle, which of the following options will NOT necessarily be equal to the value of $\\csc \\alpha$?",
+    "opts": [
+      "[[IMG:data/figs/fig_7f9e6a25e872.webp]]",
+      "[[IMG:data/figs/fig_59a129ccc06e.webp]]",
+      "[[IMG:data/figs/fig_4675f4df58c0.webp]]",
+      "[[IMG:data/figs/fig_f02a675527d3.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "The average weight of 8 men is increased by 1.5 kg when one of the men who weighs 65kg is replaced by a new man. The weight of the new man is:",
+    "opts": [
+      "87 kg",
+      "71 kg",
+      "81 kg",
+      "77 kg"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (77 kg)."
+  },
+  {
+    "n": 76,
+    "sec": "General Awareness",
+    "q": "M S Subbulakshmi, a legend in India is known for which of the following?",
+    "opts": [
+      "Carnatic music",
+      "Ghazal music",
+      "Sufi devotional music",
+      "Hindustani music"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Carnatic music)."
+  },
+  {
+    "n": 77,
+    "sec": "General Awareness",
+    "q": "The famous singer Jagjit Singh is known for which of the following genres?",
+    "opts": [
+      "Carnatic music",
+      "Ghazal",
+      "Hindustani music",
+      "Bhajan"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Ghazal)."
+  },
+  {
+    "n": 78,
+    "sec": "General Awareness",
+    "q": "Who among the following was awarded the Dhyan Chand Award for Lifetime achievement in Sports and Games 2021 in Boxing discipline?",
+    "opts": [
+      "Gurcharan Singh",
+      "Akhil Kumar",
+      "Devendro Singh",
+      "Lekha KC"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Lekha KC)."
+  },
+  {
+    "n": 79,
+    "sec": "General Awareness",
+    "q": "Who among the following personalities along with his sons played ‘Raga for Peace’ in the year 2014 at the ‘Nobel Peace Prize Concert’?",
+    "opts": [
+      "Pandit Hariprasad Chaurasia",
+      "Ustad Amjad Ali Khan",
+      "Ustad Bismillah Khan",
+      "Pandit Ram Narayan"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Ustad Amjad Ali Khan)."
+  },
+  {
+    "n": 80,
+    "sec": "General Awareness",
+    "q": "___________ was awarded the title of Hanjaba by the Maharaja of Manipur and the Sangit Natak Akademi Award in 1966.",
+    "opts": [
+      "Guru Bipin Singh",
+      "Guru Amubi Singh",
+      "Sougaijam Thanil Singh",
+      "Rajkumar Singhajit Singh"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Guru Bipin Singh)."
+  },
+  {
+    "n": 81,
+    "sec": "General Awareness",
+    "q": "In 1838, who published an article discussing the structure and origin of plant cells?",
+    "opts": [
+      "Robert Brown",
+      "Albert von Kölliker",
+      "Rudolf Virchow",
+      "Matthias Schleiden"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Matthias Schleiden)."
+  },
+  {
+    "n": 82,
+    "sec": "General Awareness",
+    "q": "Which is the highest peak in peninsular India?",
+    "opts": [
+      "Kamet",
+      "K2",
+      "Anai Mudi",
+      "Kangchenjunga"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Anai Mudi)."
+  },
+  {
+    "n": 83,
+    "sec": "General Awareness",
+    "q": "US-based Bharatanatyam/Kuchipudi exponent _________ has won the prestigious Abhinandan Saroja National Award 2021 by the National Institute of Indian Classical Dance at Samarpan on November 15th 2021.",
+    "opts": [
+      "Carol Kuruvilla",
+      "Sharan Lowen",
+      "Aparna Satheesan",
+      "Jeeno Joseph"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Aparna Satheesan)."
+  },
+  {
+    "n": 84,
+    "sec": "General Awareness",
+    "q": "The Men's World Boxing Championship 2023 will be hosted by which of the following countries?",
+    "opts": [
+      "Turkmenistan",
+      "Kyrgyzstan",
+      "Tajikistan",
+      "Uzbekistan"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Uzbekistan)."
+  },
+  {
+    "n": 85,
+    "sec": "General Awareness",
+    "q": "‘Sea of Poppies’ is a novel written by which of the following writers?",
+    "opts": [
+      "Anuj Dhar",
+      "Manohar Malgonkar",
+      "Shashi Tharoor",
+      "Amitav Ghosh"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Amitav Ghosh)."
+  },
+  {
+    "n": 86,
+    "sec": "General Awareness",
+    "q": "As of August 2021, which Indian state organises Qila Raipur Sports Festival, also known as India’s Rural Olympics, annually?",
+    "opts": [
+      "Rajasthan",
+      "Punjab",
+      "Haryana",
+      "Gujarat"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Punjab)."
+  },
+  {
+    "n": 87,
+    "sec": "General Awareness",
+    "q": "In July 2021, Mangubhai Chhaganbhai Patel was appointed as the Governor of _________________.",
+    "opts": [
+      "Karnataka",
+      "Kerala",
+      "Maharashtra",
+      "Madhya Pradesh"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Madhya Pradesh)."
+  },
+  {
+    "n": 88,
+    "sec": "General Awareness",
+    "q": "Hydroelectric power stations generate electricity by using the force of water that falls into the turbines and spins the shaft. By rotating the shaft of the turbine, the potential energy of water is converted into ________ energy.",
+    "opts": [
+      "chemical",
+      "kinetic",
+      "gravitational",
+      "thermal"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (kinetic)."
+  },
+  {
+    "n": 89,
+    "sec": "General Awareness",
+    "q": "Which Article of the Indian Constitution deals with the definition of the Money Bill?",
+    "opts": [
+      "Article 100",
+      "Article 115",
+      "Article 120",
+      "Article 110"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Article 110)."
+  },
+  {
+    "n": 90,
+    "sec": "General Awareness",
+    "q": "Which term is used to describe all living communities on earth, including animals, plants, bacteria, fungi and photosynthetic microbes?",
+    "opts": [
+      "Biome",
+      "Habitat",
+      "Biosphere",
+      "Community"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Biosphere)."
+  },
+  {
+    "n": 91,
+    "sec": "General Awareness",
+    "q": "Padma Shri awardee Ileana Citaristi, an Italy born Indian dance exponent was conferred the award for her major contribution to which of the following dances?",
+    "opts": [
+      "Bharatanatyam",
+      "Manipuri",
+      "Odissi",
+      "Kathak"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Odissi)."
+  },
+  {
+    "n": 92,
+    "sec": "General Awareness",
+    "q": "__________ was the first woman dancer to receive the Padma Vibhushan, the nation’s second-highest civilian award.",
+    "opts": [
+      "Alarmel Valli",
+      "Tanjore Balasaraswati",
+      "Mrinalini Sarabhai",
+      "Padma Subramaniyam"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Tanjore Balasaraswati)."
+  },
+  {
+    "n": 93,
+    "sec": "General Awareness",
+    "q": "In which sport is the equipment called antenna used?",
+    "opts": [
+      "Basketball",
+      "Volleyball",
+      "Hockey",
+      "Base ball"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Volleyball)."
+  },
+  {
+    "n": 94,
+    "sec": "General Awareness",
+    "q": "Who found out the relationship between the current I flowing in a metallic wire and the potential difference across its terminals?",
+    "opts": [
+      "Rutherford",
+      "Georg Simon Ohm",
+      "Albert Einstein",
+      "Niels Bohr"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Georg Simon Ohm)."
+  },
+  {
+    "n": 95,
+    "sec": "General Awareness",
+    "q": "_______________ was established between informal groups (SHGs) and formal financial institutions (banks) for catering to the financial needs of the poor.",
+    "opts": [
+      "NABARD–Bank linkage",
+      "SIDBI–MFI linkage",
+      "SHG–Bank linkage",
+      "SHG–NABARD linkage"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (SHG–Bank linkage)."
+  },
+  {
+    "n": 96,
+    "sec": "General Awareness",
+    "q": "Who is the author of the historical novel ‘Twilight in Delhi’?",
+    "opts": [
+      "Amrita Pritam",
+      "Ahmed Ali",
+      "Krishna Sobti",
+      "Khushwant Singh"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Ahmed Ali)."
+  },
+  {
+    "n": 97,
+    "sec": "General Awareness",
+    "q": "In the early 1980s, an aspartic acid-containing dipeptide sweetener was discovered, that was about 2000 times sweeter than sucrose. What is the name of that sweetener?",
+    "opts": [
+      "Saccharin",
+      "Alitame",
+      "Sucralose",
+      "Aspartame"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Alitame)."
+  },
+  {
+    "n": 98,
+    "sec": "General Awareness",
+    "q": "‘Waiting for A Visa’ is a famous autobiography of ____________.",
+    "opts": [
+      "Babu Jagjivan Ram",
+      "MC Rajah",
+      "Dr. BR Ambedkar",
+      "Swami Acchutanand"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Dr. BR Ambedkar)."
+  },
+  {
+    "n": 99,
+    "sec": "General Awareness",
+    "q": "What is the name of the zone where trade winds converge?",
+    "opts": [
+      "Inter-tropical convergence zone",
+      "Forest zone",
+      "Inter-continental convergence zone",
+      "Intra-terrestrial zone"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Inter-tropical convergence zone)."
+  },
+  {
+    "n": 100,
+    "sec": "General Awareness",
+    "q": "Lalgudi Gopala Iyer Jayaraman used to play which of the following instruments?",
+    "opts": [
+      "Mridangam",
+      "Flute",
+      "Harmonium",
+      "Violin"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Violin)."
+  }
+]

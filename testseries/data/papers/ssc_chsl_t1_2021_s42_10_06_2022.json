@@ -1,0 +1,1302 @@
+[
+  {
+    "n": 1,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error The perception / of success / vary / from person to person.",
+    "opts": [
+      "vary",
+      "of success",
+      "from person to person",
+      "The perception"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (vary)."
+  },
+  {
+    "n": 2,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. To think that a computer would one day replace a book is indeed unthinkable and far fetched. B.The thoughts and ideas contained in a book are immortal like Tulsidas’s Ram Charitra Manas, Ved Vyas’ Mahabharata, The Bible and many other religious and literary works like Shakespeare’s plays etc. C.On the other hand a computer is but a machine, that at best can visually display the contents of a specific book. D.A good book in the words of John Milton “is the precious lifeblood of a master spirit, embalmed and treasured up to a purpose to a life beyond life.”",
+    "opts": [
+      "DCBA",
+      "DBCA",
+      "ABDC",
+      "BDAC"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (DBCA)."
+  },
+  {
+    "n": 3,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in direct speech. Fiona enquired whether I had gone to school on Tuesday.",
+    "opts": [
+      "“Where are you going on Tuesday?’’ Fiona asked me.",
+      "“Are you gone to school on Tuesday? Fiona enquired.",
+      "“Did you go to school on Tuesday?’’ Fiona asked me.",
+      "“Had you been going to school on Tuesday?” Fiona asked me."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (“Did you go to school on Tuesday?’’ Fiona asked me.)."
+  },
+  {
+    "n": 4,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. Fall back or sink again (into a worse state after an improvement)",
+    "opts": [
+      "Relapse",
+      "Rekindle",
+      "Reiterate",
+      "Relayed"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Relapse)."
+  },
+  {
+    "n": 5,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. Face up to",
+    "opts": [
+      "Look into face",
+      "Personally",
+      "Alter the face of",
+      "To accept a difficult situation"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (To accept a difficult situation)."
+  },
+  {
+    "n": 6,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Eccentric",
+    "opts": [
+      "Excellent",
+      "Queer",
+      "Charming",
+      "Common"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Queer)."
+  },
+  {
+    "n": 7,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Persistent",
+      "Interpretation",
+      "Pronounciation",
+      "Tremendous"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Pronounciation)."
+  },
+  {
+    "n": 8,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains an INCORRECTLY spelt word. Shanu’s inquisitive mind could not / accept the seemingly ingenous reply / of the man and he resolved to solve the mystery / to mitigate the pain of the old couple.",
+    "opts": [
+      "Shanu’s inquisitive mind could not",
+      "to mitigate the pain of the old couple",
+      "accept the seemingly ingenous reply",
+      "of the man and he resolved to solve the mystery"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (accept the seemingly ingenous reply)."
+  },
+  {
+    "n": 9,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the highlighted idiom. The team members seem to be running around in circles.",
+    "opts": [
+      "Hardly any time to breathe",
+      "To be very active but with few results",
+      "Very dynamic and hardworking",
+      "To be extremely successful"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (To be very active but with few results)."
+  },
+  {
+    "n": 10,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. He invited me to his place yesterday.",
+    "opts": [
+      "To his place I was invited yesterday.",
+      "I invited to his place yesterday.",
+      "I was invited by him to his place yesterday.",
+      "I was invited."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (I was invited by him to his place yesterday.)."
+  },
+  {
+    "n": 11,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the underlined group of words.\nThe newspaper dedicated __a report giving the news of the death and details about the life of the deceased__.",
+    "opts": [
+      "Obituary",
+      "Illustration",
+      "Editorial",
+      "Forecast"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Obituary)."
+  },
+  {
+    "n": 12,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Beginning",
+      "Develop",
+      "Committee",
+      "Referance"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Referance)."
+  },
+  {
+    "n": 13,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Ludicrous",
+    "opts": [
+      "Crazy",
+      "Intrinsic",
+      "Intuitive",
+      "Astute"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Crazy)."
+  },
+  {
+    "n": 14,
+    "sec": "English",
+    "q": "Which word in the given sentence is the ANTONYM of – jeopardy? We were reluctant to leave the relative safety of our hotel.",
+    "opts": [
+      "reluctant",
+      "safety",
+      "relative",
+      "leave"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (safety)."
+  },
+  {
+    "n": 15,
+    "sec": "English",
+    "q": "Select the correct homonym from the given options to fill in the blank. The wind________ so powerfully that the door closed.",
+    "opts": [
+      "blue",
+      "blues",
+      "blow",
+      "blew"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (blew)."
+  },
+  {
+    "n": 16,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. An instrument for detecting an earthquake",
+    "opts": [
+      "Electrograph",
+      "Magnetograph",
+      "Spectrograph",
+      "Seismograph"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Seismograph)."
+  },
+  {
+    "n": 17,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. Hale and hearty",
+    "opts": [
+      "Strong and healthy",
+      "Weak and ill",
+      "Angry but happy",
+      "Clumsy and calm"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Strong and healthy)."
+  },
+  {
+    "n": 18,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. A pause between the acts of a play",
+    "opts": [
+      "Interlink",
+      "Interline",
+      "Interlude",
+      "Interlace"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Interlude)."
+  },
+  {
+    "n": 19,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Politician",
+      "Dominant",
+      "Pamplet",
+      "Accessories"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Pamplet)."
+  },
+  {
+    "n": 20,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. He didn’t / called me / in the / last week.",
+    "opts": [
+      "called me",
+      "He didn’t",
+      "in the",
+      "last week"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (called me)."
+  },
+  {
+    "n": 21,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nEverything **(1)________** us makes our environment. Living and non-living things form the **(2)________** of our surroundings. Plants, animals and microbes are parts of our environment. Humans have affected the environment in multiple **(3)________** like clearing of forests, building houses and farms, making roads, etc. This is the root **(4)________** of air, water and land pollution on the planet. Ecologists across the globe are making efforts to educate mankind about the **(5)________** of nature, the crisis we face and the methods of managing these crises.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "across",
+      "beyond",
+      "around",
+      "over"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (around)."
+  },
+  {
+    "n": 22,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nEverything **(1)________** us makes our environment. Living and non-living things form the **(2)________** of our surroundings. Plants, animals and microbes are parts of our environment. Humans have affected the environment in multiple **(3)________** like clearing of forests, building houses and farms, making roads, etc. This is the root **(4)________** of air, water and land pollution on the planet. Ecologists across the globe are making efforts to educate mankind about the **(5)________** of nature, the crisis we face and the methods of managing these crises.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "ingredients",
+      "fractions",
+      "fragments",
+      "components"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (components)."
+  },
+  {
+    "n": 23,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nEverything **(1)________** us makes our environment. Living and non-living things form the **(2)________** of our surroundings. Plants, animals and microbes are parts of our environment. Humans have affected the environment in multiple **(3)________** like clearing of forests, building houses and farms, making roads, etc. This is the root **(4)________** of air, water and land pollution on the planet. Ecologists across the globe are making efforts to educate mankind about the **(5)________** of nature, the crisis we face and the methods of managing these crises.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "courses",
+      "plans",
+      "ways",
+      "means"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (ways)."
+  },
+  {
+    "n": 24,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nEverything **(1)________** us makes our environment. Living and non-living things form the **(2)________** of our surroundings. Plants, animals and microbes are parts of our environment. Humans have affected the environment in multiple **(3)________** like clearing of forests, building houses and farms, making roads, etc. This is the root **(4)________** of air, water and land pollution on the planet. Ecologists across the globe are making efforts to educate mankind about the **(5)________** of nature, the crisis we face and the methods of managing these crises.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "origin",
+      "source",
+      "cause",
+      "motive"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (cause)."
+  },
+  {
+    "n": 25,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nEverything **(1)________** us makes our environment. Living and non-living things form the **(2)________** of our surroundings. Plants, animals and microbes are parts of our environment. Humans have affected the environment in multiple **(3)________** like clearing of forests, building houses and farms, making roads, etc. This is the root **(4)________** of air, water and land pollution on the planet. Ecologists across the globe are making efforts to educate mankind about the **(5)________** of nature, the crisis we face and the methods of managing these crises.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "compassion",
+      "surprise",
+      "sensation",
+      "wonders"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (wonders)."
+  },
+  {
+    "n": 26,
+    "sec": "Reasoning",
+    "q": "Which two numbers, from amongst the given options, should be interchanged to make the given equation correct? (17×4) – (7)2+ (63÷9)×6 + 83 – 41 = 83",
+    "opts": [
+      "4 and 7",
+      "7 and 9",
+      "7 and 6",
+      "4 and 6"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (7 and 9)."
+  },
+  {
+    "n": 27,
+    "sec": "Reasoning",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? 9, 18, 15, ?, 55, 330",
+    "opts": [
+      "68",
+      "60",
+      "62",
+      "71"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (60)."
+  },
+  {
+    "n": 28,
+    "sec": "Reasoning",
+    "q": "Seven friends A, B, C, D, E, F and G, each has a different height. C is taller than D. A is the shortest among all. Only four people are taller than C. E is taller than G but shorter than F. F is not the tallest. The height of how many people is between the heights of B and G?",
+    "opts": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (2)."
+  },
+  {
+    "n": 29,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_b44313be8d3f.webp]]",
+    "opts": [
+      "4",
+      "1",
+      "6",
+      "2"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (2)."
+  },
+  {
+    "n": 30,
+    "sec": "Reasoning",
+    "q": "Which letter will replace the question mark (?) in the following series? V, S, O, L, ? , E",
+    "opts": [
+      "I",
+      "G",
+      "J",
+      "H"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (H)."
+  },
+  {
+    "n": 31,
+    "sec": "Reasoning",
+    "q": "In a certain code language, “ISLAND” is written as “SIALDN”, and “LAWYER” is written as “ALYWRE”. How will “LAUNCH” be written in that language?",
+    "opts": [
+      "ALNUCH",
+      "ALUNHC",
+      "ALNUHC",
+      "ALHNUC"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (ALNUHC)."
+  },
+  {
+    "n": 32,
+    "sec": "Reasoning",
+    "q": "Which letter-cluster will replace the question mark (?) to complete the given series? RSDA, WDUX, ?, GZCR, LKTO",
+    "opts": [
+      "BOLU",
+      "BIDZ",
+      "DYXS",
+      "CHLS"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (BOLU)."
+  },
+  {
+    "n": 33,
+    "sec": "Reasoning",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? 36, 45, 63, 90, 126, 171, ?",
+    "opts": [
+      "222",
+      "252",
+      "255",
+      "225"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (225)."
+  },
+  {
+    "n": 34,
+    "sec": "Reasoning",
+    "q": "Select the correct combination of mathematical signs to sequentially replace the * signs and to balance the given equation. 25*5*10*2*4*21",
+    "opts": [
+      "÷,×,+,–, =",
+      "–,+,÷,×,=",
+      "÷,+,×,–, =",
+      "×, ÷,–,+, ="
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (÷,+,×,–, =)."
+  },
+  {
+    "n": 35,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. 1.Assertive 2.Astringent 3.Astronomy 4.Aspirations 5.Ascertain",
+    "opts": [
+      "3,4,1,2,5",
+      "4,5,1,2,3",
+      "5,4,1,2,3",
+      "4,2,1,3,5"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (5,4,1,2,3)."
+  },
+  {
+    "n": 36,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_f6e10dcff6a8.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_7239576436cc.webp]]",
+      "[[IMG:data/figs/fig_00e4671f67bb.webp]]",
+      "[[IMG:data/figs/fig_280348a8a9d1.webp]]",
+      "[[IMG:data/figs/fig_f8e3e2678e01.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 37,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_23f3a04dd2cb.webp]]",
+    "opts": [
+      "23",
+      "22",
+      "24",
+      "21"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (23)."
+  },
+  {
+    "n": 38,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fourth term in the same way as the first term is related to the second term and the fifth term is related to the sixth term 6 : 43 :: ? : 203 :: 20 : 407",
+    "opts": [
+      "15",
+      "14",
+      "8",
+      "12"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (14)."
+  },
+  {
+    "n": 39,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth term in the same way as the second term is related to the first term and fourth term related to third term. 5372: 7532 :: 4928: 9842 :: 9284:?",
+    "opts": [
+      "9824",
+      "9842",
+      "8942",
+      "8924"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (9842)."
+  },
+  {
+    "n": 40,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_03ba7a2f5eba.webp]]",
+    "opts": [
+      "3",
+      "6",
+      "2",
+      "4"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (6)."
+  },
+  {
+    "n": 41,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_6ea42f1f93a8.webp]]",
+    "opts": [
+      "3",
+      "4",
+      "6",
+      "5"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (6)."
+  },
+  {
+    "n": 42,
+    "sec": "Reasoning",
+    "q": "Which letter cluster will replace the question mark (?) to complete the given series? WXYZ, XWZY, YVAX, ?, ATCV",
+    "opts": [
+      "WBUZ",
+      "ZUBV",
+      "ZUBW",
+      "ZBMW"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (ZUBW)."
+  },
+  {
+    "n": 43,
+    "sec": "Reasoning",
+    "q": "If 14 January 2022 was Friday, then what will be the day of the week on 28 February 2025?",
+    "opts": [
+      "Sunday",
+      "Monday",
+      "Saturday",
+      "Friday"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Friday)."
+  },
+  {
+    "n": 44,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (45, 37, 360) (17, 14, 51) (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed)",
+    "opts": [
+      "(21, 17, 87)",
+      "(34, 26, 272)",
+      "(35, 22, 465)",
+      "(18, 10, 148)"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B ((34, 26, 272))."
+  },
+  {
+    "n": 45,
+    "sec": "Reasoning",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? 5, 30, 35, ?, 143, 286",
+    "opts": [
+      "140",
+      "95",
+      "70",
+      "120"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (140)."
+  },
+  {
+    "n": 46,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_28e2df61f172.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_2c0ddad9a427.webp]]",
+      "[[IMG:data/figs/fig_e53ae0d9225b.webp]]",
+      "[[IMG:data/figs/fig_c60ae9ed9a6f.webp]]",
+      "[[IMG:data/figs/fig_2d4ad9a33224.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 47,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must NOT be related to each other based on the number of letters/number of consonants/vowels in the word) ATM : Bank :: Ambulance : ?",
+    "opts": [
+      "Doctor",
+      "Nurse",
+      "Patient",
+      "Hospital"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Hospital)."
+  },
+  {
+    "n": 48,
+    "sec": "Reasoning",
+    "q": "If I denotes ‘÷’, J denotes ‘×’, K denotes ‘−’ and L denotes ‘+’, then what will come in place of ‘?’ in the following equation? (18 I 9) J 12 L 22 K 41 L (36J2) K 2 J 8 = ?",
+    "opts": [
+      "71",
+      "60",
+      "61",
+      "80"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (61)."
+  },
+  {
+    "n": 49,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (41, 24, 39) (10, 5, 13) (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed)",
+    "opts": [
+      "(22, 17, 37)",
+      "(29, 21, 6)",
+      "(27, 19, 44)",
+      "(26, 19, 35)"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ((22, 17, 37))."
+  },
+  {
+    "n": 50,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘ADDITION’ is written as ‘EBJEJUOP’ and ‘SUBTRACT’ is written as ‘VTUCBSUD’. How will 'MULTIPLY’ be written in that language?",
+    "opts": [
+      "UMTILLPY",
+      "YLPITLUM",
+      "VNUMQJZM",
+      "VNMUJQMY"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (VNUMQJZM)."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "What is the area (in cm2) of an equilateral triangle of side 20 cm?",
+    "opts": [
+      "[[IMG:data/figs/fig_830014af8fd0.webp]]",
+      "[[IMG:data/figs/fig_762177b7332b.webp]]",
+      "[[IMG:data/figs/fig_05f9d333052e.webp]]",
+      "[[IMG:data/figs/chsl21_s42_q51_opt3.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_7c8ad335a3e8.webp]]",
+    "opts": [
+      "19",
+      "14",
+      "20",
+      "17"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (20)."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "Which of the following options has the greatest value?",
+    "opts": [
+      "20+4+(−8)−2+3+6",
+      "(−18)−45+(−3−2)",
+      "(−99)+(−44)−12",
+      "(−22)+(−4−7)"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (20+4+(−8)−2+3+6)."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "A pen passing through two hands is finally sold at a profit of 44% of the original cost price. If the first dealer makes a profit of 20%, then the profit made by the second dealer is:",
+    "opts": [
+      "24%",
+      "27%",
+      "20%",
+      "36%"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (20%)."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "A person could save 20% of his income. A year later, his income increased by 25% but he could save the same amount only as before. By what percentage has his expenditure increased?",
+    "opts": [
+      "31.25%",
+      "32.5%",
+      "27.5%",
+      "29.75%"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (31.25%)."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "A sum of ₹14,375, when invested at r% interest per year compounded annually, amounts to ₹16,767 after two years. What is the value of r?",
+    "opts": [
+      "7",
+      "6",
+      "9",
+      "8"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (8)."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "Which of the following is the least 6-digit number that is divisible by 93?",
+    "opts": [
+      "100065",
+      "100075",
+      "100068",
+      "100070"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (100068)."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "A number x is three times another number y. If the sum of both the numbers is 20, then x and y, respectively, are:",
+    "opts": [
+      "8 and 12",
+      "5 and 15",
+      "2 and 18",
+      "15 and 5"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (15 and 5)."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "The marked price of a table fan is ₹3,750 and is available to the retailer at a discount of 20%. At what price should the retailer sell it to earn a profit of 15%?",
+    "opts": [
+      "₹3,400",
+      "₹3,450",
+      "₹3,300",
+      "₹3,350"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (₹3,450)."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "A shopkeeper purchases 20000 units of a product at ₹1 each, 15000 units at ₹1.15 each and 5000 units at ₹2 each. What is the weighted average price of one unit? (Correct to two decimal places)",
+    "opts": [
+      "₹1.36",
+      "₹1.20",
+      "₹1.38",
+      "₹1.18"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (₹1.18)."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_3291c724e3c3.webp]]",
+    "opts": [
+      "−50",
+      "−10",
+      "−30",
+      "−70"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (−50)."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_6955bf59243a.webp]]",
+    "opts": [
+      "83",
+      "34",
+      "17",
+      "24"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (34)."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "A varies jointly with B and C. A = 6 when B = 3 and C = 2. Find A when B = 5 and C = 7.",
+    "opts": [
+      "35",
+      "17.5",
+      "105",
+      "70"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (35)."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "In $\\triangle ABC$, if G is the centroid and AD is a median with length 9 cm, then the length of AG is:",
+    "opts": [
+      "8 cm",
+      "6 cm",
+      "5 cm",
+      "7 cm"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (6 cm)."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_3612db402097.webp]]",
+    "opts": [
+      "530",
+      "779",
+      "686",
+      "668"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (686)."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_6d0c08792cc5.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_45bb4cf35daf.webp]]",
+      "[[IMG:data/figs/fig_d509037cf2f0.webp]]",
+      "[[IMG:data/figs/fig_d689109a327c.webp]]",
+      "[[IMG:data/figs/fig_cbdb3ae0ac69.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "After seeing a policeman from a distance of 500 m, a thief starts running at a speed of 10 km/h. After noticing, the policeman chases immediately with a speed of 12 km/h, and the thief is caught. The distance run by the policeman is:",
+    "opts": [
+      "2.4 km",
+      "2.5 km",
+      "3.6 km",
+      "3 km"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (3 km)."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "Ravi drove for 4 hours at a speed of 70 miles per hour and for 2 hours at 40 miles per hour. What was his average speed (in miles per hour) for the whole journey?",
+    "opts": [
+      "55",
+      "45",
+      "50",
+      "60"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (60)."
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_8b90bf874576.webp]]",
+    "opts": [
+      "556.4 cm2",
+      "552.4 cm2",
+      "554.4 cm2",
+      "544.4 cm2"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (554.4 cm2)."
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "What is the height of a solid right circular cylinder whose radius is 3 cm and total surface area is 60 $\\pi$ cm2?",
+    "opts": [
+      "3 cm",
+      "7 cm",
+      "5 cm",
+      "9 cm"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (7 cm)."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "The mean of five numbers is 18. If one number is excluded, their mean is 16. The excluded number is:",
+    "opts": [
+      "30",
+      "26",
+      "32",
+      "36"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (26)."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "What is the product of (x + a) and (x + b)?",
+    "opts": [
+      "[[IMG:data/figs/fig_25a4d3bcacb5.webp]]",
+      "[[IMG:data/figs/fig_7be142f5f0ca.webp]]",
+      "[[IMG:data/figs/fig_7e9793245cb5.webp]]",
+      "[[IMG:data/figs/fig_e9e31adbb53d.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "45 people can repair a road in 10 days, working 6 hours a day. In how many days can 30 people, working 6 hours a day, complete the same work?",
+    "opts": [
+      "18",
+      "12",
+      "15",
+      "10"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (15)."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "The average of 10 observations is 21. A new observation is included and the average of these 11 numbers is 1 less than the prevoius average. The 11th observation is ______.",
+    "opts": [
+      "12",
+      "10",
+      "11",
+      "21"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (10)."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "Under a discount scheme, a dozen pair of gloves quoted at ₹200 is available at a discount of 20%. How many pairs of gloves can be bought for ₹320?",
+    "opts": [
+      "24",
+      "18",
+      "15",
+      "20"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (24)."
+  },
+  {
+    "n": 76,
+    "sec": "General Awareness",
+    "q": "Which of the following pairs is INCORRECT?",
+    "opts": [
+      "Kadri Gopalnath − Saxophone",
+      "Kumar Gandharva – Guitar",
+      "Zia Mohiuddin Dagar – Rudra Vina",
+      "Bombay Jayashree – Vocalist"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Kumar Gandharva – Guitar)."
+  },
+  {
+    "n": 77,
+    "sec": "General Awareness",
+    "q": "In which year was International Booker Prize established?",
+    "opts": [
+      "1918",
+      "2005",
+      "1981",
+      "1969"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (2005)."
+  },
+  {
+    "n": 78,
+    "sec": "General Awareness",
+    "q": "Which of the following is the correct pair?",
+    "opts": [
+      "Bala Sarasawati - Kathak",
+      "Shovana Narayan - Odissi",
+      "Sonal Mansingh - Manipuri",
+      "Kalamandalam Kalyanikutty Amma - Mohiniyattam"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Kalamandalam Kalyanikutty Amma - Mohiniyattam)."
+  },
+  {
+    "n": 79,
+    "sec": "General Awareness",
+    "q": "What is the duration of the interval in a football match?",
+    "opts": [
+      "10 minutes",
+      "12 minutes",
+      "30 minutes",
+      "15 minutes"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (15 minutes)."
+  },
+  {
+    "n": 80,
+    "sec": "General Awareness",
+    "q": "Which of the following autobiographies is written by former English footballer, David Beckham published in 2003 ?",
+    "opts": [
+      "The Greatest: My own Story",
+      "My Side",
+      "Standing my Ground",
+      "A Shot at History"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (My Side)."
+  },
+  {
+    "n": 81,
+    "sec": "General Awareness",
+    "q": "Gangubai Hangal was an Indian vocalist of Hindustani classical tradition who was awarded the Sangeet Natak Academy Award in 1973. From which of the following musical Gharanas did she belong?",
+    "opts": [
+      "Kirana Gharana",
+      "Banaras Gharana",
+      "Patiala Gharana",
+      "Agra Gharana"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Kirana Gharana)."
+  },
+  {
+    "n": 82,
+    "sec": "General Awareness",
+    "q": "Kalamandalam Rajan received the Sangeet Natak Akademi Award 2009 for which of the following dance forms?",
+    "opts": [
+      "Bharatanatyam",
+      "Kathak",
+      "Odissi",
+      "Kathakali"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Kathakali)."
+  },
+  {
+    "n": 83,
+    "sec": "General Awareness",
+    "q": "In which state is cactus vegetation found in dry areas of Thorny Bushes in the form of spines?",
+    "opts": [
+      "Odisha",
+      "Rajasthan",
+      "West Bengal",
+      "Assam"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Rajasthan)."
+  },
+  {
+    "n": 84,
+    "sec": "General Awareness",
+    "q": "In which year did Rudolf Virchow published an essay titled ‘Cellular Pathology’ in which he famously declared that \"every cell arises from another cell”?",
+    "opts": [
+      "1855",
+      "1865",
+      "1835",
+      "1845"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (1855)."
+  },
+  {
+    "n": 85,
+    "sec": "General Awareness",
+    "q": "Which sport scheme was extended from 2021-22 to 2025-26 in March 2021?",
+    "opts": [
+      "Urban Sports Infrastructure Scheme",
+      "Rajiv Gandhi Khel Abhiyan",
+      "Khelo India",
+      "National Sports Talent Search Scheme"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Khelo India)."
+  },
+  {
+    "n": 86,
+    "sec": "General Awareness",
+    "q": "The long jumper ______________ won Silver in the U-20 World Athletics Championships in August 2021.",
+    "opts": [
+      "MA Prajusha",
+      "Shaili Singh",
+      "Nayana James",
+      "Reeth Abraham"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Shaili Singh)."
+  },
+  {
+    "n": 87,
+    "sec": "General Awareness",
+    "q": "In 1928,who discovered that when a ray of coloured light enters a liquid, a fraction of the light scattered by that liquid is of a different colour?",
+    "opts": [
+      "SN Bose",
+      "John Tyndall",
+      "CV Raman",
+      "Lord Rayleigh"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (CV Raman)."
+  },
+  {
+    "n": 88,
+    "sec": "General Awareness",
+    "q": "What is the upper limit of annual household income for microfinance borrowers in rural areas?",
+    "opts": [
+      "₹1.25 lakh",
+      "₹1.5 lakh",
+      "₹2 lakh",
+      "₹1 lakh"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (₹1.25 lakh)."
+  },
+  {
+    "n": 89,
+    "sec": "General Awareness",
+    "q": "Which of the following Bollywood choreographers has won the 63rd National Film Awards in the category of Best Choreography for his/her excellent work in the Hindi movie ‘Diwani Mastani’?",
+    "opts": [
+      "Farah Khan",
+      "Ganesh Acharya",
+      "Remo D’Souza",
+      "Prabhu Deva"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Remo D’Souza)."
+  },
+  {
+    "n": 90,
+    "sec": "General Awareness",
+    "q": "Which of the following is an organic compound with the formula C6H4Cl2 that is used as a fumigant insecticide to control cloth moths?",
+    "opts": [
+      "Ethylbenzene",
+      "Benzoyl chloride",
+      "Chlorobenzene",
+      "Paradichlorobenzene"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Paradichlorobenzene)."
+  },
+  {
+    "n": 91,
+    "sec": "General Awareness",
+    "q": "Which is a major essential lipophilic (fat-soluble) vitamin required for the protection of cell membranes and the formation of red blood cells (RBCs)?",
+    "opts": [
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin E",
+      "Vitamin A"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Vitamin E)."
+  },
+  {
+    "n": 92,
+    "sec": "General Awareness",
+    "q": "Ms. Kamalini Asthana and Ms. Nalini Asthana are conferred with one of the top highest civilian awards of India, Padma Shri 2022. Which of the following dance forms of Banaras Gharana are they known for?",
+    "opts": [
+      "Odissi",
+      "Kathakali",
+      "Kuchipudi",
+      "Kathak"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Kathak)."
+  },
+  {
+    "n": 93,
+    "sec": "General Awareness",
+    "q": "Which Article of the Indian Constitution empowers a High Court to issue writs for the enforcement of the Fundamental Rights of the citizens?",
+    "opts": [
+      "Article 226",
+      "Article 242",
+      "Article 235",
+      "Article 230"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Article 226)."
+  },
+  {
+    "n": 94,
+    "sec": "General Awareness",
+    "q": "By what metabolic process in the kitchen can you make food like curd, paneer and sauerkraut?",
+    "opts": [
+      "Condensation",
+      "Pasteurisation",
+      "Steaming",
+      "Fermentation"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Fermentation)."
+  },
+  {
+    "n": 95,
+    "sec": "General Awareness",
+    "q": "Ustad Hassu Khan, Ustad Haddu Khan and Ustad Nathu Khan were exponents of the ___________ Gharana.",
+    "opts": [
+      "Patiala",
+      "Gwalior",
+      "Delhi",
+      "Benaras"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Gwalior)."
+  },
+  {
+    "n": 96,
+    "sec": "General Awareness",
+    "q": "In which sport did TP Ouseph receive the Dronacharya Award in the Lifetime Achievement category for outstanding coaches in Sports and Games 2021?",
+    "opts": [
+      "Athletics",
+      "Cricket",
+      "Hockey",
+      "Kabaddi"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Athletics)."
+  },
+  {
+    "n": 97,
+    "sec": "General Awareness",
+    "q": "Who among the following Hindustani classical musicians blended the best of classical music and created a unique style of music of his own who was often touted as the Tansen of 20th century?",
+    "opts": [
+      "Ustad Bade Ghulam Ali Khan",
+      "Ustad Chhote Ghulam Ali Khan",
+      "Munawar Ali Khan",
+      "Ustab Ali Baksh Khan"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Ustad Bade Ghulam Ali Khan)."
+  },
+  {
+    "n": 98,
+    "sec": "General Awareness",
+    "q": "In the format of the IUPAC name of the organic compound, the term ‘Root’ is used to represent:",
+    "opts": [
+      "the number of carbon atoms in the parent chain",
+      "the cyclic or acyclic nature of the given compound",
+      "the presence of side chains or substituent groups",
+      "functional groups that may be present in the compound"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (the number of carbon atoms in the parent chain)."
+  },
+  {
+    "n": 99,
+    "sec": "General Awareness",
+    "q": "‘Faster than Lightning - My Story’ is the autobiography of _____.",
+    "opts": [
+      "Dutee Chand",
+      "P T Usha",
+      "Hima Das",
+      "Usain Bolt"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Usain Bolt)."
+  },
+  {
+    "n": 100,
+    "sec": "General Awareness",
+    "q": "Diving comes under which category of sport?",
+    "opts": [
+      "Combat sport",
+      "Defensive sport",
+      "Aquatic sport",
+      "Martial arts"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Aquatic sport)."
+  }
+]

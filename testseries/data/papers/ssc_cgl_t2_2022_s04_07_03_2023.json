@@ -1,0 +1,1952 @@
+[
+  {
+    "n": 1,
+    "sec": "Maths",
+    "q": "A sum triple itself in 9 years at simple interest. Find the rate of interest per annum is.",
+    "opts": [
+      "[[IMG:data/figs/fig_b714899eb7cc.webp]]",
+      "[[IMG:data/figs/fig_3326e0279974.webp]]",
+      "[[IMG:data/figs/fig_7876b23262b3.webp]]",
+      "[[IMG:data/figs/fig_72e58048f34e.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 2,
+    "sec": "Maths",
+    "q": "If 20% of (A + B) = 30% of (A − B), then what percentage of B is equal to A?",
+    "opts": [
+      "300%",
+      "400%",
+      "500%",
+      "100%"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (500%)."
+  },
+  {
+    "n": 3,
+    "sec": "Maths",
+    "q": "A prism and a pyramid have the same base and the same height. Find the ratio of the volumes of the prism and the pyramid.",
+    "opts": [
+      "3∶2",
+      "2∶3",
+      "3∶1",
+      "1∶3"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (3∶1)."
+  },
+  {
+    "n": 4,
+    "sec": "Maths",
+    "q": "It is given that ∆ABC ≅ ∆PQR, AB = 5 cm, $\\angle B = 40^\\circ$, and $\\angle A = 80^\\circ$. Which of the following options is true?",
+    "opts": [
+      "QR = 5 cm and $\\angle Q = 60^\\circ$",
+      "PQ = 5 cm and $\\angle R = 60^\\circ$",
+      "QR = 5 cm and $\\angle R = 60^\\circ$",
+      "PQ = 5 cm and $\\angle P = 60^\\circ$"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (PQ = 5 cm and $\\angle R = 60^\\circ$)."
+  },
+  {
+    "n": 5,
+    "sec": "Maths",
+    "q": "[[IMG:data/figs/fig_46becaa367f6.webp]]",
+    "opts": [
+      "−1",
+      "2",
+      "1",
+      "3"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (1)."
+  },
+  {
+    "n": 6,
+    "sec": "Maths",
+    "q": "A person can hit a target 5 times out of 8 shots. If he fires 10 shots, what is the probability that he will hit the target twice?",
+    "opts": [
+      "[[IMG:data/figs/fig_6021b8182e5f.webp]]",
+      "[[IMG:data/figs/fig_98237fd84735.webp]]",
+      "[[IMG:data/figs/fig_3f19c46c3c6d.webp]]",
+      "[[IMG:data/figs/fig_4f1b0f90f39c.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 7,
+    "sec": "Maths",
+    "q": "What is the mode of the given data? 5, 7, 9, 7, 3, 7, 5, 7, 8, 6, 7",
+    "opts": [
+      "7",
+      "5",
+      "6",
+      "3"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (7)."
+  },
+  {
+    "n": 8,
+    "sec": "Maths",
+    "q": "The median of a set of 11 distinct observations is 73.2. If each of the largest five observations of the set is increased by 3, then the median of the new set:",
+    "opts": [
+      "is increased by 3",
+      "is decreased by 3",
+      "remains the same as that of the original set",
+      "is 3 times that of the original set"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (remains the same as that of the original set)."
+  },
+  {
+    "n": 9,
+    "sec": "Maths",
+    "q": "Which of the following numbers is divisible by 11?",
+    "opts": [
+      "2378965",
+      "5648741",
+      "6598321",
+      "5214341"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (5214341)."
+  },
+  {
+    "n": 10,
+    "sec": "Maths",
+    "q": "Find the coordinates of the points where the graph $57x-19y=399$ cuts the coordinate axes.",
+    "opts": [
+      "x-axis at (7,0) and y-axis at (0,21)",
+      "x-axis at(-7,0) and y-axis at (0,-21)",
+      "x-axis at (7,0) and y-axis at (0,-21)",
+      "x-axis at(-7,0) and y-axis at (0,21)"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (x-axis at (7,0) and y-axis at (0,-21))."
+  },
+  {
+    "n": 11,
+    "sec": "Maths",
+    "q": "A goods train 350 m long passes through a tunnel of length 1250 m in 80 seconds. What is the speed of the train?",
+    "opts": [
+      "64 km/h",
+      "78 km/h",
+      "72 km/h",
+      "56 km/h"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (72 km/h)."
+  },
+  {
+    "n": 12,
+    "sec": "Maths",
+    "q": "Rajnish borrowed ₹1,500 from a bank and repaid the entire amount with interest in two equal annual instalments, the first instalment being paid a year after Rajnish borrowed from the bank. If the rate of interest was 40% per annum, compounded annually, then what was the value (in ₹) of each instalment paid by Rajnish?",
+    "opts": [
+      "1225",
+      "1350",
+      "1125",
+      "1470"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (1225)."
+  },
+  {
+    "n": 13,
+    "sec": "Maths",
+    "q": "[[IMG:data/figs/fig_d22c39846617.webp]]",
+    "opts": [
+      "58",
+      "62",
+      "66",
+      "50"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (62)."
+  },
+  {
+    "n": 14,
+    "sec": "Maths",
+    "q": "Find the average of the following sets of numbers. 693, 456, 876, 532, 934, 691, 596, 398, 682",
+    "opts": [
+      "725.90",
+      "650.89",
+      "750.80",
+      "550.50"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (650.89)."
+  },
+  {
+    "n": 15,
+    "sec": "Maths",
+    "q": "The angle of elevation of the top of a tower from the top of a building whose height is 680 m is $45^\\circ$ and the angle of elevation of the top of same tower from the foot of the same building is $60^\\circ$. What is the height (in m) of the tower?",
+    "opts": [
+      "340(3 + $\\sqrt{3}$)",
+      "340(3 - $\\sqrt{3}$)",
+      "310(3 + $\\sqrt{3}$)",
+      "310(3 - $\\sqrt{3}$)"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (340(3 + $\\sqrt{3}$))."
+  },
+  {
+    "n": 16,
+    "sec": "Maths",
+    "q": "[[IMG:data/figs/fig_76b024aa44f6.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_a4a4d5580ed9.webp]]",
+      "[[IMG:data/figs/fig_c4521ca51f07.webp]]",
+      "[[IMG:data/figs/fig_b190efdcd115.webp]]",
+      "[[IMG:data/figs/cglt2_22_s04_q16_opt3.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 17,
+    "sec": "Maths",
+    "q": "PQRS is a cyclic quadrilateral. If $\\angle P$ is three times of $\\angle R$ and $\\angle S$ is four times of $\\angle Q$, then the sum of $\\angle S + \\angle R$ will be:",
+    "opts": [
+      "$189^\\circ$",
+      "$169^\\circ$",
+      "$187^\\circ$",
+      "$171^\\circ$"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ($189^\\circ$)."
+  },
+  {
+    "n": 18,
+    "sec": "Maths",
+    "q": "If two LED TVs and one mobile phone cost ₹31,000, while two mobile phones and one LED TV cost ₹35,000, then the value of one mobile phone is:",
+    "opts": [
+      "[[IMG:data/figs/fig_b937271427ff.webp]]",
+      "[[IMG:data/figs/fig_d069a9f2e324.webp]]",
+      "[[IMG:data/figs/cglt2_22_s04_q18_opt2.webp]]",
+      "[[IMG:data/figs/fig_0528492f823d.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 19,
+    "sec": "Maths",
+    "q": "If the four-digit number 463y is divisible by 7, then what is the value of y?",
+    "opts": [
+      "4",
+      "6",
+      "3",
+      "5"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (4)."
+  },
+  {
+    "n": 20,
+    "sec": "Maths",
+    "q": "How many kilogram of rice costing ₹60 per kg must be mixed with 24 kg of rice costing ₹42 per kg so that there may be a gain of 12% by selling the mixture at ₹56 per kg?",
+    "opts": [
+      "20 kg",
+      "22 kg",
+      "19.2 kg",
+      "21.2 kg"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (19.2 kg)."
+  },
+  {
+    "n": 21,
+    "sec": "Maths",
+    "q": "P, Q and R can finish a work in 5 days, 10 days, and 15 days, respectively, working alone. P and Q works on first day, P and R works on second day and P and Q works on third day and son on till the work is completed. In how many days the work will be completed?",
+    "opts": [
+      "[[IMG:data/figs/fig_c53938e94c30.webp]]",
+      "[[IMG:data/figs/fig_e58e514bb672.webp]]",
+      "[[IMG:data/figs/fig_b76a5ea2505a.webp]]",
+      "[[IMG:data/figs/fig_95f99e79a8d4.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 22,
+    "sec": "Maths",
+    "q": "[[IMG:data/figs/fig_a8027d44cf0b.webp]]",
+    "opts": [
+      "35",
+      "2",
+      "20",
+      "14"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (20)."
+  },
+  {
+    "n": 23,
+    "sec": "Maths",
+    "q": "[[IMG:data/figs/fig_9f74dae2ac7f.webp]]",
+    "opts": [
+      "x = 3, y = 3",
+      "x = 3, y = 2",
+      "x = 1, y = 3",
+      "x = 1, y = 2"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (x = 3, y = 2)."
+  },
+  {
+    "n": 24,
+    "sec": "Maths",
+    "q": "[[IMG:data/figs/fig_16504b119d3c.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_025d6b6cbe9f.webp]]",
+      "[[IMG:data/figs/fig_b356840a3281.webp]]",
+      "[[IMG:data/figs/fig_24bfc717ec35.webp]]",
+      "[[IMG:data/figs/fig_7166bf15c9d6.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 25,
+    "sec": "Maths",
+    "q": "Working for 10 hours per day, 6 men can build a wall in a certain number of days. By working for how many hours/minutes per day can 12 men build the wall in the same days?",
+    "opts": [
+      "5 hours",
+      "7 hours 30 minutes",
+      "20 hours",
+      "10 hours"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (5 hours)."
+  },
+  {
+    "n": 26,
+    "sec": "Maths",
+    "q": "A starts a business with ₹75,000 and B joins the business 5 months later with an investment of ₹80,000. After 1 year, they earn a profit of ₹4,08,800. Find the share of A and B (in ₹).",
+    "opts": [
+      "2,48,000 and 1,60,800",
+      "2,50,000 and 1,58,800",
+      "2,52,000 and 1,56,800",
+      "2,49,500 and 1,59,300"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (2,52,000 and 1,56,800)."
+  },
+  {
+    "n": 27,
+    "sec": "Maths",
+    "q": "What is the volume of a cylinder if the radius of the cylinder is 10 cm and height is 20 cm? (Take $\\pi$ = 3.14)",
+    "opts": [
+      "6280 cm3",
+      "5280 cm3",
+      "5306 cm3",
+      "6260 cm3"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (6280 cm3)."
+  },
+  {
+    "n": 28,
+    "sec": "Maths",
+    "q": "The largest three-digit number that gives the same remainder 2 when divided by 3, 5 and 9 is ________.",
+    "opts": [
+      "992",
+      "999",
+      "984",
+      "998"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (992)."
+  },
+  {
+    "n": 29,
+    "sec": "Maths",
+    "q": "[[IMG:data/figs/fig_09b5b9fae746.webp]]",
+    "opts": [
+      "16",
+      "49",
+      "36",
+      "25"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (36)."
+  },
+  {
+    "n": 30,
+    "sec": "Maths",
+    "q": "At a clearance sale, a shopkeeper gives 45% discount. If a customer paid ₹330 during the sale, then what is the marked price of that shirt ?",
+    "opts": [
+      "₹650",
+      "₹550",
+      "₹600",
+      "₹500"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (₹600)."
+  },
+  {
+    "n": 31,
+    "sec": "Reasoning",
+    "q": "In this question, a statement is followed by two courses of actions, numbered I and II. You must assume everything in the statement to be true and on the basis of the information given in the statement, decide which of the course of action/s logically follow for pursuing. Statement: Some serious mistakes were found in the technical section of a company. Course of Action: I. An efficient technical team should be appointed to check the technical errors. II. A reason explanation notice should be issued to all the employees involved in the irregularities.",
+    "opts": [
+      "Only I follows",
+      "Neither I nor II follows",
+      "Only II follows",
+      "Both I and II follow"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Both I and II follow)."
+  },
+  {
+    "n": 32,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘POLISH’ is written as ‘89’ and ‘CLIP’ is written as ‘72’. How will ‘CONTROL’ be written in that language?",
+    "opts": [
+      "92",
+      "106",
+      "89",
+      "99"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (99)."
+  },
+  {
+    "n": 33,
+    "sec": "Reasoning",
+    "q": "Seven persons are sitting around a circular dining table facing the towards the centre. S is sitting to the immediate left of Y and third to the right of R. R is sitting to the immediate left of A and immediate right of P. A is sitting to the immediate left of D. Q is sitting to the immediate left of P. If D exchanges seat with Y and P with Q, then who is sitting to the immediate right of D?",
+    "opts": [
+      "Q",
+      "R",
+      "P",
+      "S"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (P)."
+  },
+  {
+    "n": 34,
+    "sec": "Reasoning",
+    "q": "Which of the following letter-clusters should replace # and % so that the pattern and relationship followed between the letter-cluster pair on the left side of :: is the same as that on the right side of ::? # : KNE :: PQV : %",
+    "opts": [
+      "# = NKF, % = MTU",
+      "# = HQD, % = MTV",
+      "# = NOB, % = SRY",
+      "# = MOB, % = RTT"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (# = NKF, % = MTU)."
+  },
+  {
+    "n": 35,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (18, 39, 60), (27, 48, 69)",
+    "opts": [
+      "(24, 64,96)",
+      "(35, 56, 77)",
+      "(17, 28, 49)",
+      "(31, 52, 84)"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B ((35, 56, 77))."
+  },
+  {
+    "n": 36,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_40e6275aa857.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_64a043e884e8.webp]]",
+      "[[IMG:data/figs/fig_03e707c2661c.webp]]",
+      "[[IMG:data/figs/fig_9fffbd78cb87.webp]]",
+      "[[IMG:data/figs/fig_78de2b1a61a4.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 37,
+    "sec": "Reasoning",
+    "q": "In this question, two statements I and II have been given. These statements may be independent causes or effects of independent causes or a common cause. One of the statements may be the effect of the other statement. Read both statements and select the correct answer. I.Over the last two years 22% of the Company P’s manpower was laid off. II.Over the past two years Company P has sold off many of their major assets.",
+    "opts": [
+      "Both I and II are effects of a common cause.",
+      "II is the cause and I is its possible effect.",
+      "I is the cause and II is its possible effect.",
+      "Both I and II are independent causes."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Both I and II are effects of a common cause.)."
+  },
+  {
+    "n": 38,
+    "sec": "Reasoning",
+    "q": "‘A # B’ means ‘A is the brother of B’. ‘A @ B’ means ‘A is the daughter of B’. ‘A & B’ means ‘A is the husband of B’. ‘A % B’ means ‘A is the wife of B’. If D @ N @ H & Y @ F % V, then how is Y related to D?",
+    "opts": [
+      "Mother’s mother",
+      "Mother",
+      "Daughter’s daughter",
+      "Sister’s daughter"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Mother’s mother)."
+  },
+  {
+    "n": 39,
+    "sec": "Reasoning",
+    "q": "If + means −, − means ×, × means ÷, and ÷ means +, what will be the value of the following expression? 3 ÷ 6 + 3 – 4 × 4 = ?",
+    "opts": [
+      "6",
+      "8",
+      "4",
+      "5"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (6)."
+  },
+  {
+    "n": 40,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_4193493a77e8.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_363aa2421841.webp]]",
+      "[[IMG:data/figs/fig_321fb6791133.webp]]",
+      "[[IMG:data/figs/fig_82a5ff47ff07.webp]]",
+      "[[IMG:data/figs/fig_a5c8a6338675.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 41,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_719b863d34e2.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_0e3f8e394732.webp]]",
+      "[[IMG:data/figs/fig_8524f587b1b3.webp]]",
+      "[[IMG:data/figs/fig_4369af2dd23c.webp]]",
+      "[[IMG:data/figs/fig_3379ee52ef8d.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 42,
+    "sec": "Reasoning",
+    "q": "Three of the following words are alike in some manner and hence form a group. Which word does NOT belong to that group? (The words must be considered as meaningful English words and must not be grouped based on the number of letters/number of consonants/vowels in the word)",
+    "opts": [
+      "Engineer",
+      "Teacher",
+      "Carpenter",
+      "Doctor"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Carpenter)."
+  },
+  {
+    "n": 43,
+    "sec": "Reasoning",
+    "q": "Given below is a question followed by two statements I and II. Read both statements carefully to decide which one of them is sufficient to answer the question Six people - K, M, N, P, Q and R are sitting around a circular table facing the centre. Who sits second to the left of P? (I) K sits to the immediate right of P. Only two people sit between P and Q. R sits second to the right of M. (II) Only two people sit between N and M. Q is an immediate neighbour of M. Only one person sits between Q and K.",
+    "opts": [
+      "Data in statement I alone is sufficient to answer the question while data in statement II is not.",
+      "Data in statements I and II together are sufficient to answer the question.",
+      "Data in statements I and II together are NOT sufficient to answer the question.",
+      "Data in statement II alone is sufficient to answer the question while data in statement I is not."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Data in statement I alone is sufficient to answer the question while data in statement II is not.)."
+  },
+  {
+    "n": 44,
+    "sec": "Reasoning",
+    "q": "Three of the following four triads are alike in a certain way as they are formed by performing same mathematical operations among themselves and thus form a group. Which triad does NOT belong to that group?",
+    "opts": [
+      "9 : 17 : 81",
+      "2 : 3 : 4",
+      "7 : 15 : 49",
+      "11 : 21 : 121"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (7 : 15 : 49)."
+  },
+  {
+    "n": 45,
+    "sec": "Reasoning",
+    "q": "In a code language, 'SLAIN' is written as ‘PKCNU’ and 'DENT' is written as 'VPGF'. How will 'CUBOID' be written in that language?",
+    "opts": [
+      "FKQDWE",
+      "FJQDWE",
+      "FKQDVF",
+      "EWDPKE"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (FKQDWE)."
+  },
+  {
+    "n": 46,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_5606cd68ee81.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_79bc17bd1703.webp]]",
+      "[[IMG:data/figs/fig_7ffd4c8c02ce.webp]]",
+      "[[IMG:data/figs/fig_c699a9488e88.webp]]",
+      "[[IMG:data/figs/fig_f753f07dae56.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 47,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_75fdb531ebd1.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_11c9c6400cd5.webp]]",
+      "[[IMG:data/figs/fig_5166f296eaf0.webp]]",
+      "[[IMG:data/figs/fig_c9eff2bb19f4.webp]]",
+      "[[IMG:data/figs/fig_89d0172da3f2.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 48,
+    "sec": "Reasoning",
+    "q": "A question is given, followed by two statements numbered (I) and (II). You have to decide whether the data provided in the statements is sufficient to answer the question. Read both the statements and select the appropriate answer. Question: Four people, A, B, C and D, are sitting in a straight line, facing south. Who is sitting at the right end? Statements: (I) Only two people sit between B and D; A sits to the immediate left of B. (II) Only one person sits between B and C; A sits to the immediate right of C.",
+    "opts": [
+      "Data in either statement I alone or statement II alone is sufficient to answer the question",
+      "Data in statement II alone is sufficient to answer the question while data in statement I is not",
+      "Data in statements I and II together is sufficient to answer the question",
+      "Data in statement I alone is sufficient to answer the question while data in statement II is not"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Data in statement I alone is sufficient to answer the question while data in statement II is not)."
+  },
+  {
+    "n": 49,
+    "sec": "Reasoning",
+    "q": "Figure A is related to B following a certain pattern. Following the same pattern, figure C is related to D. Study the pattern and select the figure which should be placed in place of D.",
+    "opts": [
+      "[[IMG:data/figs/fig_73d7a66d2ad7.webp]]",
+      "[[IMG:data/figs/fig_62a10b5686ef.webp]]",
+      "[[IMG:data/figs/fig_a702fa516828.webp]]",
+      "[[IMG:data/figs/fig_6751d7a40172.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 50,
+    "sec": "Reasoning",
+    "q": "Amit ranked 7th from the top and 26th from the bottom in his class. How many students are there in the class?",
+    "opts": [
+      "33",
+      "31",
+      "32",
+      "27"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (32)."
+  },
+  {
+    "n": 51,
+    "sec": "Reasoning",
+    "q": "Select the number from among the given options that can replace the question mark (?) in the following series. 242, 288, ?, 392, 450",
+    "opts": [
+      "375",
+      "324",
+      "338",
+      "316"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (338)."
+  },
+  {
+    "n": 52,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that, when placed from left to right in the following blanks, will complete the letter-series. S C R _ W S _ R _ W _ C _ G W S _ R H _",
+    "opts": [
+      "G D F S R C W",
+      "E D F S R D W",
+      "E C F S R C W",
+      "H D F S R C W"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (E C F S R C W)."
+  },
+  {
+    "n": 53,
+    "sec": "Reasoning",
+    "q": "Information given below represents the number codes for the given letters. Select the combination of numbers so that the letters arranged accordingly will form a meaningful word. R = 1, E = 2, A = 3, C = 4, T = 5, I = 6, V = 7, E = 8",
+    "opts": [
+      "4,1,2,3,5,8,7,6",
+      "4,3,1,5,6,7,8,2",
+      "4,1,2,3,5,6,7,8",
+      "7,2,1,3,8,4,5,6"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (4,1,2,3,5,6,7,8)."
+  },
+  {
+    "n": 54,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_fe762d3ea582.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_948c0051e431.webp]]",
+      "[[IMG:data/figs/fig_8af4c7e232b9.webp]]",
+      "[[IMG:data/figs/fig_370e0868f0f3.webp]]",
+      "[[IMG:data/figs/fig_616df44f2890.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 55,
+    "sec": "Reasoning",
+    "q": "Select the option in which the following figure is embedded. (Rotation is NOT allowed)\n[[IMG:data/figs/fig_b5c06d6200ac.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_27e53b327d8b.webp]]",
+      "[[IMG:data/figs/fig_e5a83ba2f616.webp]]",
+      "[[IMG:data/figs/fig_db60494a01cb.webp]]",
+      "[[IMG:data/figs/fig_0eb49070dbf5.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 56,
+    "sec": "Reasoning",
+    "q": "‘A # B’ means ‘A is the brother of B’. ‘A @ B’ means ‘A is the daughter of B’. ‘A & B’ means ‘A is the husband of B’. ‘A % B’ means ‘A is the wife of B’. If Z % X # C @ V & B @ N, then how is Z related to B?",
+    "opts": [
+      "Daughter",
+      "Son’s wife",
+      "Mother",
+      "Husband’s mother"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Son’s wife)."
+  },
+  {
+    "n": 57,
+    "sec": "Reasoning",
+    "q": "Select the correct combination of mathematical signs to sequentially replace the * signs and balance the given equation. 11 * 7 * 345 * 5 * 31 = 115",
+    "opts": [
+      "÷ − + ×",
+      "÷ × + −",
+      "+ × ÷ −",
+      "× + ÷ −"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (× + ÷ −)."
+  },
+  {
+    "n": 58,
+    "sec": "Reasoning",
+    "q": "In the given question, the statement is followed by two conclusions. Which of the two conclusions is/are true? Statement: Z = E $\\ge$ R > G < Y > Q = F Conclusions: I. R < F II. R $\\ge$ Z",
+    "opts": [
+      "Neither conclusion I nor II is true",
+      "Both conclusions I and II are true",
+      "Only conclusion II is true",
+      "Only conclusion I is true"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Neither conclusion I nor II is true)."
+  },
+  {
+    "n": 59,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_8c9a057f1b06.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_36ab27d9c076.webp]]",
+      "[[IMG:data/figs/fig_ea099f9b2659.webp]]",
+      "[[IMG:data/figs/fig_c084abc4d191.webp]]",
+      "[[IMG:data/figs/fig_7a643bfacf2a.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 60,
+    "sec": "Reasoning",
+    "q": "Three statements are given, followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statement: Some Bangles are Bracelets. All chains are Rings. Some Bracelets are Chains. Conclusions: (I) Some Bangles are Rings. (II) Some Chains are Bangles. (III) Some Rings are Bracelets.",
+    "opts": [
+      "Both Conclusions I and II follow.",
+      "Both Conclusions I and III follow.",
+      "Only Conclusion III follows.",
+      "Only Conclusion I follows."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Only Conclusion III follows.)."
+  },
+  {
+    "n": 61,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A) The Sustainable Development Goals (SDGs) were adopted by all United Nations Member States in 2015 to end poverty, reduce inequality and build more peaceful, prosperous societies by 2030. B) The SDGs cannot be achieved without the realisation of child rights. C) Also known as the Global Goals, the SDGs are a call to action to create a world where no one is left behind. D) As world leaders work to deliver on the 2030 promise, children around the globe are standing up to secure their right to good health, quality education, a clean planet and more.",
+    "opts": [
+      "ABDC",
+      "ADCB",
+      "ADBC",
+      "ACBD"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (ACBD)."
+  },
+  {
+    "n": 62,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. An arched structure in a garden having climbing plants",
+    "opts": [
+      "Shed",
+      "Shelter",
+      "Pergola",
+      "Path"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Pergola)."
+  },
+  {
+    "n": 63,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nIf there is no need to substitute it, select ‘No substitution required’. Bloomberg Businessweek is __not more popular than__ some other business magazines in the US.",
+    "opts": [
+      "so popular than",
+      "as more popular than",
+      "No substitution required",
+      "the most popular than"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (No substitution required)."
+  },
+  {
+    "n": 64,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in active voice. The story of his uncle’s mysterious disappearance was first heard by Rajat in his childhood",
+    "opts": [
+      "Rajat’s first story that uncle heard in his childhood was about his mysterious disappearance.",
+      "The story Rajat first heard in his childhood was about his uncle’s mysterious disappearance.",
+      "The story uncle heard first time was about Rajat’s mysterious disappearance in his childhood.",
+      "Rajat first heard the story of his uncle’s mysterious disappearance in his childhood."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Rajat first heard the story of his uncle’s mysterious disappearance in his childhood.)."
+  },
+  {
+    "n": 65,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. The one who loves mankind",
+    "opts": [
+      "Optimist",
+      "Misogynist",
+      "Pessimist",
+      "Philanthropist"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Philanthropist)."
+  },
+  {
+    "n": 66,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the highlighted idiom. The employee took the manager’s remark with a pinch of salt",
+    "opts": [
+      "Doubt the truth or value of something",
+      "Ever ready to condemn someone",
+      "Distasteful and boring",
+      "Going for the truth"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Doubt the truth or value of something)."
+  },
+  {
+    "n": 67,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in active voice. A new invention has been made by him.",
+    "opts": [
+      "He were making a new invention.",
+      "He had been making a new invention.",
+      "He was making a new invention.",
+      "He has made a new invention."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (He has made a new invention.)."
+  },
+  {
+    "n": 68,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. The courier boy did not deliver the parcel.",
+    "opts": [
+      "The parcel was not delivered by the courier boy.",
+      "The parcel did not deliver by the courier boy.",
+      "The parcel had not delivered by the courier boy.",
+      "The parcel had not been delivered by the courier boy."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (The parcel was not delivered by the courier boy.)."
+  },
+  {
+    "n": 69,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the underlined word in a sentence.\nEven though James won the election, he has not brought any of his campaign promises to __fruition__.",
+    "opts": [
+      "disappointment",
+      "nourishment",
+      "concealment",
+      "accomplishment"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (accomplishment)."
+  },
+  {
+    "n": 70,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in direct speech. The mother said that the kids were playing.",
+    "opts": [
+      "The mother said, “The kids are playing”.",
+      "The mother has said, “The kids were playing”.",
+      "The mother told, “The kids had been playing”.",
+      "The mother said, “The kids have been playing”."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (The mother said, “The kids are playing”.)."
+  },
+  {
+    "n": 71,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word.\nThe audience __sneered__ at the monologue uttered by the veteran actor.",
+    "opts": [
+      "Unleashed",
+      "Lauded",
+      "Waved",
+      "Ascribed"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Lauded)."
+  },
+  {
+    "n": 72,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. No country has yet achieved the combination of very high human development with a light ecological footprint and the impacts of climate change and biodiversity loss are growing. B. Compounded by a climate emergency, political polarization and challenged multilateralism, continued conflicts, and forced displacement, the number of people living in poverty rose in 2020 for the first time since 1998 by an estimated 119- 124 million and inequalities are growing, and the traditional social contract is no longer working for many. C. The challenge of reaching Agenda 2030 was already significant, even before the COVID-19 pandemic hit. D. Today’s development challenges are dynamic, interconnected puzzles of multidimensional risk that require systemic solutions and multilateral cooperation is vital in addressing these shared challenges that cross boundaries of geography and time.",
+    "opts": [
+      "DBAC",
+      "CBDA",
+      "ABDC",
+      "BCDA"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (CBDA)."
+  },
+  {
+    "n": 73,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. Water under the bridge",
+    "opts": [
+      "Past events that are not important anymore",
+      "A seasoned crop with a heavy demand",
+      "Promises that are made to someone and never fulfilled",
+      "Difficult situations in one’s life"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Past events that are not important anymore)."
+  },
+  {
+    "n": 74,
+    "sec": "English",
+    "q": "Identify the INCORRECTLY spelt word in the given sentence. If she had begun earlier, she might have suceeded in finishing the extremely intricate project before the deadline.",
+    "opts": [
+      "intricate",
+      "deadline",
+      "suceeded",
+      "earlier"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (suceeded)."
+  },
+  {
+    "n": 75,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. Daniel sat on / his new bike / and went afar / a ride.",
+    "opts": [
+      "his new bike",
+      "Daniel sat on",
+      "a ride",
+      "and went afar"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (and went afar)."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. Everybody stared / when me / entered the / drawing room.",
+    "opts": [
+      "when me",
+      "Everybody stared",
+      "entered the",
+      "drawing room"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (when me)."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. Nowadays, online shopping is easier ________ shopping in a market.",
+    "opts": [
+      "then",
+      "as",
+      "than",
+      "like"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (than)."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in indirect speech. She said impatiently, “I don’t need any help.”",
+    "opts": [
+      "She said impatiently that she didn’t need any help.",
+      "She said impatiently that I don’t need any help.",
+      "She said impatiently she don’t need any help.",
+      "She said impatiently that she doesn’t need any help."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (She said impatiently that she didn’t need any help.)."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word.\nAunt May thought that Uncle Ken’s job as a manager at Firpo’s hotel in Shimla was a __stable__ one.",
+    "opts": [
+      "Durable",
+      "Permanent",
+      "Lucrative",
+      "Mutable"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Mutable)."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below. While the first and the last sentences (S1 and S6) are in the correct order, the sentences in between are jumbled up. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. S1. In Dr. Babasaheb Ambedkar A. but also an elder statesman and national leader B. we have not only a crusader against the caste system, C. a valiant fighter for the cause of the downtrodden in India D. whose contribution in the form of the Constitution of India S6. will be cherished forever by posterity.",
+    "opts": [
+      "ABCD",
+      "BACD",
+      "CABD",
+      "DABC"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (BACD)."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. When the victim narrated his version of the incident, the jury was _________ .",
+    "opts": [
+      "completely satisfied",
+      "excruciatingly satisfied",
+      "perfectly satisfied",
+      "honestly satisfied"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (completely satisfied)."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Identify the INCORRECTLY spelt word in the given sentence. The board reviewing the courses offered by the afiliated college found that the quality of academic programs was usually good but somewhat irregular.",
+    "opts": [
+      "afiliated",
+      "review",
+      "academic",
+      "irregular"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (afiliated)."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. P. The prices of cooking gas, pulses and vegetables have registered a sharp rise. Q. In recent years the prices of essential commodities have gone up sharply. R. The low-income groups and the salaried classes are the worst sufferers. S. Living has become quite a costly affair these days.",
+    "opts": [
+      "QSRP",
+      "RPSQ",
+      "PQRS",
+      "SRQP"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (SRQP)."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in direct speech. Harry said that he would not be in town on Friday.",
+    "opts": [
+      "Harry saying, “I will not be in town on Friday”.",
+      "Harry said, “I can’t be in town on Friday”.",
+      "Harry said, “I will not be in town on Friday”.",
+      "Harry said, “I must not be in town on Friday”."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Harry said, “I will not be in town on Friday”.)."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. The committee will ________________ a survey on the government schemes.",
+    "opts": [
+      "fight",
+      "hold",
+      "originate",
+      "conduct"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (conduct)."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. The security guard needs a _______ of shoes.",
+    "opts": [
+      "payor",
+      "pear",
+      "pare",
+      "pair"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (pair)."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. I was almost drowned a dozen times; was nearly boiled alive and just missed being cremated. B. Now, my well-being is simply the result of a careful and measured mode of living and perhaps the most astonishing thing is that three times in my youth I was rendered by illness a hopeless physical wreck and given up by physicians. C. More than this, through ignorance, and light-heartedness, I got into all sorts of difficulties, dangers and scrapes from which I extricated myself as by enchantment. D. But as I recall these incidents to my mind I feel convinced that my preservation was not altogether accidental.",
+    "opts": [
+      "BCAD",
+      "DCAB",
+      "BADC",
+      "CADB"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (BCAD)."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Select the correct homonym from the given options to fill in the blank. The athlete’s________ was badly injured due to a fall on the track.",
+    "opts": [
+      "to",
+      "tow",
+      "toad",
+      "toe"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (toe)."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. Instead, they are constrictors, meaning they squeeze their prey to death before swallowing it whole. B. Agile on water but awkward on land, the green anaconda is one of the largest snakes in the world. C. Most people assume that anacondas are very poisonous, but they are actually non-venomous. D. At 29 feet long and 550 pounds, these snakes are huge!",
+    "opts": [
+      "DABC",
+      "BACD",
+      "BDCA",
+      "BCAD"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (BDCA)."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe Sun is the star at the center of **(1)________** Solar System. It is a nearly perfect ball of hot plasma. The Sun has inspired us since ancient times. It’s central to mythology and religion in **(2)________** around the world. It keeps our planet warm enough for living things to grow. It gives us light so we can see. It is by far the most important **(3)________**of energy for life on Earth. It is about a hundred times as wide **(4)________** the Earth. If there were no sun, many things wouldn’t occur like photosynthesis or the presence of oxygen, which would have caused no existence of life.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "the",
+      "typical",
+      "a",
+      "huge"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (the)."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe Sun is the star at the center of **(1)________** Solar System. It is a nearly perfect ball of hot plasma. The Sun has inspired us since ancient times. It’s central to mythology and religion in **(2)________** around the world. It keeps our planet warm enough for living things to grow. It gives us light so we can see. It is by far the most important **(3)________**of energy for life on Earth. It is about a hundred times as wide **(4)________** the Earth. If there were no sun, many things wouldn’t occur like photosynthesis or the presence of oxygen, which would have caused no existence of life.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "processes",
+      "scenes",
+      "cultures",
+      "types"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (cultures)."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe Sun is the star at the center of **(1)________** Solar System. It is a nearly perfect ball of hot plasma. The Sun has inspired us since ancient times. It’s central to mythology and religion in **(2)________** around the world. It keeps our planet warm enough for living things to grow. It gives us light so we can see. It is by far the most important **(3)________**of energy for life on Earth. It is about a hundred times as wide **(4)________** the Earth. If there were no sun, many things wouldn’t occur like photosynthesis or the presence of oxygen, which would have caused no existence of life.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "symbol",
+      "source",
+      "control",
+      "gesture"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (source)."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe Sun is the star at the center of **(1)________** Solar System. It is a nearly perfect ball of hot plasma. The Sun has inspired us since ancient times. It’s central to mythology and religion in **(2)________** around the world. It keeps our planet warm enough for living things to grow. It gives us light so we can see. It is by far the most important **(3)________**of energy for life on Earth. It is about a hundred times as wide **(4)________** the Earth. If there were no sun, many things wouldn’t occur like photosynthesis or the presence of oxygen, which would have caused no existence of life.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "about",
+      "as",
+      "than",
+      "like"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (as)."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Which of the following questions cannot be answered on the basis of the above passage?",
+    "opts": [
+      "How much Basmati rice was exported by India in 2020-21?",
+      "How much rice (Basmati and Non Basmati) was exported by India in 2020-21?",
+      "Which top 10 countries buy Non -Basmati rice from India?",
+      "What was the value of Basmati rice export from India?"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (How much Basmati rice was exported by India in 2020-21?)."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Which of the following countries imported rice from India for the first time?",
+    "opts": [
+      "Bangladesh",
+      "United Arab Emirates",
+      "Brazil",
+      "Iraq"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Brazil)."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "What is the estimate of rice export in the year 2021-22?",
+    "opts": [
+      "It will not pass beyond the 17.72 MT rice export achieved in 2020-21.",
+      "It will exceed the 17.72 MT rice export achieved in 2020-21.",
+      "It will remain the same as the 17.72 MT rice export achieved in 2020-21.",
+      "It may fall below the 17.72 MT rice export achieved in 2020-21."
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (It will exceed the 17.72 MT rice export achieved in 2020-21.)."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "Which of the following countries imports Basmati rice from India?",
+    "opts": [
+      "Malaysia",
+      "Nepal",
+      "Kuwait",
+      "Bangladesh"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Kuwait)."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word from the passage. Spotted",
+    "opts": [
+      "Placed",
+      "Speckled",
+      "Splotchy",
+      "Witnessed"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Witnessed)."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word from the passage. Partially",
+    "opts": [
+      "Frankly",
+      "Supportively",
+      "Completely",
+      "Partly"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Partly)."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word from the passage. Debris",
+    "opts": [
+      "Specks",
+      "Liquid",
+      "Rays",
+      "Detritus"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Detritus)."
+  },
+  {
+    "n": 101,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word from the passage. Peak",
+    "opts": [
+      "Zenith",
+      "Glance",
+      "Point",
+      "Bottom"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Zenith)."
+  },
+  {
+    "n": 102,
+    "sec": "English",
+    "q": "How many foreign rescue workers are engaged in the rescue work?",
+    "opts": [
+      "110,000 rescue workers",
+      "2400 rescue workers",
+      "6500 rescue workers",
+      "5000 rescue workers"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (6500 rescue workers)."
+  },
+  {
+    "n": 103,
+    "sec": "English",
+    "q": "Why is the International aid much lesser in Syria than in Turkey?",
+    "opts": [
+      "Because Syria is a war –torn country and there are areas under rebels.",
+      "Because the roads have been damaged there",
+      "Because the UN is allowed only one border crossing and Syria is not allowing that.",
+      "Because the destruction was not as severe in Syria as in Turkey."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Because Syria is a war –torn country and there are areas under rebels.)."
+  },
+  {
+    "n": 104,
+    "sec": "English",
+    "q": "Match the words with their meaning. Words meanings a. clamoured 1. checked b. scrambled 2. screamed c. hampered 3. jostled",
+    "opts": [
+      "a-2, b-3, c-1",
+      "a-2, b-1, c-3",
+      "a-1, b- 3, c-2",
+      "a -3, b -1, c-2"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (a-2, b-3, c-1)."
+  },
+  {
+    "n": 105,
+    "sec": "English",
+    "q": "The passage highlights all the following except",
+    "opts": [
+      "the rescue work being carried out in Turkey and Syria",
+      "the foreign aid being offered to Turkey and Syria",
+      "the suffering of people in the earthquake hit areas of Turkey and Syria",
+      "Syria’s rebel-held areas and the Civil war going on there"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Syria’s rebel-held areas and the Civil war going on there)."
+  },
+  {
+    "n": 106,
+    "sec": "English",
+    "q": "[[IMG:data/figs/fig_9c725503cff0.webp]]",
+    "opts": [
+      "A-III, B-I, C-II, D-IV",
+      "A-IV, B-I, C-II, D-III",
+      "A-IV, B-II, C-I, D-III",
+      "A-IV, B-III, C-I, D-II"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (A-IV, B-I, C-II, D-III)."
+  },
+  {
+    "n": 107,
+    "sec": "English",
+    "q": "In which year, the Koya rebellion took place in the eastern Godavari tract?",
+    "opts": [
+      "1882-1883",
+      "1879-1880",
+      "1874-1875",
+      "1887-1888"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (1879-1880)."
+  },
+  {
+    "n": 108,
+    "sec": "English",
+    "q": "The intervention of the government whether to expand demand or reduce it constitutes the ___________.",
+    "opts": [
+      "speculative function",
+      "transaction function",
+      "stabilisation function",
+      "redistribution function"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (stabilisation function)."
+  },
+  {
+    "n": 109,
+    "sec": "English",
+    "q": "The Supreme Court of India rejected the plea of ___________ to quash the summons issued by the Delhi Legislative Assembly’s Committee on Peace and Harmony for inquiry related to the Delhi riots in February 2020.",
+    "opts": [
+      "Snapchat",
+      "Instagram",
+      "Facebook",
+      "Twitter"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Facebook)."
+  },
+  {
+    "n": 110,
+    "sec": "English",
+    "q": "[[IMG:data/figs/fig_3b28ec1caf6a.webp]]",
+    "opts": [
+      "a-i, b-ii, c-iii, d-iv",
+      "a-iii, b-iv, c-ii, d-i",
+      "a-i, b-iii, c-ii, d-iv",
+      "a-iv, b-iii, c-ii, d-i"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (a-iv, b-iii, c-ii, d-i)."
+  },
+  {
+    "n": 111,
+    "sec": "English",
+    "q": "Which of the following statements are correct regarding the Supreme Court judgement on validity of 103rd Constitutional Amendment Act? A. The Supreme Court of India’s Constitutional Bench for this case consisted of 5 judges. B. The Constitutional Bench upholds the 10% of EWS reservation with 3-2 majority. C. As per the Supreme Court judgement, the 103rd Constitutional Amendment is valid although it is violating the Basic Structure of the Indian Constitution.",
+    "opts": [
+      "B and C only",
+      "A and C only",
+      "A, B and C",
+      "A and B only"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (A and B only)."
+  },
+  {
+    "n": 112,
+    "sec": "English",
+    "q": "India was named ‘Bharat’ after the name of the Bharat tribe. In which of the following Vedas is this tribe first mentioned?",
+    "opts": [
+      "Atharvaveda",
+      "Samaveda",
+      "Yajurveda",
+      "Rigveda"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Rigveda)."
+  },
+  {
+    "n": 113,
+    "sec": "English",
+    "q": "When was the None of the Above (NOTA) ballot option first implemented in India?",
+    "opts": [
+      "2013",
+      "2004",
+      "2010",
+      "2015"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (2013)."
+  },
+  {
+    "n": 114,
+    "sec": "English",
+    "q": "Who found an empirical relationship between the half-life of alpha decay and the energy of the emitted alpha particles in 1911?",
+    "opts": [
+      "Soddy and Aston",
+      "Geiger and Nuttall",
+      "Chadwick and Lawrence",
+      "Fermi and Meitner"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Geiger and Nuttall)."
+  },
+  {
+    "n": 115,
+    "sec": "English",
+    "q": "Which of the following statements is/are correct regarding Government of India’s New Integrated Food Security Scheme? A. This New Integrated Food Security Scheme has been started from 1 January 2023. B. The Government of India targeted to supply food grains to more than 80 crores beneficiaries under the National Food Security Act. C. First time this food grains supply programme was brought under the Ministry of Social Justice for effective implementation.",
+    "opts": [
+      "A and C only",
+      "B and C only",
+      "A, B and C",
+      "A and B only"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (A and B only)."
+  },
+  {
+    "n": 116,
+    "sec": "English",
+    "q": "Nutritional care during illness is an organised group of activities which consists of all of the following, EXCEPT:",
+    "opts": [
+      "planning and prioritising nutrition intervention(s) to meet nutritional needs",
+      "assessing psychological stress",
+      "assessing nutritional status",
+      "diagnosis of nutritional problems"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (assessing psychological stress)."
+  },
+  {
+    "n": 117,
+    "sec": "English",
+    "q": "Assume that exchange rate between the US Dollar and Indian Rupee is $1= ₹55. Now if this exchange rate increases to $1 = ₹60, then in this case the Indian Rupee has ____ in comparison to the US dollar.",
+    "opts": [
+      "overvalued",
+      "Demonetised",
+      "depreciated",
+      "appreciated"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (depreciated)."
+  },
+  {
+    "n": 118,
+    "sec": "English",
+    "q": "Identify the correct statement.",
+    "opts": [
+      "Joule is a unit of force.",
+      "Joule is a unit of power.",
+      "Newton is a unit of power.",
+      "Newton is a unit of force."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Newton is a unit of force.)."
+  },
+  {
+    "n": 119,
+    "sec": "English",
+    "q": "Which of the following is/are one of the United Nations Sustainable Development Goals? (A) Zero Hunger (B) Climate Action (C) Life Below Water (D) Quality Education",
+    "opts": [
+      "B and C",
+      "A, C and D",
+      "A, B, C and D",
+      "A and B"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (A, B, C and D)."
+  },
+  {
+    "n": 120,
+    "sec": "English",
+    "q": "In India, who appoints the Advocate General of a State?",
+    "opts": [
+      "Chief Minister of the State",
+      "Prime Minister of India",
+      "President of India",
+      "Governor of the State"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Governor of the State)."
+  },
+  {
+    "n": 121,
+    "sec": "English",
+    "q": "Who had assumed the title of Balban?",
+    "opts": [
+      "Farid Khan",
+      "Ayaz Khan",
+      "Ulugh Khan",
+      "Kabir Khan"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Ulugh Khan)."
+  },
+  {
+    "n": 122,
+    "sec": "English",
+    "q": "[[IMG:data/figs/fig_f9f891674fb0.webp]]",
+    "opts": [
+      "i-a, ii-c, iii-b, iv-d",
+      "i-b, ii-a, iii-c, iv-d",
+      "i-a, ii-b, iii-c, iv-d",
+      "i-d, ii-c, iii-b, iv-a"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (i-d, ii-c, iii-b, iv-a)."
+  },
+  {
+    "n": 123,
+    "sec": "English",
+    "q": "What do you call the drugs that bind to the receptor site and inhibit its natural function?",
+    "opts": [
+      "Depressants",
+      "Antidepressants",
+      "Antagonists",
+      "Agonist"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Antagonists)."
+  },
+  {
+    "n": 124,
+    "sec": "English",
+    "q": "In 1845, which German chemist published a method for the synthesis of acetic acid, a natural product containing two carbon atoms?",
+    "opts": [
+      "Joseph Gay-Lussac",
+      "Hermann Kolbe",
+      "Marcellin Berthelot",
+      "Friedrich Wohler"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Hermann Kolbe)."
+  },
+  {
+    "n": 125,
+    "sec": "English",
+    "q": "Which of the following Articles mentions about a Uniform Civil Code throughout the territory of India?",
+    "opts": [
+      "Article 40",
+      "Article 44",
+      "Article 50",
+      "Article 39"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Article 44)."
+  },
+  {
+    "n": 126,
+    "sec": "English",
+    "q": "Which of the following statements is/are CORRECT with respect to Draft Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021, proposed in 2022? A. Online games will have to register with a self-regulatory body, and only games cleared by the body will be allowed to legally operate in India. B. Online gaming companies will not be allowed to engage in betting on the outcome of games, the proposed rules say. C. According to the rules, there could be more than one self-regulatory body.",
+    "opts": [
+      "A and B only",
+      "A and C only",
+      "B and C only",
+      "A, B and C"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (A, B and C)."
+  },
+  {
+    "n": 127,
+    "sec": "English",
+    "q": "When did the Constitution of WHO come into force - a date which we now celebrate as World Health Day every year?",
+    "opts": [
+      "6 April 1948",
+      "5 April 1948",
+      "8 April 1948",
+      "7 April 1948"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (7 April 1948)."
+  },
+  {
+    "n": 128,
+    "sec": "English",
+    "q": "Which crops are benefitted from the temperate cyclones arising from the Mediterranean Sea that cause rainfall in Punjab?",
+    "opts": [
+      "Zaid crops",
+      "Kharif crops",
+      "Cash crops",
+      "Rabi crops"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Rabi crops)."
+  },
+  {
+    "n": 129,
+    "sec": "English",
+    "q": "The population of India is _____ according to Census 2011.",
+    "opts": [
+      "1.11 billion",
+      "1.21 billion",
+      "1.4 billion",
+      "1.5 billion"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (1.21 billion)."
+  },
+  {
+    "n": 130,
+    "sec": "English",
+    "q": "Consider the following statements about the main reasons for the excessive cold in north India during the cold weather season and identify which of the statements are correct. 1.States like Punjab, Haryana and Rajasthan, being far away from the moderating influence of sea, experience continental climate. 2.The snowfall in the nearby Himalayan ranges creates a cold wave situation. 3.Around February, the cold winds coming from the Caspian Sea and Turkmenistan bring a cold wave along with frost and fog over the northwestern parts of India.",
+    "opts": [
+      "2 and 3 only",
+      "1, 2 and 3",
+      "1 and 2 only",
+      "1 and 3 only"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (1, 2 and 3)."
+  },
+  {
+    "n": 131,
+    "sec": "Computer",
+    "q": "[[IMG:data/figs/fig_1938f15cc3e2.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_deb173d49c40.webp]]",
+      "[[IMG:data/figs/fig_1cf60b267288.webp]]",
+      "[[IMG:data/figs/fig_ab9b5dca5821.webp]]",
+      "[[IMG:data/figs/fig_f7fed733081a.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 132,
+    "sec": "Computer",
+    "q": "[[IMG:data/figs/fig_6e195fa68c0c.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_aad4527bb9b6.webp]]",
+      "[[IMG:data/figs/fig_d6dd69727269.webp]]",
+      "[[IMG:data/figs/fig_c297beed1b01.webp]]",
+      "[[IMG:data/figs/fig_dcbafb697332.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 133,
+    "sec": "Computer",
+    "q": "[[IMG:data/figs/fig_2f74c6f3a2bf.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_d3fe85c79d85.webp]]",
+      "[[IMG:data/figs/fig_a25edb3dce4e.webp]]",
+      "[[IMG:data/figs/fig_f95f29be915f.webp]]",
+      "[[IMG:data/figs/fig_d7a90e152ed3.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 134,
+    "sec": "Computer",
+    "q": "[[IMG:data/figs/fig_2fc31a9c0212.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_ae294dc36cae.webp]]",
+      "[[IMG:data/figs/fig_4a1628f2b593.webp]]",
+      "[[IMG:data/figs/fig_87ac0989e7b2.webp]]",
+      "[[IMG:data/figs/fig_b5e4d3ae8c2d.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 135,
+    "sec": "Computer",
+    "q": "[[IMG:data/figs/fig_d102824c0854.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_26b848ec3bf4.webp]]",
+      "[[IMG:data/figs/fig_64e08729dad8.webp]]",
+      "[[IMG:data/figs/fig_433d45b9cfe3.webp]]",
+      "[[IMG:data/figs/fig_f517fe797239.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 136,
+    "sec": "Computer",
+    "q": "[[IMG:data/figs/fig_0d1449f968a2.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_1e22f6a06720.webp]]",
+      "[[IMG:data/figs/fig_ddba501b7429.webp]]",
+      "[[IMG:data/figs/fig_8ad5baf178d8.webp]]",
+      "[[IMG:data/figs/fig_5b7a727922f9.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 137,
+    "sec": "Computer",
+    "q": "[[IMG:data/figs/fig_6398691b7c97.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_5798fb005863.webp]]",
+      "[[IMG:data/figs/fig_ff2f76ee1e9b.webp]]",
+      "[[IMG:data/figs/fig_d186e6c2c195.webp]]",
+      "[[IMG:data/figs/fig_2181c6e38c5b.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 138,
+    "sec": "Computer",
+    "q": "[[IMG:data/figs/fig_0e520f4c0390.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_ac79d396cd5e.webp]]",
+      "[[IMG:data/figs/fig_689ddde2aa60.webp]]",
+      "[[IMG:data/figs/fig_09b7b2a0b426.webp]]",
+      "[[IMG:data/figs/fig_ceeeb2056790.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 139,
+    "sec": "Computer",
+    "q": "[[IMG:data/figs/fig_6a8e16f26568.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_26b848ec3bf4.webp]]",
+      "[[IMG:data/figs/fig_64e08729dad8.webp]]",
+      "[[IMG:data/figs/fig_3c08b3968e90.webp]]",
+      "[[IMG:data/figs/fig_6bac961b9393.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 140,
+    "sec": "Computer",
+    "q": "[[IMG:data/figs/fig_8946e49f704b.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_d036ad5536cd.webp]]",
+      "[[IMG:data/figs/fig_3809df402ba1.webp]]",
+      "[[IMG:data/figs/fig_7dc4e707608d.webp]]",
+      "[[IMG:data/figs/fig_4bc2672c4695.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 141,
+    "sec": "Computer",
+    "q": "[[IMG:data/figs/fig_af7336ebc135.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_f4e8b6208911.webp]]",
+      "[[IMG:data/figs/fig_5ab98856f2ed.webp]]",
+      "[[IMG:data/figs/fig_6791d72eb1ac.webp]]",
+      "[[IMG:data/figs/fig_f64f80803f60.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 142,
+    "sec": "Computer",
+    "q": "[[IMG:data/figs/fig_9d04eeeb1e17.webp]]",
+    "opts": [
+      "[[IMG:data/figs/sopt_a7cb5f56fc45.webp]]",
+      "[[IMG:data/figs/fig_290aa5f6b428.webp]]",
+      "[[IMG:data/figs/sopt_b02caee15be8.webp]]",
+      "[[IMG:data/figs/sopt_b81c366cfce0.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 143,
+    "sec": "Computer",
+    "q": "[[IMG:data/figs/fig_3cc4514520f0.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_d948fdbba00f.webp]]",
+      "[[IMG:data/figs/fig_d4d5e2940872.webp]]",
+      "[[IMG:data/figs/fig_66a8a8f491bf.webp]]",
+      "[[IMG:data/figs/fig_1c0f40e9bcd5.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 144,
+    "sec": "Computer",
+    "q": "[[IMG:data/figs/fig_4fc97ae7ba0b.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_d6dd69727269.webp]]",
+      "[[IMG:data/figs/fig_ffea3d92ad59.webp]]",
+      "[[IMG:data/figs/fig_fe6d06a9556f.webp]]",
+      "[[IMG:data/figs/fig_58a8a92e28b9.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 145,
+    "sec": "Computer",
+    "q": "[[IMG:data/figs/fig_d283fb87b4f0.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_a39aa44a0792.webp]]",
+      "[[IMG:data/figs/fig_73f8c975724c.webp]]",
+      "[[IMG:data/figs/fig_7668d501bd08.webp]]",
+      "[[IMG:data/figs/fig_0c69502467e4.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 146,
+    "sec": "Computer",
+    "q": "[[IMG:data/figs/fig_6a5b76001895.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_2bfcbe6f355a.webp]]",
+      "[[IMG:data/figs/fig_3e8eeb0f20d0.webp]]",
+      "[[IMG:data/figs/fig_1fbc5177bc2d.webp]]",
+      "[[IMG:data/figs/fig_c09419373ad7.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 147,
+    "sec": "Computer",
+    "q": "[[IMG:data/figs/fig_c0ec628200a3.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_dccafce2f111.webp]]",
+      "[[IMG:data/figs/fig_057aa6eecfc7.webp]]",
+      "[[IMG:data/figs/fig_18d98d02e79f.webp]]",
+      "[[IMG:data/figs/fig_380d52bb6ab5.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 148,
+    "sec": "Computer",
+    "q": "[[IMG:data/figs/fig_165648c52a4e.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_7340840a7723.webp]]",
+      "[[IMG:data/figs/fig_1eb91424920a.webp]]",
+      "[[IMG:data/figs/fig_c857225e4fd2.webp]]",
+      "[[IMG:data/figs/fig_d0f77cf579e6.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 149,
+    "sec": "Computer",
+    "q": "[[IMG:data/figs/fig_087ac1b92480.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_4475feb3f75a.webp]]",
+      "[[IMG:data/figs/fig_f9541b79a754.webp]]",
+      "[[IMG:data/figs/fig_4779a827a496.webp]]",
+      "[[IMG:data/figs/fig_6412fefc5b4c.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 150,
+    "sec": "Computer",
+    "q": "[[IMG:data/figs/fig_7e1a5e1765c8.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_b2c1969fc105.webp]]",
+      "[[IMG:data/figs/fig_f308d1141544.webp]]",
+      "[[IMG:data/figs/fig_608ff0557863.webp]]",
+      "[[IMG:data/figs/fig_957d6e78f1d1.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  }
+]

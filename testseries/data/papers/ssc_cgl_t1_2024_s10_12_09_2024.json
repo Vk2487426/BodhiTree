@@ -1,0 +1,1211 @@
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "Three statements are given, followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: All pages are diaries. Some diaries are books. All books are notebooks. Conclusions: I. No page is a notebook. II. All pages are notebooks. III. All diaries being notebooks is a possibility.",
+    "opts": [
+      "Both conclusion I and II follow",
+      "Only conclusions I and III follow",
+      "Only conclusion III follows",
+      "Only conclusion II follows"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Only conclusion III follows)."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "The position of how many letters will remain unchanged if all the letters in the word BINDER are arranged in English alphabetical order?",
+    "opts": [
+      "None",
+      "One",
+      "Two",
+      "Three"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Two)."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘A + B’ means ‘A is the mother of B’; ‘A − B’ means ‘A is the brother of B’; ‘A × B’ means ‘A is the wife of B’ and ‘A ÷ B’ means ‘A is the father of B’. Based on the above, how is 4 related to 2 if ‘4 + 3 ÷ 2 ÷ 1 − 5’?",
+    "opts": [
+      "Father’s father",
+      "Father’s mother",
+      "Mother’s father",
+      "Mother’s mother"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Father’s mother)."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "Identify the figure given in the options which when put in place of ‘?’ will logically complete the series.\n[[IMG:data/figs/fig_5e7246b03533.webp]]\n[[IMG:data/figs/fig_f0642a4cb9b3.webp]]\n[[IMG:data/figs/fig_088a2c721b70.webp]]\n[[IMG:data/figs/fig_ce2f0ebc2e6b.webp]]\n[[IMG:data/figs/fig_1be307d99233.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_2e9f70402246.webp]]",
+      "[[IMG:data/figs/fig_ba66bcc57530.webp]]",
+      "[[IMG:data/figs/fig_49e107701463.webp]]",
+      "[[IMG:data/figs/fig_3a6e39a01338.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "‘WISK’ is related to ‘DRHP’ in a certain way based on the English alphabetical order. In the same way, ‘LENT’ is related to ‘OVMG’. To which of the following is ‘BANG’ related, following the same logic?",
+    "opts": [
+      "ZYLU",
+      "ZYNS",
+      "YZNU",
+      "YZMT"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (YZMT)."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "Two sets of numbers are given below. In each set of numbers, certain mathematical operation(s) on the first number result(s) in the second number. Similarly, certain mathematical operation(s) on the second number result(s) in the third number and so on. Which of the given options follows the same set of operations as in the given sets? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting/multiplying to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) 18 – 36 – 72 – 107; 15 – 30 – 60– 95",
+    "opts": [
+      "22 – 44 – 88 – 123",
+      "25 – 50 – 100 – 125",
+      "11 – 22 – 66 – 101",
+      "30 – 60 – 90 – 115"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (22 – 44 – 88 – 123)."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "Select the number from the given options to complete the series. 25, 30, 40, 55, 75, ___",
+    "opts": [
+      "105",
+      "85",
+      "80",
+      "100"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (100)."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "The position(s) of how many letters will remain unchanged if all the letters in the word ‘ENTOMB’ are arranged in English alphabetical order?",
+    "opts": [
+      "None",
+      "Two",
+      "One",
+      "Three"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (None)."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "Six words Eat, Cry, Play, Sleep, Run and Bath are written on different faces of a dice. Three positions of this dice are shown in the figure. Find the word on the face opposite to Eat.\n[[IMG:data/figs/fig_7d26ee7b8b4e.webp]]",
+    "opts": [
+      "Play",
+      "Cry",
+      "Sleep",
+      "Run"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Run)."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "Two different positions of the same dice with faces T, O, B, L, Y and V are shown below. Select the letter that will be on the face opposite to the one having L.\n[[IMG:data/figs/cgl24_s10_r_q10_stem.webp]]",
+    "opts": [
+      "Y",
+      "B",
+      "V",
+      "O"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (O)."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "Select the word-pair that best represents a similar relationship to the one expressed in the pair of words given below. (The words must be considered as meaningful English words and must NOT be related to each other based on the number of letters/number of consonants/vowels in the word) Virus : Parasite\n[[IMG:data/figs/cgl24_s10_r_q11_stem.webp]]",
+    "opts": [
+      "Fungus : Jasmine",
+      "Amaltas : Tree",
+      "Fenugreek : Micro organism",
+      "Algae : Flower"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Amaltas : Tree)."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the given sets. (213, 157), (185, 129) (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g., 13 – Operations on 13 such as adding /deleting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)",
+    "opts": [
+      "(171, 123)",
+      "(189, 141)",
+      "(164, 108)",
+      "(192, 152)"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ((164, 108))."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "Three of the following four options are alike in a certain way and thus form a group. Which is the one that does NOT belong to that group? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "opts": [
+      "540 – 188 – 128",
+      "72 – 284 – 266",
+      "81– 101– 92",
+      "90 – 22– 12"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (72 – 284 – 266)."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? IMHP, MPJQ, QSLR, UVNS, ?",
+    "opts": [
+      "YYPT",
+      "YYOT",
+      "YXPT",
+      "XYPT"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (YYPT)."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘FACED’ is written as ‘GZDDE’ and ‘VACAY’ is written as ‘WZDZZ’. How will ‘LABOR’ be written in that language?",
+    "opts": [
+      "MZCNS",
+      "MBCPS",
+      "MBDPS",
+      "MADMS"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (MZCNS)."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "Which two signs should be interchanged to make the following equation correct? 247 ÷ 13 + 16 × 3 − 148 = 119",
+    "opts": [
+      "+ and ×",
+      "− and +",
+      "− and ×",
+      "÷ and ×"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (− and +)."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "How many triangles are there in the given figure?\n[[IMG:data/figs/fig_5d36c8a89a6f.webp]]",
+    "opts": [
+      "18",
+      "16",
+      "21",
+      "20"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (21)."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "Select the correct mirror image of the given figure when the mirror is placed at MN.\n[[IMG:data/figs/fig_f359a4df7c74.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_a80f822c7fb5.webp]]",
+      "[[IMG:data/figs/fig_4aeabf250027.webp]]",
+      "[[IMG:data/figs/fig_0942dc1824d6.webp]]",
+      "[[IMG:data/figs/fig_15149cf7d570.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_9e0edf74e2e0.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_1765a68745f3.webp]]",
+      "[[IMG:data/figs/fig_4bf855dcc917.webp]]",
+      "[[IMG:data/figs/fig_6888215b3981.webp]]",
+      "[[IMG:data/figs/fig_7efa01f25ad9.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'FIVE' is written as '12184410' and FOUR is written as '12304236'. How will 'THREE' be written in that language?",
+    "opts": [
+      "4016361110",
+      "4016361310",
+      "4016361212",
+      "4016361010"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (4016361010)."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.\n[[IMG:data/figs/cgl24_s10_r_q21_stem.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_46cc4e4ad725.webp]]",
+      "[[IMG:data/figs/fig_e5415f8ed2e6.webp]]",
+      "[[IMG:data/figs/fig_3419366e676d.webp]]",
+      "[[IMG:data/figs/fig_8bfb664896b0.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "In the following series, only one letter-cluster is incorrect. Select the incorrect letter-cluster. YCG IMQ SVZ CGK MQU",
+    "opts": [
+      "SVZ",
+      "MQU",
+      "CGK",
+      "IMQ"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (SVZ)."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which is the one that DOES NOT belong to that group? (Note: The odd man out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+    "opts": [
+      "KJE",
+      "JHD",
+      "FDZ",
+      "AYU"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (KJE)."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "What will come in the place of the question mark (?) in the following equation, if ‘+’ and ‘−’ are interchanged and ‘×’ and ‘÷’ are interchanged? 342 × 18 + 79 − 45 ÷ 3 = ?",
+    "opts": [
+      "65",
+      "75",
+      "85",
+      "55"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (75)."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_af86beb03ebd.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_7f26df9b38b5.webp]]",
+      "[[IMG:data/figs/fig_2144b2ac2e0d.webp]]",
+      "[[IMG:data/figs/fig_40aed5c961bd.webp]]",
+      "[[IMG:data/figs/cgl24_s10_r_q25_opt3.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "Who among the following is the world renowned exponent of the bamboo flute?",
+    "opts": [
+      "MS Subbulakshmi",
+      "Ravi Shankar",
+      "Hariprasad Chaurasia",
+      "Bismillah Khan"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Hariprasad Chaurasia)."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "What is net investment?",
+    "opts": [
+      "Sum of all the investments in a country",
+      "Gross investment + depreciation",
+      "Gross capital investment - indirect taxes",
+      "Gross investment - depreciation"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Gross investment - depreciation)."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "India won the ICC Men Cricket World Cup for the first time in which of the following years?",
+    "opts": [
+      "1996",
+      "1992",
+      "1987",
+      "1983"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (1983)."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_9f44235c2707.webp]]",
+    "opts": [
+      "a-ii, b-i, c-iv, d-iii",
+      "a-iii, b-iv, c-i, d-ii",
+      "a-iv, b-iii, c-ii, d-i",
+      "a-i, b-ii, c-iii, d-iv"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (a-iv, b-iii, c-ii, d-i)."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "Kathakali, one of the classical dances of India, is predominantly performed in which of the following states of India?",
+    "opts": [
+      "Assam",
+      "Manipur",
+      "Uttar Pradesh",
+      "Kerala"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Kerala)."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "Identify the oldest iron and steel company of India from the following options.",
+    "opts": [
+      "Tata Iron & Steel Company(TISCO)",
+      "Visvesvaraiya Iron & Steel Works",
+      "Indian Iron & Steel Company (IISCO)",
+      "Mysore Iron & Steel Works"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Tata Iron & Steel Company(TISCO))."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "The magnificent Kailasa temple at Ellora was built during the reign of which Rashtrakuta king?",
+    "opts": [
+      "Krishna I",
+      "Indra III",
+      "Govinda III",
+      "Amoghavarsha"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Krishna I)."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "In which state/UT is the Hemis festival celebrated?",
+    "opts": [
+      "Punjab",
+      "Sikkim",
+      "Lakshadweep",
+      "Ladakh"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Ladakh)."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "Which of the following is the largest artificial lake of Asia?",
+    "opts": [
+      "Naini Lake",
+      "Bhopal Lake",
+      "Dal Lake",
+      "Chilika Lake"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Bhopal Lake)."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "In 2002, Zakir Hussain became the youngest percussionist to be honoured with which award?",
+    "opts": [
+      "Sangeet Natak Akademi Award",
+      "Grammy Award",
+      "Padma Bhushan",
+      "National Heritage Fellowship"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Padma Bhushan)."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "Microbes like Rhizobium, Nitrosomonas and Nitrobacter are used for:",
+    "opts": [
+      "nitrogen cycling",
+      "carbon cycling",
+      "water cycling",
+      "sulphur cycling"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (nitrogen cycling)."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "With reference to Sepoy Mutiny of 1857, on which of the following dates did the soldiers at Meerut start their journey to Delhi?",
+    "opts": [
+      "10 May",
+      "19 April",
+      "2 June",
+      "29 March"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (10 May)."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "Who among the following was selected as the Sherpa for India’s G20 hosted in 2022-23?",
+    "opts": [
+      "Piyush Goyal",
+      "Ashwini Vaishnav",
+      "Shaktikanta Das",
+      "Amitabh Kant"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Amitabh Kant)."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "Purvanchal Himalayas does NOT comprise of:",
+    "opts": [
+      "Naga hills",
+      "Pir Panjal range",
+      "Manipur hills",
+      "Mizo hills"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Pir Panjal range)."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "In which year did India make its Olympic debut in hockey?",
+    "opts": [
+      "1936",
+      "1932",
+      "1924",
+      "1928"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (1928)."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "A student, on his school assignment, is taking a session on how to make compost at home for using it at a park. Which fundamental duty is he performing?",
+    "opts": [
+      "To strive towards excellence in all spheres of individual and collective activity",
+      "To safeguard public property and to abjure violence",
+      "To develop the scientific temper, humanism and the spirit of inquiry",
+      "To protect and improve the natural environment"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (To protect and improve the natural environment)."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "In August 2022, the Ministry of Social Justice and Empowerment launched the ________ scheme, with an aim to provide comprehensive rehabilitation services to people engaged in begging in 75 municipalities.",
+    "opts": [
+      "TWINKLE-75",
+      "BEAM-75",
+      "SMILE-75",
+      "RISE-75"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (SMILE-75)."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "Which is the National Mission for Financial Inclusion to ensure access to financial services, namely, a basic savings and deposits accounts, remittance, credit, insurance, pension in an affordable manner?",
+    "opts": [
+      "Deendayal Antyodaya Yojana",
+      "Deen Dayal Upadhyaya Grameen Kaushalya Yojana",
+      "Swarnjayanti Gram Swarozgar Yojana",
+      "Pradhan Mantri Jan Dhan Yojana"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Pradhan Mantri Jan Dhan Yojana)."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "Which of the following plays was NOT written by Harshavardhana?",
+    "opts": [
+      "Vikramorvasiyam",
+      "Ratnavali",
+      "Nagananda",
+      "Priyadarshika"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Vikramorvasiyam)."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "The organisms that do not have a defined nucleus or organelles are classified in to _______ Kingdom.",
+    "opts": [
+      "Fungi",
+      "Protista",
+      "Monera",
+      "Plantae"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Monera)."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "Which Article of the Constitution of India provides that ‘there shall be a Vice President of India’?",
+    "opts": [
+      "Article 61",
+      "Article 63",
+      "Article 65",
+      "Article 62"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Article 63)."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "A javelin thrown by an athlete is in ________ motion.",
+    "opts": [
+      "oscillatory",
+      "periodic",
+      "rectilinear",
+      "curvilinear"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (curvilinear)."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "The green revolution technology resulted in an increase in production of cereal production from 72.4 million tons in 1965-66 to ________ million tons in 1978-79.",
+    "opts": [
+      "150.8",
+      "165.9",
+      "131.9",
+      "141.2"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (131.9)."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "Calculate the oxidation number of ‘S’ in H2S2O7 .",
+    "opts": [
+      "3",
+      "7",
+      "6",
+      "2"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (6)."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "Which of the following is NOT an amendment made to the Airport Economic Regulatory Authority (AERA) Amendment Act, 2021?",
+    "opts": [
+      "The government can call any airport a major airport just by notification.",
+      "The government will club together profit-making and loss-making airports.",
+      "The government can offer airports as a package in PPP mode to the prospective bidders.",
+      "A major airport is one which has an annual traffic of minimum 35 lakh passengers."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (A major airport is one which has an annual traffic of minimum 35 lakh passengers.)."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "Which digits should come in place * and $,respectively, if the number 72864*$ is divisible by both 8 and 5?",
+    "opts": [
+      "4 and 0",
+      "2 and 0",
+      "2 and 5",
+      "4 and 5"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (4 and 0)."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_06c0600a5b0e.webp]]",
+    "opts": [
+      "75%",
+      "90%",
+      "65%",
+      "80%"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (80%)."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "In a triangle PQR, S is a point on the side QR such that PS⊥QR, then which of the following options is true?",
+    "opts": [
+      "PS2 + PR2 = PQ2 + QR2",
+      "PR2 + QS2 = PQ2 + SR2",
+      "PQ2 + PR2 = QS2 + SR2",
+      "PS2 + QS2 = PQ2 + PR2"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (PR2 + QS2 = PQ2 + SR2)."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "Simplify 15.5 − [3 − {7 − (5 − (14.5 − 13.5))}].",
+    "opts": [
+      "15.5",
+      "13.5",
+      "12.5",
+      "14.5"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (15.5)."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "The incomes of P, Q and R are in the ratio 10 : 12 : 9 and their expenditures are in the ratio 12 : 15 : 8. If Q saves 25% of his income, then what is the ratio of the savings of P, Q and R?",
+    "opts": [
+      "$15 : 14 : 21$",
+      "$14 : 15 : 21$",
+      "$21 : 15 : 14$",
+      "$21 : 14 : 15$"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B ($14 : 15 : 21$)."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "Raj divides ₹1,200 in the ratio 2 : 1 : 3 among three of his friends. The amount equal to the sum of three times the largest share and two times the smallest share is:",
+    "opts": [
+      "₹2,400",
+      "₹1,800",
+      "₹2,200",
+      "₹2,000"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (₹2,200)."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "A shopkeeper marked an article at ₹5,000. The shopkeeper allows successive discounts of 20%,15% and 10%. The selling price of the article is:",
+    "opts": [
+      "₹2,750",
+      "₹3,000",
+      "₹2,800",
+      "₹3,060"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (₹3,060)."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "The average of 12 numbers is 48. The average of the first 5 numbers is 45 and the average of next 4 numbers is 52. If the 10th number is 10 less than the 11th number and is 5 more than the 12th number, then the average of the 11th and 12th numbers is:",
+    "opts": [
+      "50.5",
+      "46.5",
+      "47.5",
+      "48.5"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (48.5)."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "Find the value of the following expression.",
+    "opts": [
+      "[[IMG:data/figs/fig_c923f5e0fe62.webp]]",
+      "[[IMG:data/figs/fig_be0a42bbcc4e.webp]]",
+      "[[IMG:data/figs/fig_6d13d0a498c8.webp]]",
+      "[[IMG:data/figs/fig_a81cdf9fb704.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "The value of is:\n[[IMG:data/figs/fig_26aed9bd2ec4.webp]]",
+    "opts": [
+      "2",
+      "1",
+      "0",
+      "−1"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (−1)."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_1496e0186e7b.webp]]",
+    "opts": [
+      "[[IMG:data/figs/sopt_1829da98db2a.webp]]",
+      "[[IMG:data/figs/fig_d4178f88e4ae.webp]]",
+      "[[IMG:data/figs/fig_509666c971b5.webp]]",
+      "[[IMG:data/figs/sopt_2e2eda976659.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "M and N walk along a circular track. They start at 5:00 a.m. from the same point in the opposite directions. M and N walk at a speed of 5 rounds per hour and 2 rounds per hour, respectively. How many times will they cross each other before 6.30 a.m. on the same day?",
+    "opts": [
+      "10",
+      "3",
+      "5",
+      "7"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (10)."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_3d9b28ddeff2.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_a5b699737f10.webp]]",
+      "[[IMG:data/figs/fig_49d1b9f52889.webp]]",
+      "[[IMG:data/figs/fig_04723ee1c1c8.webp]]",
+      "[[IMG:data/figs/fig_9be335b27e6c.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_5519b254cad0.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_93c26219686e.webp]]",
+      "[[IMG:data/figs/fig_1e68bc7d9a62.webp]]",
+      "[[IMG:data/figs/fig_19e8df7bb25e.webp]]",
+      "[[IMG:data/figs/fig_ae16e957506d.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "Study the given table and answer the question that follows. The given table shows the production of different types of refrigerators in a company. Years Types of Refrigerators A B C 2011 2018 1800 1932 2012 2040 1890 1800 2013 2035 1910 1890 2014 2020 1940 1978 2015 1997 1960 1900 In which of the given year(s) was the production of B type refrigerator closest to its average production over the given years?\n[[IMG:data/figs/fig_1ed780ca854d.webp]]",
+    "opts": [
+      "Both 2012 and 2013",
+      "Both 2013 and 2015",
+      "2014",
+      "Only 2012"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Both 2012 and 2013)."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "The measures of the three angles of a triangle are in the ratio 17 : 13 : 15. Find the positive difference between the greatest and the smallest of these three angles.",
+    "opts": [
+      "$16^\\circ$",
+      "$24^\\circ$",
+      "$20^\\circ$",
+      "$12^\\circ$"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ($16^\\circ$)."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_db39fca40cad.webp]]",
+    "opts": [
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$30^\\circ$",
+      "$75^\\circ$"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ($30^\\circ$)."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "A certain sum of money becomes seven times itself when invested at a certain rate of simple interest, in 14 years. How much time (in years, rounded off to 2 decimal places) will it take to become 18 times itself at the same rate?",
+    "opts": [
+      "27.33",
+      "39.67",
+      "42.78",
+      "35.5"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (39.67)."
+  },
+  {
+    "n": 69,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word-substitute for the given group of words. A false idea or belief",
+    "opts": [
+      "Reticence",
+      "Atrophy",
+      "Fallacy",
+      "Entropy"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Fallacy)."
+  },
+  {
+    "n": 70,
+    "sec": "English",
+    "q": "Identity the most appropriate ANTONYM of the given word. Secure",
+    "opts": [
+      "Succeed",
+      "Save",
+      "Attack",
+      "Trundle"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Attack)."
+  },
+  {
+    "n": 71,
+    "sec": "English",
+    "q": "Select the most appropriate option to substitute the underlined segment in the given sentence.\nGourav was __no good__ than a foolish person.",
+    "opts": [
+      "no better",
+      "not good",
+      "no best",
+      "not best"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (no better)."
+  },
+  {
+    "n": 72,
+    "sec": "English",
+    "q": "Select the option that corrects the error in the given sentence. He ran quick to catch the bus.",
+    "opts": [
+      "quiet",
+      "rapid",
+      "insipid",
+      "quickly"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (quickly)."
+  },
+  {
+    "n": 73,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Acquiesce",
+    "opts": [
+      "Desist",
+      "Cease",
+      "Thwart",
+      "Concur"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Concur)."
+  },
+  {
+    "n": 74,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. That which cannot be conquered",
+    "opts": [
+      "Invisible",
+      "Indelible",
+      "Ineffable",
+      "Invincible"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Invincible)."
+  },
+  {
+    "n": 75,
+    "sec": "English",
+    "q": "Select the most appropriate synonym for the underlined word in the given sentence.\nHis __ambition__ in life is to become a happy and satisfied man.",
+    "opts": [
+      "Apathy",
+      "Satisfaction",
+      "Eagerness",
+      "Amend"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Eagerness)."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Read the sentence carefully and select the most suitable idiom to fill in the blank. The renowned publisher decided to withdraw a book from the market. No one was interested in the book as the arguments presented were ____________.",
+    "opts": [
+      "high and mighty",
+      "out of the woods",
+      "beside the mark",
+      "under the rose"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (beside the mark)."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Receive",
+    "opts": [
+      "Admit",
+      "Exile",
+      "Reward",
+      "Fund"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Exile)."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Select the option that expresses the following sentence in passive voice. Sonam does not like bananas.",
+    "opts": [
+      "Banana is not liked by Sonam.",
+      "Bananas have not been liked by Sonam.",
+      "Bananas are not liked by Sonam.",
+      "Bananas had not been liked by Sonam."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Bananas are not liked by Sonam.)."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. The genuine beliefs, though not unconsciously acquired by most children; and even if they depart from these beliefs in later life B. Something of them remains deeply implanted, ready to emerge in a time of stress of crisis C. The importance of education in forming character and opinion is very great and well recognised by all D. Education is, as a rule, the strongest force on the side of what exists and again fundamental change",
+    "opts": [
+      "DCAB",
+      "DABC",
+      "CBAD",
+      "CABD"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (CABD)."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the underlined group of words. In Indian mythology, most of the Asuras wish to be never able to die.",
+    "opts": [
+      "Invincible",
+      "Impervious",
+      "Invisible",
+      "Immortal"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Immortal)."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice Someone has taken my secret diary.",
+    "opts": [
+      "My secret diary had been taken by someone.",
+      "My secret diary has to be taken by someone.",
+      "My secret diary has been taken by someone.",
+      "My secret diary will have been taken by someone."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (My secret diary has been taken by someone.)."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the bracketed word in the following sentence to fill in the blank. During Covid times, many organisations made ________(sentimental) appeals to raise funds for migrant workers.",
+    "opts": [
+      "mawkish",
+      "sincere",
+      "cynical",
+      "practical"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (mawkish)."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the underlined word in the given sentence.\nHe is an __atheist__, although he respects everyone’s belief.",
+    "opts": [
+      "One who believes in God",
+      "One who believes in nature",
+      "One who is extremist",
+      "One who does not believe in God"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (One who does not believe in God)."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the underlined idiom in the following sentence.\nIn my new office, all employees were different, so I felt like a __fish out of water__.",
+    "opts": [
+      "Uncomfortable",
+      "Homeless",
+      "Frustrated",
+      "Disappointed"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Uncomfortable)."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Embarrass",
+      "Occurrence",
+      "Exhilerate",
+      "Accommodate"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Exhilerate)."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "The following sentence has been divided into four segments. Identify the segment that contains an error. Mrs. Sreelakshmi’s / musical intelligence / is superior than / Mrs. Suma’s.",
+    "opts": [
+      "Mrs. Suma’s.",
+      "musical intelligence",
+      "is superior than",
+      "Mrs. Sreelakshmi’s"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (is superior than)."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Select the option that will improve the underlined part of the given sentence.\nIf I __was the queen__, I would give a handsome sum towards education.",
+    "opts": [
+      "will be the queen",
+      "were the queen",
+      "have been the queen",
+      "would be the queen"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (were the queen)."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Exceed",
+      "Proceed",
+      "Succeed",
+      "Preceed"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Preceed)."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe beginning of the story is **(1)________** in its presentation but **(2)________** the style eases out and becomes haunting in its simplicity. The author brings out the human elements in his story. This common element of sympathy and sacrifice is given a new **(3)________** by the old artist who shows by his last desperate act that one can be a hero for one day if only one cares **(4)________**. O Henry’s treatment of his material is balanced and controlled, a fine **(5)________** of humour and pathos.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "prone",
+      "delectable",
+      "quaint",
+      "habitual"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (quaint)."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe beginning of the story is **(1)________** in its presentation but **(2)________** the style eases out and becomes haunting in its simplicity. The author brings out the human elements in his story. This common element of sympathy and sacrifice is given a new **(3)________** by the old artist who shows by his last desperate act that one can be a hero for one day if only one cares **(4)________**. O Henry’s treatment of his material is balanced and controlled, a fine **(5)________** of humour and pathos.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "hardly",
+      "recently",
+      "initially",
+      "gradually"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (gradually)."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe beginning of the story is **(1)________** in its presentation but **(2)________** the style eases out and becomes haunting in its simplicity. The author brings out the human elements in his story. This common element of sympathy and sacrifice is given a new **(3)________** by the old artist who shows by his last desperate act that one can be a hero for one day if only one cares **(4)________**. O Henry’s treatment of his material is balanced and controlled, a fine **(5)________** of humour and pathos.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "supervision",
+      "condition",
+      "dimension",
+      "infection"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (dimension)."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe beginning of the story is **(1)________** in its presentation but **(2)________** the style eases out and becomes haunting in its simplicity. The author brings out the human elements in his story. This common element of sympathy and sacrifice is given a new **(3)________** by the old artist who shows by his last desperate act that one can be a hero for one day if only one cares **(4)________**. O Henry’s treatment of his material is balanced and controlled, a fine **(5)________** of humour and pathos.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "through",
+      "though",
+      "tough",
+      "enough"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (enough)."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe beginning of the story is **(1)________** in its presentation but **(2)________** the style eases out and becomes haunting in its simplicity. The author brings out the human elements in his story. This common element of sympathy and sacrifice is given a new **(3)________** by the old artist who shows by his last desperate act that one can be a hero for one day if only one cares **(4)________**. O Henry’s treatment of his material is balanced and controlled, a fine **(5)________** of humour and pathos.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "legend",
+      "ascend",
+      "blend",
+      "amend"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (blend)."
+  }
+]

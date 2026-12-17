@@ -1,0 +1,1302 @@
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "Which of the following interchanges of numbers (not digits) would make the given equation correct?\n[[IMG:data/figs/cgl24_s13_r_q01_stem.webp]]",
+    "opts": [
+      "500 and 190",
+      "0.3 and 1.6",
+      "27 and 480",
+      "5 and 9"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (0.3 and 1.6)."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘mountain stand tall’ is coded as ‘33 66 44’; ‘rocky is tall’ is coded as ‘44 55 11’ and ‘rocky is mountain’ is coded as ‘33 55 11’. How is ‘stand’ coded in that language?",
+    "opts": [
+      "33",
+      "66",
+      "44",
+      "11"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (66)."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "Six letters A, B, C, E, F and G are written on different faces of a dice. Two positions of this dice are shown in the figure below. Find the letter on the face opposite to A.\n[[IMG:data/figs/fig_305b432ace6b.webp]]",
+    "opts": [
+      "F",
+      "E",
+      "C",
+      "G"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (E)."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "The position(s) of how many letters will remain unchanged if all the letters in the word ‘GRIMACE’ are arranged in English alphabetical order?",
+    "opts": [
+      "Two",
+      "Zero",
+      "One",
+      "Three"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Zero)."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "Select the option that can replace the question mark (?) in the following series. AH21, CJ18, EL15, GN12, ?\n[[IMG:data/figs/cgl24_s13_r_q05_stem.webp]]",
+    "opts": [
+      "J8",
+      "IP9",
+      "HR11",
+      "HQ10"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (IP9)."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "‘Ample’ is related to ‘Abundant’ in the same way as ‘Substantial’ is related to ‘________’. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.)\n[[IMG:data/figs/cgl24_s13_r_q06_stem.webp]]",
+    "opts": [
+      "Considerable",
+      "Meager",
+      "Scarce",
+      "Venerable"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Considerable)."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "Select the number from among the given options that can replace the question mark (?) in the following series. 30, 20, ?, 60, 140",
+    "opts": [
+      "30",
+      "35",
+      "40",
+      "25"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (30)."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "Which figure should replace the question mark (?) if the following series were to be continued?\n[[IMG:data/figs/cgl24_s13_r_q08_stem.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_6694db8ab8d5.webp]]",
+      "[[IMG:data/figs/fig_8a89efb4df1c.webp]]",
+      "[[IMG:data/figs/fig_1e8204e6d7ce.webp]]",
+      "[[IMG:data/figs/fig_78c7b0730084.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "Four letter-clusters have been given, out of which three are alike in some manner and one is different. Select the letter- cluster that is different. Note: The odd one out is not based on the number of consonants/vowels or their position in the letter cluster.\n[[IMG:data/figs/cgl24_s13_r_q09_stem.webp]]",
+    "opts": [
+      "LKF",
+      "YXT",
+      "NMI",
+      "SRN"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (LKF)."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "Select the pair in which the numbers are related to each other in the same way as are the numbers in the given pairs. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) 3 : 25 4 : 62",
+    "opts": [
+      "9 : 731",
+      "5 : 123",
+      "7 : 345",
+      "6 : 218"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (5 : 123)."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "Three of the following numbers are alike in a certain way and one is different. Pick the odd one out. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "opts": [
+      "31 – 5 – 160",
+      "27 – 9 – 243",
+      "21 – 4 – 89",
+      "13 – 8 – 109"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (27 – 9 – 243)."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that when sequentially placed from left to right in the blanks below will complete the letter series. _ X _ F _ _ _ X T _ X _\n[[IMG:data/figs/cgl24_s13_r_q12_stem.webp]]",
+    "opts": [
+      "FXXTFXT",
+      "FTXTFFT",
+      "XFTTXFX",
+      "XTTFXFX"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (FTXTFFT)."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘HUSBAND’ is written as ‘JVUDBPF’ and ‘SISTER’ is written as ‘UJUVFT’. How will ‘BROTHER’ be written in that language?",
+    "opts": [
+      "DJTFPTV",
+      "DTPVJFT",
+      "TFVJTPD",
+      "FJPVDTT"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (DTPVJFT)."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "What will come in the place of the question mark (?) in the following equation, if ‘+’ and ‘−’ are interchanged and ‘×’ and ‘÷’ are interchanged? 315 × 15 − 93 + 16 ÷ 7 = ?",
+    "opts": [
+      "4",
+      "8",
+      "2",
+      "12"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (2)."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "In a certain code language, X + Y means ‘X is the father of Y’, X − Y means ‘X is the brother of Y’, X × Y means ‘X is the sister of Y’, X ÷ Y means ‘X is the wife of Y’. Based on the above, how is D related to H if ‘D × E ÷ F + G − H’?",
+    "opts": [
+      "Sister",
+      "Father’s sister",
+      "Mother’s sister",
+      "Mother’s mother"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Mother’s sister)."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "Figure X is followed by four figures numbered (1), (2), (3), (4). Identify the figure among the four in which figure X is embedded (i.e. contains figure X in the same form).\n[[IMG:data/figs/cgl24_s13_r_q16_stem.webp]]",
+    "opts": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (1)."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? KES, MIQ, PMN, TQJ, YUE, ?",
+    "opts": [
+      "EXY",
+      "FYX",
+      "EYY",
+      "EXZ"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (EYY)."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_91a5df8eae05.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_94b4ceb1b9fc.webp]]",
+      "[[IMG:data/figs/fig_3e81c8e3a712.webp]]",
+      "[[IMG:data/figs/fig_d1fa4e614964.webp]]",
+      "[[IMG:data/figs/fig_459a4be8a396.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set. 7 — 14 — 23 4 — 11 — 20 NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)",
+    "opts": [
+      "7 — 15 — 22",
+      "15 — 30 — 20",
+      "5 — 12 — 21",
+      "9 — 12 — 22"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (5 — 12 — 21)."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "A square sheet of paper is folded along the dotted line successively along the directions shown and is then punched in the last as shown. How would the paper look when unfolded?\n[[IMG:data/figs/cgl24_s13_r_q20_stem.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_cdd30d680f37.webp]]",
+      "[[IMG:data/figs/fig_9a504796badc.webp]]",
+      "[[IMG:data/figs/fig_3e0d20883e8f.webp]]",
+      "[[IMG:data/figs/fig_811c2135bb93.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that, when placed from left to right in the blanks below, will complete the letter series. D _ F D _ F _ F _ D _ F",
+    "opts": [
+      "D F F D D",
+      "F D D F F",
+      "D F D D F",
+      "F F D F F"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (F F D F F)."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (27, 405, 3) (23, 690, 6)",
+    "opts": [
+      "(14, 364, 7)",
+      "(22, 616, 7)",
+      "(16, 448, 7)",
+      "(24, 600, 5)"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D ((24, 600, 5))."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown.\n[[IMG:data/figs/fig_f359a4df7c74.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_aa5caa7b1c30.webp]]",
+      "[[IMG:data/figs/fig_0aba61ff9035.webp]]",
+      "[[IMG:data/figs/fig_f6df18152d5c.webp]]",
+      "[[IMG:data/figs/cgl24_s13_r_q23_opt3.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word) Frivolous : Big :: Deride : ?",
+    "opts": [
+      "Jeer",
+      "Detest",
+      "Taunt",
+      "Encourage"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Encourage)."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "How many triangles are there in the given figure?\n[[IMG:data/figs/fig_5d36c8a89a6f.webp]]",
+    "opts": [
+      "7",
+      "6",
+      "9",
+      "8"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (7)."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "Who among the following is the hero of the Sanskrit historical poem, the 'Ramacharita' written by Sandhyakar Nandi?",
+    "opts": [
+      "Gopala",
+      "Devapala",
+      "Ramapala",
+      "Dharmapala"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Ramapala)."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "According to the Census of India 2011, which group of Union Territories recorded the highest sex ratio?",
+    "opts": [
+      "Puducherry, Delhi, Andaman and Nicobar Islands",
+      "Puducherry, Lakshadweep, Andaman and Nicobar Islands",
+      "Chandigarh, Puducherry, Lakshadweep",
+      "Chandigarh, Puducherry, Delhi"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Puducherry, Lakshadweep, Andaman and Nicobar Islands)."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "Which of the following two quantities have the same dimensions?",
+    "opts": [
+      "Work and torque",
+      "Power and moment of inertia",
+      "Work and angular displacement",
+      "Power and radius of circular motion"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Work and torque)."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "The Doctrine of Lapse was an annexation policy devised by which of the following Governor-Generals of India?",
+    "opts": [
+      "Lord Wellesley",
+      "Lord Dalhousie",
+      "Lord Mayo",
+      "Lord Canning"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Lord Dalhousie)."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "Which of the following is a man-made ecosystem?",
+    "opts": [
+      "Aquarium",
+      "Dessert",
+      "Forest",
+      "Grassland"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Aquarium)."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "Who among the following famous Indian women cricketers announced retirement in June 2022?",
+    "opts": [
+      "Smriti Mandhana",
+      "Jhulan Goswami",
+      "Anjum Chopra",
+      "Mithali Raj"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Mithali Raj)."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "Which state government honoured Vani Jairam with the MS Subbulakshmi Award for 2019?",
+    "opts": [
+      "Maharashtra",
+      "Karnataka",
+      "Odissa",
+      "Tamil Nadu"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Tamil Nadu)."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "Which region in India receives less rainfall in summer, but heavy rainfall in winter season due to the retreating north easterly winds?",
+    "opts": [
+      "Southern coastal region",
+      "Western coastal region",
+      "Northern coastal region",
+      "Eastern coastal region"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Eastern coastal region)."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "[[IMG:data/figs/fig_45f85364cae1.webp]]",
+    "opts": [
+      "A-iv, B-ii, C-i, D-iii",
+      "A-iii, B-iv, C-i, D-ii",
+      "A-i, B-iv, C-ii, D-iii",
+      "A-ii, B-iv, C-i, D-iii"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (A-ii, B-iv, C-i, D-iii)."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "Which of the following are the two basic categories of an ecosystem?",
+    "opts": [
+      "Forest and Aquatic",
+      "Terrestrial and Aquatic",
+      "Lakes and Ponds",
+      "Forest and Rivers"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Terrestrial and Aquatic)."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "For which of the following states was the Constitution (Scheduled Castes and Scheduled Tribes) Orders (Second Amendment) Bill, 2022, introduced in the Parliament?",
+    "opts": [
+      "Odisha",
+      "Bihar",
+      "Uttar Pradesh",
+      "Madhya Pradesh"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Uttar Pradesh)."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "Which of the following features of the Indian Constitution was borrowed from Irish Constitution?",
+    "opts": [
+      "Directive Principles of State Policy",
+      "Concurrent List",
+      "Fundamental Rights",
+      "Rule of Law"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Directive Principles of State Policy)."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "The Supreme Court of India comprises the Chief Justice and not more than ______ other Judges appointed by the President of India.",
+    "opts": [
+      "37",
+      "35",
+      "38",
+      "33"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (33)."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "Ranjana Gauhar was awarded the Padma Shri Award (2003) for her contribution to which of the following Indian dance forms?",
+    "opts": [
+      "Kuchipudi",
+      "Sattriya",
+      "Odissi",
+      "Manipuri"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Odissi)."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "Who won the paralympic bronze medal in archery for India at Tokyo in 2020?",
+    "opts": [
+      "Atanu Das",
+      "Pravin Jadhav",
+      "Deepika Kumari",
+      "Harvinder Singh"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Harvinder Singh)."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "Which of the following statements is correct about the composition of the agriculture sector and employment in GDP post- independence?",
+    "opts": [
+      "The proportion of employment has declined significantly but not the share of the agriculture sector in GDP.",
+      "The proportion of both the agriculture sector and employment in GDP has increased significantly.",
+      "The proportion of both the agriculture sector and employment in GDP has declined significantly.",
+      "The proportion of GDP contributed by the agricultural sector declined significantly but not the employment depending on the agriculture sector."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (The proportion of GDP contributed by the agricultural sector declined significantly but not the employment depending on the agriculture sector.)."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "Which port is developed as a satellite port?",
+    "opts": [
+      "Mormugao",
+      "Jawaharlal Nehru",
+      "Haldia",
+      "New Mangalore"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Jawaharlal Nehru)."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "Which polyatomic ionic compound is a white, crystalline powder used in fire extinguishers and to neutralise acids and bases?",
+    "opts": [
+      "Sodium Bisulphite",
+      "Sodium Thiosulphate",
+      "Sodium Chromate",
+      "Sodium Bicarbonate"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Sodium Bicarbonate)."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "Chhath Puja is the main festival of which state?",
+    "opts": [
+      "Bihar",
+      "Tamil Nadu",
+      "Karnataka",
+      "Assam"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Bihar)."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "Vindhyashakti was the founder of which of the following dynasties?",
+    "opts": [
+      "Pallava",
+      "Maukhari",
+      "Vakataka",
+      "Chalukya"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Vakataka)."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "Which Indian singer wrote ‘Raag Sarita’?",
+    "opts": [
+      "Kesarbai Kerkar",
+      "Balasaheb Poonchwale",
+      "Kumar Gandharva",
+      "Chintaman Raghunath Vyas"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Chintaman Raghunath Vyas)."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "In which of the following areas did the Uprising of Khurda in 1817 take place?",
+    "opts": [
+      "United Province",
+      "Odisha",
+      "Madras",
+      "Bengal"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Odisha)."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "The central bank of India or Reserve Bank of India was created before Independence, in the year 1934. The recommendation to create a central bank was made by a commission called:",
+    "opts": [
+      "Dr. Raja Chelliah Committee",
+      "Kothari Commission",
+      "Narasimham Committee",
+      "Hilton Young Commission"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Hilton Young Commission)."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "Sundari trees are found in which type of forests in India?",
+    "opts": [
+      "Mangrove forests",
+      "Tropical deciduous forests",
+      "The thorn forests and scrubs",
+      "Tropical evergreen forests"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Mangrove forests)."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "Which team won the T20 cricket event, Syed Mushtaq Ali Trophy 2022-2023?",
+    "opts": [
+      "Mumbai",
+      "Punjab",
+      "Vidarbha",
+      "Himanchal Pradesh"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Mumbai)."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_1a5e178cd55b.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_fd471da22359.webp]]",
+      "[[IMG:data/figs/fig_c7794ec4c2d5.webp]]",
+      "[[IMG:data/figs/sopt_5fce96825667.webp]]",
+      "[[IMG:data/figs/fig_527db9f361e5.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "The given table shows the marks obtained by a student in class 9. What is the percentage of marks obtained by the student?\n[[IMG:data/figs/fig_df67adeae64c.webp]]",
+    "opts": [
+      "89.2%",
+      "88.8%",
+      "90%",
+      "88%"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (89.2%)."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "One-quarter of a circular pizza of radius 21 cm was removed from the whole pizza. What is the perimeter (in cm) of the remaining pizza? (Use",
+    "opts": [
+      "99",
+      "141",
+      "128",
+      "131"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (141)."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "A shopkeeper mixes two types of rice costing ₹250/5 kg and ₹280/5 kg in the ratio 7 : 8. Find the net cost of the resultant mixture (per kg).",
+    "opts": [
+      "₹32.50",
+      "₹53.20",
+      "₹52.30",
+      "₹25.30"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (₹53.20)."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_cbad3b00f3be.webp]]",
+    "opts": [
+      "94%",
+      "98%",
+      "95%",
+      "96%"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (96%)."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_24da2954fe67.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_780f75e787c5.webp]]",
+      "[[IMG:data/figs/fig_26fb6088c6f0.webp]]",
+      "[[IMG:data/figs/fig_4df02b1b18ac.webp]]",
+      "[[IMG:data/figs/fig_ea88c2f9beea.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "In an election between R and S, R gets 110% of the votes of S and beats S by 770 votes. If there were no invalid votes, then the total number of votes polled is:",
+    "opts": [
+      "17610",
+      "17160",
+      "16170",
+      "16710"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (16170)."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "If 321y72 is a multiple of 6, where y is a digit, what is the least value of y?",
+    "opts": [
+      "3",
+      "0",
+      "7",
+      "2"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (0)."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "An article is sold at a profit of 250%. What is the ratio of its cost price to selling price?",
+    "opts": [
+      "[[IMG:data/figs/fig_44cb385e1875.webp]]",
+      "[[IMG:data/figs/fig_b74c363f67d8.webp]]",
+      "[[IMG:data/figs/fig_6b7d673782e1.webp]]",
+      "[[IMG:data/figs/fig_3a574bd88447.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "The solution of the following equations is: $5x + 4y - 8z = 1$ 7x - 9y + z = - 1 $2x + 3y - 4z = 1$",
+    "opts": [
+      "x = - 1,y = 1,z = 1",
+      "x = 1,y = 1,z = 1",
+      "x = 1,y = - 1,z = 1",
+      "x = 1,y = 1,z = - 1"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (x = 1,y = 1,z = 1)."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "Pranav borrows a sum of ₹6,23,305 at the rate of 10% per annum simple interest. At the end of the first year, he repays ₹16,390 towards return of principal amount borrowed. If Pranav clears all pending dues at the end of the second year, including interest payment that accrued during the first year, how much does he pay (in ₹) at the end of the second year?",
+    "opts": [
+      "7,25,903",
+      "7,29,025",
+      "7,38,700",
+      "7,29,937"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (7,29,937)."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_f5065848426e.webp]]",
+    "opts": [
+      "27",
+      "9",
+      "18",
+      "54"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (9)."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "If A:B = 6 : 8 and B:C = 5 : 10, then A:B:C is:",
+    "opts": [
+      "$3 : 4 : 8$",
+      "$1 : 3 : 4$",
+      "$4 : 3 : 2$",
+      "$1 : 2 : 4$"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A ($3 : 4 : 8$)."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "Simplify the following expression. [{70 − 60÷ 2 of 6} + (20− 10)÷ 10] + 600÷ 25 of (2 ×3)× (2 of 3) + 2 of 5.",
+    "opts": [
+      "90",
+      "100",
+      "99",
+      "110"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (100)."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "The pie chart below shows the per cent sale of different fruits in a day for a shop. If the total number of fruits sold by a fruit seller in a day is 1200, what is the combined central angle in the pie chart for oranges and apples?\n[[IMG:data/figs/fig_706facc1b3be.webp]]",
+    "opts": [
+      "$220^\\circ$",
+      "$90^\\circ$",
+      "$180^\\circ$",
+      "$160^\\circ$"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ($180^\\circ$)."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "A boat can travel 78 km upstream and back in a total of 32 hours. It can travel 15 km upstream and 52 km downstream in a total of 9 hours. How much distance will the boat cover in 12 hours in still water?",
+    "opts": [
+      "92 km",
+      "96 km",
+      "104 km",
+      "100 km"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (96 km)."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "A and B are centres of two circles with radii 2 cm and 1 cm respectively, where AB = 5 cm. C is the centre of another circle of radius r cm, which touches each of the above two circles externally. If $\\angle ACB = 90^\\circ$ , then the value of r is:",
+    "opts": [
+      "5 cm",
+      "2 cm",
+      "3 cm",
+      "4 cm"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (2 cm)."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_04d4d5ec2967.webp]]",
+    "opts": [
+      "3",
+      "1",
+      "0",
+      "2"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (3)."
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "From a circle of radius 7 units, an arc length is cut by a chord of length 7 units. What is the arc length of the smaller portion (in units)?",
+    "opts": [
+      "[[IMG:data/figs/fig_b5dec0522331.webp]]",
+      "[[IMG:data/figs/fig_87191702c227.webp]]",
+      "[[IMG:data/figs/fig_80435208f0dd.webp]]",
+      "[[IMG:data/figs/fig_abdc806f012c.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "If the successive discount by 10%,15%, then the single equivalent rate of discount is:",
+    "opts": [
+      "32.3%",
+      "24.2%",
+      "43.4%",
+      "23.5%"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (23.5%)."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "There are two pipes used to fill a tank and when operated together, they can fill the tank in 20 minutes. If one pipe can fill the tank two and a half times as quickly as the other, then the faster pipe alone can fill the tank in:",
+    "opts": [
+      "30 min",
+      "32 min",
+      "34 min",
+      "28 min"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (28 min)."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "The given bar graph shows the turnover of five companies (in crores). What is the difference between the average sales turnover of all the companies put together between the years 2018-2019 and 2019-2020?",
+    "opts": [
+      "₹5 crore",
+      "₹2 crore",
+      "₹6.5 crore",
+      "₹3.5 crore"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (₹5 crore)."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_7bedc35d3e18.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_adeb2b9497d1.webp]]",
+      "[[IMG:data/figs/fig_cab9ae6b3bcb.webp]]",
+      "[[IMG:data/figs/fig_dba744a40e34.webp]]",
+      "[[IMG:data/figs/fig_39e1fc1bb52a.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "If then the value of is:\n[[IMG:data/figs/fig_cd0843f31b81.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_1c65a9df197d.webp]]",
+      "[[IMG:data/figs/fig_a21b34b9df81.webp]]",
+      "[[IMG:data/figs/fig_244cdda89455.webp]]",
+      "[[IMG:data/figs/fig_99882966f2e2.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "At a cafe, Rama bought drinks for her 7 friends at ₹240. Some of them wanted coffee, while others wanted black tea. A regular cup of coffee cost ₹40 and a regular cup of black tea cost ₹30. How many cups of tea did she purchase?",
+    "opts": [
+      "5",
+      "4",
+      "3",
+      "6"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (4)."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nIf no substitution is required, select ‘No substitution’. Satya is always __great__ to his friends who helped him when he was in trouble.",
+    "opts": [
+      "greatful",
+      "thanked",
+      "no substitution",
+      "grateful"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (grateful)."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Epitome",
+    "opts": [
+      "Exhort",
+      "Expansion",
+      "Lucid",
+      "Precise"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Expansion)."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "The following sentence has been divided into four segments. Identify the segment that contains an error. Mr. Surya / have no interior / motive in offering / you support.",
+    "opts": [
+      "Mr. Surya",
+      "you support.",
+      "motive in offering",
+      "have no interior"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (have no interior)."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nThe team always anticipate a bowling friendly __pitch on their easy victory__ in the T20 matches.",
+    "opts": [
+      "pitch over their easy victory",
+      "pitch for their easy victory",
+      "pitch to their easy victory",
+      "pitch of their easy victory"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (pitch for their easy victory)."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. The team will announce the winner tomorrow.",
+    "opts": [
+      "The team will announce tomorrow the winner.",
+      "The winner will announce tomorrow by the team.",
+      "The winner will be announced by the team tomorrow.",
+      "Tomorrow will be announced the winner by the team."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (The winner will be announced by the team tomorrow.)."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. By the end of / this month, he / will been working / for five years.",
+    "opts": [
+      "for five years",
+      "will been working",
+      "By the end of",
+      "this month, he"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (will been working)."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. Kamal is not willing to purchase a house on the 12th floor of a sea-side apartment, as she is fearful of heights. She is suffering from ___________.",
+    "opts": [
+      "heliophobia",
+      "claustrophobia",
+      "sociophobia",
+      "acrophobia"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (acrophobia)."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. The homophone for the word ‘there’ is _________.",
+    "opts": [
+      "that",
+      "their",
+      "those",
+      "clear"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (their)."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. Turned a deaf ear to",
+    "opts": [
+      "Disregarded",
+      "At intervals",
+      "By any means",
+      "Rebuked"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Disregarded)."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. A bad patch",
+    "opts": [
+      "A path that is untravelled",
+      "A period of time when a person faces lots of troubles",
+      "A person who takes a difficult path",
+      "A dangerous road to walk on"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (A period of time when a person faces lots of troubles)."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word in the given sentence.\nAn elephant is a __large__ mammal.",
+    "opts": [
+      "Bumper",
+      "Gigantic",
+      "Tiny",
+      "Heroic"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Tiny)."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. Cannot be corrected",
+    "opts": [
+      "Illegible",
+      "Incorrigible",
+      "Incredible",
+      "Ineligible"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Incorrigible)."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the word in bold to fill in the blank. The modern work is deliberately ________ (ambiguous).",
+    "opts": [
+      "puzzling",
+      "certain",
+      "dubious",
+      "vague"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (certain)."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Parts of a sentence are given below in jumbled order. Arrange the parts in the correct order to form a meaningful sentence. A. Smoking in B. Your youth stunts C. The body and D. Clouds the brain",
+    "opts": [
+      "ABCD",
+      "CABD",
+      "DCBA",
+      "DBCA"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (ABCD)."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Barbarity",
+    "opts": [
+      "Callous",
+      "Compromise",
+      "Compassion",
+      "Rivalry"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Compassion)."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "Select the word which means the same as the group of words given. A written statement made under oath",
+    "opts": [
+      "Testimony",
+      "Affirmation",
+      "Affidavit",
+      "Statement"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Affidavit)."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the word in bold. His mother never held a grudge against his father.",
+    "opts": [
+      "rancour",
+      "benevolence",
+      "revulsion",
+      "malevolence"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (benevolence)."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "In the following sentence, four words have been underlined, out of which one word is MISSPELT.\nSelect the option with the MISSPELT word. In spite of the __dilemma__ that __preveiled__ during the discussion sessions, the __committee__ remained committed to finding an __amicable__ solution to the issue.",
+    "opts": [
+      "amicable",
+      "committee",
+      "preveiled",
+      "dilemma"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (preveiled)."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. Don’t let Dylan fool you!",
+    "opts": [
+      "Do not be fooled by Dylan.",
+      "Do not ever be fooled by Dylan.",
+      "Do not be fool by Dylan.",
+      "Do not have been fooled by Dylan."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Do not be fooled by Dylan.)."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Reinforcement",
+      "Opportunity",
+      "Atributes",
+      "Motivational"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Atributes)."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nSleeping, dreaming and waking are three important **(1)________** for ordinary humans. But for those who have **(2)________** transcendental knowledge, all three are almost same and there is not much difference among these three. ‘The world and life is a myth and it keeps on changing’ **(3)________** Adi Shankaracharya, the greatest ‘Advaita’ preacher. Ramana Maharshi observed no difference between dreaming and waking states. What he said is that it is from one unreal world to another **(4)________** world. There is no difference between the images one sees when waking up and the images he/she sees during dreams. According to this great sage of the modern century, the first one is daydream and the second one is a night dream. The usual philosophers say that mind and body are the two elements and mind is the source of all diverse thoughts. In the waking up state, the mind is active with all tensions and dissatisfactions, so happiness is missing: during sleep as the mind is absent and so is the physical world, the real happiness **(5)________**. It is said that deep sleep, where there is no feeling of body, mind and the world, is the natural state of human beings.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "problems",
+      "aspects",
+      "methods",
+      "angles"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (aspects)."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nSleeping, dreaming and waking are three important **(1)________** for ordinary humans. But for those who have **(2)________** transcendental knowledge, all three are almost same and there is not much difference among these three. ‘The world and life is a myth and it keeps on changing’ **(3)________** Adi Shankaracharya, the greatest ‘Advaita’ preacher. Ramana Maharshi observed no difference between dreaming and waking states. What he said is that it is from one unreal world to another **(4)________** world. There is no difference between the images one sees when waking up and the images he/she sees during dreams. According to this great sage of the modern century, the first one is daydream and the second one is a night dream. The usual philosophers say that mind and body are the two elements and mind is the source of all diverse thoughts. In the waking up state, the mind is active with all tensions and dissatisfactions, so happiness is missing: during sleep as the mind is absent and so is the physical world, the real happiness **(5)________**. It is said that deep sleep, where there is no feeling of body, mind and the world, is the natural state of human beings.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "large",
+      "deep",
+      "superficial",
+      "depth"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (deep)."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nSleeping, dreaming and waking are three important **(1)________** for ordinary humans. But for those who have **(2)________** transcendental knowledge, all three are almost same and there is not much difference among these three. ‘The world and life is a myth and it keeps on changing’ **(3)________** Adi Shankaracharya, the greatest ‘Advaita’ preacher. Ramana Maharshi observed no difference between dreaming and waking states. What he said is that it is from one unreal world to another **(4)________** world. There is no difference between the images one sees when waking up and the images he/she sees during dreams. According to this great sage of the modern century, the first one is daydream and the second one is a night dream. The usual philosophers say that mind and body are the two elements and mind is the source of all diverse thoughts. In the waking up state, the mind is active with all tensions and dissatisfactions, so happiness is missing: during sleep as the mind is absent and so is the physical world, the real happiness **(5)________**. It is said that deep sleep, where there is no feeling of body, mind and the world, is the natural state of human beings.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "tells by",
+      "was said",
+      "saying",
+      "says"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (says)."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nSleeping, dreaming and waking are three important **(1)________** for ordinary humans. But for those who have **(2)________** transcendental knowledge, all three are almost same and there is not much difference among these three. ‘The world and life is a myth and it keeps on changing’ **(3)________** Adi Shankaracharya, the greatest ‘Advaita’ preacher. Ramana Maharshi observed no difference between dreaming and waking states. What he said is that it is from one unreal world to another **(4)________** world. There is no difference between the images one sees when waking up and the images he/she sees during dreams. According to this great sage of the modern century, the first one is daydream and the second one is a night dream. The usual philosophers say that mind and body are the two elements and mind is the source of all diverse thoughts. In the waking up state, the mind is active with all tensions and dissatisfactions, so happiness is missing: during sleep as the mind is absent and so is the physical world, the real happiness **(5)________**. It is said that deep sleep, where there is no feeling of body, mind and the world, is the natural state of human beings.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "confused",
+      "reality",
+      "unreal",
+      "unimaginary"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (unreal)."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nSleeping, dreaming and waking are three important **(1)________** for ordinary humans. But for those who have **(2)________** transcendental knowledge, all three are almost same and there is not much difference among these three. ‘The world and life is a myth and it keeps on changing’ **(3)________** Adi Shankaracharya, the greatest ‘Advaita’ preacher. Ramana Maharshi observed no difference between dreaming and waking states. What he said is that it is from one unreal world to another **(4)________** world. There is no difference between the images one sees when waking up and the images he/she sees during dreams. According to this great sage of the modern century, the first one is daydream and the second one is a night dream. The usual philosophers say that mind and body are the two elements and mind is the source of all diverse thoughts. In the waking up state, the mind is active with all tensions and dissatisfactions, so happiness is missing: during sleep as the mind is absent and so is the physical world, the real happiness **(5)________**. It is said that deep sleep, where there is no feeling of body, mind and the world, is the natural state of human beings.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "is gained",
+      "gains",
+      "gained",
+      "was gained"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (is gained)."
+  }
+]

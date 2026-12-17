@@ -1,0 +1,1302 @@
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_7a45026a78aa.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_ef59fb978556.webp]]",
+      "[[IMG:data/figs/fig_4866dd317b31.webp]]",
+      "[[IMG:data/figs/fig_e6bcc131dde9.webp]]",
+      "[[IMG:data/figs/fig_4742fee2ae06.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "By interchanging the given two signs which of the following equation will be not correct? × and –",
+    "opts": [
+      "15 + 5 ÷ 1 – 9 × 4 = 70",
+      "15 – 4 × 3 + 6 ÷ 1 = 63",
+      "11 + 6 × 3 – 8 ÷ 2 = 5",
+      "5 – 6 × 3 + 16 ÷ 4 = 31"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (15 + 5 ÷ 1 – 9 × 4 = 70)."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets: (7,11, 72) (5, 8, 39) (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed)",
+    "opts": [
+      "(5, 6, 13)",
+      "(5, 2, 23)",
+      "(2, 3, 1)",
+      "(4, 7, 33)"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D ((4, 7, 33))."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "Three statements are given followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: Some tests are exams. Some exams are viva. All viva are theories. Conclusions: I. Some theories are exams. II. Some theories are viva. III. Some tests are viva.\n[[IMG:data/figs/cgl22_s17_r_q04_stem.webp]]",
+    "opts": [
+      "Only conclusions I and II follow",
+      "Only conclusions II and III follow",
+      "All conclusions follow",
+      "Only conclusions I and III follow"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Only conclusions I and II follow)."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'BELL’ is coded as '111141' and 'HEAR' is coded as '172647'. How will 'MIKE' be coded in that language?",
+    "opts": [
+      "410811",
+      "410812",
+      "410813",
+      "410612"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (410812)."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "In the following question, four number pairs are given. In each pair the number on left side of (–) is related to the number of the right side of (–) with some Logic/Rule/Relation. Three pairs are similar on basis of same Logic/Rule/Relation. Select the odd one out from the given alternatives. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g.13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)\n[[IMG:data/figs/cgl22_s17_r_q06_stem.webp]]",
+    "opts": [
+      "15 – 220",
+      "9 – 84",
+      "13 – 172",
+      "11 – 124"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (15 – 220)."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "Select the correct combination of mathematical signs to sequentially replace the * signs and to balance the given equation. 30 * 4 * 2 * 1 * 121",
+    "opts": [
+      "×, +, −, =",
+      "×, −, +, =",
+      "×, −, ÷, =",
+      "÷, +, −, ="
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (×, +, −, =)."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. LEISURE : USIELER :: INTENSE : NETNIES :: EXCITED : ?",
+    "opts": [
+      "CTEDEXI",
+      "EXEDTCI",
+      "XEDETCI",
+      "TICXEDE"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (TICXEDE)."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "Select the word-pair that best represents a similar relationship to the one expressed in the given pair of words. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word) Police : Protection",
+    "opts": [
+      "King : Kingdom",
+      "Minister : Governance",
+      "Teacher : Class",
+      "Thief : Jail"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Minister : Governance)."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.) (2, 8, 36) (4, 9, 25)",
+    "opts": [
+      "(21, 15, 35)",
+      "(14, 18, 9)",
+      "(13, 20, 49)",
+      "(12, 14, 26)"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ((13, 20, 49))."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_1a5aa3c37784.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_803d1ae5b77f.webp]]",
+      "[[IMG:data/figs/fig_62818a2985ee.webp]]",
+      "[[IMG:data/figs/fig_8c0eea88500e.webp]]",
+      "[[IMG:data/figs/fig_961d9698b4ac.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are NOT related in the same way as are the numbers of the given set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (267, 128, 139)",
+    "opts": [
+      "(267, 132, 135)",
+      "(325, 112, 215)",
+      "(365, 154, 211)",
+      "(297, 146, 151)"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B ((325, 112, 215))."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "Three of the following letter-clusters are alike in some manner and hence form a group. Which letter-cluster does not belong to that group?",
+    "opts": [
+      "SXHP",
+      "VCDR",
+      "UZFR",
+      "XCCU"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (VCDR)."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "A & B means ‘A is the son of B’ A # B means ‘A is the sister of B’ A @ B means ‘A is the brother of B’ A % B means ‘A is the father of B’ A − B means ‘A is the daughter of B’ A * B means ‘A is the wife of B’ If C # D @ E % Z & L # M – N * P, then how is E related to L?",
+    "opts": [
+      "Husband",
+      "Father",
+      "Son",
+      "Son-in-law"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Husband)."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? 67, 78, 71, 82, 75, 86, ?",
+    "opts": [
+      "79",
+      "92",
+      "84",
+      "97"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (79)."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "After arranging the given words according to dictionary order, which word will come at ‘Third’ position? 1. Series 2. Serious 3. Serein 4. Serial 5. Serried",
+    "opts": [
+      "Serious",
+      "Serial",
+      "Serein",
+      "Series"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Series)."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_30bcbb730852.webp]]",
+    "opts": [
+      "3",
+      "2",
+      "5",
+      "1"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (1)."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_f84892807753.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_1dfeba85921c.webp]]",
+      "[[IMG:data/figs/cgl22_s17_r_q18_opt1.webp]]",
+      "[[IMG:data/figs/fig_3b3eafb76df8.webp]]",
+      "[[IMG:data/figs/fig_3564bd00c4fc.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "Which of the following letter-clusters will replace the question mark (?) in the given series? MU, NE, PX, QF, SA, TG, ?",
+    "opts": [
+      "VC",
+      "VD",
+      "UC",
+      "VE"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (VD)."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. QRM, PWD, OBU, NGL, ?",
+    "opts": [
+      "MQR",
+      "MCL",
+      "MLC",
+      "MRS"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (MLC)."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_e8aa49665b1f.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_8e541e3601b5.webp]]",
+      "[[IMG:data/figs/fig_dc2c1ed6411d.webp]]",
+      "[[IMG:data/figs/fig_da274d763086.webp]]",
+      "[[IMG:data/figs/fig_2a71c55e1ef5.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements. Statements: I. All Z are X. II. All G are X. Conclusions: I. Some G are Z. II. All X are G. III. Some Z are X.",
+    "opts": [
+      "Both conclusions I and III follows",
+      "Both conclusions II and III follows",
+      "Only conclusion III follows",
+      "Neither conclusion follows"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Only conclusion III follows)."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "If A – B means that A is the brother of B, A + B means that A is the sister of B, A × B means that A is the father of B then which of the following expression shows that P is the brother of R?",
+    "opts": [
+      "P + Q – R",
+      "P – Q × R",
+      "P × Q + R",
+      "P – Q + R"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (P – Q + R)."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "Select the correct combination of mathematical signs to replace the * signs and balance the given equation. 5 * 15 * 320 * 2 * 45 = 190",
+    "opts": [
+      "×, ÷, −, +",
+      "+, ÷, ×, −",
+      "×, +, ÷, −",
+      "+, ×, ÷, −"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (×, +, ÷, −)."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'PLANNED' is written as 'RNCNPGF' and ‘PROMOTE’ is written as ‘RTQMQVG’. How will 'IMPROVE' be written in that language?",
+    "opts": [
+      "KOQRQXG",
+      "KORTOXG",
+      "KORTQXG",
+      "KORRQXG"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (KORRQXG)."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "Who among the following belonged to the ancient chiefly family of the Cholas from Uraiyur, captured the Kaveri delta from the Muttaraiyar in the middle of the ninth century?",
+    "opts": [
+      "Gandaraditya",
+      "Aditya I",
+      "Vijayalaya",
+      "Parantaka I"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Vijayalaya)."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "Black Card given to a badminton player during the game indicates:",
+    "opts": [
+      "disqualification",
+      "fault",
+      "suspension",
+      "warning"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (disqualification)."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "Bharatanatyam and Kuchipudi dancer Yamini Krishnamurthy was awarded which of the following awards in 2016?",
+    "opts": [
+      "Tagore Puraskar",
+      "Padma Shri",
+      "Padma Bhushan",
+      "Padma Vibhushan"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Padma Vibhushan)."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "Thousands of people from all walks of life took part in the ______ organised at Hyderabad in May 2022 to mark the 25-day countdown to International Day of Yoga.",
+    "opts": [
+      "Yoga Umang",
+      "Yoga Utsav",
+      "Yoga Mahotsav",
+      "Yoga Sutra"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Yoga Utsav)."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "In November 2022, retired Army officer Raj Shukla has been appointed as a member of the _______.",
+    "opts": [
+      "Employees’ Provident Fund Organisation",
+      "Union Public Service Commission",
+      "Bureau of Indian Standards",
+      "Insurance Regulatory and Development Authority"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Union Public Service Commission)."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "Which branch of the government is responsible for implementing laws and policies?",
+    "opts": [
+      "NITI Aayog",
+      "Executive",
+      "Legislature",
+      "Judiciary"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Executive)."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "Who has been appointed as NITI Aayog’s new Vice Chairman in May 2022?",
+    "opts": [
+      "S Somnath",
+      "Tarun Kapoor",
+      "Suman Bery",
+      "Manoj Pande"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Suman Bery)."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "In the first phase of the green revolution, the use of HYV seeds was restricted to the more affluent of which group of states?",
+    "opts": [
+      "Punjab, Tamil Nadu and Andhra Pradesh",
+      "Punjab, Tamil Nadu and Madhya Pradesh",
+      "Punjab, Rajasthan and Madhya Pradesh",
+      "Punjab, Haryana and Madhya Pradesh"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Punjab, Tamil Nadu and Andhra Pradesh)."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "In June 2022, the Supreme Court directed that every protected forest, national park and wildlife sanctuary across the country should have a mandatory eco-sensitive zone (ESZ) of a minimum _______ starting from their demarcated boundaries.",
+    "opts": [
+      "2 km",
+      "1 km",
+      "5 km",
+      "3 km"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (1 km)."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "The flat topped table land standing above the surrounding area is called ______.",
+    "opts": [
+      "Hill",
+      "Plateau",
+      "Valley",
+      "Mountain"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Plateau)."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "According to the archaeologists, in Harappan cities the part to the west was smaller and higher, was known as______.",
+    "opts": [
+      "Olympus",
+      "colosseum",
+      "citadel",
+      "lower town"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (citadel)."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "Who among the following is said to have devised many Raagas or melodies in Hindustani music?",
+    "opts": [
+      "Raja Man Singh",
+      "Raja Beerbal",
+      "Todar Mal",
+      "Tansen"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Tansen)."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "Which of the following is NOT a feature of National Income?",
+    "opts": [
+      "It is a macroeconomic concept.",
+      "It is included only in intermediate goods.",
+      "It is always expressed with reference to the financial year.",
+      "It is a flow concept."
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (It is included only in intermediate goods.)."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "Sarojini Naidu was elected first Indian woman President of the Indian National Congress at __________.",
+    "opts": [
+      "Delhi",
+      "Nagpur",
+      "Kanpur",
+      "Ahmedabad"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Kanpur)."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "What happens to the decomposition rate when detritus is rich in lignin and chitin?",
+    "opts": [
+      "It is slower",
+      "It is negligible",
+      "There is no movement",
+      "It is faster"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (It is slower)."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "Rani Karnaa Nayak, who was awarded the Padma Shri in 2014, was a _______ dancer.",
+    "opts": [
+      "Kathak",
+      "Odissi",
+      "Kathakali",
+      "Mohiniyattam"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Kathak)."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "Chemical formula of washing soda is ______.",
+    "opts": [
+      "NaHCO3",
+      "NaOH",
+      "Na2SO4",
+      "Na2CO3.10H2O"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Na2CO3.10H2O)."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "In a food chain, secondary producers are ______.",
+    "opts": [
+      "carnivores",
+      "decomposers",
+      "omnivores",
+      "herbivores"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (herbivores)."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "According to census 2011, the child sex ratio was ______ females per 1000 males.",
+    "opts": [
+      "939",
+      "929",
+      "919",
+      "909"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (919)."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "Mango showers are common in ______________.",
+    "opts": [
+      "Maharashtra",
+      "West Bengal",
+      "Uttar Pradesh",
+      "Kerala"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Kerala)."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "Sunanda Nair is famous for performing which of the following dance forms?",
+    "opts": [
+      "Yakshagana",
+      "Odissi",
+      "Kathak",
+      "Mohiniyattam"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Mohiniyattam)."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "Which among the following crops is related to the “Rabi” season in North India?",
+    "opts": [
+      "Jowar",
+      "Barley",
+      "Maize",
+      "Rice"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Barley)."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "Article 19 of the Indian Constitution provides for how many types of freedoms?",
+    "opts": [
+      "13",
+      "30",
+      "6",
+      "44"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (6)."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "Vernacular press Act was enacted in which year?",
+    "opts": [
+      "1876",
+      "1877",
+      "1878",
+      "1875"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (1878)."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "Which of the following is NOT a conductor?",
+    "opts": [
+      "Copper",
+      "Nickel",
+      "Silver",
+      "Hard rubber"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Hard rubber)."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "The value of 97 × 103 is _________.",
+    "opts": [
+      "9991",
+      "7999",
+      "9981",
+      "8991"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (9991)."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "Two candidates P and Q contested in an election. 70% of the registered voters are P supporters. If 60% of the P supporters and 30% of the Q supporters are expected to vote for candidate P, then what percentage of the registered voters are expected to vote for candidate P?",
+    "opts": [
+      "51%",
+      "26%",
+      "47%",
+      "30%"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (51%)."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "Successive discounts of 18% and 22% are equal to a single discount of ______.",
+    "opts": [
+      "36.04%",
+      "37.04%",
+      "34.04%",
+      "35.04%"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (36.04%)."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "A, B and C can do a piece of work in 11 days, 20 days and 55 days respectively. If B works daily and is supported by A and C on alternate days beginning with A, then in how many days will the work be finished?",
+    "opts": [
+      "[[IMG:data/figs/fig_c8b515e92c18.webp]]",
+      "[[IMG:data/figs/fig_968d9c1d1db1.webp]]",
+      "[[IMG:data/figs/fig_ebe2031b379f.webp]]",
+      "[[IMG:data/figs/fig_7e9874b94a62.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "Find the area of the sector of a circle with radius 4cm and angle $30^\\circ$.",
+    "opts": [
+      "[[IMG:data/figs/fig_01f56d57516e.webp]]",
+      "[[IMG:data/figs/fig_9c3ed7e4fd22.webp]]",
+      "[[IMG:data/figs/fig_38c47070493a.webp]]",
+      "[[IMG:data/figs/fig_2ec11659f13c.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "The table given below shows the production of beauty products by five different companies. What is the ratio of production of beauty product by A to the production of beauty product by E?\n[[IMG:data/figs/fig_74f1bbd5f50f.webp]]",
+    "opts": [
+      "$4 : 5$",
+      "$6 : 5$",
+      "$5 : 6$",
+      "$7 : 4$"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B ($6 : 5$)."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "The mean proportional of a and b is c. What is the mean proportional of a2 c and b2 c?",
+    "opts": [
+      "[[IMG:data/figs/fig_49e49da49496.webp]]",
+      "[[IMG:data/figs/fig_f7b287475831.webp]]",
+      "[[IMG:data/figs/fig_825db63840f1.webp]]",
+      "[[IMG:data/figs/fig_3f9bdafa4a0f.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "A wire is in the form of square with side 11 cm. It is bent to form a circle. What is the radius of the circle?",
+    "opts": [
+      "7 cm",
+      "5 cm",
+      "11 cm",
+      "9 cm"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (7 cm)."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_e89d10f2961c.webp]]",
+    "opts": [
+      "19",
+      "23",
+      "17",
+      "21"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (21)."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "A man lost 15% by selling a mobile for ₹4,675. What will be his gain percentage by selling it for ₹6,050?",
+    "opts": [
+      "9.5%",
+      "10.5%",
+      "9%",
+      "10%"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (10%)."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_1718f0249d61.webp]]",
+    "opts": [
+      "2",
+      "3",
+      "5",
+      "1"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (2)."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_4d3c69f660a9.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_2d20fda3d4cc.webp]]",
+      "[[IMG:data/figs/fig_e655ac4fbe28.webp]]",
+      "[[IMG:data/figs/fig_06ba1f112d56.webp]]",
+      "[[IMG:data/figs/fig_74c075b676f0.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "What will be the value of sin $10^\\circ$ – 4/3 sin3 $10^\\circ$?",
+    "opts": [
+      "[[IMG:data/figs/fig_8157ee32958c.webp]]",
+      "[[IMG:data/figs/fig_d20c43d10126.webp]]",
+      "[[IMG:data/figs/fig_f8a45af21bf8.webp]]",
+      "$\\dfrac{1}{6}$"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "The mid points of AB and AC of a ∆ABC are X and Y, respectively. If BC + XY = 24 units, then the value of BC − XY is:",
+    "opts": [
+      "5 cm",
+      "6 cm",
+      "8 cm",
+      "4 cm"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (8 cm)."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "If b $\\sin \\theta$ = a, then $\\sec \\theta + \\tan \\theta$ = ?",
+    "opts": [
+      "[[IMG:data/figs/fig_efe25af58067.webp]]",
+      "[[IMG:data/figs/fig_b4f653e4a7cc.webp]]",
+      "[[IMG:data/figs/fig_25464e561719.webp]]",
+      "[[IMG:data/figs/fig_9a13afaa253c.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "Sonali applied for a job of Science teacher in a school. In the test for job, she scored 8 in Physics, 8 in Chemistry, 6 in Biology, and 6.5 in the interview. For calculating the final score, weightage of 2, 3, 3, and 4 were assigned to Physics, Chemistry, Biology and interview, respectively. What is the weighted average score of Sonali?",
+    "opts": [
+      "8.4",
+      "21",
+      "7.2",
+      "7"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (7)."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_10d0749c8135.webp]]",
+    "opts": [
+      "1324",
+      "1494",
+      "1200",
+      "1430"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (1494)."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_f26a6f52560b.webp]]",
+    "opts": [
+      "51.25",
+      "51.5",
+      "55.25",
+      "50"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (51.25)."
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "AD is the median of triangle ABC. P is the centroid of triangle ABC. If AP = 14 cm, then what is the length of PD?",
+    "opts": [
+      "7 cm",
+      "28 cm",
+      "21 cm",
+      "14 cm"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (7 cm)."
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "If the length of certain rectangle is decreased by 4 cm and breadth is increased by 2 cm, it would result in a square of the same area. What is the perimeter of the original rectangle?",
+    "opts": [
+      "24 cm",
+      "15 cm",
+      "20 cm",
+      "10 cm"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (20 cm)."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_84c27802d368.webp]]",
+    "opts": [
+      "55",
+      "35",
+      "42",
+      "49"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (49)."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "Find the greatest number that will divide 49, 147 and 322 to leave the same remainder in each case.",
+    "opts": [
+      "8",
+      "9",
+      "5",
+      "7"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (7)."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_5726f948dab4.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_0cae146e84a4.webp]]",
+      "[[IMG:data/figs/sopt_77089f8f30b7.webp]]",
+      "[[IMG:data/figs/fig_0fb0188e5e9d.webp]]",
+      "[[IMG:data/figs/sopt_8eedf4bd89be.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_164b06b0fb44.webp]]",
+    "opts": [
+      "−2",
+      "0",
+      "1",
+      "−1"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (1)."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "The simple interest received on a sum is 25/36 of the sum. The number of years is equal to the annual rate of interest. What is the annual rate of interest?",
+    "opts": [
+      "6.62 percent",
+      "10.25 percent",
+      "8.33 percent",
+      "9.25 percent"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (8.33 percent)."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the word ‘consensus’ from the following sentence. The landowner and the tenant mutually came to an agreement for decisive acceptance of its clause.",
+    "opts": [
+      "Acceptance",
+      "Mutually",
+      "Decisive",
+      "Agreement"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Agreement)."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the underlined idiom in the given sentence.\nThe lecture by the French professor seemed __Latin and Greek__ to the young students.",
+    "opts": [
+      "Lucid",
+      "Unbiased",
+      "Interesting",
+      "Incomprehensible"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Incomprehensible)."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Select the most appropriate idiom that can substitute the italicised words in the given sentence. Some people still feel that they have very little freedom to be innovative in their work.",
+    "opts": [
+      "an old lady",
+      "an old head on young shoulders",
+      "to make a pile",
+      "elbow room"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (elbow room)."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Select the correct direct form of the given sentence. Raveena asked me if I had her maid’s number.",
+    "opts": [
+      "Raveena asked me, “Are you having my maid’s number.”",
+      "Raveena asked to me, “Have you have my maid’s number.”",
+      "Raveena asked me, \"Do you have my maid's number?\"",
+      "Raveena said to me, “Does you have my maid’s number.”"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Raveena asked me, \"Do you have my maid's number?\")."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. We ensure that you will get a ___________ chauffeur with the right car for your day.",
+    "opts": [
+      "dabbler",
+      "novice",
+      "riotous",
+      "uniformed"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (uniformed)."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the word established from the given sentence: Siben feels great satisfaction and gratified when he finds his pupils established successfully in the society when a lot have been displaced because of several failed attempts.",
+    "opts": [
+      "displaced",
+      "fail",
+      "pupils",
+      "gratified"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (displaced)."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Choose the incorrectly spelt word.",
+    "opts": [
+      "Conjoined",
+      "Devastation",
+      "Assidous",
+      "Disapproval"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Assidous)."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in indirect speech. He said to him, \"Is your name not Ahmed?\"",
+    "opts": [
+      "He enquired whether his name was not Ahmed.",
+      "He said is your name not Ahmed.",
+      "He enquired is your name not Ahmed.",
+      "He said whether his name was not Ahmed."
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (He enquired whether his name was not Ahmed.)."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in active voice. Honest and polite people are admired by everyone.",
+    "opts": [
+      "Everyone admired honest and polite people.",
+      "Everyone has been admiring honest and polite people.",
+      "Everyone admires honest and polite people.",
+      "Everyone will admire honest and polite people."
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Everyone admires honest and polite people.)."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "Select the word that is OPPOSITE in meaning to the underlined word in the given sentence.\nHe __consolidated__ his position as the leader of the political party.",
+    "opts": [
+      "Strengthened",
+      "Devised",
+      "Weakened",
+      "Formulated"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Weakened)."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nIf there is no need to substitute it, select ‘No substitution’. I __have reached the hotel__, by the time you call me.",
+    "opts": [
+      "will have reached the hotel",
+      "had reached the hotel",
+      "will be reaching the hotel",
+      "No substitution"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (will have reached the hotel)."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. The prisoner was / accused for stealing / from his landlord.",
+    "opts": [
+      "No error",
+      "The prisoner was",
+      "from his landlord",
+      "accused for stealing"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (accused for stealing)."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Select the correct active form of the given sentence. AIDS will have been cured by the year 2070 by scientists.",
+    "opts": [
+      "Scientists cured AIDS by the year 2070.",
+      "Scientists will have cured AIDS by the year 2070.",
+      "Scientists will cure AIDS by the year 2070.",
+      "Scientists must have cured AIDS by the year 2070."
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Scientists will have cured AIDS by the year 2070.)."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "A sentence has been given with a blank to be filled with an appropriate word. Choose the correct alternative. She rubbed her hands over her arms, and then _______ her purse, headed inside the convenience store.",
+    "opts": [
+      "grabbing",
+      "snapping",
+      "pinching",
+      "slaying"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (grabbing)."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A.It is a very popular character and is the mascot for Walt Disney company. B.Mickey generally appears with his girlfriend Minnie Mouse and pet Pluto. C.The animated movies on Mickey mouse have been nominated for the Academy award. D.Mickey mouse is a fictional cartoon character created by Walt Disney in 1928.",
+    "opts": [
+      "ACDB",
+      "DABC",
+      "ADBC",
+      "BACD"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (DABC)."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "The question below consists of a set of labeled sentences. Out of the four options given, select the most logical order of the sentences to form a coherent paragraph. P. There once was a little boy who had a very bad temper. Q. The boy gradually began to control his temper over the next few weeks, and the number of nails he was hammering into the fence slowly decreased. R. His father decided to hand him a bag of nails and said that every time the boy lost his temper, he had to hammer a nail into the fence. S. On the first day, the boy hammered 37 nails into that fence .",
+    "opts": [
+      "QRSP",
+      "PRSQ",
+      "QPRS",
+      "RPSQ"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (PRSQ)."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "Select the most appropriate option to replace the underlined segment in the given sentence.\nOld people __acquire experience__ through age.",
+    "opts": [
+      "developed experience",
+      "gain experience",
+      "experienced",
+      "got experience"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (gain experience)."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Savage",
+      "Compell",
+      "Compact",
+      "Currently"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Compell)."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Select the appropriate option to replace the underlined word with the adverb of frequency.\nHe __did not admit__ that his team played badly.",
+    "opts": [
+      "yesterday admitted",
+      "happily admitted",
+      "never admitted",
+      "willingly admitted"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (never admitted)."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the underlined word in the given sentence.\nThe promises made by the __old__ minister were fulfilled.",
+    "opts": [
+      "Aged",
+      "Recent",
+      "Vernal",
+      "Contemporary"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Aged)."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nI will tell you what I will do and what I will not do. I will not **(1)________** that in which I no longer believe, **(2)________** it calls itself my home, my fatherland, or my church: and I will try to **(3)________** myself in some mode of life or art as **(4)________** as I can and as wholly as I can, using for my defense the only arms I **(5)________** myself to use: silence, exile and cunning.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "debit",
+      "lag",
+      "drain",
+      "serve"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (serve)."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nI will tell you what I will do and what I will not do. I will not **(1)________** that in which I no longer believe, **(2)________** it calls itself my home, my fatherland, or my church: and I will try to **(3)________** myself in some mode of life or art as **(4)________** as I can and as wholly as I can, using for my defense the only arms I **(5)________** myself to use: silence, exile and cunning.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "nevertheless",
+      "sometimes",
+      "whether",
+      "presumably"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (whether)."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nI will tell you what I will do and what I will not do. I will not **(1)________** that in which I no longer believe, **(2)________** it calls itself my home, my fatherland, or my church: and I will try to **(3)________** myself in some mode of life or art as **(4)________** as I can and as wholly as I can, using for my defense the only arms I **(5)________** myself to use: silence, exile and cunning.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "collect",
+      "sterilise",
+      "express",
+      "disappear"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (express)."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nI will tell you what I will do and what I will not do. I will not **(1)________** that in which I no longer believe, **(2)________** it calls itself my home, my fatherland, or my church: and I will try to **(3)________** myself in some mode of life or art as **(4)________** as I can and as wholly as I can, using for my defense the only arms I **(5)________** myself to use: silence, exile and cunning.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "pithily",
+      "morbidly",
+      "bleakly",
+      "freely"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (freely)."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nI will tell you what I will do and what I will not do. I will not **(1)________** that in which I no longer believe, **(2)________** it calls itself my home, my fatherland, or my church: and I will try to **(3)________** myself in some mode of life or art as **(4)________** as I can and as wholly as I can, using for my defense the only arms I **(5)________** myself to use: silence, exile and cunning.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "behave",
+      "caution",
+      "allow",
+      "effeminate"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (allow)."
+  }
+]

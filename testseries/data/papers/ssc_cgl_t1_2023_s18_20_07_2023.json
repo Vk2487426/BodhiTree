@@ -1,0 +1,1302 @@
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "Three statements are given followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: All leathers are shoes. Some bags are shoes. Some bags are papers. Conclusions: I. Some papers are leathers. II. Some shoes are leathers. III. Some shoes are papers.",
+    "opts": [
+      "All conclusions follow",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Only conclusion III follows"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Only conclusion II follows)."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. CYCLE : BXBKF :: TYRE : SXQF :: SCOOTER : ?",
+    "opts": [
+      "TDNNUFQ",
+      "RBPPSFQ",
+      "RBPPSDS",
+      "TDNNUDS"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (RBPPSFQ)."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? 11, ?, 29, 53, 101, 197",
+    "opts": [
+      "21",
+      "13",
+      "19",
+      "17"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (17)."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_0db7b792bf4a.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_705822ac2b0a.webp]]",
+      "[[IMG:data/figs/fig_ea87a5978dd7.webp]]",
+      "[[IMG:data/figs/fig_fc3fa2a56535.webp]]",
+      "[[IMG:data/figs/fig_3e5d99c74ee5.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_a478bc03e875.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_f86ad546fd46.webp]]",
+      "[[IMG:data/figs/fig_54b3a89e024c.webp]]",
+      "[[IMG:data/figs/fig_03cd881c7822.webp]]",
+      "[[IMG:data/figs/fig_8087dbeea050.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that, when placed from left to right in the blanks, will complete the letter series. P _ G I O _ D _ I O R D G _ O _ D G I O",
+    "opts": [
+      "G Q D S I",
+      "Q G D I S",
+      "S I D G Q",
+      "D Q G I S"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (D Q G I S)."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_99a62d7080c1.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_5efa50f20ae5.webp]]",
+      "[[IMG:data/figs/fig_fa82f4293c02.webp]]",
+      "[[IMG:data/figs/fig_ab7ab220215d.webp]]",
+      "[[IMG:data/figs/fig_5ba0bdc16f64.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "Each vowel in the word “FRETSAW” is changed to the following letter in the English alphabetical series and each consonant is changed to the previous letter in the English alphabetical series. In the newly formed word, how many alphabets are there in the English alphabetical series between the alphabet which is 3rd from the right and 1st from the right?",
+    "opts": [
+      "Four",
+      "Two",
+      "Three",
+      "One"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Three)."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (6, 7, 98) (8, 10, 182)",
+    "opts": [
+      "(12, 14, 434)",
+      "(4, 5, 50)",
+      "(5, 9, 120)",
+      "(10, 12, 150)"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B ((4, 5, 50))."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_f9bf2a432e62.webp]]",
+    "opts": [
+      "6",
+      "3",
+      "2",
+      "4"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (2)."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_d31172a209bc.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_85debbeedf03.webp]]",
+      "[[IMG:data/figs/fig_aa9fdb2dcbf4.webp]]",
+      "[[IMG:data/figs/fig_d8fc463f34f0.webp]]",
+      "[[IMG:data/figs/fig_0ff6c2cb3e2d.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘QUANTITY’ is written as ‘TPMZHSXS’, ‘RELIABLE’ is written as ‘DQHKAZDK’. How will ‘SAMPLING’ be written in that language?",
+    "opts": [
+      "ZROLHKFM",
+      "ZROLHKFN",
+      "ZROLHJEL",
+      "ZROLHLGM"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (ZROLHKFM)."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? MPT, PRU, STV, VVW, ?",
+    "opts": [
+      "YWX",
+      "YXX",
+      "ZXW",
+      "YXW"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (YXX)."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (15, 5, 375) (14, 3, 210)",
+    "opts": [
+      "(10, 12, 320)",
+      "(14, 15, 780)",
+      "(11, 16, 880)",
+      "(17, 19, 920)"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ((11, 16, 880))."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "Looking at a picture of a girl Samuel said, “She is the sister of my maternal uncle’s son.” How is the girl in the picture related to Samuel?",
+    "opts": [
+      "Brother’s wife",
+      "Daughter-in-law",
+      "Mother’s brother’s daughter",
+      "Sister’s daughter"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Mother’s brother’s daughter)."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "Three statements are given followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: Some hills are mountains. Some hills are valleys. All valleys are rivers. Conclusions: I. Some rivers are valleys. II. Some mountains are valleys. III. Some hills are rivers.",
+    "opts": [
+      "Only conclusions II and III follow",
+      "Only conclusions I and II follow",
+      "Only conclusions I and III follow",
+      "Only conclusion I follows"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Only conclusions I and III follow)."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "Which two signs should be interchanged to make the given equation correct? 12 ÷ 5 – 8 × 2 + 14 = 70",
+    "opts": [
+      "+ and ×",
+      "– and +",
+      "÷ and ×",
+      "÷ and +"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (÷ and ×)."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 9 : 702 :: 3 : 18 :: 6 : ?",
+    "opts": [
+      "188",
+      "172",
+      "198",
+      "156"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (198)."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "Select the word-pair that best represents a similar relationship to the one expressed in the given pair of words. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word) Film : Director",
+    "opts": [
+      "Dance : Choreographer",
+      "Doctor : Nurse",
+      "Pages : Books",
+      "Degree : Engineer"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Dance : Choreographer)."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 4 : 25 :: 12 : 73 :: 7 : ?",
+    "opts": [
+      "52",
+      "43",
+      "48",
+      "39"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (43)."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "In a certain code language, “ABUSE” is written as “DEXVH” and “CANDY” is written as “FDQGB”. How will “DESERT” be written in that language?",
+    "opts": [
+      "IJXJWY",
+      "HJWJWX",
+      "HIWIVX",
+      "GHVHUW"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (GHVHUW)."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_6f282dce92c3.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_48c28d409e08.webp]]",
+      "[[IMG:data/figs/fig_4ba6cad6871d.webp]]",
+      "[[IMG:data/figs/fig_90ce297e6d5a.webp]]",
+      "[[IMG:data/figs/fig_9f9ee373fc3d.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair.",
+    "opts": [
+      "(6, 1260)",
+      "(5, 600)",
+      "(7, 2050)",
+      "(4, 240)"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ((7, 2050))."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "Three of the following four letter-clusters are alike in a certain way and one is different. Pick the odd one out.",
+    "opts": [
+      "IRM",
+      "BYF",
+      "GUK",
+      "CXG"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (GUK)."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "Which two signs should be interchanged to make the given equation correct? 256 – 4 × 2 + 200 ÷ 19 = 309",
+    "opts": [
+      "+ and ×",
+      "÷ and –",
+      "– and +",
+      "÷ and +"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (÷ and –)."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "Under whose reign was the maximum number of books in Persian on classical Indian Music written?",
+    "opts": [
+      "Akbar",
+      "Aurangzeb",
+      "Jahangir",
+      "Shah Jahan"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Aurangzeb)."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "The ‘Donate-a-Pension’ campaign under____________ scheme, was launched in the ‘Iconic Week’ celebrations by the Labour Ministry from 7 to 13 March 2022.",
+    "opts": [
+      "Pradhan Mantri Krishi Sinchayee Yojana",
+      "Pradhan Mantri Shram Yogi Maan-Dhan",
+      "Pradhan Mantri eDonate",
+      "Pradhan Mantri HRIDAY"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Pradhan Mantri Shram Yogi Maan-Dhan)."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "If the interest rate goes up, the demand for money will ___.",
+    "opts": [
+      "rise",
+      "fall",
+      "remain the same",
+      "First rise and then falls"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (fall)."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "Which element’s atomic number in the periodic table is named seaborgium, according to the notation of IUPAC nomenclature?",
+    "opts": [
+      "102",
+      "106",
+      "113",
+      "110"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (106)."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "Under the National Waterways Act, 2016, how many inland waterways have been declared as ‘national waterways’?",
+    "opts": [
+      "111",
+      "121",
+      "109",
+      "132"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (111)."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "Identify an organism that has a well-defined muscular pharynx.",
+    "opts": [
+      "Adamsia",
+      "Ctenoplana",
+      "Ascaris",
+      "Gorgonia"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Ascaris)."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "The concept of fundamental rights first came into being in the Magna Carta in ________.",
+    "opts": [
+      "Canada",
+      "England",
+      "The US",
+      "Australia"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (England)."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "Who was given the title of ‘Hanjaba’ by the Maharaj of Manipur for reviving Manipuri dance?",
+    "opts": [
+      "Charu Malhar",
+      "Bipin Singh",
+      "Darshana Jhaveri",
+      "Kalavati Devi"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Bipin Singh)."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "Giddha and Bhagra are the folk dances of which Indian state?",
+    "opts": [
+      "Punjab",
+      "Bihar",
+      "Gujarat",
+      "Jharkhand"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Punjab)."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "Where does the Bay of Bengal Monsoon Branch and Arabian Sea Branch merge?",
+    "opts": [
+      "North of Deccan Plateau",
+      "Coromandel Coast",
+      "Southern Part of Peninsular",
+      "North Western Part of Ganga Plains"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (North Western Part of Ganga Plains)."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "Agriculture sector is a part of the:",
+    "opts": [
+      "tertiary sector",
+      "quaternary sector",
+      "secondary sector",
+      "primary sector"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (primary sector)."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "Khelo India Winter Games started in which year?",
+    "opts": [
+      "2019",
+      "2018",
+      "2022",
+      "2020"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (2020)."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "When was the first Session of the Lok Sabha of independent India held?",
+    "opts": [
+      "13th May 1951",
+      "13th May 1952",
+      "13th June 1952",
+      "13th June 1951"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (13th May 1952)."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "Who among the following was the most famous Shaka ruler, who got the Sudarshana Lake in Kathiawar renovated?",
+    "opts": [
+      "Chashtana",
+      "Rudradaman I",
+      "Rudrasimha III",
+      "Maues"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Rudradaman I)."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "The ‘Kambala’ festival is organised by farming communities in the state of _________.",
+    "opts": [
+      "Karnataka",
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Himachal Pradesh"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Karnataka)."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "Creaming fat and sugar, whipping egg whites, or whipping heavy cream are examples of what type of leavening?",
+    "opts": [
+      "Organic leavening",
+      "Chemical leavening",
+      "Mechanical leavening",
+      "Physical leavening"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Mechanical leavening)."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "The partially molten upper mantle material called __________ is a mechanically vulnerable layer beneath the lithosphere characterised by low seismic wave velocity and high attenuation.",
+    "opts": [
+      "asthenosphere",
+      "mesosphere",
+      "magnetosphere",
+      "stratosphere"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (asthenosphere)."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "Which of the following states are a part of Garib Kalyan Rojgar Abhiyaan?",
+    "opts": [
+      "Assam and West Bengal",
+      "Haryana and Bihar",
+      "Madhya Pradesh and Gujarat",
+      "Bihar and Madhya Pradesh"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Bihar and Madhya Pradesh)."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "Which player among the following is the twenty-third Woman Grandmaster of India?",
+    "opts": [
+      "Priyanka Nutakki",
+      "Bhakti Kulkarni",
+      "Eesha Karavade",
+      "Subbaraman Vijayalakshmi"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Priyanka Nutakki)."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "Who among the following signed the Poona pact with Mahatma Gandhi?",
+    "opts": [
+      "Bhimrao Ambedkar",
+      "Jyotiba Phule",
+      "Ali Brothers",
+      "Chittaranjan Das"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Bhimrao Ambedkar)."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "A class of organic compounds that contain an oxygen between two alkyl groups is called:",
+    "opts": [
+      "alcohol",
+      "ketone",
+      "aldehyde",
+      "ether"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (ether)."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "The Cabinet Mission came to India in ________ to discuss the ultimate transfer of power.",
+    "opts": [
+      "1945",
+      "1943",
+      "1942",
+      "1946"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (1946)."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "Ricky Kej won his third Grammy under which of the following categories?",
+    "opts": [
+      "Best Contemporary Instrumental Album",
+      "Best Immersive Audio Album",
+      "Album of the Year",
+      "Song of the Year"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Best Immersive Audio Album)."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "Which player among the following won double gold at the 4th Para Badminton National Championship in December 2021?",
+    "opts": [
+      "Pramod Bhagat",
+      "Manoj Sarkar",
+      "Nitesh Kumar",
+      "Tarun Dhillon"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Nitesh Kumar)."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "A football match lasts two equal periods of _______.",
+    "opts": [
+      "20 minutes",
+      "45 minutes",
+      "50 minutes",
+      "40 minutes"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (45 minutes)."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_329dd7740df1.webp]]",
+    "opts": [
+      "$\\sin A$",
+      "cos2A",
+      "$\\cos A$",
+      "sin2A"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (sin2A)."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "If $x + y + z = 4$ and x2 + y2 + z2 = 12, then find xy + yz + xz.",
+    "opts": [
+      "2",
+      "7",
+      "6",
+      "4"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (2)."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "The following expression is equal to. cot85°+cos75°",
+    "opts": [
+      "tan5°-sin15°",
+      "tan85°+sin75°",
+      "tan85°-sin75°",
+      "tan5°+sin15°"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (tan5°+sin15°)."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "A,B and C can do a work in 10 days, 15 days, and 20 days, respectively. They finished that work together and got ₹2,600 as wages. Find C’s wage.",
+    "opts": [
+      "₹600",
+      "₹625",
+      "₹550",
+      "₹575"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (₹600)."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "Two successive increments of 30% each is by what percentage more than two successive decrements of 30% each? (Correct to two decimal places)",
+    "opts": [
+      "[[IMG:data/figs/fig_7fda8b410cf7.webp]]",
+      "[[IMG:data/figs/fig_d1efa72a7753.webp]]",
+      "[[IMG:data/figs/fig_367dded0a641.webp]]",
+      "[[IMG:data/figs/fig_dbc59524f77a.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "Find the value of sin(50 + $\\theta$) – cos(40 − $\\theta$).",
+    "opts": [
+      "[[IMG:data/figs/fig_d82901574277.webp]]",
+      "[[IMG:data/figs/sopt_5fc347b3f41b.webp]]",
+      "[[IMG:data/figs/sopt_da36cffc8b63.webp]]",
+      "[[IMG:data/figs/sopt_7cce55afe7b3.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "A shopkeeper offers three schemes as given below to sell a particular type of product. Which of the following schemes offer(s) the maximum discount percentage? A.Buy 6, get 4 free B.Buy 5, get 5 free C. Two successive discounts of 18% and 24%",
+    "opts": [
+      "Only A and C",
+      "Only B and C",
+      "Only A",
+      "Only B"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Only B)."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_0af65030369b.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_e5b89d439e45.webp]]",
+      "[[IMG:data/figs/fig_020fdc30271b.webp]]",
+      "[[IMG:data/figs/fig_91ff034d281f.webp]]",
+      "[[IMG:data/figs/fig_2daafa057ffa.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "A and B can complete a piece of work in 12 days and 18 days, respectively. If they work at it alternatively, A beginning, in how many days will the work be finished?",
+    "opts": [
+      "[[IMG:data/figs/fig_3632d4284721.webp]]",
+      "[[IMG:data/figs/fig_fa488e1d42fd.webp]]",
+      "[[IMG:data/figs/fig_6a83ace02fd2.webp]]",
+      "[[IMG:data/figs/fig_facff4961446.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "Which of the following is a FALSE statement?",
+    "opts": [
+      "Centroid of the triangle divides each median in the ratio of 2 : 1",
+      "Incentre is the point of concurrency of angle bisectors of a triangle.",
+      "The circumcentre is the centre of a circle which circumscribes the triangle.",
+      "The angle formed by any side at the incentre is always $90^\\circ$ more than the angle at the opposite vertex."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (The angle formed by any side at the incentre is always $90^\\circ$ more than the angle at the opposite vertex.)."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_4f48c75adaef.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_fb3ec5ccad9f.webp]]",
+      "[[IMG:data/figs/fig_5218009de3a1.webp]]",
+      "[[IMG:data/figs/fig_c60f12699ade.webp]]",
+      "[[IMG:data/figs/fig_5f5b1e11fe76.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "Find the total surface area (in cm2) of a cuboid having dimensions 5 cm, 7 cm and 11 cm.",
+    "opts": [
+      "167",
+      "385",
+      "343",
+      "334"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (334)."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "If a : b :: b : c, and b = 96, then which of the following can be a possible pair of values of a and c?",
+    "opts": [
+      "a = 32; c = 288",
+      "a = 24; c = 374",
+      "a = 48; c = 168",
+      "a = 16; c = 586"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (a = 32; c = 288)."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "The average weight of 15 persons is increased by 1.2 kg when one of them whose weight is 51 kg is replaced by a new man. The weight of the new man is:",
+    "opts": [
+      "59 kg",
+      "70 kg",
+      "65 kg",
+      "69 kg"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (69 kg)."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "Study the given bar graph carefully and answer the following question. The demand of Company P is what percentage of the demand of Company Q?",
+    "opts": [
+      "72%",
+      "70%",
+      "65%",
+      "68%"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (72%)."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "Which of the following numbers is divisible by 9?",
+    "opts": [
+      "47695",
+      "83061",
+      "29568",
+      "78432"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (83061)."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "In a factory, a piece of work is completed by Raima in 15 days while Joe can finish it in 10 days. The factory manager has to complete the work as soon as possible and so he orders Joe and Raima to work together. How many days will they take to complete the work?",
+    "opts": [
+      "6",
+      "8",
+      "7",
+      "5"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (6)."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "A sum of money earns a simple interest at 7.25% per annum for the first eight years, at 8.5% for the next six years, and at 6.5% for the final four years. If the total interest earned during these eighteen years was ₹35,100, what was the original sum invested (in ₹)?",
+    "opts": [
+      "25,800",
+      "26,400",
+      "25,500",
+      "26,000"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (26,000)."
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "A man can finish a work in 10 days and a woman can finish it in 12 days. In how many days will the work be finished by a man and a woman, working together every day?",
+    "opts": [
+      "[[IMG:data/figs/fig_051b5ea71618.webp]]",
+      "[[IMG:data/figs/fig_61fab4525be0.webp]]",
+      "[[IMG:data/figs/fig_8476dc690568.webp]]",
+      "[[IMG:data/figs/fig_29dcb041c382.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_821faf371414.webp]]",
+    "opts": [
+      "900 gm",
+      "905 gm",
+      "950 gm",
+      "5 gm"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (950 gm)."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "Study the given pie-chart carefully and answer the following question. What is the difference between the funds (in Rs.) acquired by the school from donation and those from government agencies?",
+    "opts": [
+      "2,50,000",
+      "2,80,000",
+      "2,30,000",
+      "2,40,000"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (2,30,000)."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_3c0ef1285f2c.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_2059a1f7a102.webp]]",
+      "[[IMG:data/figs/fig_63902d3f780e.webp]]",
+      "[[IMG:data/figs/fig_fef048668ffd.webp]]",
+      "[[IMG:data/figs/fig_e18650fb6c0d.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "Suppose $\\triangle PQR$ and $\\triangle STU$ are congruent triangles under ASA. If $\\angle PQR = 60^\\circ$, $\\angle PRQ = 30^\\circ$ and $\\angle STU = 60^\\circ$, find $\\angle TSU$.",
+    "opts": [
+      "$60^\\circ$",
+      "$75^\\circ$",
+      "$90^\\circ$",
+      "$45^\\circ$"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C ($90^\\circ$)."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_a377685c9dfb.webp]]",
+    "opts": [
+      "4",
+      "2",
+      "3",
+      "1"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (1)."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "A thief is chased by a policeman and distance between them is 3 km. The speed of policeman is 75 km/h and the speed of the thief is 60 km/h. The policeman will be able to catch the thief when the thief would have covered the distance of _____ km.",
+    "opts": [
+      "10",
+      "15",
+      "12",
+      "18"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (12)."
+  },
+  {
+    "n": 76,
+    "sec": "Quant",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A.He used to commit one theft a year on average. The stolen money lasted for the year. B.He chose the house at Shotover Grange to commit his next burglary. He studied the design of the house carefully for a fortnight. C.He found that the family had gone to London and the servants to the movie. He broke into the house one afternoon. D.He hoped to get fifteen thousand pounds worth of jewels from the safe.",
+    "opts": [
+      "DCBA",
+      "BCDA",
+      "BDAC",
+      "ABCD"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (ABCD)."
+  },
+  {
+    "n": 77,
+    "sec": "Quant",
+    "q": "Select the most appropriate ANTONYM of the underlined word. Her mother always encouraged the idea of early marriage.",
+    "opts": [
+      "Cheered",
+      "Motivated",
+      "Discouraged",
+      "Supported"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Discouraged)."
+  },
+  {
+    "n": 78,
+    "sec": "Quant",
+    "q": "Select the most appropriate synonym of the given word. Apathy",
+    "opts": [
+      "Empathy",
+      "Indifference",
+      "Hostility",
+      "Aversion"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Indifference)."
+  },
+  {
+    "n": 79,
+    "sec": "Quant",
+    "q": "Select the most appropriate ANTONYM of the underlined word in the given sentence. Aditi is meticulous by nature.",
+    "opts": [
+      "precise",
+      "accurate",
+      "careless",
+      "concise"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (careless)."
+  },
+  {
+    "n": 80,
+    "sec": "Quant",
+    "q": "In the following sentence, four words are underlined, out of which one word is incorrectly spelt. Identify the INCORRECTLY spelt word. The sovenir shops within the amusement parks do sell well because the visitors are mostly children and the shops keep a good stock of objects that children find fascinating .",
+    "opts": [
+      "sovenir",
+      "visitors",
+      "amusement",
+      "fascinating"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (sovenir)."
+  },
+  {
+    "n": 81,
+    "sec": "Quant",
+    "q": "Parts of the following sentence have been given as options. One of them may contain an error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. You can fool some of the people all the time, and all the people some of the time; but you cannot fool all the people all the time.",
+    "opts": [
+      "and all the people some of the time",
+      "but you cannot fool all the people all the time.",
+      "No error",
+      "You can fool some of the people all the time"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (No error)."
+  },
+  {
+    "n": 82,
+    "sec": "Quant",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A.Chronic infections such as typhoid, chickenpox and others, for example, are no longer feared. B.A factor contributing to the rapid rise of the population in recent years has been the drop in the death rate. C.Because of medical breakthroughs, the death rate has decreased. D.In 2001, the death rate in India was approximately 8.5 per thousand people.",
+    "opts": [
+      "ADBC",
+      "BDCA",
+      "CDAB",
+      "DBCA"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (BDCA)."
+  },
+  {
+    "n": 83,
+    "sec": "Quant",
+    "q": "Select the most appropriate meaning of the given idiom. To face the music",
+    "opts": [
+      "Barring the entire audiences view at a concert",
+      "To bear the negative consequences of wrongful actions",
+      "Not knowing the real chords in music",
+      "Being challenged to a music competition"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (To bear the negative consequences of wrongful actions)."
+  },
+  {
+    "n": 84,
+    "sec": "Quant",
+    "q": "Select the most appropriate synonym of the given word. Diligent",
+    "opts": [
+      "Spiteful",
+      "Awful",
+      "Faithful",
+      "Careful"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Careful)."
+  },
+  {
+    "n": 85,
+    "sec": "Quant",
+    "q": "Select the most appropriate meaning of the given idiom. Stir up a hornets’ nest",
+    "opts": [
+      "Create doubts",
+      "Scare the birds",
+      "Provoke trouble",
+      "Resist a fight"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Provoke trouble)."
+  },
+  {
+    "n": 86,
+    "sec": "Quant",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Sieze",
+      "Erase",
+      "North",
+      "Dredge"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Sieze)."
+  },
+  {
+    "n": 87,
+    "sec": "Quant",
+    "q": "Select the most appropriate ANTONYM of the underlined word. They live in the apartment above ours.",
+    "opts": [
+      "Over",
+      "Below",
+      "After",
+      "Upward"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (Below)."
+  },
+  {
+    "n": 88,
+    "sec": "Quant",
+    "q": "Select the option that expresses the given sentence in active voice. The new building was being constructed by the construction workers.",
+    "opts": [
+      "The new building is being constructed by the construction workers.",
+      "The construction workers had been constructing the new building.",
+      "The new building has being constructed by the construction workers?",
+      "The construction workers were constructing the new building."
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (The construction workers were constructing the new building.)."
+  },
+  {
+    "n": 89,
+    "sec": "Quant",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select ‘No substitution’. Many noticeable people were present at the function.",
+    "opts": [
+      "notable",
+      "No substitution",
+      "notworthy",
+      "celebrity"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (notable)."
+  },
+  {
+    "n": 90,
+    "sec": "Quant",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. There are 1.52 billion Aadhaar cards given to the whole population as of February 2019. B. A financial inclusion programme called the Prime Minister's Jan Dhan Yojana (PMJDY) makes services like banking, remittance, and insurance accessible to every Indian at a reasonable price. C. Under the acronym JAM—Jan Dhan Yojana for Financial Inclusion, Aadhaar Biometric Identification, and Mobile Telecommunications—India is on the verge of a social revolution. D. Beneficiaries may open an account with no balance.",
+    "opts": [
+      "BCDA",
+      "ABCD",
+      "DCBA",
+      "CABD"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (CABD)."
+  },
+  {
+    "n": 91,
+    "sec": "Quant",
+    "q": "Select the option that expresses the given sentence in passive voice. Dr. Joyce is studying an experiment in his laboratory.",
+    "opts": [
+      "An experiment was being studied by Dr. Joyce in his laboratory.",
+      "An experiment is being studied by Dr. Joyce in his laboratory.",
+      "An experiment has been studied by Dr. Joyce in his laboratory.",
+      "An experiment is studied by Dr. Joyce in his laboratory."
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (An experiment is being studied by Dr. Joyce in his laboratory.)."
+  },
+  {
+    "n": 92,
+    "sec": "Quant",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. Swarms have wreaked havoc on crops and caused famines and mass migrations. B. Since prehistoric times, locusts have caused plagues. C. Traditional methods of control rely on the use of pesticides from the ground or the air, although biological control approaches are also making great strides. D. Changes in agricultural practices and improved observation of areas where swarms tend to form have lately allowed control measures to be implemented at an earlier stage.",
+    "opts": [
+      "ABDC",
+      "BDAC",
+      "DCBA",
+      "BADC"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (BADC)."
+  },
+  {
+    "n": 93,
+    "sec": "Quant",
+    "q": "Select the most appropriate option to fill in the blank. Meenakshi sweeps the ball excellently when she ________ an off-spin delivery.",
+    "opts": [
+      "gets",
+      "got",
+      "will get",
+      "has got"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (gets)."
+  },
+  {
+    "n": 94,
+    "sec": "Quant",
+    "q": "Select the most appropriate option to fill in the blank. ‘Rapid’ may be replaced by ‘_________’.",
+    "opts": [
+      "Legitimate",
+      "Gradual",
+      "Speedy",
+      "Artistic"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (Speedy)."
+  },
+  {
+    "n": 95,
+    "sec": "Quant",
+    "q": "Select the word which means the same as the group of words underlined in the given sentence. Manisha is a believer of fate.",
+    "opts": [
+      "Fatalist",
+      "Minimalist",
+      "Catalyst",
+      "Socialist"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Fatalist)."
+  },
+  {
+    "n": 96,
+    "sec": "Quant",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe Digital Saksharta Abhiyan (DISHA) or National Digital Literacy Mission (NDLM) Scheme has been formulated to **(1)________** IT training to 52.5 lakh persons, including Anganwadi and ASHA workers and authorised ration dealers in all the States/UTs **(2)________** the country so that the non-IT literate citizens are **(3)________** to become IT literate so as to **(4)________** them to actively and effectively participate in the democratic and developmental process and also **(5)________** their livelihood.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "attain",
+      "impart",
+      "attribute",
+      "affirm"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (impart)."
+  },
+  {
+    "n": 97,
+    "sec": "Quant",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe Digital Saksharta Abhiyan (DISHA) or National Digital Literacy Mission (NDLM) Scheme has been formulated to **(1)________** IT training to 52.5 lakh persons, including Anganwadi and ASHA workers and authorised ration dealers in all the States/UTs **(2)________** the country so that the non-IT literate citizens are **(3)________** to become IT literate so as to **(4)________** them to actively and effectively participate in the democratic and developmental process and also **(5)________** their livelihood.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "among",
+      "between",
+      "across",
+      "within"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (across)."
+  },
+  {
+    "n": 98,
+    "sec": "Quant",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe Digital Saksharta Abhiyan (DISHA) or National Digital Literacy Mission (NDLM) Scheme has been formulated to **(1)________** IT training to 52.5 lakh persons, including Anganwadi and ASHA workers and authorised ration dealers in all the States/UTs **(2)________** the country so that the non-IT literate citizens are **(3)________** to become IT literate so as to **(4)________** them to actively and effectively participate in the democratic and developmental process and also **(5)________** their livelihood.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "trained",
+      "ordered",
+      "included",
+      "made"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (trained)."
+  },
+  {
+    "n": 99,
+    "sec": "Quant",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe Digital Saksharta Abhiyan (DISHA) or National Digital Literacy Mission (NDLM) Scheme has been formulated to **(1)________** IT training to 52.5 lakh persons, including Anganwadi and ASHA workers and authorised ration dealers in all the States/UTs **(2)________** the country so that the non-IT literate citizens are **(3)________** to become IT literate so as to **(4)________** them to actively and effectively participate in the democratic and developmental process and also **(5)________** their livelihood.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "enact",
+      "able",
+      "regard",
+      "enable"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (enable)."
+  },
+  {
+    "n": 100,
+    "sec": "Quant",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nThe Digital Saksharta Abhiyan (DISHA) or National Digital Literacy Mission (NDLM) Scheme has been formulated to **(1)________** IT training to 52.5 lakh persons, including Anganwadi and ASHA workers and authorised ration dealers in all the States/UTs **(2)________** the country so that the non-IT literate citizens are **(3)________** to become IT literate so as to **(4)________** them to actively and effectively participate in the democratic and developmental process and also **(5)________** their livelihood.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "train",
+      "engage",
+      "enhance",
+      "present"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (enhance)."
+  }
+]
