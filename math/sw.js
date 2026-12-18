@@ -1,18 +1,12 @@
-// Math Workout Fast-Update Offline Service Worker (v34)
-const CACHE_NAME = "math-offline-v34";
+// Math Workout Instant Offline Service Worker
+const CACHE_NAME = "math-offline-v43";
 const CDN_CACHE = "math-cdn-v1";
 const SHELL = ["/math/", "/math/index.html"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(
     caches.open(CACHE_NAME).then((c) =>
-      Promise.all(
-        SHELL.map((u) =>
-          fetch(u, { cache: "no-store" })
-            .then((r) => (r && r.ok ? c.put(u, r) : null))
-            .catch(() => c.add(u).catch(() => {}))
-        )
-      )
+      Promise.all(SHELL.map((u) => fetch(new Request(u, { cache: "reload" })).then((r) => r.ok && c.put(u, r)).catch(() => {})))
     )
   );
   self.skipWaiting();
@@ -55,23 +49,23 @@ self.addEventListener("fetch", (e) => {
   if (url.origin !== self.location.origin) return;
   if (!url.pathname.startsWith("/math")) return;
 
-  // Network-First for HTML so bugfixes apply immediately on first open, with offline cache fallback
-  const isNav = e.request.mode === "navigate" || url.pathname === "/math" || url.pathname === "/math/" || url.pathname.endsWith(".html");
-  if (isNav) {
+  // Navigation / HTML: network-first bypassing HTTP cache so updates show immediately
+  if (e.request.mode === "navigate" || url.pathname === "/math/" || url.pathname === "/math/index.html") {
     e.respondWith(
-      caches.open(CACHE_NAME).then((cache) =>
-        fetch(e.request, { cache: "no-cache" })
-          .then((resp) => {
-            if (resp && resp.ok) cache.put(e.request, resp.clone()).catch(() => {});
-            return resp;
-          })
-          .catch(() => cache.match(e.request).then((r) => r || cache.match("/math/index.html")))
-      )
+      caches.open(CACHE_NAME).then((cache) => {
+        const netPromise = fetch(new Request(e.request.url, { cache: "no-cache" })).then((resp) => {
+          if (resp && resp.ok) cache.put(e.request, resp.clone()).catch(() => {});
+          return resp;
+        });
+        const timeoutPromise = new Promise((_, reject) => setTimeout(() => reject(new Error("timeout")), 3500));
+        return Promise.race([netPromise, timeoutPromise]).catch(() =>
+          cache.match(e.request).then((cached) => cached || netPromise)
+        );
+      })
     );
     return;
   }
 
-  // Cache-First + background refresh for static assets (logo.svg, etc.)
   e.respondWith(
     caches.open(CACHE_NAME).then((cache) =>
       cache.match(e.request).then((cached) => {
@@ -79,10 +73,7 @@ self.addEventListener("fetch", (e) => {
           if (resp && resp.ok) cache.put(e.request, resp.clone()).catch(() => {});
           return resp;
         }).catch(() => cached);
-        if (cached) {
-          e.waitUntil(net);
-          return cached;
-        }
+        if (cached) { e.waitUntil(net); return cached; }
         return net;
       })
     )

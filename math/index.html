@@ -10,7 +10,6 @@
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <title>Math Workout</title>
-  <link rel="icon" type="image/svg+xml" href="/math/logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
@@ -52,27 +51,30 @@
       background-color: var(--bg-outer);
       color: var(--text-main);
       height: 100%;
-      overflow-x: hidden;
+      overflow: hidden;
+      overscroll-behavior-y: none;
     }
 
     /* Responsive App Shell */
     .app-viewport {
-      min-height: 100vh;
+      height: 100%;
+      width: 100%;
       display: flex;
       justify-content: center;
       align-items: stretch;
+      overflow: hidden;
     }
 
     .app-shell {
       width: 100%;
       max-width: 440px;
-      min-height: 100vh;
+      height: 100%;
       background-color: var(--bg-app);
       position: relative;
       display: flex;
       flex-direction: column;
       box-shadow: 0 0 40px rgba(15, 23, 42, 0.12);
-      overflow-x: clip;
+      overflow: hidden;
     }
 
     @media (max-width: 480px) {
@@ -90,9 +92,16 @@
       display: none;
       flex-direction: column;
       flex: 1;
-      min-height: 100vh;
+      height: 100%;
+      min-height: 0;
+      overflow: hidden;
       position: relative;
       animation: fadeIn 0.18s ease-out;
+    }
+
+    #screen-quiz {
+      overflow-y: auto;
+      overscroll-behavior-y: contain;
     }
 
     .screen.active {
@@ -111,8 +120,7 @@
       justify-content: space-between;
       padding: 16px 18px 12px;
       background: var(--bg-app);
-      position: sticky;
-      top: 0;
+      flex-shrink: 0;
       z-index: 20;
     }
 
@@ -170,7 +178,9 @@
     /* Scrollable Content */
     .scroll-content {
       flex: 1;
+      min-height: 0;
       overflow-y: auto;
+      overscroll-behavior-y: contain;
       padding: 4px 16px 96px;
       -webkit-overflow-scrolling: touch;
     }
@@ -1972,9 +1982,8 @@
       filter: brightness(0.92);
     }
 
-    /* Launch Splash Screen (instant open v86) */
+    /* Launch Splash Screen */
     .splash-screen {
-      display: none !important;
       position: absolute;
       inset: 0;
       background: linear-gradient(155deg, var(--dark-grad-start) 0%, var(--dark-grad-end) 100%);
@@ -2848,6 +2857,382 @@
       font-weight: 700;
     }
 
+  
+    /* Text Scaling (leaves shell/header/keypad dimensions untouched) */
+    :root { --mw-text-scale: 1; }
+    .scroll-content,
+    .quiz-stage,
+    .sheet-body {
+      zoom: var(--mw-text-scale, 1);
+    }
+
+    /* Friends & Direct Invite UI */
+    .friend-add-row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .friend-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 10px;
+      border-radius: 13px;
+      background: var(--bg-app);
+      border: 1px solid var(--border);
+      margin-bottom: 7px;
+    }
+    .friend-row:last-child { margin-bottom: 0; }
+    .friend-meta {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+      flex: 1;
+    }
+    .friend-name {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--text-main);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .friend-pid {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted);
+      letter-spacing: 0.03em;
+    }
+    .friend-inv-btn {
+      border: none;
+      border-radius: 10px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 7px 12px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .friend-inv-btn.sent {
+      background: var(--success, #16a34a);
+    }
+    .friend-inv-btn:disabled { opacity: 0.6; cursor: default; }
+    .friend-del-btn {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 14px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .friend-add-mini {
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      background: var(--surface);
+      color: var(--primary);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 8px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .mw-invite-banner {
+      position: fixed;
+      top: 12px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-140%);
+      width: calc(100% - 24px);
+      max-width: 416px;
+      background: var(--surface);
+      border: 1.5px solid var(--primary);
+      border-radius: 18px;
+      padding: 12px 14px;
+      box-shadow: 0 14px 36px rgba(11, 54, 79, 0.24);
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .mw-invite-banner.open {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .mw-invite-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .mw-invite-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.25;
+    }
+    .mw-invite-sub {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+    .mw-invite-actions {
+      display: flex;
+      gap: 8px;
+    }
+    .mw-invite-actions button {
+      flex: 1;
+      border-radius: 11px;
+      padding: 9px 10px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      border: none;
+    }
+    .mw-inv-accept { background: var(--primary); color: #fff; }
+    .mw-inv-decline { background: var(--bg-app); color: var(--text-muted); border: 1px solid var(--border) !important; }
+
+  
+    /* Ensure Large Keypad + Submit (✓) Button Always Fit Inside Viewport */
+    #screen-quiz {
+      overflow-y: auto;
+      overflow-x: hidden;
+    }
+    #screen-quiz .quiz-stage {
+      min-height: 0;
+      padding: 10px 16px 8px;
+      justify-content: center;
+    }
+    #screen-quiz .quiz-card {
+      min-height: 0;
+      padding: 22px 18px 24px;
+    }
+    #screen-quiz .keypad {
+      flex-shrink: 0;
+      padding: 8px 14px 14px;
+      gap: 8px;
+    }
+    #screen-quiz .keypad.size-large .key-btn {
+      height: clamp(54px, 8.2vh, 70px);
+      height: clamp(54px, 8.2dvh, 70px);
+      font-size: clamp(22px, 3.2dvh, 26px);
+      border-radius: 14px;
+    }
+    #screen-quiz .keypad .quiz-submit-full {
+      height: clamp(44px, 6.4vh, 52px);
+      height: clamp(44px, 6.4dvh, 52px);
+      margin-top: 0;
+      border-radius: 14px;
+    }
+    #screen-quiz:has(.keypad.size-large) .quiz-card {
+      padding: 16px 16px 18px;
+    }
+    #screen-quiz:has(.quiz-submit-full) .keypad.size-large .key-btn {
+      height: clamp(50px, 7.2vh, 64px);
+      height: clamp(50px, 7.2dvh, 64px);
+    }
+    @media (max-height: 760px) {
+      #screen-quiz .quiz-card {
+        padding: 14px 16px 16px;
+      }
+      #screen-quiz .keypad.size-large .key-btn {
+        height: 54px;
+      }
+      #screen-quiz .keypad .quiz-submit-full {
+        height: 44px;
+      }
+    }
+
+  
+    /* All-Time Best Counter (Per Section x Difficulty) */
+    .atb-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 13px 15px;
+      margin-top: 4px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+    .atb-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .atb-title {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .atb-diff-pill {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--primary-light, #E2F1F8);
+      color: var(--primary);
+    }
+    .atb-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .atb-metric {
+      background: var(--bg-app);
+      border-radius: 12px;
+      padding: 8px 6px;
+      text-align: center;
+    }
+    .atb-val {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-main);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.2;
+    }
+    .atb-lbl {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+    .atb-empty {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-align: center;
+      padding: 6px 4px;
+    }
+    .atb-filter-row {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 8px;
+      -webkit-overflow-scrolling: touch;
+    }
+    .atb-filter-pill {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .atb-filter-pill.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    .atb-list-row {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 11px 13px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: var(--shadow-sm);
+    }
+    .atb-list-left { min-width: 0; flex: 1; }
+    .atb-list-sec {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .atb-list-sub {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+    .atb-list-right {
+      text-align: right;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+    .atb-list-acc {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .atb-list-spd {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+  
+    /* Last Test Comparison Card on Results */
+    .res-last-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      margin-top: 8px;
+    }
+    .res-last-cell {
+      background: var(--bg-app);
+      border-radius: 11px;
+      padding: 7px 4px;
+      text-align: center;
+    }
+    .res-last-val {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text-main);
+      font-variant-numeric: tabular-nums;
+    }
+    .res-last-lbl {
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+    .res-delta-pill {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(22, 163, 74, 0.12);
+      color: #15803d;
+    }
+    .res-delta-pill.slower {
+      background: rgba(220, 38, 38, 0.1);
+      color: #dc2626;
+    }
+    .res-delta-pill.same {
+      background: var(--bg-app);
+      color: var(--text-muted);
+    }
+
   </style>
   <style>
     .bt-home-link {
@@ -3235,13 +3620,13 @@
       }
       .app-shell {
         max-width: 920px;
-        min-height: calc(100vh - 32px);
+        height: calc(100% - 32px);
         border-radius: 24px;
         border: 1px solid var(--border);
         box-shadow: 0 20px 50px rgba(15, 38, 56, 0.14);
       }
       .screen {
-        min-height: calc(100vh - 34px);
+        height: 100%;
       }
       .top-bar {
         padding: 18px 28px 14px;
@@ -3790,32 +4175,48 @@
       text-align: right;
       font-variant-numeric: tabular-nums;
     }
-    .cheat-trick-card {
-      background: var(--surface);
-      border-radius: 18px;
-      padding: 16px 18px;
-      margin-bottom: 12px;
-      box-shadow: 0 4px 14px rgba(15, 38, 56, 0.06);
+    .cheat-trick-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 13px 2px;
+      border-bottom: 1px solid var(--border);
     }
-    .cheat-trick-title {
+    .cheat-trick-row:last-child {
+      border-bottom: none;
+    }
+    .cheat-trick-badge {
+      min-width: 72px;
+      height: 42px;
+      padding: 0 10px;
+      border-radius: 12px;
+      background: var(--primary-light, #E2F1F8);
+      color: var(--primary);
       font-size: 16px;
       font-weight: 800;
-      color: var(--primary);
-      margin-bottom: 6px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.01em;
     }
-    .cheat-trick-body {
-      font-size: 14.5px;
-      color: var(--text-muted);
-      line-height: 1.45;
-      margin-bottom: 8px;
+    .cheat-trick-info {
+      min-width: 0;
+      flex: 1;
     }
-    .cheat-trick-ex {
-      font-size: 15.5px;
-      font-weight: 700;
+    .cheat-trick-rule {
+      font-size: 16.5px;
+      font-weight: 800;
       color: var(--text-main);
-      background: var(--primary-light, #E2F1F8);
-      padding: 8px 12px;
-      border-radius: 10px;
+      line-height: 1.25;
+      margin-bottom: 3px;
+    }
+    .cheat-trick-sample {
+      font-size: 14.5px;
+      font-weight: 500;
+      color: var(--text-muted);
+      line-height: 1.3;
       font-variant-numeric: tabular-nums;
     }
 
@@ -4035,26 +4436,7 @@
       border-color: var(--primary);
     }
 
-  
-    /* v145: Defined Move on / Retry selector styling */
-    .dropdown-pill.wm-moveon-active {
-      border-color: var(--primary, #0284c7);
-      background: rgba(2, 132, 199, 0.10);
-      color: var(--primary, #0284c7);
-      font-weight: 700;
-    }
-    .wmc-body { flex: 1; min-width: 0; }
-    .wmc-head { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 6px; }
-    .wmc-ico { font-size: 16px; line-height: 1; }
-    .wmc-head .wmc-title { margin-bottom: 0 !important; font-size: 17px !important; }
-    .wmc-tag {
-      font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
-      background: rgba(2, 132, 199, 0.12); color: var(--primary, #0284c7);
-    }
-    .wrong-mode-card.selected .wmc-tag {
-      background: rgba(255, 255, 255, 0.22); color: #ffffff;
-    }
-</style>
+  </style>
 
   </head>
 <body>
@@ -4070,7 +4452,7 @@
       <!-- ==================== HOME SCREEN ==================== -->
       <section id="screen-home" class="screen active">
         <header class="top-bar">
-          <div class="bt-title-wrap"><a href="/" class="bt-home-link" aria-label="Back to BodhiTree" title="Back to BodhiTree"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></a><img src="/math/logo.svg" alt="" style="width:28px;height:28px;border-radius:8px;flex-shrink:0;"><h1 class="app-title">Math Workout</h1></div>
+          <div class="bt-title-wrap"><a href="/" class="bt-home-link" aria-label="Back to BodhiTree" title="Back to BodhiTree"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></a><h1 class="app-title">Math Workout</h1></div>
           <div class="top-bar-actions">
             <button class="icon-btn circle-surface" id="btn-open-shortcuts" aria-label="Learn">
               <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
@@ -4350,6 +4732,14 @@
             </button>
           </div>
 
+          <div class="atb-card" id="std-best-card">
+            <div class="atb-head">
+              <span class="atb-title">🏆 All-Time Best</span>
+              <span class="atb-diff-pill" id="std-best-diff-pill">Easy</span>
+            </div>
+            <div id="std-best-body"></div>
+          </div>
+
           <div class="info-callout" id="blitz-info-card" style="display:none;">
             <div class="info-callout-icon">⚡</div>
             <div>
@@ -4395,6 +4785,13 @@
         </header>
 
         <div class="scroll-content">
+          <div class="atb-card" id="tables-best-card">
+            <div class="atb-head">
+              <span class="atb-title">🏆 All-Time Best</span>
+              <span class="atb-diff-pill" id="tables-best-pill"></span>
+            </div>
+            <div id="tables-best-body"></div>
+          </div>
           <div class="setup-card" id="tables-card-numbers">
             <div class="setup-card-header">
               <h3 class="setup-card-title">Tables</h3>
@@ -4455,6 +4852,13 @@
         </header>
 
         <div class="scroll-content">
+          <div class="atb-card" id="sqrt-best-card">
+            <div class="atb-head">
+              <span class="atb-title">🏆 All-Time Best</span>
+              <span class="atb-diff-pill" id="sqrt-best-pill"></span>
+            </div>
+            <div id="sqrt-best-body"></div>
+          </div>
           <div class="setup-card" id="sqrt-card-numbers">
             <div class="setup-card-header">
               <h3 class="setup-card-title">Numbers</h3>
@@ -4499,6 +4903,13 @@
         </header>
 
         <div class="scroll-content">
+          <div class="atb-card" id="exp-best-card">
+            <div class="atb-head">
+              <span class="atb-title">🏆 All-Time Best</span>
+              <span class="atb-diff-pill" id="exp-best-pill"></span>
+            </div>
+            <div id="exp-best-body"></div>
+          </div>
           <div class="setup-card" id="exp-card-powers">
             <div class="setup-card-header">
               <h3 class="setup-card-title">Exponent</h3>
@@ -4816,6 +5227,14 @@
           </div>
 
           
+          <div class="mw-panel-card" id="res-last-card" style="display:none;">
+            <div class="mw-panel-title">
+              <span>⏮️ Last Test</span>
+              <span class="res-delta-pill" id="res-last-delta"></span>
+            </div>
+            <div class="res-last-grid" id="res-last-grid"></div>
+          </div>
+
           <div class="mw-panel-card" id="res-top3-card" style="display:none;">
             <div class="mw-panel-title"><span>🏆 Top 3 Times</span><span id="res-top3-mode" style="font-weight:600;text-transform:none;"></span></div>
             <div class="top3-row" id="res-top3-row"></div>
@@ -4913,6 +5332,21 @@
           </div>
 
           <div class="section-header" style="margin-top:6px;">
+            <h3 class="section-title">🏆 All-Time Bests</h3>
+            <span style="font-size:12.5px;color:var(--text-muted);font-weight:600;" id="stats-bests-count">0 records</span>
+          </div>
+          <div class="atb-filter-row" id="stats-bests-filters">
+            <button type="button" class="atb-filter-pill active" data-atbf="All">All</button>
+            <button type="button" class="atb-filter-pill" data-atbf="Easy">Easy</button>
+            <button type="button" class="atb-filter-pill" data-atbf="Medium">Medium</button>
+            <button type="button" class="atb-filter-pill" data-atbf="Hard">Hard</button>
+            <button type="button" class="atb-filter-pill" data-atbf="Challenging">Challenging</button>
+            <button type="button" class="atb-filter-pill" data-atbf="Expert">Expert</button>
+            <button type="button" class="atb-filter-pill" data-atbf="Other">Other</button>
+          </div>
+          <div id="stats-section-bests-list" style="margin-bottom:14px;"></div>
+
+          <div class="section-header" style="margin-top:6px;">
             <h3 class="section-title">⚔️ Battle History</h3>
             <span style="font-size:12.5px;color:var(--text-muted);font-weight:600;" id="stats-battle-count">0 battles</span>
           </div>
@@ -4998,6 +5432,19 @@
               </div>
               <div class="settings-item-right">
                 <span id="settings-theme-val">Ocean Blue</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="2.3"><polyline points="9 18 15 12 9 6"/></svg>
+              </div>
+            </button>
+
+            <button class="settings-item" id="btn-settings-textscale">
+              <div class="settings-item-left">
+                <div class="settings-icon-circle">
+                  <span style="font-size:14px;font-weight:800;line-height:1;">Aa</span>
+                </div>
+                <span class="settings-item-title" id="lbl-textscale">Text size</span>
+              </div>
+              <div class="settings-item-right">
+                <span id="settings-textscale-val">Normal (100%)</span>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="2.3"><polyline points="9 18 15 12 9 6"/></svg>
               </div>
             </button>
@@ -5178,6 +5625,37 @@
                   <button type="button" class="battle-chip" data-btopic="muldiv">Multiply &amp; Div</button>
                   <button type="button" class="battle-chip" data-btopic="powers">Squares &amp; Roots</button>
                   <button type="button" class="battle-chip" data-btopic="percent">Percentages</button>
+                  <button type="button" class="battle-chip" data-btopic="custom">Custom Mix</button>
+                </div>
+                <div id="battle-custom-ops-wrap" style="display:none;margin-top:8px;padding:10px;border-radius:14px;background:var(--bg-app);border:1px solid var(--border);">
+                  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:7px;">
+                    <span style="font-size:11px;font-weight:800;color:var(--text-muted);letter-spacing:0.04em;text-transform:uppercase;">Pick Any Topics</span>
+                    <div style="display:flex;gap:8px;">
+                      <button type="button" id="btn-bops-all" style="border:none;background:none;color:var(--primary);font-size:11px;font-weight:800;cursor:pointer;padding:0;">All</button>
+                      <button type="button" id="btn-bops-clear" style="border:none;background:none;color:var(--text-muted);font-size:11px;font-weight:700;cursor:pointer;padding:0;">Reset</button>
+                    </div>
+                  </div>
+                  <div class="battle-chips" id="bchips-custom-ops">
+                    <button type="button" class="battle-chip active" data-bop="add">+ Addition</button>
+                    <button type="button" class="battle-chip active" data-bop="sub">− Subtraction</button>
+                    <button type="button" class="battle-chip active" data-bop="mul">× Multiply</button>
+                    <button type="button" class="battle-chip active" data-bop="div">÷ Divide</button>
+                    <button type="button" class="battle-chip" data-bop="exp">xⁿ Squares/Pow</button>
+                    <button type="button" class="battle-chip" data-bop="sqrt">√ Square Root</button>
+                    <button type="button" class="battle-chip" data-bop="cbrt">∛ Cube Root</button>
+                    <button type="button" class="battle-chip" data-bop="frac_to_pct">a/b → %</button>
+                    <button type="button" class="battle-chip" data-bop="pct_to_frac">% → a/b</button>
+                    <button type="button" class="battle-chip" data-bop="pct_of_num">% of Number</button>
+                  </div>
+                </div>
+
+                <div id="battle-exp-powers-wrap" style="margin-top:8px;">
+                  <div class="battle-field-lbl">Exponents</div>
+                  <div class="battle-chips" id="bchips-exp-powers">
+                    <button type="button" class="battle-chip active" data-bexp="2">x²</button>
+                    <button type="button" class="battle-chip active" data-bexp="3">x³</button>
+                    <button type="button" class="battle-chip" data-bexp="4">x⁴</button>
+                  </div>
                 </div>
 
                 <div class="battle-field-lbl">Questions</div>
@@ -5185,6 +5663,13 @@
                   <button type="button" class="battle-chip active" data-bcount="10">10 Qs</button>
                   <button type="button" class="battle-chip" data-bcount="15">15 Qs</button>
                   <button type="button" class="battle-chip" data-bcount="20">20 Qs</button>
+                  <button type="button" class="battle-chip" data-bcount="custom">Custom</button>
+                </div>
+                <div id="battle-custom-count-wrap" style="display:none;margin-top:8px;">
+                  <div style="display:flex;align-items:center;gap:8px;">
+                    <input type="number" inputmode="numeric" min="5" max="100" value="25" class="battle-inp" id="battle-custom-count-inp" placeholder="e.g. 25" style="width:110px;padding:9px 12px;font-size:14px;font-weight:800;text-align:center;">
+                    <span style="font-size:12px;font-weight:700;color:var(--text-muted);">Questions (5 – 100)</span>
+                  </div>
                 </div>
 
                 <div class="battle-field-lbl">Difficulty</div>
@@ -5192,6 +5677,8 @@
                   <button type="button" class="battle-chip" data-bdiff="easy">Easy</button>
                   <button type="button" class="battle-chip active" data-bdiff="medium">Medium</button>
                   <button type="button" class="battle-chip" data-bdiff="hard">Hard</button>
+                  <button type="button" class="battle-chip" data-bdiff="challenging">Challenging</button>
+                  <button type="button" class="battle-chip" data-bdiff="expert">Expert</button>
                 </div>
 
                 <button type="button" class="battle-primary-btn" id="btn-create-battle-room">Create Battle Room</button>
@@ -5205,6 +5692,18 @@
               </div>
 
               <div class="battle-err" id="battle-err-box"></div>
+            </div>
+
+            <div class="battle-panel" id="battle-friends-panel" style="margin-top:12px;">
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+                <span style="font-size:13.5px;font-weight:800;">👥 Friends</span>
+                <span style="font-size:11.5px;font-weight:700;color:var(--text-muted);" id="battle-friends-count">0 saved</span>
+              </div>
+              <div class="friend-add-row">
+                <input type="text" class="battle-inp code-inp" id="battle-friend-id-inp" maxlength="10" placeholder="BT-XXXXXX" style="flex:1;padding:10px 12px;font-size:13px;letter-spacing:0.06em;">
+                <button type="button" class="friend-inv-btn" id="btn-add-friend" style="padding:10px 14px;border-radius:12px;">+ Add</button>
+              </div>
+              <div id="battle-friends-list"></div>
             </div>
           </div>
 
@@ -5229,6 +5728,14 @@
               <button type="button" class="battle-primary-btn" id="btn-start-battle-now" style="display:none;">Start Battle Now</button>
               <div id="battle-wait-msg" style="display:none;text-align:center;font-size:13px;font-weight:700;color:var(--primary);margin-top:12px;">Waiting for host to start the battle...</div>
               <button type="button" class="battle-sec-btn" id="btn-leave-battle-room" style="width:100%;margin-top:8px;">Leave Room</button>
+            </div>
+
+            <div class="battle-panel" id="battle-room-invite-panel" style="margin-top:12px;display:none;">
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+                <span style="font-size:13px;font-weight:800;">Invite Friends</span>
+                <span style="font-size:11px;font-weight:700;color:var(--primary);">1-tap direct invite</span>
+              </div>
+              <div id="battle-room-friends-list"></div>
             </div>
           </div>
         </div>
@@ -5267,6 +5774,19 @@
     </div>
   </div>
 
+  <div class="mw-invite-banner" id="mw-invite-banner" role="alert">
+    <div class="mw-invite-top">
+      <div class="battle-av" id="mw-inv-avatar">⚔️</div>
+      <div style="min-width:0;flex:1;">
+        <div class="mw-invite-title" id="mw-inv-title">Battle Invite</div>
+        <div class="mw-invite-sub" id="mw-inv-sub">wants to battle!</div>
+      </div>
+    </div>
+    <div class="mw-invite-actions">
+      <button type="button" class="mw-inv-decline" id="btn-mw-inv-decline">Decline</button>
+      <button type="button" class="mw-inv-accept" id="btn-mw-inv-accept">Join Battle</button>
+    </div>
+  </div>
   <script>
     (function () {
       'use strict';
@@ -5293,6 +5813,10 @@
         blitzBest: 0,
         history: [],
         battleHistory: [],
+        friends: [],
+        sectionBests: {},
+        lastRuns: {},
+        textScale: 1,
         reminders: defaultReminders
       };
 
@@ -5315,6 +5839,10 @@
           if (typeof parsed.blitzBest === 'number') settings.blitzBest = parsed.blitzBest;
           if (Array.isArray(parsed.history)) settings.history = parsed.history;
           if (Array.isArray(parsed.battleHistory)) settings.battleHistory = parsed.battleHistory;
+          if (Array.isArray(parsed.friends)) settings.friends = parsed.friends;
+          if (parsed.sectionBests && typeof parsed.sectionBests === 'object') settings.sectionBests = parsed.sectionBests;
+          if (parsed.lastRuns && typeof parsed.lastRuns === 'object') settings.lastRuns = parsed.lastRuns;
+          if (typeof parsed.textScale === 'number' && parsed.textScale >= 0.85 && parsed.textScale <= 1.35) settings.textScale = parsed.textScale;
           if (parsed.reminders && typeof parsed.reminders === 'object') {
             DAYS_ORDER.forEach(d => {
               if (parsed.reminders[d]) settings.reminders[d] = parsed.reminders[d];
@@ -5349,6 +5877,9 @@
               blitzBest: Number(settings.blitzBest) || 0,
               history: Array.isArray(settings.history) ? settings.history.slice(0, 200) : [],
               battleHistory: Array.isArray(settings.battleHistory) ? settings.battleHistory.slice(0, 30) : [],
+              friends: Array.isArray(settings.friends) ? settings.friends.slice(0, 50) : [],
+              sectionBests: (settings.sectionBests && typeof settings.sectionBests === 'object') ? settings.sectionBests : {},
+              textScale: Number(settings.textScale) || 1,
               reminders: settings.reminders || {},
               updatedAt: Date.now()
             };
@@ -5527,10 +6058,11 @@
         document.querySelectorAll('.screen').forEach(sc => {
           sc.classList.remove('active', 'slide-forward', 'slide-back');
         });
-        const target = document.getElementById(id) || document.getElementById('screen-home');
+        const target = document.getElementById(id);
         if (target) {
-          currentScreen = target.id;
           target.classList.add('active', isBack ? 'slide-back' : 'slide-forward');
+          const scroller = target.querySelector('.scroll-content');
+          if (scroller) scroller.scrollTop = 0;
         }
         if (!_mwHandlingPop && id !== 'screen-home') {
           try { history.pushState({ mwScreen: id }, ''); } catch (_) {}
@@ -5612,8 +6144,109 @@
         questions: 10,
         difficulty: 'Easy',
         rangeId: 'auto',
-        wrongMode: (typeof settings !== 'undefined' && settings.wrongMode) ? settings.wrongMode : 'retry'
+        wrongMode: 'retry'
       };
+
+
+      let _statsBestFilter = 'All';
+      function getSectionBestKey(section, difficulty, qLabel, rangeLabel) {
+        const s = section || 'Practice';
+        const d = difficulty || 'Standard';
+        const q = qLabel || 'Std';
+        const r = rangeLabel || '-';
+        return `${s}::${d}::${q}::${r}`;
+      }
+      function formatBestRangeShort(rangeId) {
+        const rObj = RANGE_OPTIONS.find(r => r.id === rangeId);
+        if (!rObj) return 'Auto';
+        return String(rObj.short || rObj.label || 'Auto').replace(/^Range:\s*/i, '');
+      }
+      function renderStdBestCard() {
+        const card = document.getElementById('std-best-card');
+        const body = document.getElementById('std-best-body');
+        const pill = document.getElementById('std-best-diff-pill');
+        if (!card || !body || !pill) return;
+        const meta = STANDARD_MODES[stdState.mode];
+        if (!meta) { card.style.display = 'none'; return; }
+        card.style.display = 'block';
+        const secTitle = meta.isBlitz ? 'Blitz 60s' : meta.title;
+        const diff = stdState.difficulty || 'Easy';
+        const qLbl = meta.isBlitz ? '60s' : `${stdState.questions}Q`;
+        const hasRange = BASIC_RANGE_MODES.has(stdState.mode);
+        const rLbl = hasRange ? formatBestRangeShort(stdState.rangeId) : '-';
+        const comboTag = hasRange ? `${diff} · ${qLbl} · ${rLbl}` : `${diff} · ${qLbl}`;
+        pill.textContent = comboTag;
+        const key = getSectionBestKey(secTitle, diff, qLbl, rLbl);
+        const rec = (settings.sectionBests && settings.sectionBests[key]) || null;
+        if (!rec) {
+          body.innerHTML = `<div class="atb-empty">No all-time best yet for ${secTitle} (${comboTag}) — finish a set to lock one in!</div>`;
+          return;
+        }
+        const spdTxt = rec.bestAvgSec > 0 ? `${Number(rec.bestAvgSec).toFixed(1)}s` : '—';
+        const timeTxt = rec.bestTimeSec > 0 ? formatTime(rec.bestTimeSec) : '—';
+        if (meta.isBlitz) {
+          body.innerHTML = `
+            <div class="atb-metrics">
+              <div class="atb-metric"><div class="atb-val">${rec.bestSolved || 0}</div><div class="atb-lbl">Best Solved</div></div>
+              <div class="atb-metric"><div class="atb-val">${rec.bestAcc || 0}%</div><div class="atb-lbl">Best Acc.</div></div>
+              <div class="atb-metric"><div class="atb-val">${rec.bestCombo || 0}×</div><div class="atb-lbl">Best Combo</div></div>
+            </div>`;
+        } else {
+          body.innerHTML = `
+            <div class="atb-metrics" style="grid-template-columns:repeat(4,1fr);gap:6px;">
+              <div class="atb-metric"><div class="atb-val">${timeTxt}</div><div class="atb-lbl">Best Time</div></div>
+              <div class="atb-metric"><div class="atb-val">${rec.bestAcc || 0}%</div><div class="atb-lbl">Best Acc.</div></div>
+              <div class="atb-metric"><div class="atb-val">${spdTxt}</div><div class="atb-lbl">Speed/Q</div></div>
+              <div class="atb-metric"><div class="atb-val">${rec.bestCombo || 0}×</div><div class="atb-lbl">Combo</div></div>
+            </div>`;
+        }
+      }
+
+      function renderSectionBestsList() {
+        const listEl = document.getElementById('stats-section-bests-list');
+        const cntEl = document.getElementById('stats-bests-count');
+        if (!listEl) return;
+        const all = Object.values(settings.sectionBests || {}).filter(x => x && x.section);
+        const stdDiffs = new Set(['Easy', 'Medium', 'Hard', 'Challenging', 'Expert']);
+        const filtered = all.filter(x => {
+          if (_statsBestFilter === 'All') return true;
+          if (_statsBestFilter === 'Other') return !stdDiffs.has(x.difficulty);
+          return x.difficulty === _statsBestFilter;
+        });
+        filtered.sort((a, b) =>
+          (a.section || '').localeCompare(b.section || '') ||
+          (a.difficulty || '').localeCompare(b.difficulty || '') ||
+          (a.qLabel || '').localeCompare(b.qLabel || '') ||
+          (a.rangeLabel || '').localeCompare(b.rangeLabel || '')
+        );
+        if (cntEl) cntEl.textContent = `${filtered.length} record${filtered.length === 1 ? '' : 's'}`;
+        if (!filtered.length) {
+          listEl.innerHTML = `<div class="atb-card"><div class="atb-empty">No all-time bests recorded${_statsBestFilter === 'All' ? ' yet' : ' for ' + _statsBestFilter}. Complete any set to track records per section, difficulty, questions &amp; range.</div></div>`;
+          return;
+        }
+        listEl.innerHTML = filtered.map(r => {
+          const spd = r.bestAvgSec > 0 ? `${Number(r.bestAvgSec).toFixed(1)}s/Q` : '—';
+          const tStr = r.bestTimeSec > 0 ? formatTime(r.bestTimeSec) : '';
+          const tags = [r.difficulty || 'Standard'];
+          if (r.qLabel && r.qLabel !== 'Std') tags.push(r.qLabel);
+          if (r.rangeLabel && r.rangeLabel !== '-') tags.push(r.rangeLabel);
+          return `
+            <div class="atb-list-row">
+              <div class="atb-list-left">
+                <div class="atb-list-sec">
+                  <span>${r.section}</span>
+                  <span class="atb-diff-pill">${tags.join(' · ')}</span>
+                </div>
+                <div class="atb-list-sub">${tStr ? `Best Time: ${tStr} · ` : ''}🔥${r.bestCombo || 0}× · ${r.runs || 1} run${(r.runs || 1) === 1 ? '' : 's'}</div>
+              </div>
+              <div class="atb-list-right">
+                <div class="atb-list-acc">${r.bestAcc || 0}%</div>
+                <div class="atb-list-spd">${spd}</div>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
 
       function openStandardSetup(modeKey) {
         stdState.mode = modeKey;
@@ -5629,17 +6262,14 @@
         document.getElementById('std-difficulty-label').textContent = stdState.difficulty;
         document.getElementById('btn-std-range').style.display = hasRange ? 'inline-flex' : 'none';
         document.getElementById('std-range-label').textContent = rObj.short;
-        const wmBtn = document.getElementById('btn-std-wrongmode');
-        wmBtn.style.display = isBlitz ? 'none' : 'inline-flex';
-        if (settings.wrongMode) stdState.wrongMode = settings.wrongMode;
-        const isMoveOn = stdState.wrongMode === 'move_on';
-        wmBtn.classList.toggle('wm-moveon-active', isMoveOn);
-        document.getElementById('std-wrongmode-label').textContent = isMoveOn ? 'Wrong: Move on' : 'Wrong: Retry';
+        document.getElementById('btn-std-wrongmode').style.display = isPctFrac ? 'inline-flex' : 'none';
+        document.getElementById('std-wrongmode-label').textContent = stdState.wrongMode === 'move_on' ? 'Move on' : 'Retry';
         document.getElementById('btn-std-cheat').style.display = isPctFrac ? 'inline-flex' : 'none';
         document.getElementById('memory-info-card').style.display = modeKey === 'memory' ? 'flex' : 'none';
         document.getElementById('blitz-info-card').style.display = isBlitz ? 'flex' : 'none';
         document.getElementById('blitz-best-val').textContent = String(settings.blitzBest || 0);
         document.getElementById('btn-std-start').textContent = isBlitz ? 'Start 60s Blitz' : 'Start';
+        renderStdBestCard();
         showScreen('screen-standard-setup');
       }
 
@@ -5662,6 +6292,7 @@
               stdState.rangeId = btn.dataset.rval;
               const rObj = RANGE_OPTIONS.find(r => r.id === stdState.rangeId) || RANGE_OPTIONS[0];
               document.getElementById('std-range-label').textContent = rObj.short;
+              renderStdBestCard();
               closeSheet();
             });
           });
@@ -5702,6 +6333,7 @@
             btn.addEventListener('click', () => {
               stdState.questions = Number(btn.dataset.qval);
               document.getElementById('std-questions-label').textContent = `${stdState.questions} questions`;
+              renderStdBestCard();
               closeSheet();
             });
           });
@@ -5727,6 +6359,7 @@
             btn.addEventListener('click', () => {
               stdState.difficulty = btn.dataset.dval;
               document.getElementById('std-difficulty-label').textContent = stdState.difficulty;
+              renderStdBestCard();
               closeSheet();
             });
           });
@@ -5751,7 +6384,62 @@
         { id: '41-50', label: '41 - 50', min: 41, max: 50 }
       ];
 
+
+      function _getTablesBestMeta() {
+        const opLbl = tablesState.operation === 'div' ? 'Div' : (tablesState.operation === 'both' ? 'Mul+Div' : 'Mul');
+        const qLbl = tablesState.mode === 'time' ? `${tablesState.timeMin}m` : `${tablesState.questions}Q`;
+        const rArr = Array.from(tablesState.ranges || []).sort();
+        const rLbl = rArr.length ? rArr.join(',') : '-';
+        return { title: 'Multiplication Tables', diff: opLbl, qLbl, rLbl, isTimed: tablesState.mode === 'time' };
+      }
+      function _getSqrtBestMeta() {
+        const qLbl = sqrtState.mode === 'time' ? `${sqrtState.timeMin}m` : `${sqrtState.questions}Q`;
+        const rArr = Array.from(sqrtState.ranges || []).sort();
+        const rLbl = rArr.length ? rArr.join(',') : '-';
+        return { title: 'Square Root', diff: rLbl, qLbl, rLbl: '-', isTimed: sqrtState.mode === 'time' };
+      }
+      function _getExpBestMeta() {
+        const pArr = Array.from(expState.powers || []).sort((a, b) => a - b);
+        const pLbl = pArr.length ? pArr.map(p => 'x' + p).join('/') : 'x2';
+        const qLbl = expState.mode === 'time' ? `${expState.timeMin}m` : `${expState.questions}Q`;
+        const rArr = Array.from(expState.ranges || []).sort();
+        const rLbl = rArr.length ? rArr.join(',') : '-';
+        return { title: 'Exponents', diff: pLbl, qLbl, rLbl, isTimed: expState.mode === 'time' };
+      }
+      function renderSetupBestCardByMeta(cardId, pillId, bodyId, meta) {
+        const card = document.getElementById(cardId);
+        const pill = document.getElementById(pillId);
+        const body = document.getElementById(bodyId);
+        if (!card || !pill || !body || !meta) return;
+        const tag = [meta.diff, meta.qLbl, meta.rLbl !== '-' ? meta.rLbl : ''].filter(Boolean).join(' · ');
+        pill.textContent = tag;
+        const rec = (settings.sectionBests && settings.sectionBests[getSectionBestKey(meta.title, meta.diff, meta.qLbl, meta.rLbl)]) || null;
+        if (!rec) {
+          body.innerHTML = `<div class="atb-empty">No all-time best yet for ${meta.title} (${tag}) — finish a set to lock one in!</div>`;
+          return;
+        }
+        const spdTxt = rec.bestAvgSec > 0 ? `${Number(rec.bestAvgSec).toFixed(1)}s` : '—';
+        const timeTxt = rec.bestTimeSec > 0 ? formatTime(rec.bestTimeSec) : '—';
+        if (meta.isTimed) {
+          body.innerHTML = `
+            <div class="atb-metrics">
+              <div class="atb-metric"><div class="atb-val">${rec.bestSolved || 0}</div><div class="atb-lbl">Best Solved</div></div>
+              <div class="atb-metric"><div class="atb-val">${rec.bestAcc || 0}%</div><div class="atb-lbl">Best Acc.</div></div>
+              <div class="atb-metric"><div class="atb-val">${rec.bestCombo || 0}×</div><div class="atb-lbl">Combo</div></div>
+            </div>`;
+        } else {
+          body.innerHTML = `
+            <div class="atb-metrics" style="grid-template-columns:repeat(4,1fr);gap:6px;">
+              <div class="atb-metric"><div class="atb-val">${timeTxt}</div><div class="atb-lbl">Best Time</div></div>
+              <div class="atb-metric"><div class="atb-val">${rec.bestAcc || 0}%</div><div class="atb-lbl">Best Acc.</div></div>
+              <div class="atb-metric"><div class="atb-val">${spdTxt}</div><div class="atb-lbl">Speed/Q</div></div>
+              <div class="atb-metric"><div class="atb-val">${rec.bestCombo || 0}×</div><div class="atb-lbl">Combo</div></div>
+            </div>`;
+        }
+      }
+
       function renderTablesSetup() {
+        renderSetupBestCardByMeta('tables-best-card', 'tables-best-pill', 'tables-best-body', _getTablesBestMeta());
         const countEl = document.getElementById('tables-selected-count');
         countEl.textContent = `${tablesState.tables.size} selected`;
         countEl.classList.toggle('zero', tablesState.tables.size === 0);
@@ -5925,6 +6613,7 @@
       ];
 
       function renderSqrtSetup() {
+        renderSetupBestCardByMeta('sqrt-best-card', 'sqrt-best-pill', 'sqrt-best-body', _getSqrtBestMeta());
         const countEl = document.getElementById('sqrt-selected-count');
         countEl.textContent = `${sqrtState.ranges.size} selected`;
         countEl.classList.toggle('zero', sqrtState.ranges.size === 0);
@@ -6007,6 +6696,7 @@
       ];
 
       function renderExponentsSetup() {
+        renderSetupBestCardByMeta('exp-best-card', 'exp-best-pill', 'exp-best-body', _getExpBestMeta());
         const pCount = document.getElementById('exp-powers-count');
         pCount.textContent = `${expState.powers.size} selected`;
         pCount.classList.toggle('zero', expState.powers.size === 0);
@@ -6511,6 +7201,9 @@
         quiz.wrongMode = config.wrongMode || 'default';
         quiz.currentHadMistake = false;
         quiz.inputLocked = false;
+        quiz.difficulty = config.difficulty || 'Standard';
+        quiz.qLabel = config.qLabel || (config.mode === 'time' ? `${Math.round((config.timeMin || 1) * 60)}s` : `${config.totalQuestions || 10}Q`);
+        quiz.rangeLabel = config.rangeLabel || '-';
         quiz.returnScreen = config.returnScreen || 'screen-home';
 
         showScreen('screen-quiz');
@@ -6589,7 +7282,7 @@
           timerEl.style.display = 'block';
           timerEl.textContent = formatTime(quiz.elapsedSec);
           counterEl.textContent = `${Math.min(quiz.currentIndex + 1, quiz.totalQuestions)} / ${quiz.totalQuestions}`;
-          const pct = quiz.totalQuestions > 0 ? Math.min(100, (quiz.currentIndex / quiz.totalQuestions) * 100) : 0;
+          const pct = (quiz.currentIndex / quiz.totalQuestions) * 100;
           fillEl.style.width = `${pct}%`;
         }
       }
@@ -6600,7 +7293,10 @@
 
         let q = null;
         if (quiz.retryQueue && quiz.retryQueue.length > 0) {
-          const dueIdx = quiz.retryQueue.findIndex(r => r.dueAt <= quiz.currentIndex);
+          let dueIdx = quiz.retryQueue.findIndex(r => r.dueAt <= quiz.currentIndex);
+          if (dueIdx === -1 && quiz.mode === 'questions' && quiz.currentIndex >= quiz.totalQuestions - quiz.retryQueue.length) {
+            dueIdx = 0;
+          }
           if (dueIdx !== -1) q = quiz.retryQueue.splice(dueIdx, 1)[0].q;
         }
         if (!q) {
@@ -6709,7 +7405,7 @@
         } else if (showSubmit && !fullSubmit) {
           leftBottom = `<button class="key-btn" data-key="submit" style="background:var(--success);" aria-label="Submit">✓</button>`;
         }
-        const submitBar = fullSubmit
+        const submitBar = (fullSubmit || (showSubmit && extraKey))
           ? `<button class="quiz-submit-full" data-key="submit" aria-label="Submit">✓</button>`
           : '';
         return `
@@ -6771,6 +7467,7 @@
         playCorrectTone();
 
         setTimeout(() => {
+          if (!quiz.active) return;
           quiz.currentIndex++;
           if (quiz.mode === 'questions' && quiz.currentIndex >= quiz.totalQuestions) {
             finishWorkout();
@@ -6816,6 +7513,7 @@
           const delay = 2 + Math.floor(Math.random() * 3);
           quiz.retryQueue.push({ dueAt: quiz.currentIndex + delay, q: quiz.currentQ });
           setTimeout(() => {
+            if (!quiz.active) return;
             quiz.currentIndex++;
             quiz.totalQuestions++;
             if (quiz.currentIndex >= quiz.totalQuestions) finishWorkout();
@@ -6825,17 +7523,17 @@
         }
 
         if (quiz.wrongMode === 'move_on' && quiz.mode === 'questions') {
-          const penEl = document.getElementById('quiz-penalty-toast');
-          if (penEl) penEl.textContent = 'Moved on  •  Review answer at the end';
           setTimeout(() => {
+            if (!quiz.active) return;
             quiz.currentIndex++;
             if (quiz.currentIndex >= quiz.totalQuestions) finishWorkout();
             else loadNextQuestion();
-          }, 340);
+          }, 360);
           return;
         }
 
         setTimeout(() => {
+          if (!quiz.active) return;
           quiz.typed = '';
           ansEl.textContent = '';
           ansEl.classList.remove('wrong');
@@ -6896,6 +7594,7 @@
               numEl.classList.add('wrong');
               denEl.classList.add('wrong');
               setTimeout(() => {
+                if (!quiz.active) return;
                 quiz.fracNum = '';
                 quiz.fracDen = '';
                 numEl.textContent = '';
@@ -6921,6 +7620,11 @@
             }
           }
           quiz.typed = quiz.fracDen ? `${quiz.fracNum}/${quiz.fracDen}` : quiz.fracNum;
+          if (settings.autoConfirm && quiz.fracNum && quiz.fracDen && quiz.typed === target) {
+            numEl.classList.add('correct');
+            denEl.classList.add('correct');
+            triggerCorrectAnswer(ansEl);
+          }
           return;
         }
 
@@ -6959,9 +7663,7 @@
       function finishWorkout() {
         quiz.active = false;
         clearAllTimers();
-        let _battleHandled = false;
-        try {
-        try { playCompleteTone(); } catch (_) {}
+        playCompleteTone();
 
         if (quiz.isDaily) {
           adaptDailyOpLevels(quiz.roundLog);
@@ -6981,27 +7683,28 @@
 
         const top3Card = document.getElementById('res-top3-card');
         const top3Row = document.getElementById('res-top3-row');
-        if (top3Card && top3Row) {
-          if (quiz.mode === 'questions' && quiz.correctCount > 0) {
-            if (!settings.bestTimes) settings.bestTimes = {};
-            const modeKey = `${quiz.title}:${quiz.totalQuestions}`;
-            const arr = settings.bestTimes[modeKey] || [];
-            arr.push({ sec: quiz.elapsedSec, acc: accuracy, date: new Date().toLocaleDateString(undefined, { month: 'short', day: 'numeric' }) });
-            arr.sort((a, b) => (b.acc - a.acc) || (a.sec - b.sec));
-            settings.bestTimes[modeKey] = arr.slice(0, 3);
-            saveSettings();
-            const top3ModeEl = document.getElementById('res-top3-mode');
-            if (top3ModeEl) top3ModeEl.textContent = quiz.title;
-            top3Row.innerHTML = settings.bestTimes[modeKey].map((t, idx) => `
-              <div class="top3-pill ${idx === 0 ? 'gold' : ''}">
-                <div class="top3-rank">#${idx + 1} · ${t.acc}%</div>
-                <div class="top3-val">${t.sec}s</div>
-              </div>
-            `).join('');
-            top3Card.style.display = 'block';
-          } else {
-            top3Card.style.display = 'none';
-          }
+        if (quiz.mode === 'questions' && quiz.correctCount > 0) {
+          if (!settings.bestTimes) settings.bestTimes = {};
+          const modeKey = getSectionBestKey(quiz.title, quiz.difficulty || 'Standard', quiz.qLabel, quiz.rangeLabel);
+          const arr = settings.bestTimes[modeKey] || [];
+          arr.push({ sec: quiz.elapsedSec, acc: accuracy, date: new Date().toLocaleDateString(undefined, { month: 'short', day: 'numeric' }) });
+          arr.sort((a, b) => (b.acc - a.acc) || (a.sec - b.sec));
+          settings.bestTimes[modeKey] = arr.slice(0, 3);
+          saveSettings();
+          const _tagParts = [quiz.title];
+          if (quiz.difficulty && quiz.difficulty !== 'Standard') _tagParts.push(quiz.difficulty);
+          if (quiz.qLabel && quiz.qLabel !== 'Std') _tagParts.push(quiz.qLabel);
+          if (quiz.rangeLabel && quiz.rangeLabel !== '-') _tagParts.push(quiz.rangeLabel);
+          document.getElementById('res-top3-mode').textContent = _tagParts.join(' · ');
+          top3Row.innerHTML = settings.bestTimes[modeKey].map((t, idx) => `
+            <div class="top3-pill ${idx === 0 ? 'gold' : ''}">
+              <div class="top3-rank">#${idx + 1} · ${t.acc}%</div>
+              <div class="top3-val">${t.sec}s</div>
+            </div>
+          `).join('');
+          top3Card.style.display = 'block';
+        } else {
+          top3Card.style.display = 'none';
         }
 
         let isNewBest = false;
@@ -7010,10 +7713,45 @@
           settings.totalWorkouts += 1;
           if (quiz.title === 'Blitz 60s' && quiz.correctCount > settings.blitzBest) {
             settings.blitzBest = quiz.correctCount;
+          }
+          if (accuracy > settings.bestAccuracy) {
+            settings.bestAccuracy = accuracy;
+          }
+          if (!settings.sectionBests || typeof settings.sectionBests !== 'object') settings.sectionBests = {};
+          const sbDiff = quiz.difficulty || 'Standard';
+          const sbQ = quiz.qLabel || `${quiz.totalQuestions || 10}Q`;
+          const sbR = quiz.rangeLabel || '-';
+          const sbKey = getSectionBestKey(quiz.title, sbDiff, sbQ, sbR);
+          const prevB = settings.sectionBests[sbKey];
+          const avgNum = Number(avgSec) || 0;
+          const timeNum = Number(quiz.elapsedSec) || 0;
+          if (!prevB) {
             isNewBest = true;
-          } else if (accuracy >= settings.bestAccuracy && accuracy >= 80) {
-            isNewBest = accuracy > settings.bestAccuracy || accuracy === 100;
-            settings.bestAccuracy = Math.max(settings.bestAccuracy, accuracy);
+            settings.sectionBests[sbKey] = {
+              section: quiz.title,
+              difficulty: sbDiff,
+              qLabel: sbQ,
+              rangeLabel: sbR,
+              bestAcc: accuracy,
+              bestAvgSec: avgNum,
+              bestTimeSec: timeNum,
+              bestSolved: quiz.correctCount,
+              bestCombo: quiz.bestCombo,
+              runs: 1,
+              updatedAt: Date.now()
+            };
+          } else {
+            const beatBlitz = quiz.title === 'Blitz 60s' && quiz.correctCount > (prevB.bestSolved || 0);
+            const beatAcc = accuracy > (prevB.bestAcc || 0);
+            const beatTime = accuracy >= (prevB.bestAcc || 0) && timeNum > 0 && (!(prevB.bestTimeSec > 0) || timeNum < prevB.bestTimeSec);
+            if (beatBlitz || beatAcc || beatTime) isNewBest = true;
+            prevB.bestAcc = Math.max(prevB.bestAcc || 0, accuracy);
+            if (avgNum > 0 && (!(prevB.bestAvgSec > 0) || avgNum < prevB.bestAvgSec)) prevB.bestAvgSec = avgNum;
+            if (timeNum > 0 && (!(prevB.bestTimeSec > 0) || timeNum < prevB.bestTimeSec)) prevB.bestTimeSec = timeNum;
+            prevB.bestSolved = Math.max(prevB.bestSolved || 0, quiz.correctCount);
+            prevB.bestCombo = Math.max(prevB.bestCombo || 0, quiz.bestCombo);
+            prevB.runs = (prevB.runs || 0) + 1;
+            prevB.updatedAt = Date.now();
           }
           settings.history.unshift({
             title: quiz.title,
@@ -7033,7 +7771,11 @@
           setTimeout(launchConfetti, 120);
         }
 
-        document.getElementById('res-mode-name').textContent = quiz.title;
+        const _resParts = [quiz.title];
+        if (quiz.difficulty && quiz.difficulty !== 'Standard') _resParts.push(quiz.difficulty);
+        if (quiz.qLabel && quiz.qLabel !== 'Std') _resParts.push(quiz.qLabel);
+        if (quiz.rangeLabel && quiz.rangeLabel !== '-') _resParts.push(quiz.rangeLabel);
+        document.getElementById('res-mode-name').textContent = _resParts.join(' · ');
         document.getElementById('res-accuracy').textContent = `${accuracy}%`;
         document.getElementById('res-subtitle').textContent =
           accuracy >= 95 ? 'Outstanding accuracy!' :
@@ -7081,6 +7823,60 @@
         document.getElementById('res-time').textContent = formatTime(quiz.elapsedSec);
         document.getElementById('res-speed').textContent = `${avgSec}s`;
 
+        const lastCard = document.getElementById('res-last-card');
+        const lastGrid = document.getElementById('res-last-grid');
+        const lastDelta = document.getElementById('res-last-delta');
+        if (lastCard && lastGrid && lastDelta) {
+          if (!settings.lastRuns || typeof settings.lastRuns !== 'object') settings.lastRuns = {};
+          const lrKey = getSectionBestKey(quiz.title, quiz.difficulty || 'Standard', quiz.qLabel, quiz.rangeLabel);
+          const prevRun = settings.lastRuns[lrKey];
+          if (prevRun && quiz.correctCount > 0) {
+            const diffSec = quiz.elapsedSec - (Number(prevRun.elapsedSec) || 0);
+            const diffAcc = accuracy - (Number(prevRun.accuracy) || 0);
+            let deltaTxt = 'Same pace';
+            let deltaCls = 'same';
+            if (quiz.title === 'Blitz 60s') {
+              const dS = quiz.correctCount - (Number(prevRun.solved) || 0);
+              if (dS > 0) { deltaTxt = `▲ +${dS} more solved`; deltaCls = ''; }
+              else if (dS < 0) { deltaTxt = `▼ ${dS} solved`; deltaCls = 'slower'; }
+            } else if (diffSec < 0) {
+              deltaTxt = `⚡ ${Math.abs(diffSec)}s faster`;
+              deltaCls = '';
+            } else if (diffSec > 0) {
+              deltaTxt = `+${diffSec}s slower`;
+              deltaCls = 'slower';
+            } else if (diffAcc > 0) {
+              deltaTxt = `▲ +${diffAcc}% acc`;
+              deltaCls = '';
+            } else if (diffAcc < 0) {
+              deltaTxt = `▼ ${diffAcc}% acc`;
+              deltaCls = 'slower';
+            }
+            lastDelta.textContent = deltaTxt;
+            lastDelta.className = 'res-delta-pill' + (deltaCls ? ' ' + deltaCls : '');
+            lastGrid.innerHTML = `
+              <div class="res-last-cell"><div class="res-last-val">${formatTime(Number(prevRun.elapsedSec) || 0)}</div><div class="res-last-lbl">Time</div></div>
+              <div class="res-last-cell"><div class="res-last-val">${Number(prevRun.accuracy) || 0}%</div><div class="res-last-lbl">Acc.</div></div>
+              <div class="res-last-cell"><div class="res-last-val">${Number(prevRun.avgSec || 0).toFixed(1)}s</div><div class="res-last-lbl">Speed</div></div>
+              <div class="res-last-cell"><div class="res-last-val">${Number(prevRun.combo) || 0}×</div><div class="res-last-lbl">Combo</div></div>
+            `;
+            lastCard.style.display = 'block';
+          } else {
+            lastCard.style.display = 'none';
+          }
+          if (quiz.correctCount > 0) {
+            settings.lastRuns[lrKey] = {
+              elapsedSec: quiz.elapsedSec,
+              accuracy,
+              avgSec: Number(avgSec) || 0,
+              solved: quiz.correctCount,
+              combo: quiz.bestCombo,
+              updatedAt: Date.now()
+            };
+            saveSettings();
+          }
+        }
+
         const mSec = document.getElementById('res-mistakes-section');
         const mList = document.getElementById('res-mistakes-list');
         const mBtn = document.getElementById('btn-res-mistakes');
@@ -7100,14 +7896,9 @@
         }
 
         if (typeof _battleOnMatchFinish === 'function' && _battleOnMatchFinish(accuracy)) {
-          _battleHandled = true;
           return;
         }
-        } catch (err) {
-          console.error('finishWorkout error:', err);
-        } finally {
-          if (!_battleHandled) showScreen('screen-results');
-        }
+        showScreen('screen-results');
       }
 
       // ==================== REFERENCE MODALS (BOOK ICON) ====================
@@ -7376,7 +8167,17 @@
         }).join('');
       }
 
+      document.getElementById('stats-bests-filters')?.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-atbf]');
+        if (!btn) return;
+        _statsBestFilter = btn.dataset.atbf || 'All';
+        document.querySelectorAll('#stats-bests-filters [data-atbf]').forEach(b => {
+          b.classList.toggle('active', b.dataset.atbf === _statsBestFilter);
+        });
+        renderSectionBestsList();
+      });
       function renderStatsScreen() {
+        renderSectionBestsList();
         renderBattleHistoryList();
         const list = document.getElementById('stats-history-list');
         const h = settings.history || [];
@@ -7836,6 +8637,43 @@
         Italiano: { settings: 'Impostazioni', game: 'Gioco', sounds: 'Suoni', keypad: 'Tastierino', reminders: 'Promemoria', appearance: 'Aspetto', theme: 'Tema', language: 'Lingua', daily: 'Allenamento quotidiano', start: 'Inizia' }
       };
 
+      const TEXT_SCALES = [
+        { val: 0.9, name: 'Small (90%)' },
+        { val: 1, name: 'Normal (100%)' },
+        { val: 1.12, name: 'Large (112%)' },
+        { val: 1.25, name: 'Extra Large (125%)' }
+      ];
+      function applyTextScale() {
+        const s = (typeof settings.textScale === 'number' && settings.textScale >= 0.85 && settings.textScale <= 1.35) ? settings.textScale : 1;
+        document.documentElement.style.setProperty('--mw-text-scale', String(s));
+      }
+      function openTextScaleSheet() {
+        const cur = Number(settings.textScale) || 1;
+        openSheet(`
+          <h3 class="sheet-title">Text size</h3>
+          <div class="sheet-body">
+            <div class="difficulty-list">
+              ${TEXT_SCALES.map(ts => `
+                <button class="difficulty-row ${Math.abs(cur - ts.val) < 0.01 ? 'selected' : ''}" data-ts-pick="${ts.val}">
+                  <span style="font-size:${Math.round(15 * ts.val)}px;font-weight:700;">${ts.name}</span>
+                  <span class="radio-circle">${Math.abs(cur - ts.val) < 0.01 ? '✓' : ''}</span>
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        `, (sheetEl) => {
+          sheetEl.querySelectorAll('[data-ts-pick]').forEach(btn => {
+            btn.addEventListener('click', () => {
+              settings.textScale = parseFloat(btn.dataset.tsPick) || 1;
+              saveSettings();
+              applyTextScale();
+              renderSettingsScreen();
+              closeSheet();
+            });
+          });
+        });
+      }
+
       function applyTheme() {
         if (settings.theme === 'default') document.documentElement.removeAttribute('data-theme');
         else document.documentElement.setAttribute('data-theme', settings.theme);
@@ -7871,6 +8709,9 @@
 
         const tObj = THEMES.find(x => x.id === settings.theme) || THEMES[0];
         document.getElementById('settings-theme-val').textContent = tObj.name;
+        const tsObj = TEXT_SCALES.find(x => Math.abs((Number(settings.textScale) || 1) - x.val) < 0.01) || TEXT_SCALES[1];
+        const tsEl = document.getElementById('settings-textscale-val');
+        if (tsEl) tsEl.textContent = tsObj.name;
         document.getElementById('settings-lang-val').textContent = settings.language;
         document.getElementById('settings-streak-sub').textContent = `${settings.streak} day${settings.streak === 1 ? '' : 's'} active`;
       }
@@ -8004,6 +8845,7 @@
               settings.theme = btn.dataset.themePick;
               saveSettings();
               applyTheme();
+      applyTextScale();
               renderSettingsScreen();
               closeSheet();
             });
@@ -8148,6 +8990,7 @@
       });
 
       document.getElementById('btn-settings-theme').addEventListener('click', openThemeSheet);
+      document.getElementById('btn-settings-textscale')?.addEventListener('click', openTextScaleSheet);
       document.getElementById('btn-settings-language').addEventListener('click', openLanguageModal);
 
       document.getElementById('btn-lang-cancel').addEventListener('click', () => {
@@ -8219,6 +9062,7 @@
         });
         launchWorkout({
           title: 'Daily Workout',
+          difficulty: 'Adaptive',
           mode: 'questions',
           isDaily: true,
           totalQuestions: 12,
@@ -8243,24 +9087,16 @@
           <h3 class="sheet-title">If you answer wrong</h3>
           <div class="sheet-body">
             <button class="wrong-mode-card ${stdState.wrongMode === 'retry' ? 'selected' : ''}" data-wm="retry">
-              <div class="wmc-body">
-                <div class="wmc-head">
-                  <span class="wmc-ico" aria-hidden="true">↻</span>
-                  <span class="wmc-title">Retry</span>
-                  <span class="wmc-tag">+3s · Repeats</span>
-                </div>
-                <div class="wmc-desc">Shows the right answer right away and brings the question back later. Adds +3s penalty per mistake.</div>
+              <div>
+                <div class="wmc-title">Retry</div>
+                <div class="wmc-desc">Wrong? See the right answer, and the question comes back later. Each mistake adds +3s to your time.</div>
               </div>
               <span class="radio-circle">${stdState.wrongMode === 'retry' ? '✓' : ''}</span>
             </button>
             <button class="wrong-mode-card ${stdState.wrongMode === 'move_on' ? 'selected' : ''}" data-wm="move_on">
-              <div class="wmc-body">
-                <div class="wmc-head">
-                  <span class="wmc-ico" aria-hidden="true">⏭</span>
-                  <span class="wmc-title">Move on</span>
-                  <span class="wmc-tag">Exam speed · No repeat</span>
-                </div>
-                <div class="wmc-desc">Moves straight to the next question with zero delay. Review all wrong answers &amp; solutions at the end.</div>
+              <div>
+                <div class="wmc-title">Move on</div>
+                <div class="wmc-desc">Go straight to the next question. See the right answers at the end. Score: correct answers first, then time.</div>
               </div>
               <span class="radio-circle">${stdState.wrongMode === 'move_on' ? '✓' : ''}</span>
             </button>
@@ -8269,12 +9105,7 @@
           root.querySelectorAll('[data-wm]').forEach(btn => {
             btn.addEventListener('click', () => {
               stdState.wrongMode = btn.dataset.wm;
-              settings.wrongMode = stdState.wrongMode;
-              saveSettings();
-              const isMoveOn = stdState.wrongMode === 'move_on';
-              const wmBtn = document.getElementById('btn-std-wrongmode');
-              if (wmBtn) wmBtn.classList.toggle('wm-moveon-active', isMoveOn);
-              document.getElementById('std-wrongmode-label').textContent = isMoveOn ? 'Wrong: Move on' : 'Wrong: Retry';
+              document.getElementById('std-wrongmode-label').textContent = stdState.wrongMode === 'move_on' ? 'Move on' : 'Retry';
               closeSheet();
             });
           });
@@ -8329,11 +9160,14 @@
           ]
         },
         tricks: [
-          { title: 'Sevenths Cycle (142857)', body: 'Every 7th uses the same digits 142857 in a loop — start at the nth smallest digit.', ex: '1/7 = 14.29%  •  2/7 = 28.57%  •  3/7 = 42.86%' },
-          { title: 'Ninths & Elevenths', body: 'For n/9 multiply n by 11.11%. For n/11 multiply n by 9.09%.', ex: '4/9 = 44.44%  •  7/11 = 63.64%' },
-          { title: 'Complement Shortcut (1 − x)', body: 'When numerator is close to denominator, subtract the small remainder from 100%.', ex: '14/15 = 100% − 6.67% = 93.33%' },
-          { title: 'Percent Symmetry', body: 'a% of b is always identical to b% of a — flip whenever the reverse is easier.', ex: '16% of 25 = 25% of 16 = 4' },
-          { title: '10% / 5% / 1% Breakdown', body: 'Split tricky percents into 10% (÷10), 5% (half of 10%), and 1% (÷100).', ex: '15% of 240 = 24 + 12 = 36' }
+          { badge: '50%', title: 'Take half', ex: '50% of 80 = 40' },
+          { badge: '25%', title: 'Divide by 4', ex: '25% of 80 = 20' },
+          { badge: '10%', title: 'Divide by 10', ex: '10% of 80 = 8' },
+          { badge: '5%', title: 'Half of 10%', ex: '5% of 80 = 4' },
+          { badge: '1%', title: 'Divide by 100', ex: '1% of 80 = 0.8' },
+          { badge: '75%', title: '50% + 25%', ex: '75% of 80 = 60' },
+          { badge: 'a ⇄ b', title: 'Swap: a% of b = b% of a', ex: '8% of 25 = 25% of 8 = 2' },
+          { badge: '?%', title: 'Part ÷ whole × 100', ex: '45 of 180 → 25%' }
         ]
       };
 
@@ -8346,13 +9180,19 @@
         const container = document.getElementById('cheat-table-content');
         if (!container) return;
         if (_activeCheatTab === 'tricks') {
-          container.innerHTML = CHEAT_TABLE_TABS.tricks.map(t => `
-            <div class="cheat-trick-card">
-              <div class="cheat-trick-title">${t.title}</div>
-              <div class="cheat-trick-body">${t.body}</div>
-              <div class="cheat-trick-ex">${t.ex}</div>
+          container.innerHTML = `
+            <div class="cheat-table-card">
+              ${CHEAT_TABLE_TABS.tricks.map(t => `
+                <div class="cheat-trick-row">
+                  <div class="cheat-trick-badge">${t.badge}</div>
+                  <div class="cheat-trick-info">
+                    <div class="cheat-trick-rule">${t.title}</div>
+                    <div class="cheat-trick-sample">${t.ex}</div>
+                  </div>
+                </div>
+              `).join('')}
             </div>
-          `).join('');
+          `;
           return;
         }
         const tab = CHEAT_TABLE_TABS[_activeCheatTab];
@@ -8400,6 +9240,7 @@
         if (meta.isBlitz) {
           launchWorkout({
             title: 'Blitz 60s',
+            difficulty: stdState.difficulty,
             mode: 'time',
             timeMin: 1,
             generator: () => generateSingleOpQuestion(pick(meta.ops), stdState.difficulty),
@@ -8409,9 +9250,12 @@
         }
         launchWorkout({
           title: meta.title,
+          difficulty: stdState.difficulty,
+          qLabel: `${stdState.questions}Q`,
+          rangeLabel: BASIC_RANGE_MODES.has(stdState.mode) ? formatBestRangeShort(stdState.rangeId) : '-',
           mode: 'questions',
           totalQuestions: stdState.questions,
-          wrongMode: stdState.wrongMode || 'retry',
+          wrongMode: PCT_FRAC_MODES.has(stdState.mode) ? stdState.wrongMode : 'default',
           generator: () => generateSingleOpQuestion(pick(meta.ops), stdState.difficulty, customRange),
           returnScreen: 'screen-standard-setup'
         });
@@ -8486,8 +9330,12 @@
           }
         }
 
+        const _tMeta = _getTablesBestMeta();
         launchWorkout({
           title: 'Multiplication Tables',
+          difficulty: _tMeta.diff,
+          qLabel: _tMeta.qLbl,
+          rangeLabel: _tMeta.rLbl,
           mode: tablesState.mode,
           totalQuestions: totalQ,
           timeMin: tablesState.timeMin,
@@ -8530,8 +9378,12 @@
         const pool = sqrtState.mode === 'questions' && sqrtState.questions === 'All'
           ? shuffle(roots).map(n => ({ html: `√${n * n}`, plain: `√${n * n}`, answer: String(n) }))
           : [];
+        const _sMeta = _getSqrtBestMeta();
         launchWorkout({
           title: 'Square Root',
+          difficulty: _sMeta.diff,
+          qLabel: _sMeta.qLbl,
+          rangeLabel: _sMeta.rLbl,
           mode: sqrtState.mode,
           totalQuestions: sqrtState.questions === 'All' ? pool.length : Number(sqrtState.questions),
           timeMin: sqrtState.timeMin,
@@ -8583,8 +9435,12 @@
           if (_expDeck.length === 0) _expDeck = shuffle(allItems);
           return _expDeck.pop();
         };
+        const _eMeta = _getExpBestMeta();
         launchWorkout({
           title: 'Exponents',
+          difficulty: _eMeta.diff,
+          qLabel: _eMeta.qLbl,
+          rangeLabel: _eMeta.rLbl,
           mode: expState.mode,
           totalQuestions: expState.questions === 'All' ? pool.length : Number(expState.questions),
           timeMin: expState.timeMin,
@@ -8651,7 +9507,7 @@
       });
 
       document.getElementById('quiz-keypad').addEventListener('click', (e) => {
-        const btn = e.target.closest('.key-btn');
+        const btn = e.target.closest('.key-btn, .quiz-submit-full');
         if (!btn) return;
         handleKeyInput(btn.dataset.key);
       });
@@ -8665,7 +9521,7 @@
         try {
           const kp = document.getElementById('quiz-keypad');
           if (!kp) return;
-          const btn = kp.querySelector(`.key-btn[data-key="${CSS.escape(keyVal)}"]`);
+          const btn = kp.querySelector(`[data-key="${CSS.escape(keyVal)}"]`);
           if (!btn) return;
           btn.classList.add('kb-active');
           clearTimeout(btn._kbTm);
@@ -8795,10 +9651,13 @@
       applyLanguage();
       renderDailyCard();
       setupPWAManifest();
-      {
+      setTimeout(() => {
         const sp = document.getElementById('splash-screen');
-        if (sp) sp.remove();
-      }
+        if (sp) {
+          sp.classList.add('hide');
+          setTimeout(() => { sp.style.display = 'none'; }, 340);
+        }
+      }, 480);
 
 
       // ==================== 1v1 & GROUP BATTLE ENGINE (FIRESTORE REALTIME) ====================
@@ -8950,20 +9809,30 @@
         else { box.textContent = ''; box.classList.remove('show'); }
       }
 
-      function _battleGenQuestions(topic, diff, count) {
-        const diffMap = { easy: 'Easy', medium: 'Medium', hard: 'Hard' };
+      function _battleGenQuestions(topic, diff, count, customOps, expPowers) {
+        const diffMap = {
+          easy: 'Easy',
+          medium: 'Medium',
+          hard: 'Hard',
+          challenging: 'Challenging',
+          expert: 'Expert'
+        };
         const normDiff = diffMap[String(diff || 'medium').toLowerCase()] || 'Medium';
         const topicMap = {
-          mixed: ['add', 'sub', 'mul', 'div', 'exp', 'sqrt', 'pct_of_num'],
+          mixed: ['add', 'sub', 'mul', 'div', 'exp', 'sqrt', 'cbrt', 'pct_of_num', 'frac_to_pct', 'pct_to_frac'],
           addsub: ['add', 'sub'],
           muldiv: ['mul', 'div'],
           powers: ['exp', 'sqrt', 'cbrt'],
           percent: ['pct_of_num', 'frac_to_pct', 'pct_to_frac']
         };
-        const ops = topicMap[topic] || topicMap.mixed;
+        const validOps = new Set(topicMap.mixed);
+        let ops = topicMap[topic] || topicMap.mixed;
+        if (topic === 'custom' && Array.isArray(customOps)) {
+          const filtered = customOps.filter(o => validOps.has(o));
+          if (filtered.length > 0) ops = filtered;
+        }
         const list = [];
         const seen = new Set();
-        // Build balanced op sequence then shuffle so topics feel natural & unpredictable
         const opSeq = [];
         for (let i = 0; i < count; i++) opSeq.push(ops[i % ops.length]);
         for (let i = opSeq.length - 1; i > 0; i--) {
@@ -8973,22 +9842,44 @@
         for (let i = 0; i < count; i++) {
           const op = opSeq[i];
           let q = null;
-          for (let attempt = 0; attempt < 8; attempt++) {
-            const cand = generateSingleOpQuestion(op, normDiff);
-            if (cand && cand.plain && !seen.has(cand.plain)) {
+          const validExpP = (Array.isArray(expPowers) ? expPowers.map(Number).filter(p => p === 2 || p === 3 || p === 4) : []);
+          for (let attempt = 0; attempt < 12; attempt++) {
+            let cand;
+            if (op === 'exp' && validExpP.length > 0) {
+              const p = pick(validExpP);
+              const s = diffScale(normDiff);
+              const maxBase = p === 4 ? Math.min(s.exp[1], 10) : (p === 3 ? Math.min(s.exp[1], 12) : s.exp[1]);
+              const base = randInt(Math.max(2, s.exp[0]), Math.max(2, maxBase));
+              cand = { op: 'exp', html: `${base}<sup>${p}</sup>`, plain: `${base}^${p}`, answer: String(Math.pow(base, p)) };
+            } else {
+              cand = generateSingleOpQuestion(op, normDiff);
+            }
+            if (!cand) continue;
+            const k = (typeof questionKey === 'function' ? questionKey(cand) : '') || cand.plain || '';
+            if (k && !seen.has(k)) {
               q = cand;
-              seen.add(cand.plain);
+              seen.add(k);
               break;
             }
             q = cand;
           }
-          list.push({
+          const item = {
+            op: String((q && q.op) || op),
             html: String((q && (q.html || q.plain)) || ''),
             plain: String((q && q.plain) || ''),
             answer: String((q && q.answer) || ''),
             extraKey: String((q && q.extraKey) || ''),
-            hint: String((q && q.hint) || '')
-          });
+            hint: String((q && q.hint) || ''),
+            topHint: String((q && q.topHint) || ''),
+            suffix: String((q && q.suffix) || ''),
+            isTwoBoxFrac: !!(q && q.isTwoBoxFrac),
+            requiresSubmit: !!(q && q.requiresSubmit),
+            isPctFrac: !!(q && q.isPctFrac)
+          };
+          if (q && typeof q.numericAnswer === 'number' && !Number.isNaN(q.numericAnswer)) {
+            item.numericAnswer = q.numericAnswer;
+          }
+          list.push(item);
         }
         return list;
       }
@@ -9214,14 +10105,16 @@
           document.getElementById('battle-room-badge').textContent = rd.mode === '1v1' ? '⚔️ 1v1 BATTLE ROOM' : '🏆 GROUP BATTLE ROOM';
           document.getElementById('battle-room-code-display').textContent = code;
           document.getElementById('battle-player-count').textContent = `${players.length} / ${maxP}`;
-          document.getElementById('battle-room-meta').textContent = `${rd.count || 10} Questions · ${String(rd.topic || 'mixed').toUpperCase()} · ${String(rd.diff || 'medium').toUpperCase()}`;
+          const topicLbl = (rd.topic === 'custom' && Array.isArray(rd.customOps) && rd.customOps.length) ? `CUSTOM (${rd.customOps.length})` : String(rd.topic || 'mixed').toUpperCase();
+          document.getElementById('battle-room-meta').textContent = `${rd.count || 10} Questions · ${topicLbl} · ${String(rd.diff || 'medium').toUpperCase()}`;
+          if (typeof _mwRenderFriendsUI === 'function') _mwRenderFriendsUI();
           document.getElementById('battle-players-list').innerHTML = players.map(p => `
             <div class="battle-player-row">
               <div class="battle-player-left">
                 <span class="battle-av">${p.avatar || '🎯'}</span>
                 <div><div style="font-size:14px;font-weight:700;">${_battleEsc(p.name)}${p.id === me.id ? ' (You)' : ''}</div>${p.playerId ? `<span class="battle-pid-pill">${_battleEsc(p.playerId)}</span>` : ''}</div>
               </div>
-              ${p.id === rd.hostId ? '<span class="battle-host-tag">HOST</span>' : '<span style="font-size:11px;font-weight:700;color:var(--success);">Ready</span>'}
+              <div style="display:flex;align-items:center;gap:6px;">${p.id !== me.id && p.playerId && !_mwIsFriend(p.playerId) ? `<button type="button" class="friend-add-mini" data-quick-add-pid="${_battleEsc(p.playerId)}" data-quick-add-name="${_battleEsc(p.name)}" data-quick-add-av="${_battleEsc(p.avatar || '🎯')}">+ Friend</button>` : ''}${p.id === rd.hostId ? '<span class="battle-host-tag">HOST</span>' : '<span style="font-size:11px;font-weight:700;color:var(--success);">Ready</span>'}</div>
             </div>
           `).join('');
 
@@ -9288,8 +10181,10 @@
             battleState.roundId = rd.roundId;
             battleState.inMatch = true;
             battleState.startedAt = Date.now();
+            const bDiffLabel = rd.diff ? (String(rd.diff)[0].toUpperCase() + String(rd.diff).slice(1).toLowerCase()) : 'Medium';
             launchWorkout({
               title: rd.mode === '1v1' ? '1v1 Battle' : 'Group Battle',
+              difficulty: bDiffLabel,
               mode: 'questions',
               totalQuestions: rd.questions.length,
               pool: rd.questions,
@@ -9375,8 +10270,94 @@
         });
       }
       _wireBattleChips('bchips-type', 'data-btype', v => { battleState.mode = v; });
-      _wireBattleChips('bchips-topic', 'data-btopic', v => { battleState.topic = v; });
-      _wireBattleChips('bchips-count', 'data-bcount', v => { battleState.count = parseInt(v, 10) || 10; });
+      battleState.customOps = ['add', 'sub', 'mul', 'div'];
+      _wireBattleChips('bchips-topic', 'data-btopic', v => {
+        battleState.topic = v;
+        const wrap = document.getElementById('battle-custom-ops-wrap');
+        if (wrap) wrap.style.display = (v === 'custom') ? 'block' : 'none';
+        if (typeof _syncExpPowersVisibility === 'function') _syncExpPowersVisibility();
+      });
+      function _syncCustomOpsUI() {
+        const set = new Set(battleState.customOps || []);
+        document.querySelectorAll('#bchips-custom-ops [data-bop]').forEach(b => {
+          b.classList.toggle('active', set.has(b.dataset.bop));
+        });
+        if (typeof _syncExpPowersVisibility === 'function') _syncExpPowersVisibility();
+      }
+      document.getElementById('bchips-custom-ops')?.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-bop]');
+        if (!btn) return;
+        const op = btn.dataset.bop;
+        const cur = Array.isArray(battleState.customOps) ? [...battleState.customOps] : ['add'];
+        const idx = cur.indexOf(op);
+        if (idx >= 0) {
+          if (cur.length <= 1) { showToast('Keep at least 1 topic selected'); return; }
+          cur.splice(idx, 1);
+        } else {
+          cur.push(op);
+        }
+        battleState.customOps = cur;
+        _syncCustomOpsUI();
+      });
+      document.getElementById('btn-bops-all')?.addEventListener('click', () => {
+        battleState.customOps = ['add', 'sub', 'mul', 'div', 'exp', 'sqrt', 'cbrt', 'frac_to_pct', 'pct_to_frac', 'pct_of_num'];
+        _syncCustomOpsUI();
+      });
+      document.getElementById('btn-bops-clear')?.addEventListener('click', () => {
+        battleState.customOps = ['add', 'sub', 'mul', 'div'];
+        _syncCustomOpsUI();
+      });
+      battleState.expPowers = [2, 3];
+      battleState.isCustomCount = false;
+
+      function _syncExpPowersVisibility() {
+        const wrap = document.getElementById('battle-exp-powers-wrap');
+        if (!wrap) return;
+        const t = battleState.topic || 'mixed';
+        const show = (t === 'mixed' || t === 'powers' || (t === 'custom' && Array.isArray(battleState.customOps) && battleState.customOps.includes('exp')));
+        wrap.style.display = show ? 'block' : 'none';
+      }
+      _syncExpPowersVisibility();
+
+      document.getElementById('bchips-exp-powers')?.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-bexp]');
+        if (!btn) return;
+        const p = parseInt(btn.dataset.bexp, 10);
+        const cur = Array.isArray(battleState.expPowers) ? [...battleState.expPowers] : [2];
+        const idx = cur.indexOf(p);
+        if (idx >= 0) {
+          if (cur.length <= 1) { showToast('Keep at least 1 exponent selected'); return; }
+          cur.splice(idx, 1);
+        } else {
+          cur.push(p);
+          cur.sort((a, b) => a - b);
+        }
+        battleState.expPowers = cur;
+        document.querySelectorAll('#bchips-exp-powers [data-bexp]').forEach(b => {
+          b.classList.toggle('active', cur.includes(parseInt(b.dataset.bexp, 10)));
+        });
+      });
+
+      _wireBattleChips('bchips-count', 'data-bcount', v => {
+        const cWrap = document.getElementById('battle-custom-count-wrap');
+        if (v === 'custom') {
+          battleState.isCustomCount = true;
+          if (cWrap) cWrap.style.display = 'block';
+          const inp = document.getElementById('battle-custom-count-inp');
+          const n = parseInt(inp ? inp.value : '25', 10);
+          battleState.count = Math.min(100, Math.max(5, Number.isNaN(n) ? 25 : n));
+        } else {
+          battleState.isCustomCount = false;
+          if (cWrap) cWrap.style.display = 'none';
+          battleState.count = parseInt(v, 10) || 10;
+        }
+      });
+
+      document.getElementById('battle-custom-count-inp')?.addEventListener('input', (e) => {
+        if (!battleState.isCustomCount) return;
+        const n = parseInt(e.target.value, 10);
+        if (!Number.isNaN(n)) battleState.count = Math.min(100, Math.max(5, n));
+      });
       _wireBattleChips('bchips-diff', 'data-bdiff', v => { battleState.diff = v; });
 
       document.getElementById('btn-create-battle-room').addEventListener('click', async () => {
@@ -9396,7 +10377,15 @@
             code,
             mode: battleState.mode,
             topic: battleState.topic,
-            count: battleState.count,
+            customOps: battleState.topic === 'custom' ? (battleState.customOps || ['add', 'sub', 'mul', 'div']) : [],
+            count: (() => {
+              if (battleState.isCustomCount) {
+                const rawN = parseInt((document.getElementById('battle-custom-count-inp')?.value || '25'), 10);
+                return Math.min(100, Math.max(5, Number.isNaN(rawN) ? 25 : rawN));
+              }
+              return battleState.count;
+            })(),
+            expPowers: Array.isArray(battleState.expPowers) && battleState.expPowers.length ? battleState.expPowers : [2, 3],
             diff: battleState.diff,
             hostId: me.id,
             status: 'waiting',
@@ -9473,7 +10462,7 @@
           showToast(rd.mode === '1v1' ? 'Wait for your opponent to join (2 players required).' : 'At least 3 players are required to start a Group Battle.');
           return;
         }
-        const qs = _battleGenQuestions(rd.topic || 'mixed', rd.diff || 'medium', Number(rd.count) || 10);
+        const qs = _battleGenQuestions(rd.topic || 'mixed', rd.diff || 'medium', Number(rd.count) || 10, rd.customOps, rd.expPowers);
         const resetPlayers = {};
         Object.values(rd.players || {}).forEach(p => {
           resetPlayers[p.id] = { id: p.id, playerId: p.playerId || '', name: p.name, avatar: p.avatar, score: 0, wrong: 0, finished: false, finishMs: 0, accuracy: 0, updatedAt: Date.now() };
@@ -9551,6 +10540,52 @@
           const mergedB = Array.from(bMap.values()).slice(0, 30);
           if (mergedB.length !== (settings.battleHistory || []).length) { settings.battleHistory = mergedB; changed = true; }
         }
+        if (mw.sectionBests && typeof mw.sectionBests === 'object') {
+          if (!settings.sectionBests || typeof settings.sectionBests !== 'object') settings.sectionBests = {};
+          Object.entries(mw.sectionBests).forEach(([k, cb]) => {
+            if (!cb || typeof cb !== 'object') return;
+            const lb = settings.sectionBests[k];
+            if (!lb) {
+              settings.sectionBests[k] = cb;
+              changed = true;
+            } else {
+              const bestAcc = Math.max(Number(lb.bestAcc) || 0, Number(cb.bestAcc) || 0);
+              const lSpd = Number(lb.bestAvgSec) || 0;
+              const cSpd = Number(cb.bestAvgSec) || 0;
+              const bestAvgSec = (lSpd > 0 && cSpd > 0) ? Math.min(lSpd, cSpd) : (lSpd || cSpd);
+              const bestSolved = Math.max(Number(lb.bestSolved) || 0, Number(cb.bestSolved) || 0);
+              const lTime = Number(lb.bestTimeSec) || 0;
+              const cTime = Number(cb.bestTimeSec) || 0;
+              const bestTimeSec = (lTime > 0 && cTime > 0) ? Math.min(lTime, cTime) : (lTime || cTime);
+              const bestCombo = Math.max(Number(lb.bestCombo) || 0, Number(cb.bestCombo) || 0);
+              const runs = Math.max(Number(lb.runs) || 0, Number(cb.runs) || 0);
+              if (bestAcc !== lb.bestAcc || bestAvgSec !== lb.bestAvgSec || bestTimeSec !== lb.bestTimeSec || bestSolved !== lb.bestSolved || bestCombo !== lb.bestCombo || runs !== lb.runs) {
+                const parts = k.split('::');
+                settings.sectionBests[k] = {
+                  section: lb.section || cb.section || parts[0],
+                  difficulty: lb.difficulty || cb.difficulty || parts[1] || 'Standard',
+                  qLabel: lb.qLabel || cb.qLabel || parts[2] || 'Std',
+                  rangeLabel: lb.rangeLabel || cb.rangeLabel || parts[3] || '-',
+                  bestAcc, bestAvgSec, bestTimeSec, bestSolved, bestCombo, runs,
+                  updatedAt: Math.max(Number(lb.updatedAt) || 0, Number(cb.updatedAt) || 0)
+                };
+                changed = true;
+              }
+            }
+          });
+        }
+        if (Array.isArray(mw.friends)) {
+          const fMap = new Map();
+          (Array.isArray(settings.friends) ? settings.friends : []).forEach(f => { if (f && f.playerId) fMap.set(f.playerId, f); });
+          mw.friends.forEach(f => { if (f && f.playerId && !fMap.has(f.playerId)) fMap.set(f.playerId, f); });
+          const mergedF = Array.from(fMap.values()).slice(0, 50);
+          if (mergedF.length !== (settings.friends || []).length) { settings.friends = mergedF; changed = true; }
+        }
+        if (typeof mw.textScale === 'number' && mw.textScale >= 0.85 && mw.textScale <= 1.35 && settings.textScale === 1 && mw.textScale !== 1) {
+          settings.textScale = mw.textScale;
+          changed = true;
+          if (typeof applyTextScale === 'function') applyTextScale();
+        }
         if (changed) {
           _btSuppressCloudPush = true;
           try { localStorage.setItem('math_workout_state_v1', JSON.stringify(settings)); } catch (_) {}
@@ -9559,6 +10594,266 @@
         }
         return changed;
       }
+
+
+      // ==================== FRIENDS & DIRECT BATTLE INVITES ====================
+      let _mwInviteUnsub = null;
+      let _mwActiveInvite = null;
+      const _mwSentInvites = new Set();
+
+      function _mwNormPid(raw) {
+        let s = String(raw || '').trim().toUpperCase().replace(/[^A-Z0-9-]/g, '');
+        if (!s) return '';
+        if (!s.startsWith('BT-') && s.length === 6) s = 'BT-' + s;
+        return /^BT-[A-Z0-9]{6}$/.test(s) ? s : '';
+      }
+
+      function _mwIsFriend(pid) {
+        if (!pid || !Array.isArray(settings.friends)) return false;
+        return settings.friends.some(f => f && f.playerId === pid);
+      }
+
+      function _mwSyncPublicProfile() {
+        try {
+          if (!_btFbDb) return;
+          const me = _battleGetMyProfile();
+          if (!me.playerId || !/^BT-[A-Z0-9]{6}$/.test(me.playerId)) return;
+          _btFbDb.collection('math_players').doc(me.playerId).set({
+            playerId: me.playerId,
+            name: me.name,
+            avatar: me.avatar,
+            updatedAt: Date.now()
+          }, { merge: true }).catch(() => {});
+        } catch (_) {}
+      }
+
+      function _mwAddFriendObj(pid, name, avatar) {
+        if (!Array.isArray(settings.friends)) settings.friends = [];
+        const cleanPid = _mwNormPid(pid);
+        if (!cleanPid) return false;
+        if (cleanPid === _battleGetLoginPlayerId()) {
+          showToast("That's your own Player ID!");
+          return false;
+        }
+        const existing = settings.friends.find(f => f && f.playerId === cleanPid);
+        if (existing) {
+          if (name) existing.name = name;
+          if (avatar) existing.avatar = avatar;
+        } else {
+          settings.friends.unshift({
+            playerId: cleanPid,
+            name: name || cleanPid,
+            avatar: avatar || '🎯',
+            addedAt: Date.now()
+          });
+          if (settings.friends.length > 50) settings.friends = settings.friends.slice(0, 50);
+        }
+        saveSettings();
+        _mwRenderFriendsUI();
+        return true;
+      }
+
+      function _mwRenderFriendsUI() {
+        const list = Array.isArray(settings.friends) ? settings.friends : [];
+        const cntEl = document.getElementById('battle-friends-count');
+        if (cntEl) cntEl.textContent = `${list.length} saved`;
+
+        const setupList = document.getElementById('battle-friends-list');
+        if (setupList) {
+          if (!list.length) {
+            setupList.innerHTML = `<div style="font-size:12px;color:var(--text-muted);text-align:center;padding:8px 4px;">Add a friend's BT-XXXXXX ID once for 1-tap battle invites.</div>`;
+          } else {
+            setupList.innerHTML = list.map(f => `
+              <div class="friend-row">
+                <div class="friend-meta">
+                  <div class="battle-av">${_battleEsc(f.avatar || '🎯')}</div>
+                  <div style="min-width:0;">
+                    <div class="friend-name">${_battleEsc(f.name || f.playerId)}</div>
+                    <div class="friend-pid">${_battleEsc(f.playerId)}</div>
+                  </div>
+                </div>
+                <button type="button" class="friend-del-btn" data-del-friend="${_battleEsc(f.playerId)}" aria-label="Remove friend">×</button>
+              </div>
+            `).join('');
+            setupList.querySelectorAll('[data-del-friend]').forEach(btn => {
+              btn.addEventListener('click', () => {
+                const pid = btn.dataset.delFriend;
+                settings.friends = (settings.friends || []).filter(f => f && f.playerId !== pid);
+                saveSettings();
+                _mwRenderFriendsUI();
+                showToast('Friend removed');
+              });
+            });
+          }
+        }
+
+        const roomPanel = document.getElementById('battle-room-invite-panel');
+        const roomList = document.getElementById('battle-room-friends-list');
+        if (roomPanel && roomList) {
+          if (list.length > 0 && battleState.roomCode) {
+            roomPanel.style.display = 'block';
+            const inRoomPids = new Set(Object.values((battleState.roomData && battleState.roomData.players) || {}).map(p => p.playerId).filter(Boolean));
+            roomList.innerHTML = list.map(f => {
+              const joined = inRoomPids.has(f.playerId);
+              const sentKey = battleState.roomCode + ':' + f.playerId;
+              const isSent = _mwSentInvites.has(sentKey);
+              return `
+                <div class="friend-row">
+                  <div class="friend-meta">
+                    <div class="battle-av">${_battleEsc(f.avatar || '🎯')}</div>
+                    <div style="min-width:0;">
+                      <div class="friend-name">${_battleEsc(f.name || f.playerId)}</div>
+                      <div class="friend-pid">${_battleEsc(f.playerId)}</div>
+                    </div>
+                  </div>
+                  <button type="button" class="friend-inv-btn ${joined || isSent ? 'sent' : ''}" data-inv-friend="${_battleEsc(f.playerId)}" ${joined ? 'disabled' : ''}>${joined ? 'Joined ✓' : (isSent ? 'Sent ✓' : 'Invite')}</button>
+                </div>
+              `;
+            }).join('');
+            roomList.querySelectorAll('[data-inv-friend]').forEach(btn => {
+              btn.addEventListener('click', () => _mwSendBattleInvite(btn.dataset.invFriend, btn));
+            });
+          } else {
+            roomPanel.style.display = 'none';
+          }
+        }
+      }
+
+      async function _mwSendBattleInvite(targetPid, btn) {
+        if (!battleState.roomCode || !battleState.roomData) return;
+        const cleanPid = _mwNormPid(targetPid);
+        if (!cleanPid) return;
+        if (btn) { btn.disabled = true; btn.textContent = 'Sending...'; }
+        try {
+          const db = await _battleEnsureDb();
+          if (!db) throw new Error('Internet connection required.');
+          const me = _battleGetMyProfile();
+          const rd = battleState.roomData;
+          await db.collection('math_invites').doc(cleanPid).set({
+            roomCode: battleState.roomCode,
+            mode: rd.mode || '1v1',
+            topic: rd.topic || 'mixed',
+            diff: rd.diff || 'medium',
+            count: Number(rd.count) || 10,
+            fromName: me.name,
+            fromPid: me.playerId,
+            fromAvatar: me.avatar,
+            createdAt: Date.now()
+          });
+          _mwSentInvites.add(battleState.roomCode + ':' + cleanPid);
+          if (btn) { btn.classList.add('sent'); btn.textContent = 'Sent ✓'; btn.disabled = false; }
+          showToast('Battle invite sent!');
+        } catch (err) {
+          if (btn) { btn.disabled = false; btn.textContent = 'Invite'; }
+          const msg = (err && err.code === 'permission-denied')
+            ? 'Add Firestore rule for math_invites/{pid} to send direct invites.'
+            : 'Could not send invite.';
+          showToast(msg);
+        }
+      }
+
+      function _mwHideInviteBanner() {
+        const el = document.getElementById('mw-invite-banner');
+        if (el) el.classList.remove('open');
+      }
+
+      function _mwStartInviteListener() {
+        try {
+          if (!_btFbDb) return;
+          const myPid = _battleGetLoginPlayerId();
+          if (!myPid || !/^BT-[A-Z0-9]{6}$/.test(myPid)) return;
+          if (_mwInviteUnsub) { try { _mwInviteUnsub(); } catch (_) {} _mwInviteUnsub = null; }
+          _mwInviteUnsub = _btFbDb.collection('math_invites').doc(myPid).onSnapshot((doc) => {
+            if (!doc.exists) { _mwHideInviteBanner(); return; }
+            const inv = doc.data() || {};
+            if (!inv.roomCode || !inv.createdAt || (Date.now() - inv.createdAt) > 5 * 60 * 1000) {
+              _mwHideInviteBanner();
+              return;
+            }
+            if (battleState.roomCode === inv.roomCode || battleState.inMatch) return;
+            _mwActiveInvite = inv;
+            const av = document.getElementById('mw-inv-avatar');
+            const ttl = document.getElementById('mw-inv-title');
+            const sub = document.getElementById('mw-inv-sub');
+            if (av) av.textContent = inv.fromAvatar || '⚔️';
+            if (ttl) ttl.textContent = `${inv.fromName || 'A friend'} invited you!`;
+            if (sub) sub.textContent = `${inv.mode === 'group' ? 'Group' : '1v1'} Battle · ${inv.count || 10} Qs · ${inv.diff || 'medium'} · ${inv.roomCode}`;
+            const el = document.getElementById('mw-invite-banner');
+            if (el) el.classList.add('open');
+          }, () => {});
+        } catch (_) {}
+      }
+
+      document.addEventListener('click', (e) => {
+        if (e.target.closest('#btn-mw-inv-decline')) {
+          _mwHideInviteBanner();
+          try {
+            if (_btFbDb) _btFbDb.collection('math_invites').doc(_battleGetLoginPlayerId()).delete().catch(() => {});
+          } catch (_) {}
+          _mwActiveInvite = null;
+          return;
+        }
+        if (e.target.closest('#btn-mw-inv-accept')) {
+          const inv = _mwActiveInvite;
+          _mwHideInviteBanner();
+          try {
+            if (_btFbDb) _btFbDb.collection('math_invites').doc(_battleGetLoginPlayerId()).delete().catch(() => {});
+          } catch (_) {}
+          if (!inv || !inv.roomCode) return;
+          _mwActiveInvite = null;
+          if (typeof _battleLeaveCleanup === 'function') _battleLeaveCleanup();
+          const setupView = document.getElementById('battle-setup-view');
+          const roomView = document.getElementById('battle-room-view');
+          if (setupView) setupView.style.display = 'block';
+          if (roomView) roomView.style.display = 'none';
+          showScreen('screen-battle-lobby', 'forward');
+          const joinTab = document.getElementById('btab-join');
+          if (joinTab) joinTab.click();
+          const codeInp = document.getElementById('battle-join-code');
+          if (codeInp) codeInp.value = inv.roomCode;
+          const joinBtn = document.getElementById('btn-join-battle-room');
+          if (joinBtn) joinBtn.click();
+        }
+      });
+
+      document.getElementById('btn-add-friend')?.addEventListener('click', async () => {
+        const inp = document.getElementById('battle-friend-id-inp');
+        const raw = inp ? inp.value : '';
+        const pid = _mwNormPid(raw);
+        if (!pid) {
+          showToast('Enter a valid BT-XXXXXX ID');
+          return;
+        }
+        let fName = pid;
+        let fAv = '🎯';
+        try {
+          const db = await _battleEnsureDb();
+          if (db) {
+            const snap = await db.collection('math_players').doc(pid).get();
+            if (snap.exists) {
+              const d = snap.data() || {};
+              if (d.name) fName = d.name;
+              if (d.avatar) fAv = d.avatar;
+            }
+          }
+        } catch (_) {}
+        if (_mwAddFriendObj(pid, fName, fAv)) {
+          if (inp) inp.value = '';
+          showToast(`Added ${fName}!`);
+        }
+      });
+
+      
+      document.getElementById('battle-players-list')?.addEventListener('click', (e) => {
+        const b = e.target.closest('[data-quick-add-pid]');
+        if (!b) return;
+        if (_mwAddFriendObj(b.dataset.quickAddPid, b.dataset.quickAddName, b.dataset.quickAddAv)) {
+          showToast(`Added ${b.dataset.quickAddName}!`);
+          b.remove();
+        }
+      });
+
+      setTimeout(_mwRenderFriendsUI, 200);
 
       function _btInitFirebaseSync() {
         if (_btFbAuth && _btFbDb) return;
@@ -9578,6 +10873,8 @@
           _btFbAuth.onAuthStateChanged((user) => {
             _btCurrentUser = user || null;
             if (typeof _battleRefreshPidBadge === 'function') _battleRefreshPidBadge();
+            if (typeof _mwSyncPublicProfile === 'function') _mwSyncPublicProfile();
+            if (typeof _mwStartInviteListener === 'function') _mwStartInviteListener();
             if (_btCloudUnsub) { try { _btCloudUnsub(); } catch (_) {} _btCloudUnsub = null; }
             if (!_btCurrentUser) return;
             try {
@@ -9646,146 +10943,126 @@
     </svg>
   </div>
   <script>
-/* Pull-to-Refresh for Math Workout (anti-stuck v90) */
-(function () {
-  const pill = document.getElementById("math-ptr-pill");
-  if (!pill) return;
-  const svg = pill.querySelector("svg");
-  const THRESHOLD = 64, MAX_PULL = 96;
-  let startY = 0, startX = 0, pulling = false, triggered = false, refreshing = false;
+    /* Pull-to-Refresh for Math Workout (works in Chrome, PWA & BodhiTree APK) */
+    (function () {
+      const pill = document.getElementById('math-ptr-pill');
+      if (!pill) return;
+      const svg = pill.querySelector('svg');
+      const THRESHOLD = 64;
+      const MAX_PULL = 96;
+      let startY = 0;
+      let startX = 0;
+      let pulling = false;
+      let triggered = false;
+      let refreshing = false;
 
-  function resetPill(force) {
-    if (refreshing && !force) return;
-    pulling = false;
-    triggered = false;
-    if (force) refreshing = false;
-    pill.classList.remove("dragging", "ready", "refreshing");
-    pill.style.transform = "translate3d(0, -56px, 0) scale(0.85)";
-    pill.style.opacity = "0";
-    if (svg) svg.style.transform = "";
-  }
-
-  function hasScrolledAncestor(el) {
-    let cur = el;
-    while (cur && cur !== document.body && cur !== document.documentElement) {
-      if (cur.scrollTop > 2) {
-        const st = window.getComputedStyle(cur);
-        if (st.overflowY === "auto" || st.overflowY === "scroll") return true;
+      function canPull(target) {
+        if (refreshing) return false;
+        // Allow pull-to-refresh ONLY on the Home screen
+        const homeScreen = document.getElementById('screen-home');
+        if (!homeScreen || !homeScreen.classList.contains('active')) return false;
+        // Disable when modal/sheet/overlay is open
+        if (document.querySelector('.modal.open, .sheet-backdrop.open, .dialog-backdrop.open, .overlay.open')) {
+          return false;
+        }
+        // Ignore form inputs
+        if (target && target.closest && target.closest('input, textarea, select')) return false;
+        // Require Home scroll container & window to be at the very top
+        if ((window.scrollY || document.documentElement.scrollTop || 0) > 2) return false;
+        const scroller = homeScreen.querySelector('.scroll-content');
+        if (scroller && scroller.scrollTop > 2) return false;
+        return true;
       }
-      cur = cur.parentElement;
-    }
-    return false;
-  }
 
-  function canPull(target) {
-    if (refreshing) return false;
-    const homeScreen = document.getElementById("screen-home");
-    if (!homeScreen || !homeScreen.classList.contains("active")) return false;
-    if (document.querySelector(".modal.open, .sheet-backdrop.open, .dialog-backdrop.open, .overlay.open")) return false;
-    if (target && target.closest && target.closest("input, textarea, select")) return false;
-    const scroller = homeScreen.querySelector(".scroll-content");
-    if (scroller && scroller.scrollTop > 2) return false;
-    if ((window.scrollY || document.documentElement.scrollTop || 0) > 2) return false;
-    if (hasScrolledAncestor(target)) return false;
-    return true;
-  }
+      document.addEventListener('touchstart', function (e) {
+        if (e.touches.length !== 1) return;
+        if (!canPull(e.target)) { pulling = false; return; }
+        startY = e.touches[0].clientY;
+        startX = e.touches[0].clientX;
+        pulling = true;
+        triggered = false;
+      }, { passive: true });
 
-  document.addEventListener("touchstart", function (e) {
-    if (e.touches.length !== 1) { resetPill(false); return; }
-    if (!canPull(e.target)) { resetPill(false); return; }
-    startY = e.touches[0].clientY;
-    startX = e.touches[0].clientX;
-    pulling = true;
-    triggered = false;
-  }, { passive: true });
+      document.addEventListener('touchmove', function (e) {
+        if (!pulling || refreshing || e.touches.length !== 1) return;
+        const dy = e.touches[0].clientY - startY;
+        const dx = e.touches[0].clientX - startX;
+        if (dy <= 0) {
+          triggered = false;
+          if (pill.classList.contains('dragging')) {
+            pill.classList.remove('dragging', 'ready');
+            pill.style.transform = 'translate3d(0, -56px, 0) scale(0.85)';
+            pill.style.opacity = '0';
+          }
+          return;
+        }
+        // Cancel if user is swiping horizontally
+        if (!pill.classList.contains('dragging') && Math.abs(dx) > Math.abs(dy) * 0.8) {
+          pulling = false;
+          return;
+        }
+        if (dy < 10) return;
 
-  document.addEventListener("touchmove", function (e) {
-    if (!pulling || refreshing) return;
-    if (e.touches.length !== 1) { resetPill(false); return; }
-    const dy = e.touches[0].clientY - startY;
-    const dx = e.touches[0].clientX - startX;
-    if (dy <= 0) {
-      triggered = false;
-      if (pill.classList.contains("dragging")) {
-        pill.classList.remove("dragging", "ready");
-        pill.style.transform = "translate3d(0, -56px, 0) scale(0.85)";
-        pill.style.opacity = "0";
-        if (svg) svg.style.transform = "";
+        // Re-verify Home screen is active and at scroll top
+        const homeScreen = document.getElementById('screen-home');
+        if (!homeScreen || !homeScreen.classList.contains('active')) {
+          pulling = false;
+          return;
+        }
+        const scroller = homeScreen.querySelector('.scroll-content');
+        if ((scroller && scroller.scrollTop > 2) || (window.scrollY || 0) > 2) {
+          pulling = false;
+          return;
+        }
+
+        const pull = Math.min(MAX_PULL, (dy - 10) * 0.48);
+        const progress = Math.min(1, pull / THRESHOLD);
+        pill.classList.add('dragging');
+        pill.style.transform = 'translate3d(0, ' + (pull - 42) + 'px, 0) scale(' + (0.85 + 0.18 * progress) + ')';
+        pill.style.opacity = String(Math.min(1, progress * 1.25));
+        if (svg) svg.style.transform = 'rotate(' + Math.round(pull * 4.2) + 'deg)';
+
+        if (pull >= THRESHOLD) {
+          if (!triggered) {
+            triggered = true;
+            pill.classList.add('ready');
+            if (navigator.vibrate) { try { navigator.vibrate(12); } catch (_) {} }
+          }
+        } else {
+          triggered = false;
+          pill.classList.remove('ready');
+        }
+      }, { passive: true });
+
+      function endPull() {
+        if (!pulling) return;
+        pulling = false;
+        pill.classList.remove('dragging');
+        if (triggered && !refreshing) {
+          refreshing = true;
+          pill.classList.add('refreshing');
+          pill.style.transform = '';
+          pill.style.opacity = '';
+          if (svg) svg.style.transform = '';
+          const doReload = () => window.location.reload();
+          if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.getRegistration('/math/')
+              .then((reg) => reg ? reg.update().catch(() => {}) : null)
+              .finally(() => setTimeout(doReload, 220));
+          } else {
+            setTimeout(doReload, 220);
+          }
+        } else {
+          pill.classList.remove('ready');
+          pill.style.transform = 'translate3d(0, -56px, 0) scale(0.85)';
+          pill.style.opacity = '0';
+          if (svg) svg.style.transform = '';
+        }
       }
-      return;
-    }
-    if (!pill.classList.contains("dragging") && Math.abs(dx) > Math.abs(dy) * 0.8) {
-      resetPill(false);
-      return;
-    }
-    if (dy < 10) return;
-    if ((window.scrollY || document.documentElement.scrollTop || 0) > 2) {
-      resetPill(false);
-      return;
-    }
 
-    const pull = Math.min(MAX_PULL, (dy - 10) * 0.48);
-    const progress = Math.min(1, pull / THRESHOLD);
-    pill.classList.add("dragging");
-    pill.style.transform = "translate3d(0, " + (pull - 42) + "px, 0) scale(" + (0.85 + 0.18 * progress) + ")";
-    pill.style.opacity = String(Math.min(1, progress * 1.25));
-    if (svg) svg.style.transform = "rotate(" + Math.round(pull * 4.2) + "deg)";
-
-    if (pull >= THRESHOLD) {
-      if (!triggered) {
-        triggered = true;
-        pill.classList.add("ready");
-        if (navigator.vibrate) { try { navigator.vibrate(12); } catch (_) {} }
-      }
-    } else {
-      triggered = false;
-      pill.classList.remove("ready");
-    }
-  }, { passive: true });
-
-  function endPull() {
-    if (!pulling) {
-      if (!refreshing && pill.classList.contains("dragging")) resetPill(false);
-      return;
-    }
-    pulling = false;
-    pill.classList.remove("dragging");
-    if (triggered && !refreshing) {
-      refreshing = true;
-      pill.classList.add("refreshing");
-      pill.style.transform = "";
-      pill.style.opacity = "";
-      if (svg) svg.style.transform = "";
-      let reloaded = false;
-      const doReload = () => {
-        if (reloaded) return;
-        reloaded = true;
-        window.location.reload();
-      };
-      // Hard 700ms cap so slow network / SW update never hangs the spinner
-      setTimeout(doReload, 700);
-      // Safety reset if browser cancels reload
-      setTimeout(() => resetPill(true), 3000);
-      if ("serviceWorker" in navigator) {
-        navigator.serviceWorker.getRegistration("/math/")
-          .then((reg) => reg ? reg.update().catch(() => {}) : null)
-          .finally(() => setTimeout(doReload, 180));
-      } else {
-        setTimeout(doReload, 180);
-      }
-    } else {
-      resetPill(false);
-    }
-  }
-
-  document.addEventListener("touchend", endPull, { passive: true });
-  document.addEventListener("touchcancel", () => resetPill(false), { passive: true });
-  window.addEventListener("scroll", () => {
-    if (!refreshing && (window.scrollY || 0) > 2 && pill.classList.contains("dragging")) resetPill(false);
-  }, { passive: true });
-  window.addEventListener("pageshow", () => resetPill(true));
-  document.addEventListener("visibilitychange", () => { if (document.hidden) resetPill(true); });
-})();
-</script>
+      document.addEventListener('touchend', endPull, { passive: true });
+      document.addEventListener('touchcancel', function () { triggered = false; endPull(); }, { passive: true });
+    })();
+  </script>
 </body>
 </html>
