@@ -12194,11 +12194,13 @@ function openHistorySolutions(histId, openAsReport, initSolIdx, initSolFilter) {
         ci = built.correctIdx;
       }
 
+      const slMatch = Array.isArray(rec.sl) && Array.isArray(rec.sl[0]) && Array.isArray(options) && options.length === 4 && rec.sl[0].every((t, oi) => options[oi] && options[oi].text === t);
       questions.push({
         idx: questions.length,
         rec,
         options,
         correctIdx: ci,
+        ptsOverride: (slMatch && Array.isArray(rec.sl[2]) && rec.sl[2].length) ? rec.sl[2] : null,
         relatedNote: findRelatedNote(rec),
         selectedIdx: typeof snap.sel === "number" ? snap.sel : -1,
         visited: true,
@@ -13619,7 +13621,7 @@ function renderPortal() {
         ${expHtml}
         <div class="rm-concl">&there4; ${esc(T("corAnsIs"))} <strong>${corText}</strong> (${esc(T("optWord"))} ${corL}).</div>
         ${(() => {
-          const activePts = (Array.isArray(qItem.ptsOverride) && qItem.ptsOverride.length) ? qItem.ptsOverride : qItem.rec.pts;
+          const isSlMatch = Array.isArray(qItem.rec.sl) && Array.isArray(qItem.rec.sl[0]) && Array.isArray(qItem.options) && qItem.options.length === 4 && qItem.rec.sl[0].every((t, oi) => qItem.options[oi] && qItem.options[oi].text === t); const activePts = (Array.isArray(qItem.ptsOverride) && qItem.ptsOverride.length) ? qItem.ptsOverride : (isSlMatch && Array.isArray(qItem.rec.sl[2]) && qItem.rec.sl[2].length ? qItem.rec.sl[2] : qItem.rec.pts);
           return (qItem.rec.isBB && Array.isArray(activePts) && activePts.length) ? `
         <div class="rm-sec-h">
           <span class="rm-ico-circle blue">${ICO.file}</span>
