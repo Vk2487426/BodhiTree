@@ -88,15 +88,22 @@ body {
 
 /* Mode Switcher */
 .mode-tabs {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px;
   background: var(--surface); padding: 6px; border-radius: 16px;
   border: 1px solid var(--border); box-shadow: var(--shadow); margin-bottom: 14px;
 }
 .mode-tab {
   border: none; background: transparent; color: var(--text-soft);
-  font-weight: 800; font-size: 14px; padding: 11px 12px; border-radius: 12px;
-  cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 7px;
-  transition: all 0.18s ease;
+  font-weight: 800; font-size: 13.5px; padding: 10px 8px; border-radius: 12px;
+  cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 5px;
+  transition: all 0.18s ease; white-space: nowrap;
+}
+.tab-cnt {
+  font-size: 11px; font-weight: 800; padding: 1px 6px; border-radius: 999px;
+  background: var(--surface-2); color: var(--muted); border: 1px solid var(--border);
+}
+.mode-tab.active .tab-cnt {
+  background: rgba(255,255,255,0.22); color: #fff; border-color: rgba(255,255,255,0.3);
 }
 .mode-tab.active {
   background: linear-gradient(135deg, #0f766e, #0d9488); color: #fff;
@@ -275,12 +282,59 @@ body {
 }
 .rev-item.bad { border-left: 4px solid var(--red); }
 .rev-item.ok { border-left: 4px solid var(--green); }
+
+/* History View (WARMOCK-style) */
+.hist-kpi-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 14px;
+}
+@media (max-width: 520px) { .hist-kpi-grid { grid-template-columns: repeat(2, 1fr); } }
+.hist-kpi {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  padding: 12px 10px; text-align: center; box-shadow: var(--shadow);
+}
+.hist-kpi .kv { font-family: 'Outfit', sans-serif; font-size: 22px; font-weight: 900; color: var(--accent); line-height: 1.1; }
+.hist-kpi .kl { font-size: 11px; font-weight: 700; color: var(--muted); margin-top: 4px; text-transform: uppercase; letter-spacing: 0.04em; }
+.hist-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 15px;
+  padding: 13px 14px; box-shadow: var(--shadow); margin-bottom: 10px;
+}
+.hist-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.hist-title { font-weight: 800; font-size: 14.5px; color: var(--text); line-height: 1.3; }
+.hist-meta { font-size: 11.5px; color: var(--muted); font-weight: 600; margin-top: 3px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.hist-acc {
+  font-family: 'Outfit', sans-serif; font-weight: 900; font-size: 15px;
+  padding: 4px 10px; border-radius: 999px; flex-shrink: 0;
+}
+.hist-acc.hi { background: var(--green-soft); color: var(--green); }
+.hist-acc.mid { background: var(--gold-soft); color: var(--gold); }
+.hist-acc.lo { background: var(--red-soft); color: var(--red); }
+.hist-stats {
+  display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 11px;
+  font-size: 12px; font-weight: 700;
+}
+.h-chip {
+  padding: 3px 9px; border-radius: 999px; background: var(--surface-2);
+  border: 1px solid var(--border); color: var(--text-soft);
+}
+.h-chip.ok { background: var(--green-soft); color: var(--green); border-color: transparent; }
+.h-chip.bad { background: var(--red-soft); color: var(--red); border-color: transparent; }
+.hist-acts { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
+.hist-acts .btn-sm { font-size: 12px; padding: 7px 11px; }
+.hist-acts .btn-sol { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+.hist-acts .btn-wrg { background: var(--red-soft); border-color: var(--red); color: var(--red); }
+.hist-acts .btn-del { margin-left: auto; color: var(--muted); }
+.hist-empty {
+  text-align: center; padding: 34px 16px;
+}
+.hist-empty-ico { font-size: 40px; margin-bottom: 8px; }
+.hist-empty-t { font-family: 'Outfit', sans-serif; font-size: 17px; font-weight: 800; margin-bottom: 5px; }
+.hist-empty-s { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
 </style>
 </head>
 <body>
 <header class="topbar">
   <div class="tb-left">
-    <a class="back-btn" href="/">&larr; BodhiTree</a>
+    <a class="back-btn" id="gkBackHomeBtn" href="/">&larr; BodhiTree</a>
     <div class="tb-title">GENERAL KNOWLEDGE <span class="temp-pill">Temp</span></div>
   </div>
   <button type="button" class="theme-btn" id="themeBtn" aria-label="Toggle theme">🌙</button>
@@ -294,10 +348,11 @@ body {
   const WORLD_DATA = [{"n": "India", "cap": "New Delhi", "cur": "Indian Rupee", "sym": "₹ (INR)", "reg": "Asia"}, {"n": "Pakistan", "cap": "Islamabad", "cur": "Pakistani Rupee", "sym": "₨ (PKR)", "reg": "Asia"}, {"n": "Bangladesh", "cap": "Dhaka", "cur": "Bangladeshi Taka", "sym": "৳ (BDT)", "reg": "Asia"}, {"n": "Nepal", "cap": "Kathmandu", "cur": "Nepalese Rupee", "sym": "रू (NPR)", "reg": "Asia"}, {"n": "Bhutan", "cap": "Thimphu", "cur": "Bhutanese Ngultrum", "sym": "Nu. (BTN)", "reg": "Asia"}, {"n": "Sri Lanka", "cap": "Sri Jayawardenepura Kotte", "cur": "Sri Lankan Rupee", "sym": "Rs (LKR)", "reg": "Asia", "note": "Colombo is commercial capital"}, {"n": "Maldives", "cap": "Malé", "cur": "Maldivian Rufiyaa", "sym": "Rf (MVR)", "reg": "Asia"}, {"n": "Afghanistan", "cap": "Kabul", "cur": "Afghan Afghani", "sym": "؋ (AFN)", "reg": "Asia"}, {"n": "China", "cap": "Beijing", "cur": "Renminbi (Yuan)", "sym": "¥ (CNY)", "reg": "Asia"}, {"n": "Japan", "cap": "Tokyo", "cur": "Japanese Yen", "sym": "¥ (JPY)", "reg": "Asia"}, {"n": "South Korea", "cap": "Seoul", "cur": "South Korean Won", "sym": "₩ (KRW)", "reg": "Asia"}, {"n": "North Korea", "cap": "Pyongyang", "cur": "North Korean Won", "sym": "₩ (KPW)", "reg": "Asia"}, {"n": "Myanmar", "cap": "Naypyidaw", "cur": "Myanmar Kyat", "sym": "K (MMK)", "reg": "Asia"}, {"n": "Thailand", "cap": "Bangkok", "cur": "Thai Baht", "sym": "฿ (THB)", "reg": "Asia"}, {"n": "Vietnam", "cap": "Hanoi", "cur": "Vietnamese Dong", "sym": "₫ (VND)", "reg": "Asia"}, {"n": "Cambodia", "cap": "Phnom Penh", "cur": "Cambodian Riel", "sym": "៛ (KHR)", "reg": "Asia"}, {"n": "Laos", "cap": "Vientiane", "cur": "Lao Kip", "sym": "₭ (LAK)", "reg": "Asia"}, {"n": "Malaysia", "cap": "Kuala Lumpur", "cur": "Malaysian Ringgit", "sym": "RM (MYR)", "reg": "Asia"}, {"n": "Singapore", "cap": "Singapore", "cur": "Singapore Dollar", "sym": "S$ (SGD)", "reg": "Asia"}, {"n": "Indonesia", "cap": "Jakarta", "cur": "Indonesian Rupiah", "sym": "Rp (IDR)", "reg": "Asia", "note": "Nusantara planned new capital"}, {"n": "Philippines", "cap": "Manila", "cur": "Philippine Peso", "sym": "₱ (PHP)", "reg": "Asia"}, {"n": "Brunei", "cap": "Bandar Seri Begawan", "cur": "Brunei Dollar", "sym": "B$ (BND)", "reg": "Asia"}, {"n": "Mongolia", "cap": "Ulaanbaatar", "cur": "Mongolian Tögrög", "sym": "₮ (MNT)", "reg": "Asia"}, {"n": "Kazakhstan", "cap": "Astana", "cur": "Kazakhstani Tenge", "sym": "₸ (KZT)", "reg": "Asia"}, {"n": "Uzbekistan", "cap": "Tashkent", "cur": "Uzbekistani Som", "sym": "UZS", "reg": "Asia"}, {"n": "Turkmenistan", "cap": "Ashgabat", "cur": "Turkmenistan Manat", "sym": "TMT", "reg": "Asia"}, {"n": "Kyrgyzstan", "cap": "Bishkek", "cur": "Kyrgyzstani Som", "sym": "KGS", "reg": "Asia"}, {"n": "Tajikistan", "cap": "Dushanbe", "cur": "Tajikistani Somoni", "sym": "TJS", "reg": "Asia"}, {"n": "Iran", "cap": "Tehran", "cur": "Iranian Rial", "sym": "IRR", "reg": "Asia"}, {"n": "Iraq", "cap": "Baghdad", "cur": "Iraqi Dinar", "sym": "IQD", "reg": "Asia"}, {"n": "Saudi Arabia", "cap": "Riyadh", "cur": "Saudi Riyal", "sym": "SAR", "reg": "Asia"}, {"n": "United Arab Emirates", "cap": "Abu Dhabi", "cur": "UAE Dirham", "sym": "AED", "reg": "Asia"}, {"n": "Qatar", "cap": "Doha", "cur": "Qatari Riyal", "sym": "QAR", "reg": "Asia"}, {"n": "Kuwait", "cap": "Kuwait City", "cur": "Kuwaiti Dinar", "sym": "KWD", "reg": "Asia", "note": "Highest-valued currency unit"}, {"n": "Oman", "cap": "Muscat", "cur": "Omani Rial", "sym": "OMR", "reg": "Asia"}, {"n": "Bahrain", "cap": "Manama", "cur": "Bahraini Dinar", "sym": "BHD", "reg": "Asia"}, {"n": "Israel", "cap": "Jerusalem", "cur": "Israeli New Shekel", "sym": "₪ (ILS)", "reg": "Asia"}, {"n": "Jordan", "cap": "Amman", "cur": "Jordanian Dinar", "sym": "JOD", "reg": "Asia"}, {"n": "Turkey", "cap": "Ankara", "cur": "Turkish Lira", "sym": "₺ (TRY)", "reg": "Asia"}, {"n": "Lebanon", "cap": "Beirut", "cur": "Lebanese Pound", "sym": "LBP", "reg": "Asia"}, {"n": "United Kingdom", "cap": "London", "cur": "Pound Sterling", "sym": "£ (GBP)", "reg": "Europe"}, {"n": "France", "cap": "Paris", "cur": "Euro", "sym": "€ (EUR)", "reg": "Europe"}, {"n": "Germany", "cap": "Berlin", "cur": "Euro", "sym": "€ (EUR)", "reg": "Europe"}, {"n": "Italy", "cap": "Rome", "cur": "Euro", "sym": "€ (EUR)", "reg": "Europe"}, {"n": "Spain", "cap": "Madrid", "cur": "Euro", "sym": "€ (EUR)", "reg": "Europe"}, {"n": "Portugal", "cap": "Lisbon", "cur": "Euro", "sym": "€ (EUR)", "reg": "Europe"}, {"n": "Netherlands", "cap": "Amsterdam", "cur": "Euro", "sym": "€ (EUR)", "reg": "Europe"}, {"n": "Belgium", "cap": "Brussels", "cur": "Euro", "sym": "€ (EUR)", "reg": "Europe"}, {"n": "Austria", "cap": "Vienna", "cur": "Euro", "sym": "€ (EUR)", "reg": "Europe"}, {"n": "Greece", "cap": "Athens", "cur": "Euro", "sym": "€ (EUR)", "reg": "Europe"}, {"n": "Ireland", "cap": "Dublin", "cur": "Euro", "sym": "€ (EUR)", "reg": "Europe"}, {"n": "Finland", "cap": "Helsinki", "cur": "Euro", "sym": "€ (EUR)", "reg": "Europe"}, {"n": "Switzerland", "cap": "Bern", "cur": "Swiss Franc", "sym": "CHF", "reg": "Europe", "note": "Not Zurich or Geneva!"}, {"n": "Sweden", "cap": "Stockholm", "cur": "Swedish Krona", "sym": "SEK", "reg": "Europe"}, {"n": "Norway", "cap": "Oslo", "cur": "Norwegian Krone", "sym": "NOK", "reg": "Europe"}, {"n": "Denmark", "cap": "Copenhagen", "cur": "Danish Krone", "sym": "DKK", "reg": "Europe"}, {"n": "Iceland", "cap": "Reykjavík", "cur": "Icelandic Króna", "sym": "ISK", "reg": "Europe"}, {"n": "Poland", "cap": "Warsaw", "cur": "Polish Złoty", "sym": "zł (PLN)", "reg": "Europe"}, {"n": "Czech Republic", "cap": "Prague", "cur": "Czech Koruna", "sym": "Kč (CZK)", "reg": "Europe"}, {"n": "Hungary", "cap": "Budapest", "cur": "Hungarian Forint", "sym": "Ft (HUF)", "reg": "Europe"}, {"n": "Romania", "cap": "Bucharest", "cur": "Romanian Leu", "sym": "RON", "reg": "Europe"}, {"n": "Bulgaria", "cap": "Sofia", "cur": "Bulgarian Lev", "sym": "BGN", "reg": "Europe"}, {"n": "Russia", "cap": "Moscow", "cur": "Russian Ruble", "sym": "₽ (RUB)", "reg": "Europe"}, {"n": "Ukraine", "cap": "Kyiv", "cur": "Ukrainian Hryvnia", "sym": "₴ (UAH)", "reg": "Europe"}, {"n": "Belarus", "cap": "Minsk", "cur": "Belarusian Ruble", "sym": "BYN", "reg": "Europe"}, {"n": "Serbia", "cap": "Belgrade", "cur": "Serbian Dinar", "sym": "RSD", "reg": "Europe"}, {"n": "Croatia", "cap": "Zagreb", "cur": "Euro", "sym": "€ (EUR)", "reg": "Europe", "note": "Adopted Euro in Jan 2023"}, {"n": "Vatican City", "cap": "Vatican City", "cur": "Euro", "sym": "€ (EUR)", "reg": "Europe", "note": "Smallest country in the world"}, {"n": "Egypt", "cap": "Cairo", "cur": "Egyptian Pound", "sym": "E£ (EGP)", "reg": "Africa"}, {"n": "South Africa", "cap": "Pretoria", "cur": "South African Rand", "sym": "R (ZAR)", "reg": "Africa", "note": "3 capitals: Pretoria (Exec), Cape Town (Leg), Bloemfontein (Jud)"}, {"n": "Nigeria", "cap": "Abuja", "cur": "Nigerian Naira", "sym": "₦ (NGN)", "reg": "Africa", "note": "Not Lagos!"}, {"n": "Kenya", "cap": "Nairobi", "cur": "Kenyan Shilling", "sym": "KSh (KES)", "reg": "Africa"}, {"n": "Ethiopia", "cap": "Addis Ababa", "cur": "Ethiopian Birr", "sym": "ETB", "reg": "Africa"}, {"n": "Morocco", "cap": "Rabat", "cur": "Moroccan Dirham", "sym": "MAD", "reg": "Africa"}, {"n": "Algeria", "cap": "Algiers", "cur": "Algerian Dinar", "sym": "DZD", "reg": "Africa"}, {"n": "Tunisia", "cap": "Tunis", "cur": "Tunisian Dinar", "sym": "TND", "reg": "Africa"}, {"n": "Ghana", "cap": "Accra", "cur": "Ghanaian Cedi", "sym": "₵ (GHS)", "reg": "Africa"}, {"n": "Tanzania", "cap": "Dodoma", "cur": "Tanzanian Shilling", "sym": "TZS", "reg": "Africa"}, {"n": "Uganda", "cap": "Kampala", "cur": "Ugandan Shilling", "sym": "UGX", "reg": "Africa"}, {"n": "Sudan", "cap": "Khartoum", "cur": "Sudanese Pound", "sym": "SDG", "reg": "Africa"}, {"n": "Libya", "cap": "Tripoli", "cur": "Libyan Dinar", "sym": "LYD", "reg": "Africa"}, {"n": "Zimbabwe", "cap": "Harare", "cur": "Zimbabwe Gold (ZiG)", "sym": "ZiG", "reg": "Africa"}, {"n": "Mauritius", "cap": "Port Louis", "cur": "Mauritian Rupee", "sym": "MUR", "reg": "Africa"}, {"n": "Seychelles", "cap": "Victoria", "cur": "Seychellois Rupee", "sym": "SCR", "reg": "Africa"}, {"n": "Madagascar", "cap": "Antananarivo", "cur": "Malagasy Ariary", "sym": "MGA", "reg": "Africa"}, {"n": "United States", "cap": "Washington, D.C.", "cur": "US Dollar", "sym": "$ (USD)", "reg": "Americas"}, {"n": "Canada", "cap": "Ottawa", "cur": "Canadian Dollar", "sym": "C$ (CAD)", "reg": "Americas"}, {"n": "Mexico", "cap": "Mexico City", "cur": "Mexican Peso", "sym": "MX$ (MXN)", "reg": "Americas"}, {"n": "Brazil", "cap": "Brasília", "cur": "Brazilian Real", "sym": "R$ (BRL)", "reg": "Americas", "note": "Not Rio de Janeiro or São Paulo!"}, {"n": "Argentina", "cap": "Buenos Aires", "cur": "Argentine Peso", "sym": "ARS", "reg": "Americas"}, {"n": "Chile", "cap": "Santiago", "cur": "Chilean Peso", "sym": "CLP", "reg": "Americas"}, {"n": "Colombia", "cap": "Bogotá", "cur": "Colombian Peso", "sym": "COP", "reg": "Americas"}, {"n": "Peru", "cap": "Lima", "cur": "Peruvian Sol", "sym": "S/ (PEN)", "reg": "Americas"}, {"n": "Venezuela", "cap": "Caracas", "cur": "Venezuelan Bolívar", "sym": "VES", "reg": "Americas"}, {"n": "Cuba", "cap": "Havana", "cur": "Cuban Peso", "sym": "CUP", "reg": "Americas"}, {"n": "Jamaica", "cap": "Kingston", "cur": "Jamaican Dollar", "sym": "JMD", "reg": "Americas"}, {"n": "Uruguay", "cap": "Montevideo", "cur": "Uruguayan Peso", "sym": "UYU", "reg": "Americas"}, {"n": "Paraguay", "cap": "Asunción", "cur": "Paraguayan Guaraní", "sym": "₲ (PYG)", "reg": "Americas"}, {"n": "Bolivia", "cap": "Sucre / La Paz", "cur": "Bolivian Boliviano", "sym": "BOB", "reg": "Americas"}, {"n": "Ecuador", "cap": "Quito", "cur": "US Dollar", "sym": "$ (USD)", "reg": "Americas"}, {"n": "Guyana", "cap": "Georgetown", "cur": "Guyanese Dollar", "sym": "GYD", "reg": "Americas"}, {"n": "Australia", "cap": "Canberra", "cur": "Australian Dollar", "sym": "A$ (AUD)", "reg": "Oceania", "note": "Not Sydney or Melbourne!"}, {"n": "New Zealand", "cap": "Wellington", "cur": "New Zealand Dollar", "sym": "NZ$ (NZD)", "reg": "Oceania"}, {"n": "Fiji", "cap": "Suva", "cur": "Fijian Dollar", "sym": "FJD", "reg": "Oceania"}, {"n": "Papua New Guinea", "cap": "Port Moresby", "cur": "Papua New Guinean Kina", "sym": "PGK", "reg": "Oceania"}];
 
   const STORE_KEY = "bodhitree_gk_temp_v1";
-  let saved = { stars: {}, mastered: {}, wrong: {}, bestAcc: {} };
+  let saved = { stars: {}, mastered: {}, wrong: {}, bestAcc: {}, history: [] };
   try {
     const raw = localStorage.getItem(STORE_KEY);
     if (raw) saved = Object.assign(saved, JSON.parse(raw));
+    if (!Array.isArray(saved.history)) saved.history = [];
   } catch (_) {}
   function persist() {
     try { localStorage.setItem(STORE_KEY, JSON.stringify(saved)); } catch (_) {}
@@ -334,9 +389,85 @@ body {
     qCount: 20,
     qDir: "forward", // "forward" | "reverse" | "both"
     qFocus: "all", // "all" | "stars" | "wrong"
+    // History view
+    histFilter: "all", // "all" | "india_cap" | "world_cap" | "world_cur" | "mixed"
+    histViewEntry: null, // entry object when viewing solutions from History
     // Active quiz
-    quiz: null // { qs: [], idx: 0, cor: 0, wrg: 0, done: false, revFilter: "all" }
+    quiz: null // { qs: [], idx: 0, cor: 0, wrg: 0, done: false, revFilter: "all", startedAt, topic, dir, title, isReattempt, parentQuiz }
   };
+
+  const gkBackBtn = document.getElementById("gkBackHomeBtn");
+  if (gkBackBtn) {
+    gkBackBtn.addEventListener("click", function(e) {
+      e.preventDefault();
+      window.location.assign(window.location.origin + "/");
+    });
+  }
+
+  function topicLabel(t) {
+    if (t === "india_cap") return "India States & Capitals";
+    if (t === "world_cap") return "Countries & Capitals";
+    if (t === "world_cur") return "Countries & Currencies";
+    return "Mixed All 3";
+  }
+
+  function dirLabel(d) {
+    if (d === "forward") return "Normal";
+    if (d === "reverse") return "Reverse";
+    return "Mixed Both";
+  }
+
+  function fmtDur(sec) {
+    sec = Math.max(1, Math.round(sec || 0));
+    const m = Math.floor(sec / 60);
+    const s = sec % 60;
+    return m > 0 ? (m + "m " + s + "s") : (s + "s");
+  }
+
+  function fmtDate(iso) {
+    try {
+      const d = new Date(iso);
+      return d.toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit", hour12: true });
+    } catch (_) {
+      return "";
+    }
+  }
+
+  function recordQuizToHistory(qz) {
+    if (!qz || qz.recorded || !qz.qs || !qz.qs.length) return;
+    qz.recorded = true;
+    const total = qz.qs.length;
+    const acc = Math.round((qz.cor / Math.max(1, total)) * 100);
+    const timeSec = qz.startedAt ? Math.max(1, Math.round((Date.now() - qz.startedAt) / 1000)) : total * 4;
+    const entry = {
+      id: "gk_" + Date.now() + "_" + Math.floor(Math.random() * 1000),
+      date: new Date().toISOString(),
+      title: qz.title || (topicLabel(qz.topic) + " (" + total + " Qs)"),
+      topic: qz.topic || state.topic,
+      dir: qz.dir || state.qDir,
+      isReattempt: !!qz.isReattempt,
+      total,
+      cor: qz.cor,
+      wrg: qz.wrg,
+      acc,
+      timeSec,
+      qs: qz.qs.map(q => ({
+        id: q.id,
+        topic: q.topic,
+        prompt: q.prompt,
+        options: q.options.slice(),
+        ansIdx: q.ansIdx,
+        correct: q.correct,
+        exp: q.exp,
+        sel: q.sel
+      }))
+    };
+    saved.history.unshift(entry);
+    if (saved.history.length > 100) saved.history = saved.history.slice(0, 100);
+    const prevBest = saved.bestAcc[entry.topic] || 0;
+    if (acc > prevBest) saved.bestAcc[entry.topic] = acc;
+    persist();
+  }
 
   function uid(topic, name) { return topic + "::" + name; }
 
@@ -450,7 +581,8 @@ body {
     };
   }
 
-  function startQuiz(customItems) {
+  function startQuiz(customItems, opts) {
+    opts = opts || {};
     let items = customItems || getTopicItems(state.topic);
     if (!customItems) {
       if (state.qFocus === "stars") items = items.filter(x => !!saved.stars[x.id]);
@@ -460,9 +592,34 @@ body {
       alert("No questions match this filter yet!");
       return;
     }
-    const picked = shuffle(items).slice(0, state.qCount === 999 ? items.length : Math.min(state.qCount, items.length));
-    const qs = picked.map(it => buildMcqQuestion(it, items, state.qDir));
-    state.quiz = { qs, idx: 0, cor: 0, wrg: 0, done: false, revFilter: "all" };
+    const picked = customItems
+      ? shuffle(items)
+      : shuffle(items).slice(0, state.qCount === 999 ? items.length : Math.min(state.qCount, items.length));
+    const topicUsed = opts.topic || state.topic;
+    const dirUsed = opts.dir || state.qDir;
+    const qs = picked.map(it => buildMcqQuestion(it, items, dirUsed));
+    const title = opts.title || (
+      opts.isReattempt
+        ? (topicLabel(topicUsed) + " — Wrong Re-attempt (" + qs.length + " Qs)")
+        : (topicLabel(topicUsed) + " (" + qs.length + " Qs)")
+    );
+    state.mode = "mcq";
+    state.histViewEntry = null;
+    state.quiz = {
+      qs,
+      idx: 0,
+      cor: 0,
+      wrg: 0,
+      done: false,
+      revFilter: "all",
+      startedAt: Date.now(),
+      topic: topicUsed,
+      dir: dirUsed,
+      title,
+      isReattempt: !!opts.isReattempt,
+      parentQuiz: opts.parentQuiz || null,
+      recorded: false
+    };
     render();
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
@@ -470,15 +627,17 @@ body {
   function render() {
     const root = document.getElementById("app");
     const isMcqActive = state.mode === "mcq" && state.quiz;
+    const histCount = saved.history.length;
 
     let html = `
       <div class="mode-tabs">
-        <button type="button" class="mode-tab ${state.mode === "learn" ? "active" : ""}" data-mode="learn">📚 Learn &amp; Flashcards</button>
-        <button type="button" class="mode-tab ${state.mode === "mcq" ? "active" : ""}" data-mode="mcq">🎯 MCQ Practice</button>
+        <button type="button" class="mode-tab ${state.mode === "learn" ? "active" : ""}" data-mode="learn">📚 Learn</button>
+        <button type="button" class="mode-tab ${state.mode === "mcq" ? "active" : ""}" data-mode="mcq">🎯 MCQ</button>
+        <button type="button" class="mode-tab ${state.mode === "history" ? "active" : ""}" data-mode="history">📊 History${histCount ? `<span class="tab-cnt">${histCount}</span>` : ""}</button>
       </div>
     `;
 
-    if (!isMcqActive) {
+    if (!isMcqActive && state.mode !== "history") {
       const indM = getTopicItems("india_cap").filter(x => saved.mastered[x.id]).length;
       const wCapM = getTopicItems("world_cap").filter(x => saved.mastered[x.id]).length;
       const wCurM = getTopicItems("world_cur").filter(x => saved.mastered[x.id]).length;
@@ -595,6 +754,124 @@ body {
         </div>`;
       }
       html += `</div>`;
+    } else if (state.mode === "history") {
+      if (state.histViewEntry) {
+        const h = state.histViewEntry;
+        const revF = state.histRevFilter || "all";
+        const wrongQs = h.qs.filter(q => q.sel !== q.ansIdx);
+        const showList = revF === "wrong" ? wrongQs : h.qs;
+        html += `<div class="card">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;flex-wrap:wrap;">
+            <button type="button" class="btn-sm" id="backToHistBtn">&larr; Back to History</button>
+            <span style="font-size:12px;font-weight:700;color:var(--muted);">${esc(fmtDate(h.date))} · ${esc(fmtDur(h.timeSec))}</span>
+          </div>
+          <div class="res-hero" style="padding-top:4px;">
+            <div style="font-size:14px;font-weight:800;color:var(--text);margin-bottom:4px;">${esc(h.title)}</div>
+            <div class="res-score">${h.acc}%</div>
+            <div class="res-grid">
+              <div class="res-box"><div class="v" style="color:var(--green);">${h.cor}</div><div class="l">Correct</div></div>
+              <div class="res-box"><div class="v" style="color:var(--red);">${h.wrg}</div><div class="l">Wrong</div></div>
+              <div class="res-box"><div class="v">${h.total}</div><div class="l">Total</div></div>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              ${wrongQs.length ? `<button type="button" class="btn-primary" data-hist-retry="${esc(h.id)}" style="flex:1;background:linear-gradient(135deg,#dc2626,#ef4444);">↻ Re-attempt Wrong (${wrongQs.length})</button>` : ""}
+              <button type="button" class="btn-primary" data-hist-retake="${esc(h.id)}" style="flex:1;">🔁 Retake Quiz</button>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;gap:8px;flex-wrap:wrap;">
+            <div style="font-weight:800;font-size:14.5px;">Answer Review</div>
+            <div style="display:flex;gap:6px;">
+              <button type="button" class="pill ${revF === "all" ? "active" : ""}" data-hrevf="all">All (${h.qs.length})</button>
+              <button type="button" class="pill ${revF === "wrong" ? "active" : ""}" data-hrevf="wrong">Wrong (${wrongQs.length})</button>
+            </div>
+          </div>
+          ${showList.map((q, i) => `
+            <div class="rev-item ${q.sel === q.ansIdx ? "ok" : "bad"}">
+              <div style="font-weight:800;margin-bottom:4px;">${i + 1}. ${esc(q.prompt)}</div>
+              <div style="font-size:12.5px;color:var(--text-soft);">
+                Your answer: <strong style="color:${q.sel === q.ansIdx ? "var(--green)" : "var(--red)"};">${esc(q.options[q.sel] || "Skipped")}</strong>
+                ${q.sel !== q.ansIdx ? ` · Correct: <strong style="color:var(--green);">${esc(q.correct)}</strong>` : ""}
+              </div>
+              <div style="font-size:12px;color:var(--muted);margin-top:3px;">${esc(q.exp)}</div>
+            </div>
+          `).join("")}
+        </div>`;
+      } else {
+        const allH = saved.history;
+        const totalTests = allH.length;
+        const bestAcc = totalTests ? Math.max(...allH.map(x => x.acc)) : 0;
+        const avgAcc = totalTests ? Math.round(allH.reduce((s, x) => s + x.acc, 0) / totalTests) : 0;
+        const totalQs = allH.reduce((s, x) => s + (x.total || 0), 0);
+        const filteredH = state.histFilter === "all" ? allH : allH.filter(x => x.topic === state.histFilter);
+
+        html += `
+          <div class="hist-kpi-grid">
+            <div class="hist-kpi"><div class="kv">${totalTests}</div><div class="kl">Tests</div></div>
+            <div class="hist-kpi"><div class="kv" style="color:var(--green);">${bestAcc}%</div><div class="kl">Best</div></div>
+            <div class="hist-kpi"><div class="kv">${avgAcc}%</div><div class="kl">Avg Acc</div></div>
+            <div class="hist-kpi"><div class="kv">${totalQs}</div><div class="kl">Qs Done</div></div>
+          </div>
+        `;
+
+        if (!totalTests) {
+          html += `<div class="card hist-empty">
+            <div class="hist-empty-ico">📊</div>
+            <div class="hist-empty-t">No Quiz History Yet</div>
+            <div class="hist-empty-s">Complete an MCQ quiz in General Knowledge and your score, accuracy, and full solutions will be saved here.</div>
+            <button type="button" class="btn-primary" data-mode="mcq" style="max-width:260px;">Start MCQ Practice &rarr;</button>
+          </div>`;
+        } else {
+          html += `<div class="card" style="padding:12px 14px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;flex-wrap:wrap;">
+              <div style="font-weight:800;font-size:14.5px;">Attempt History (${filteredH.length})</div>
+              <button type="button" class="btn-sm" id="clearHistBtn" style="color:var(--red);border-color:var(--red-soft);">🗑️ Clear All</button>
+            </div>
+            <div class="pill-row" style="margin-bottom:0;">
+              <button type="button" class="pill ${state.histFilter === "all" ? "active" : ""}" data-hfilt="all">All (${allH.length})</button>
+              <button type="button" class="pill ${state.histFilter === "india_cap" ? "active" : ""}" data-hfilt="india_cap">🇮🇳 India Capitals</button>
+              <button type="button" class="pill ${state.histFilter === "world_cap" ? "active" : ""}" data-hfilt="world_cap">🌍 World Capitals</button>
+              <button type="button" class="pill ${state.histFilter === "world_cur" ? "active" : ""}" data-hfilt="world_cur">💱 Currencies</button>
+              <button type="button" class="pill ${state.histFilter === "mixed" ? "active" : ""}" data-hfilt="mixed">⚡ Mixed</button>
+            </div>
+          </div>`;
+
+          if (!filteredH.length) {
+            html += `<div class="card" style="text-align:center;padding:24px 12px;color:var(--muted);font-weight:700;">No attempts in this topic yet.</div>`;
+          } else {
+            html += filteredH.map(h => {
+              const accCls = h.acc >= 80 ? "hi" : (h.acc >= 50 ? "mid" : "lo");
+              return `<div class="hist-card">
+                <div class="hist-top">
+                  <div>
+                    <div class="hist-title">${esc(h.title)}</div>
+                    <div class="hist-meta">
+                      <span>🗓️ ${esc(fmtDate(h.date))}</span>
+                      <span>·</span>
+                      <span>⏱️ ${esc(fmtDur(h.timeSec))}</span>
+                      <span>·</span>
+                      <span>${esc(dirLabel(h.dir))}</span>
+                    </div>
+                  </div>
+                  <div class="hist-acc ${accCls}">${h.acc}%</div>
+                </div>
+                <div class="hist-stats">
+                  <span class="h-chip ok">✓ ${h.cor} Correct</span>
+                  <span class="h-chip bad">✗ ${h.wrg} Wrong</span>
+                  <span class="h-chip">${h.total} Qs</span>
+                </div>
+                <div class="hist-acts">
+                  <button type="button" class="btn-sm btn-sol" data-hist-sol="${esc(h.id)}">📋 Solutions</button>
+                  ${h.wrg > 0 ? `<button type="button" class="btn-sm btn-wrg" data-hist-retry="${esc(h.id)}">↻ Wrong (${h.wrg})</button>` : ""}
+                  <button type="button" class="btn-sm" data-hist-retake="${esc(h.id)}">🔁 Retake</button>
+                  <button type="button" class="btn-sm btn-del" data-hist-del="${esc(h.id)}" title="Delete">🗑️</button>
+                </div>
+              </div>`;
+            }).join("");
+          }
+        }
+      }
     } else if (!state.quiz) {
       // MCQ Setup Screen
       const curPool = getTopicItems(state.topic);
@@ -683,8 +960,10 @@ body {
             <div class="res-box"><div class="v">${qz.qs.length}</div><div class="l">Total</div></div>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            ${qz.parentQuiz ? `<button type="button" class="btn-primary" id="backParentQuizBtn" style="flex:1 1 100%;background:linear-gradient(135deg,#2563eb,#3b82f6);">&larr; Back to Full Quiz (${qz.parentQuiz.qs.length} Qs) Solutions</button>` : ""}
             ${wrongQs.length ? `<button type="button" class="btn-primary" id="retryWrongBtn" style="flex:1;background:linear-gradient(135deg,#dc2626,#ef4444);">↻ Re-attempt Wrong (${wrongQs.length})</button>` : ""}
             <button type="button" class="btn-primary" id="newQuizBtn" style="flex:1;">New MCQ Quiz</button>
+            <button type="button" class="btn-sm" data-mode="history" style="flex:0 0 auto;justify-content:center;padding:0 14px;">📊 History</button>
           </div>
         </div>
       </div>
@@ -731,6 +1010,7 @@ body {
     if (modeBtn) {
       state.mode = modeBtn.getAttribute("data-mode");
       state.quiz = null;
+      state.histViewEntry = null;
       render(); return;
     }
     const topicBtn = t.closest("[data-topic]");
@@ -813,6 +1093,7 @@ body {
         state.quiz.idx++;
       } else {
         state.quiz.done = true;
+        recordQuizToHistory(state.quiz);
       }
       render();
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -821,14 +1102,85 @@ body {
     if (t.closest("#quitQuizBtn") || t.closest("#newQuizBtn")) {
       state.quiz = null; render(); return;
     }
+    if (t.closest("#backParentQuizBtn") && state.quiz && state.quiz.parentQuiz) {
+      state.quiz = state.quiz.parentQuiz;
+      render();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
     if (t.closest("#retryWrongBtn") && state.quiz) {
-      const wrongIds = new Set(state.quiz.qs.filter(q => q.sel !== q.ansIdx).map(q => q.id));
+      const curQz = state.quiz;
+      const wrongIds = new Set(curQz.qs.filter(q => q.sel !== q.ansIdx).map(q => q.id));
       const items = getTopicItems("mixed").filter(x => wrongIds.has(x.id));
-      startQuiz(items);
+      startQuiz(items, {
+        topic: curQz.topic,
+        dir: curQz.dir,
+        isReattempt: true,
+        parentQuiz: curQz.parentQuiz || curQz
+      });
       return;
     }
     const revf = t.closest("[data-revf]");
     if (revf && state.quiz) { state.quiz.revFilter = revf.getAttribute("data-revf"); render(); return; }
+
+    // History interactions
+    const hfilt = t.closest("[data-hfilt]");
+    if (hfilt) { state.histFilter = hfilt.getAttribute("data-hfilt"); render(); return; }
+    const hsol = t.closest("[data-hist-sol]");
+    if (hsol) {
+      const hid = hsol.getAttribute("data-hist-sol");
+      const entry = saved.history.find(x => x.id === hid);
+      if (entry) { state.histViewEntry = entry; state.histRevFilter = "all"; render(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+      return;
+    }
+    if (t.closest("#backToHistBtn")) { state.histViewEntry = null; render(); return; }
+    const hrevf = t.closest("[data-hrevf]");
+    if (hrevf && state.histViewEntry) { state.histRevFilter = hrevf.getAttribute("data-hrevf"); render(); return; }
+    const hretry = t.closest("[data-hist-retry]");
+    if (hretry) {
+      const hid = hretry.getAttribute("data-hist-retry");
+      const entry = saved.history.find(x => x.id === hid);
+      if (entry) {
+        const wrongIds = new Set(entry.qs.filter(q => q.sel !== q.ansIdx).map(q => q.id));
+        const items = getTopicItems("mixed").filter(x => wrongIds.has(x.id));
+        startQuiz(items, {
+          topic: entry.topic,
+          dir: entry.dir,
+          isReattempt: true,
+          parentQuiz: { qs: entry.qs, idx: entry.qs.length - 1, cor: entry.cor, wrg: entry.wrg, done: true, revFilter: "all", topic: entry.topic, dir: entry.dir, title: entry.title, recorded: true }
+        });
+      }
+      return;
+    }
+    const hretake = t.closest("[data-hist-retake]");
+    if (hretake) {
+      const hid = hretake.getAttribute("data-hist-retake");
+      const entry = saved.history.find(x => x.id === hid);
+      if (entry) {
+        const ids = new Set(entry.qs.map(q => q.id));
+        const items = getTopicItems("mixed").filter(x => ids.has(x.id));
+        startQuiz(items, { topic: entry.topic, dir: entry.dir });
+      }
+      return;
+    }
+    const hdel = t.closest("[data-hist-del]");
+    if (hdel) {
+      const hid = hdel.getAttribute("data-hist-del");
+      if (confirm("Delete this attempt from history?")) {
+        saved.history = saved.history.filter(x => x.id !== hid);
+        persist();
+        render();
+      }
+      return;
+    }
+    if (t.closest("#clearHistBtn")) {
+      if (confirm("Clear all General Knowledge quiz history?")) {
+        saved.history = [];
+        persist();
+        render();
+      }
+      return;
+    }
   });
 
   if ("serviceWorker" in navigator) {
