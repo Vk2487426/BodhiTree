@@ -816,7 +816,43 @@ html, body {
 .q-stem { font-size: calc(15.8px * var(--font-scale, 1)) !important; line-height: 1.68 !important; font-weight: 600; letter-spacing: -0.005em; }
 .opt-btn, .opt-text { font-size: calc(14.5px * var(--font-scale, 1)) !important; line-height: 1.55; }
 .q-stem, .opt-text { overflow-x: auto; overflow-y: hidden; }
-.q-stem .katex, .opt-text .katex { vertical-align: middle; }
+.q-stem .katex, .opt-text .wm-geo-wrap {
+  margin: 10px 0 8px;
+  padding: 12px 12px 9px;
+  background: var(--bg-soft, #f8fafc);
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 12px;
+  max-width: 390px;
+  box-sizing: border-box;
+}
+body.dark .wm-geo-wrap, [data-theme="dark"] .wm-geo-wrap {
+  background: rgba(30, 41, 59, 0.72);
+  border-color: rgba(148, 163, 184, 0.24);
+}
+.wm-geo-svg {
+  display: block;
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  margin: 0 auto;
+  color: var(--text, #0f172a);
+  overflow: visible;
+}
+.wm-geo-svg text {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  user-select: none;
+}
+.wm-geo-cap {
+  margin-top: 6px;
+  padding-top: 5px;
+  border-top: 1px dashed var(--border, #cbd5e1);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted, #64748b);
+  text-align: center;
+  line-height: 1.35;
+}
+.katex { vertical-align: middle; }
 .rm-step { margin: 10px 0; padding-left: 2px; line-height: 1.9; color: var(--text); display: block; overflow-x: auto; overflow-y: hidden; }
 .rm-step .katex { vertical-align: middle; }
 .rm-sol-body { overflow-x: auto; }
@@ -9492,13 +9528,13 @@ const BUILTIN_BOOK_TOC = {"blackbook":[{"id":0,"n":"ONE WORD SUBSTITUTION","r":"
     return false;
   }
   function isPureMathOrNum(s) {
-    const t = String(s || "").replace(/\[\[IMG:[^\]]+\]\]/g, "").replace(/\$\$[\s\S]+?\$\$|\$[^$]+?\$/g, "").trim();
+    const t = String(s || "").replace(/\[\[(?:IMG|GEO):[^\]]+\]\]/g, "").replace(/\$\$[\s\S]+?\$\$|\$[^$]+?\$/g, "").trim();
     if (!t) return true;
     return !/[a-zA-Z]{2,}/.test(t);
   }
   function maskMathAndImgs(str) {
     const tokens = [];
-    const masked = String(str || "").replace(/\[\[IMG:[^\]]+\]\]|\$\$[\s\S]+?\$\$|\$[^$]+?\$/g, (m) => {
+    const masked = String(str || "").replace(/\[\[(?:IMG|GEO):[^\]]+\]\]|\$\$[\s\S]+?\$\$|\$[^$]+?\$/g, (m) => {
       const idx = tokens.length;
       tokens.push(m);
       return " WMX" + idx + "X ";
@@ -10065,8 +10101,468 @@ const BUILTIN_BOOK_TOC = {"blackbook":[{"id":0,"n":"ONE WORD SUBSTITUTION","r":"
     }
     return "";
   }
+  
+  function renderGeoSvg(specRaw) {
+    try {
+      const parts = String(specRaw || "").split("|");
+      const type = (parts[0] || "").trim();
+      const p = {};
+      for (let i = 1; i < parts.length; i++) {
+        const eq = parts[i].indexOf("=");
+        if (eq > 0) p[parts[i].slice(0, eq).trim()] = parts[i].slice(eq + 1).trim();
+      }
+      const E = (s) => esc(s == null ? "" : String(s));
+      const P = "var(--primary, #0284c7)";
+      const A = "#ea580c";
+      const G = "#16a34a";
+      const S = "currentColor";
+      const F = "rgba(2,132,199,0.08)";
+      const T = (x, y, txt, col, sz, anc) => txt ? `<text x="${x}" y="${y}" fill="${col || S}" font-size="${sz || 13}" font-weight="700" text-anchor="${anc || 'middle'}">${E(txt)}</text>` : "";
+      const DOT = (x, y, col) => `<circle cx="${x}" cy="${y}" r="3" fill="${col || P}"/>`;
+      const RA = (x, y, dx, dy) => `<polyline points="${x+dx},${y} ${x+dx},${y+dy} ${x},${y+dy}" fill="none" stroke="${A}" stroke-width="1.6"/>`;
+      let vb = "0 0 300 185", body = "";
+
+      if (type === "circle_angle") {
+        vb = "0 0 280 200";
+        const O = p.O || "O", A1 = p.A || "A", B1 = p.B || "B", C1 = p.C || "C";
+        body = `
+          <circle cx="140" cy="105" r="76" fill="${F}" stroke="${S}" stroke-width="2"/>
+          <line x1="140" y1="105" x2="86" y2="158" stroke="${P}" stroke-width="2"/>
+          <line x1="140" y1="105" x2="194" y2="158" stroke="${P}" stroke-width="2"/>
+          <line x1="140" y1="29" x2="86" y2="158" stroke="${S}" stroke-width="1.8" stroke-dasharray="4,3"/>
+          <line x1="140" y1="29" x2="194" y2="158" stroke="${S}" stroke-width="1.8" stroke-dasharray="4,3"/>
+          <line x1="86" y1="158" x2="194" y2="158" stroke="${S}" stroke-width="1.5" opacity="0.5"/>
+          <path d="M 126 119 A 20 20 0 0 0 154 119" fill="none" stroke="${A}" stroke-width="2"/>
+          <path d="M 131 50 A 22 22 0 0 0 149 50" fill="none" stroke="${P}" stroke-width="2"/>
+          ${DOT(140,105,P)}${DOT(140,29,S)}${DOT(86,158,S)}${DOT(194,158,S)}
+          ${T(140,19,C1,S,13)}${T(74,170,A1,S,13)}${T(206,170,B1,S,13)}${T(154,104,O,P,13)}
+          ${T(140,137,p.angO || "",A,12)}${T(140,70,p.angC || "",P,12)}
+        `;
+      } else if (type === "circle_diam_chord") {
+        vb = "0 0 280 200";
+        const O = p.O || "O", A1 = p.A || "A", D1 = p.D || "D", C1 = p.C || "C", B1 = p.B || "";
+        body = `
+          <circle cx="140" cy="105" r="76" fill="${F}" stroke="${S}" stroke-width="2"/>
+          <line x1="64" y1="105" x2="216" y2="105" stroke="${S}" stroke-width="2.2"/>
+          <line x1="64" y1="105" x2="178" y2="39" stroke="${P}" stroke-width="2"/>
+          <line x1="178" y1="39" x2="216" y2="105" stroke="${S}" stroke-width="1.6" stroke-dasharray="4,3"/>
+          <line x1="140" y1="105" x2="178" y2="39" stroke="${P}" stroke-width="1.8"/>
+          ${B1 ? `<line x1="140" y1="105" x2="115" y2="76" stroke="${A}" stroke-width="2"/>${DOT(115,76,A)}${T(106,68,B1,A,13)}${T(136,84,p.ob||"",A,11)}` : ""}
+          ${DOT(140,105,P)}${DOT(64,105,S)}${DOT(216,105,S)}${DOT(178,39,S)}
+          ${T(52,109,A1,S,13)}${T(228,109,D1,S,13)}${T(186,30,C1,S,13)}${T(140,123,O,P,13)}
+          ${T(168,97,p.angO||"",A,11)}${T(102,97,p.angB||"",P,11)}
+        `;
+      } else if (type === "circle_diam_tan") {
+        vb = "0 0 290 200";
+        const O = p.O || "O", A1 = p.A || "A", B1 = p.B || "B", C1 = p.C || "C", G1 = p.G || "G";
+        body = `
+          <circle cx="122" cy="112" r="68" fill="${F}" stroke="${S}" stroke-width="2"/>
+          <line x1="54" y1="112" x2="190" y2="112" stroke="${S}" stroke-width="2.2"/>
+          <line x1="190" y1="112" x2="190" y2="28" stroke="${P}" stroke-width="2.2"/>
+          <line x1="54" y1="112" x2="190" y2="28" stroke="${A}" stroke-width="2"/>
+          ${RA(190,112,-11,-11)}
+          ${DOT(122,112,P)}${DOT(54,112,S)}${DOT(190,112,S)}${DOT(190,28,P)}${DOT(152,51,A)}
+          ${T(42,116,A1,S,13)}${T(204,116,B1,S,13)}${T(202,26,C1,P,13)}${T(148,40,G1,A,13)}${T(122,130,O,P,13)}
+          ${T(88,128,p.r||"",S,12)}${T(156,128,p.r||"",S,12)}${T(98,74,p.ag||"",A,12)}${T(176,47,p.gc||"",A,12)}${T(215,74,p.bc||"",P,12)}
+        `;
+      } else if (type === "circle_circum_alt") {
+        vb = "0 0 280 205";
+        const O = p.O || "O", A1 = p.A || "A", B1 = p.B || "B", C1 = p.C || "C", D1 = p.D || "D", K1 = p.K || "K";
+        body = `
+          <circle cx="140" cy="102" r="76" fill="${F}" stroke="${S}" stroke-width="2"/>
+          <polygon points="122,28 73,138 207,138" fill="none" stroke="${S}" stroke-width="2"/>
+          <line x1="122" y1="28" x2="122" y2="138" stroke="${P}" stroke-width="2"/>
+          <line x1="122" y1="28" x2="158" y2="176" stroke="${A}" stroke-width="2" stroke-dasharray="5,3"/>
+          ${RA(122,138,10,-10)}
+          ${DOT(140,102,A)}${DOT(122,28,S)}${DOT(73,138,S)}${DOT(207,138,S)}${DOT(122,138,P)}${DOT(158,176,A)}
+          ${T(122,18,A1,S,13)}${T(60,145,B1,S,13)}${T(220,145,C1,S,13)}${T(116,154,D1,P,13)}${T(164,193,K1,A,13)}${T(152,102,O,A,13)}
+          ${T(95,131,p.angB||"",P,11)}${T(185,131,p.angC||"",P,11)}${T(138,68,p.angDAK||"",A,11)}
+        `;
+      } else if (type === "circle_equal_chords") {
+        vb = "0 0 280 200";
+        const O = p.O||"O", P1=p.P||"P", Q1=p.Q||"Q", R1=p.R||"R", S1=p.S||"S", T1=p.T||"T";
+        body = `
+          <circle cx="140" cy="100" r="75" fill="${F}" stroke="${S}" stroke-width="2"/>
+          <line x1="65" y1="100" x2="215" y2="100" stroke="${P}" stroke-width="2"/>
+          <line x1="112" y1="31" x2="112" y2="169" stroke="${S}" stroke-width="2"/>
+          <line x1="65" y1="100" x2="112" y2="31" stroke="${A}" stroke-width="2.2"/>
+          <line x1="65" y1="100" x2="112" y2="169" stroke="${A}" stroke-width="2.2"/>
+          <line x1="140" y1="100" x2="112" y2="31" stroke="${P}" stroke-width="1.6" stroke-dasharray="4,3"/>
+          ${RA(112,100,9,-9)}
+          ${DOT(140,100,P)}${DOT(65,100,S)}${DOT(215,100,S)}${DOT(112,31,S)}${DOT(112,169,S)}${DOT(112,100,A)}
+          ${T(52,104,P1,S,13)}${T(227,104,T1,S,13)}${T(112,21,Q1,S,13)}${T(112,186,R1,S,13)}${T(122,115,S1,A,12)}${T(146,116,O,P,13)}
+          ${T(78,58,p.l||"",A,12)}${T(136,62,p.r||"",P,12)}${T(178,93,p.r||"",P,12)}
+        `;
+      } else if (type === "circle_chords_int") {
+        vb = "0 0 280 190";
+        const A1=p.A||"A", B1=p.B||"B", C1=p.C||"C", D1=p.D||"D", P1=p.P||"P";
+        body = `
+          <circle cx="140" cy="96" r="74" fill="${F}" stroke="${S}" stroke-width="2"/>
+          <line x1="72" y1="70" x2="206" y2="128" stroke="${P}" stroke-width="2.2"/>
+          <line x1="102" y1="158" x2="188" y2="38" stroke="${A}" stroke-width="2.2"/>
+          ${DOT(145,101,S)}${DOT(72,70,S)}${DOT(206,128,S)}${DOT(102,158,S)}${DOT(188,38,S)}
+          ${T(60,68,A1,S,13)}${T(218,133,B1,S,13)}${T(94,173,C1,S,13)}${T(196,32,D1,S,13)}${T(157,96,P1,S,13)}
+          ${T(106,80,p.pa||"",P,11)}${T(182,112,p.pb||"",P,11)}${T(116,133,p.pc||"",A,11)}${T(172,66,p.pd||"",A,11)}
+        `;
+      } else if (type === "circle_chord_dist") {
+        vb = "0 0 280 190";
+        const O=p.O||"O", A1=p.A||"A", B1=p.B||"B", M1=p.M||"M";
+        body = `
+          <circle cx="140" cy="96" r="74" fill="${F}" stroke="${S}" stroke-width="2"/>
+          <line x1="80" y1="138" x2="200" y2="138" stroke="${S}" stroke-width="2.2"/>
+          <line x1="140" y1="96" x2="140" y2="138" stroke="${P}" stroke-width="2"/>
+          <line x1="140" y1="96" x2="80" y2="138" stroke="${A}" stroke-width="2" stroke-dasharray="4,3"/>
+          ${RA(140,138,9,-9)}
+          ${DOT(140,96,P)}${DOT(80,138,S)}${DOT(200,138,S)}${DOT(140,138,P)}
+          ${T(140,86,O,P,13)}${T(68,144,A1,S,13)}${T(212,144,B1,S,13)}${T(140,154,M1,P,13)}
+          ${T(102,111,p.r||"r",A,12)}${T(154,120,p.om||"d",P,12)}${T(140,168,p.ab||"",S,11)}
+        `;
+      } else if (type === "circle_parallel_chords") {
+        vb = "0 0 280 190";
+        const O=p.O||"O", A1=p.A||"A", B1=p.B||"B", C1=p.C||"C", D1=p.D||"D";
+        body = `
+          <circle cx="140" cy="96" r="74" fill="${F}" stroke="${S}" stroke-width="2"/>
+          <line x1="82" y1="54" x2="198" y2="54" stroke="${P}" stroke-width="2.2"/>
+          <line x1="74" y1="130" x2="206" y2="130" stroke="${A}" stroke-width="2.2"/>
+          <line x1="140" y1="54" x2="140" y2="130" stroke="${S}" stroke-width="1.6" stroke-dasharray="4,3"/>
+          <line x1="140" y1="96" x2="82" y2="54" stroke="${P}" stroke-width="1.5" stroke-dasharray="3,3"/>
+          ${DOT(140,96,S)}${T(152,100,O,S,13)}
+          ${T(70,56,A1,P,13)}${T(210,56,B1,P,13)}${T(62,134,C1,A,13)}${T(218,134,D1,A,13)}
+          ${T(140,46,p.ab||"",P,11)}${T(140,146,p.cd||"",A,11)}${T(106,82,p.r||"",S,11)}
+        `;
+      } else if (type === "circle_two_tan") {
+        vb = "0 0 295 190";
+        const O=p.O||"O", P1=p.P||"P", A1=p.A||"A", B1=p.B||"B";
+        body = `
+          <circle cx="195" cy="95" r="62" fill="${F}" stroke="${S}" stroke-width="2"/>
+          <line x1="45" y1="95" x2="173" y2="37" stroke="${P}" stroke-width="2.2"/>
+          <line x1="45" y1="95" x2="173" y2="153" stroke="${P}" stroke-width="2.2"/>
+          <line x1="195" y1="95" x2="173" y2="37" stroke="${A}" stroke-width="1.8"/>
+          <line x1="195" y1="95" x2="173" y2="153" stroke="${A}" stroke-width="1.8"/>
+          <line x1="45" y1="95" x2="195" y2="95" stroke="${S}" stroke-width="1.4" stroke-dasharray="4,3"/>
+          ${DOT(195,95,A)}${DOT(45,95,P)}${DOT(173,37,S)}${DOT(173,153,S)}
+          ${T(32,99,P1,P,13)}${T(208,99,O,A,13)}${T(172,26,A1,S,13)}${T(172,171,B1,S,13)}
+          ${T(82,99,p.angP||"",P,11)}${T(172,99,p.angO||"",A,11)}${T(102,57,p.pa||"",P,11)}${T(196,68,p.r||"",A,11)}
+        `;
+      } else if (type === "circle_tan_sec") {
+        vb = "0 0 295 190";
+        const P1=p.P||"P", T1=p.T||"T", A1=p.A||"A", B1=p.B||"B";
+        body = `
+          <circle cx="195" cy="100" r="62" fill="${F}" stroke="${S}" stroke-width="2"/>
+          <line x1="35" y1="115" x2="178" y2="40" stroke="${P}" stroke-width="2.2"/>
+          <line x1="35" y1="115" x2="255" y2="115" stroke="${A}" stroke-width="2.2"/>
+          ${DOT(35,115,S)}${DOT(178,40,P)}${DOT(135,115,A)}${DOT(255,115,A)}
+          ${T(23,119,P1,S,13)}${T(182,29,T1,P,13)}${T(133,133,A1,A,13)}${T(266,119,B1,A,13)}
+          ${T(102,68,p.pt||"",P,12)}${T(86,133,p.pa||"",A,12)}${T(195,133,p.ab||"",A,12)}
+        `;
+      } else if (type === "circle_right_tan") {
+        vb = "0 0 290 195";
+        const O=p.O||"O", C1=p.C||"C", D1=p.D||"D", P1=p.P||"P", V1=p.V||"V";
+        body = `
+          <circle cx="98" cy="115" r="56" fill="${F}" stroke="${S}" stroke-width="2"/>
+          <line x1="98" y1="115" x2="98" y2="24" stroke="${P}" stroke-width="2.2"/>
+          <line x1="98" y1="115" x2="235" y2="115" stroke="${P}" stroke-width="2.2"/>
+          <line x1="98" y1="24" x2="235" y2="115" stroke="${A}" stroke-width="2.2"/>
+          ${RA(98,115,11,-11)}
+          ${DOT(98,115,P)}${DOT(98,24,A)}${DOT(235,115,A)}${DOT(98,59,S)}${DOT(154,115,S)}
+          ${T(84,122,O,P,13)}${T(98,16,C1,A,13)}${T(247,119,D1,A,13)}${T(84,62,P1,S,12)}${T(154,132,V1,S,12)}
+          ${T(76,88,p.r||"",P,11)}${T(80,44,p.pc||"",A,11)}${T(178,62,p.cd||"",A,12)}
+        `;
+      } else if (type === "circle_cyclic") {
+        vb = "0 0 280 195";
+        const A1=p.A||"A", B1=p.B||"B", C1=p.C||"C", D1=p.D||"D";
+        body = `
+          <circle cx="140" cy="98" r="74" fill="${F}" stroke="${S}" stroke-width="2"/>
+          <polygon points="94,40 196,48 206,132 78,138" fill="rgba(2,132,199,0.06)" stroke="${P}" stroke-width="2.2"/>
+          ${p.diag ? `<line x1="94" y1="40" x2="206" y2="132" stroke="${A}" stroke-width="1.5" stroke-dasharray="4,3"/><line x1="196" y1="48" x2="78" y2="138" stroke="${A}" stroke-width="1.5" stroke-dasharray="4,3"/>` : ""}
+          ${DOT(94,40,S)}${DOT(196,48,S)}${DOT(206,132,S)}${DOT(78,138,S)}
+          ${T(84,32,A1,S,13)}${T(208,42,B1,S,13)}${T(218,142,C1,S,13)}${T(66,146,D1,S,13)}
+          ${T(108,60,p.angA||"",A,11)}${T(182,66,p.angB||"",A,11)}${T(186,125,p.angC||"",A,11)}${T(98,128,p.angD||"",A,11)}
+        `;
+      } else if (type === "two_circles") {
+        vb = "0 0 300 185";
+        const m = p.mode || "direct_tan";
+        if (m === "intersect_tan") {
+          body = `
+            <circle cx="112" cy="96" r="60" fill="${F}" stroke="${S}" stroke-width="2"/>
+            <circle cx="188" cy="96" r="60" fill="${F}" stroke="${S}" stroke-width="2"/>
+            <line x1="88" y1="36" x2="212" y2="36" stroke="${P}" stroke-width="2.2"/>
+            <line x1="88" y1="156" x2="212" y2="156" stroke="${P}" stroke-width="2.2"/>
+            <line x1="150" y1="36" x2="150" y2="156" stroke="${A}" stroke-width="2" stroke-dasharray="4,3"/>
+            ${DOT(150,36,P)}${DOT(150,156,P)}${DOT(150,49,A)}${DOT(150,143,A)}${DOT(112,36,S)}${DOT(188,36,S)}${DOT(112,156,S)}${DOT(188,156,S)}
+            ${T(106,26,p.P||"P",P,12)}${T(194,26,p.Q||"Q",P,12)}${T(106,173,p.R||"R",P,12)}${T(194,173,p.S||"S",P,12)}
+            ${T(150,25,p.X||"X",A,12)}${T(150,174,p.Y||"Y",A,12)}${T(162,56,p.A||"A",A,12)}${T(162,140,p.B||"B",A,12)}
+          `;
+        } else if (m === "trans_tan") {
+          body = `
+            <circle cx="84" cy="96" r="54" fill="${F}" stroke="${S}" stroke-width="2"/>
+            <circle cx="222" cy="96" r="40" fill="${F}" stroke="${S}" stroke-width="2"/>
+            <line x1="84" y1="96" x2="222" y2="96" stroke="${S}" stroke-width="1.6" stroke-dasharray="4,3"/>
+            <line x1="108" y1="47" x2="202" y2="132" stroke="${P}" stroke-width="2.2"/>
+            ${DOT(84,96,S)}${DOT(222,96,S)}${T(84,114,"O₁",S,11)}${T(222,114,"O₂",S,11)}
+            ${T(62,76,p.R||"R",A,12)}${T(236,76,p.r||"r",A,12)}${T(153,88,p.d||"d",S,11)}
+          `;
+        } else if (m === "touch") {
+          body = `
+            <circle cx="102" cy="96" r="58" fill="${F}" stroke="${S}" stroke-width="2"/>
+            <circle cx="202" cy="96" r="42" fill="${F}" stroke="${S}" stroke-width="2"/>
+            <line x1="102" y1="96" x2="202" y2="96" stroke="${P}" stroke-width="2.2"/>
+            ${DOT(102,96,P)}${DOT(202,96,P)}${DOT(160,96,A)}
+            ${T(102,114,"O₁",P,12)}${T(202,114,"O₂",P,12)}${T(130,88,p.R||"R",A,12)}${T(182,88,p.r||"r",A,12)}
+          `;
+        } else {
+          body = `
+            <circle cx="86" cy="100" r="54" fill="${F}" stroke="${S}" stroke-width="2"/>
+            <circle cx="220" cy="100" r="38" fill="${F}" stroke="${S}" stroke-width="2"/>
+            <line x1="86" y1="100" x2="220" y2="100" stroke="${S}" stroke-width="1.6" stroke-dasharray="4,3"/>
+            <line x1="92" y1="46" x2="225" y2="62" stroke="${P}" stroke-width="2.2"/>
+            <line x1="86" y1="100" x2="92" y2="46" stroke="${A}" stroke-width="1.6"/>
+            <line x1="220" y1="100" x2="225" y2="62" stroke="${A}" stroke-width="1.6"/>
+            ${DOT(86,100,S)}${DOT(220,100,S)}${T(86,118,"O₁",S,11)}${T(220,118,"O₂",S,11)}
+            ${T(74,76,p.R||"R",A,12)}${T(236,84,p.r||"r",A,12)}${T(154,116,p.d||"d",S,11)}${T(160,44,p.t||"AB",P,12)}
+          `;
+        }
+      } else if (type === "right_tri") {
+        vb = "0 0 280 185";
+        const A1=p.A||"A", B1=p.B||"B", C1=p.C||"C";
+        body = `
+          <polygon points="62,32 62,150 226,150" fill="${F}" stroke="${S}" stroke-width="2.2"/>
+          ${RA(62,150,12,-12)}
+          ${p.med ? `<line x1="62" y1="150" x2="144" y2="91" stroke="${P}" stroke-width="2.2"/>${DOT(144,91,P)}${T(156,84,p.med,P,13)}${T(118,130,p.medv||"",P,12)}` : ""}
+          ${p.alt ? `<line x1="62" y1="150" x2="117" y2="72" stroke="${P}" stroke-width="2"/>${DOT(117,72,P)}${T(128,66,p.alt,P,13)}` : ""}
+          ${DOT(62,32,S)}${DOT(62,150,S)}${DOT(226,150,S)}
+          ${T(52,26,A1,S,13)}${T(48,162,B1,S,13)}${T(238,162,C1,S,13)}
+          ${T(36,95,p.ab||"",S,12)}${T(144,168,p.bc||"",S,12)}${T(164,82,p.ca||"",A,12)}
+          ${T(76,58,p.angA||"",P,11)}${T(192,143,p.angC||"",P,11)}
+        `;
+      } else if (type === "tri") {
+        vb = "0 0 290 190";
+        const A1=p.A||"A", B1=p.B||"B", C1=p.C||"C", sub=p.sub||"";
+        let extra = "";
+        if (sub === "alt" || sub === "alt_pt") {
+          const D1 = p.D || "D";
+          extra = `<line x1="145" y1="28" x2="145" y2="154" stroke="${P}" stroke-width="2"/>${RA(145,154,10,-10)}${DOT(145,154,P)}${T(145,172,D1,P,13)}`;
+          if (sub === "alt_pt") {
+            const O1 = p.O || "O";
+            extra += `<line x1="145" y1="98" x2="54" y2="154" stroke="${A}" stroke-width="1.8" stroke-dasharray="4,3"/><line x1="145" y1="98" x2="236" y2="154" stroke="${A}" stroke-width="1.8" stroke-dasharray="4,3"/>${DOT(145,98,A)}${T(158,98,O1,A,13)}${T(96,122,p.ob||"",A,11)}${T(194,122,p.oc||"",A,11)}`;
+          }
+        } else if (sub === "two_alt") {
+          const D1=p.D||"D", E1=p.E||"E", F1=p.F||"F";
+          extra = `<line x1="145" y1="28" x2="145" y2="154" stroke="${P}" stroke-width="2"/><line x1="54" y1="154" x2="198" y2="101" stroke="${A}" stroke-width="2"/>${RA(145,154,9,-9)}${DOT(145,154,P)}${DOT(198,101,A)}${DOT(145,121,G)}${T(145,172,D1,P,13)}${T(212,102,E1,A,13)}${T(133,115,F1,G,13)}`;
+        } else if (sub === "par") {
+          const D1=p.D||"D", E1=p.E||"E";
+          extra = `<line x1="100" y1="91" x2="190" y2="91" stroke="${P}" stroke-width="2.2"/>${DOT(100,91,P)}${DOT(190,91,P)}${T(86,93,D1,P,13)}${T(204,93,E1,P,13)}${T(145,84,p.de||"",P,11)}`;
+        } else if (sub === "mid") {
+          const D1=p.D||"D", E1=p.E||"E", F1=p.F||"F";
+          extra = `<polygon points="145,154 190,91 100,91" fill="rgba(234,88,12,0.10)" stroke="${A}" stroke-width="1.8"/>${DOT(145,154,A)}${DOT(190,91,A)}${DOT(100,91,A)}${T(145,172,D1,A,12)}${T(204,93,E1,A,12)}${T(86,93,F1,A,12)}`;
+        } else if (sub === "bis" || sub === "bis_alt") {
+          const D1=p.D||"D";
+          extra = `<line x1="145" y1="28" x2="128" y2="154" stroke="${P}" stroke-width="2"/>${DOT(128,154,P)}${T(126,172,D1,P,13)}`;
+          if (sub === "bis_alt") {
+            const E1=p.E||"E";
+            extra += `<line x1="145" y1="28" x2="162" y2="154" stroke="${A}" stroke-width="1.8" stroke-dasharray="4,3"/>${DOT(162,154,A)}${T(165,172,E1,A,13)}`;
+          }
+        } else if (sub === "incenter") {
+          const I1=p.I||"O";
+          extra = `<line x1="54" y1="154" x2="145" y2="112" stroke="${P}" stroke-width="2"/><line x1="236" y1="154" x2="145" y2="112" stroke="${P}" stroke-width="2"/>${DOT(145,112,A)}${T(145,100,I1,A,13)}${T(145,134,p.angI||"",A,11)}`;
+        } else if (sub === "excenter") {
+          const O1=p.O||"O";
+          extra = `<line x1="54" y1="154" x2="36" y2="178" stroke="${S}" stroke-width="1.5" stroke-dasharray="4,3"/><line x1="236" y1="154" x2="254" y2="178" stroke="${S}" stroke-width="1.5" stroke-dasharray="4,3"/><line x1="54" y1="154" x2="145" y2="180" stroke="${P}" stroke-width="2"/><line x1="236" y1="154" x2="145" y2="180" stroke="${P}" stroke-width="2"/>${DOT(145,180,A)}${T(160,183,O1,A,12)}`;
+        } else if (sub === "int_ext") {
+          const S1=p.S||"S";
+          extra = `<line x1="200" y1="154" x2="268" y2="154" stroke="${S}" stroke-width="1.6" stroke-dasharray="4,3"/><line x1="54" y1="154" x2="242" y2="74" stroke="${P}" stroke-width="2"/><line x1="200" y1="154" x2="242" y2="74" stroke="${A}" stroke-width="2"/>${DOT(242,74,A)}${T(254,74,S1,A,13)}${T(226,95,p.angS||"",A,11)}`;
+        } else if (sub === "inradius") {
+          extra = `<circle cx="145" cy="116" r="38" fill="rgba(234,88,12,0.08)" stroke="${A}" stroke-width="2"/><line x1="145" y1="116" x2="145" y2="154" stroke="${A}" stroke-width="1.8"/>${DOT(145,116,A)}${T(157,138,p.r||"r",A,12)}`;
+        } else if (sub === "ceva") {
+          const D1=p.D||"D";
+          extra = `<line x1="145" y1="28" x2="112" y2="154" stroke="${P}" stroke-width="2"/>${DOT(112,154,P)}${T(112,172,D1,P,13)}`;
+        } else if (sub === "ext") {
+          const D1=p.D||"D";
+          extra = `<line x1="210" y1="154" x2="270" y2="154" stroke="${P}" stroke-width="2"/>${T(276,158,D1,P,13)}`;
+        }
+        const cx3 = (sub === "int_ext" || sub === "ext") ? 200 : 236;
+        const ax = (sub === "int_ext" || sub === "ext") ? 127 : 145;
+        body = `
+          <polygon points="${ax},28 54,154 ${cx3},154" fill="${F}" stroke="${S}" stroke-width="2.2"/>
+          ${extra}
+          ${DOT(ax,28,S)}${DOT(54,154,S)}${DOT(cx3,154,S)}
+          ${T(ax,18,A1,S,13)}${T(42,162,B1,S,13)}${T(cx3+12,162,C1,S,13)}
+          ${T((ax+54)/2-14,90,p.ab||"",S,12)}${T((54+cx3)/2,171,p.bc||"",S,12)}${T((ax+cx3)/2+16,90,p.ca||"",S,12)}
+          ${T(ax,52,p.angA||"",P,11)}${T(78,147,p.angB||"",P,11)}${T(cx3-24,147,p.angC||"",P,11)}
+        `;
+      } else if (type === "quad") {
+        vb = "0 0 290 175";
+        const sh = p.shape || "para", A1=p.A||"A", B1=p.B||"B", C1=p.C||"C", D1=p.D||"D";
+        let pts = "82,36 238,36 208,142 52,142";
+        let lx = [72,248,218,42], ly = [32,32,154,154];
+        if (sh === "rect") { pts = "58,42 232,42 232,142 58,142"; lx=[46,244,244,46]; ly=[38,38,154,154]; }
+        else if (sh === "square") { pts = "92,34 198,34 198,140 92,140"; lx=[80,210,210,80]; ly=[32,32,152,152]; }
+        else if (sh === "rhombus") { pts = "145,24 236,88 145,152 54,88"; lx=[145,248,145,42]; ly=[16,92,168,92]; }
+        else if (sh === "trap") { pts = "96,38 194,38 238,142 52,142"; lx=[86,204,248,42]; ly=[34,34,154,154]; }
+        body = `
+          <polygon points="${pts}" fill="${F}" stroke="${S}" stroke-width="2.2"/>
+          ${p.diag ? `<line x1="${pts.split(' ')[0].split(',')[0]}" y1="${pts.split(' ')[0].split(',')[1]}" x2="${pts.split(' ')[2].split(',')[0]}" y2="${pts.split(' ')[2].split(',')[1]}" stroke="${P}" stroke-width="1.6" stroke-dasharray="4,3"/><line x1="${pts.split(' ')[1].split(',')[0]}" y1="${pts.split(' ')[1].split(',')[1]}" x2="${pts.split(' ')[3].split(',')[0]}" y2="${pts.split(' ')[3].split(',')[1]}" stroke="${A}" stroke-width="1.6" stroke-dasharray="4,3"/>` : ""}
+          ${T(lx[0],ly[0],A1,S,13)}${T(lx[1],ly[1],B1,S,13)}${T(lx[2],ly[2],C1,S,13)}${T(lx[3],ly[3],D1,S,13)}
+          ${T(145,28,p.ab||"",P,12)}${T(145,160,p.cd||"",P,12)}${T(38,94,p.da||"",A,12)}${T(246,94,p.bc||"",A,12)}
+        `;
+      } else if (type === "parallel_lines") {
+        vb = "0 0 280 160";
+        body = `
+          <line x1="32" y1="48" x2="248" y2="48" stroke="${S}" stroke-width="2.2"/>
+          <line x1="32" y1="118" x2="248" y2="118" stroke="${S}" stroke-width="2.2"/>
+          <line x1="184" y1="16" x2="96" y2="148" stroke="${P}" stroke-width="2.2"/>
+          ${T(258,52,"l₁",S,12)}${T(258,122,"l₂",S,12)}
+          ${T(178,66,p.a1||"x",A,12)}${T(138,112,p.a2||"y",P,12)}
+        `;
+      } else if (type === "height_dist") {
+        vb = "0 0 300 185";
+        const m = p.mode || "1pt";
+        if (m === "2pt_same") {
+          body = `
+            <line x1="48" y1="26" x2="48" y2="152" stroke="${P}" stroke-width="3"/>
+            <line x1="36" y1="152" x2="268" y2="152" stroke="${S}" stroke-width="2"/>
+            <line x1="48" y1="26" x2="142" y2="152" stroke="${A}" stroke-width="1.8" stroke-dasharray="4,3"/>
+            <line x1="48" y1="26" x2="246" y2="152" stroke="${P}" stroke-width="1.8" stroke-dasharray="4,3"/>
+            ${RA(48,152,10,-10)}${DOT(48,26,P)}${DOT(142,152,A)}${DOT(246,152,P)}
+            ${T(30,92,p.h||"h",P,12)}${T(124,144,p.ang1||"60°",A,11)}${T(214,144,p.ang2||"30°",P,11)}
+            ${T(95,168,p.d1||"",S,11)}${T(194,168,p.d2||"",A,11)}
+          `;
+        } else if (m === "2pt_opp") {
+          body = `
+            <line x1="150" y1="26" x2="150" y2="152" stroke="${P}" stroke-width="3"/>
+            <line x1="30" y1="152" x2="270" y2="152" stroke="${S}" stroke-width="2"/>
+            <line x1="150" y1="26" x2="54" y2="152" stroke="${A}" stroke-width="1.8" stroke-dasharray="4,3"/>
+            <line x1="150" y1="26" x2="248" y2="152" stroke="${P}" stroke-width="1.8" stroke-dasharray="4,3"/>
+            ${RA(150,152,10,-10)}${DOT(150,26,P)}${DOT(54,152,A)}${DOT(248,152,P)}
+            ${T(164,92,p.h||"h",P,12)}${T(76,144,p.ang1||"45°",A,11)}${T(224,144,p.ang2||"30°",P,11)}
+            ${T(102,168,p.d1||"",S,11)}${T(200,168,p.d2||"",S,11)}
+          `;
+        } else if (m === "2tower") {
+          body = `
+            <line x1="68" y1="68" x2="68" y2="152" stroke="${A}" stroke-width="3"/>
+            <line x1="226" y1="26" x2="226" y2="152" stroke="${P}" stroke-width="3"/>
+            <line x1="48" y1="152" x2="248" y2="152" stroke="${S}" stroke-width="2"/>
+            <line x1="68" y1="68" x2="226" y2="68" stroke="${S}" stroke-width="1.4" stroke-dasharray="4,3"/>
+            <line x1="68" y1="68" x2="226" y2="26" stroke="${P}" stroke-width="1.8"/>
+            <line x1="68" y1="68" x2="226" y2="152" stroke="${A}" stroke-width="1.6" stroke-dasharray="4,3"/>
+            ${T(48,112,p.h1||"h₁",A,12)}${T(246,92,p.h2||"h₂",P,12)}${T(148,168,p.d1||"d",S,12)}
+            ${T(118,62,p.ang1||"",P,11)}${T(118,86,p.ang2||"",A,11)}
+          `;
+        } else {
+          body = `
+            <line x1="68" y1="28" x2="68" y2="152" stroke="${P}" stroke-width="3"/>
+            <line x1="52" y1="152" x2="246" y2="152" stroke="${S}" stroke-width="2"/>
+            <line x1="68" y1="28" x2="228" y2="152" stroke="${A}" stroke-width="2" stroke-dasharray="5,3"/>
+            ${RA(68,152,11,-11)}${DOT(68,28,P)}${DOT(228,152,A)}
+            ${T(46,92,p.h||"h",P,12)}${T(148,169,p.d1||"d",S,12)}${T(196,144,p.ang1||"θ",A,12)}
+          `;
+        }
+      } else if (type === "mens_3d") {
+        vb = "0 0 260 185";
+        const sh = p.shape || "cone";
+        if (sh === "cylinder") {
+          body = `
+            <ellipse cx="130" cy="44" rx="54" ry="16" fill="${F}" stroke="${S}" stroke-width="2"/>
+            <line x1="76" y1="44" x2="76" y2="142" stroke="${S}" stroke-width="2"/>
+            <line x1="184" y1="44" x2="184" y2="142" stroke="${S}" stroke-width="2"/>
+            <path d="M 76 142 A 54 16 0 0 0 184 142" fill="none" stroke="${S}" stroke-width="2"/>
+            <path d="M 76 142 A 54 16 0 0 1 184 142" fill="none" stroke="${S}" stroke-width="1.5" stroke-dasharray="4,3"/>
+            <line x1="130" y1="44" x2="184" y2="44" stroke="${P}" stroke-width="2"/>
+            <line x1="130" y1="44" x2="130" y2="142" stroke="${A}" stroke-width="1.8" stroke-dasharray="4,3"/>
+            ${T(158,39,p.r||"r",P,12)}${T(116,96,p.h||"h",A,12)}
+          `;
+        } else if (sh === "sphere") {
+          body = `
+            <circle cx="130" cy="92" r="64" fill="${F}" stroke="${S}" stroke-width="2"/>
+            <ellipse cx="130" cy="92" rx="64" ry="18" fill="none" stroke="${S}" stroke-width="1.4" stroke-dasharray="4,3"/>
+            <line x1="130" y1="92" x2="194" y2="92" stroke="${P}" stroke-width="2.2"/>
+            ${DOT(130,92,P)}${T(162,84,p.r||"r",P,12)}
+          `;
+        } else if (sh === "hemisphere") {
+          body = `
+            <path d="M 64 98 A 66 66 0 0 1 196 98" fill="${F}" stroke="${S}" stroke-width="2"/>
+            <ellipse cx="130" cy="98" rx="66" ry="18" fill="${F}" stroke="${S}" stroke-width="2"/>
+            <line x1="130" y1="98" x2="196" y2="98" stroke="${P}" stroke-width="2"/>
+            ${DOT(130,98,P)}${T(162,91,p.r||"r",P,12)}
+          `;
+        } else if (sh === "cube" || sh === "cuboid") {
+          const w = sh === "cube" ? 84 : 114, h = 76;
+          body = `
+            <rect x="64" y="64" width="${w}" height="${h}" fill="${F}" stroke="${S}" stroke-width="2"/>
+            <polygon points="64,64 96,38 ${96+w},38 ${64+w},64" fill="${F}" stroke="${S}" stroke-width="2"/>
+            <polygon points="${64+w},64 ${96+w},38 ${96+w},${38+h} ${64+w},${64+h}" fill="${F}" stroke="${S}" stroke-width="2"/>
+            ${T(64+w/2,158,p.a||"l",P,12)}${T(48,104,p.c||"h",A,12)}${T(96+w+14,56,p.b||"b",S,12)}
+          `;
+        } else if (sh === "frustum") {
+          body = `
+            <ellipse cx="130" cy="44" rx="34" ry="11" fill="${F}" stroke="${S}" stroke-width="2"/>
+            <line x1="96" y1="44" x2="68" y2="142" stroke="${S}" stroke-width="2"/>
+            <line x1="164" y1="44" x2="192" y2="142" stroke="${S}" stroke-width="2"/>
+            <path d="M 68 142 A 62 17 0 0 0 192 142" fill="none" stroke="${S}" stroke-width="2"/>
+            <path d="M 68 142 A 62 17 0 0 1 192 142" fill="none" stroke="${S}" stroke-width="1.4" stroke-dasharray="4,3"/>
+            <line x1="130" y1="44" x2="130" y2="142" stroke="${A}" stroke-width="1.8" stroke-dasharray="4,3"/>
+            ${T(148,40,p.r||"r",P,11)}${T(160,136,p.R||"R",P,11)}${T(118,96,p.h||"h",A,12)}
+          `;
+        } else if (sh === "pyramid" || sh === "prism") {
+          body = `
+            <polygon points="130,24 62,138 158,154 202,126" fill="${F}" stroke="${S}" stroke-width="2"/>
+            <line x1="130" y1="24" x2="158" y2="154" stroke="${S}" stroke-width="2"/>
+            <line x1="130" y1="24" x2="130" y2="134" stroke="${A}" stroke-width="1.8" stroke-dasharray="4,3"/>
+            ${T(116,90,p.h||"h",A,12)}${T(110,162,p.a||"a",P,12)}
+          `;
+        } else {
+          body = `
+            <line x1="130" y1="26" x2="72" y2="140" stroke="${S}" stroke-width="2"/>
+            <line x1="130" y1="26" x2="188" y2="140" stroke="${S}" stroke-width="2"/>
+            <path d="M 72 140 A 58 16 0 0 0 188 140" fill="${F}" stroke="${S}" stroke-width="2"/>
+            <path d="M 72 140 A 58 16 0 0 1 188 140" fill="none" stroke="${S}" stroke-width="1.5" stroke-dasharray="4,3"/>
+            <line x1="130" y1="26" x2="130" y2="140" stroke="${A}" stroke-width="1.8" stroke-dasharray="4,3"/>
+            <line x1="130" y1="140" x2="188" y2="140" stroke="${P}" stroke-width="2"/>
+            ${T(118,90,p.h||"h",A,12)}${T(160,134,p.r||"r",P,12)}${T(172,82,p.l||"l",S,12)}
+          `;
+        }
+      } else if (type === "coord_plane") {
+        vb = "0 0 280 185";
+        body = `
+          <line x1="28" y1="96" x2="256" y2="96" stroke="${S}" stroke-width="1.6"/>
+          <line x1="140" y1="18" x2="140" y2="170" stroke="${S}" stroke-width="1.6"/>
+          ${T(264,100,"X",S,11)}${T(140,12,"Y",S,11)}${T(130,110,"O",S,10)}
+          <line x1="78" y1="132" x2="212" y2="44" stroke="${P}" stroke-width="2.2"/>
+          ${DOT(78,132,A)}${DOT(212,44,A)}
+          ${T(78,150,p.p1||"A(x₁,y₁)",A,11)}${T(212,34,p.p2||"B(x₂,y₂)",A,11)}
+          ${p.p3 ? `${DOT(204,132,G)}<line x1="78" y1="132" x2="204" y2="132" stroke="${G}" stroke-width="1.6" stroke-dasharray="4,3"/><line x1="212" y1="44" x2="204" y2="132" stroke="${G}" stroke-width="1.6" stroke-dasharray="4,3"/>${T(216,148,p.p3,G,11)}` : ""}
+        `;
+      } else if (type === "alligation") {
+        vb = "0 0 260 155";
+        body = `
+          <line x1="68" y1="36" x2="192" y2="122" stroke="${P}" stroke-width="2"/>
+          <line x1="192" y1="36" x2="68" y2="122" stroke="${A}" stroke-width="2"/>
+          <circle cx="130" cy="79" r="22" fill="${F}" stroke="${S}" stroke-width="1.8"/>
+          ${T(62,28,p.a||"A",P,13)}${T(198,28,p.b||"B",A,13)}
+          ${T(130,84,p.m||"Mean",S,12)}
+          ${T(62,140,p.r1||"Ratio 1",A,13)}${T(198,140,p.r2||"Ratio 2",P,13)}
+          ${T(130,140,":",S,14)}
+        `;
+      } else if (type === "venn2") {
+        vb = "0 0 280 155";
+        body = `
+          <circle cx="106" cy="82" r="54" fill="rgba(2,132,199,0.12)" stroke="${P}" stroke-width="2"/>
+          <circle cx="174" cy="82" r="54" fill="rgba(234,88,12,0.12)" stroke="${A}" stroke-width="2"/>
+          ${T(84,22,p.A||"A",P,12)}${T(196,22,p.B||"B",A,12)}
+          ${T(82,86,p.onlyA||"",P,13)}${T(140,86,p.both||"",S,13)}${T(198,86,p.onlyB||"",A,13)}
+        `;
+      } else {
+        return "";
+      }
+      const capHtml = p.cap ? `<div class="wm-geo-cap">${E(p.cap)}</div>` : "";
+      return `<div class="wm-geo-wrap"><svg class="wm-geo-svg" viewBox="${vb}" role="img" aria-label="Vector Diagram">${body}</svg>${capHtml}</div>`;
+    } catch (_) {
+      return "";
+    }
+  }
+
   function formatStemHtml(txt) {
-    return esc(txt).replace(/\[\[IMG:(data\/maths_imgs\/[a-zA-Z0-9_.\-]+)\]\]/g, '<img src="$1" loading="lazy" alt="Diagram" class="wm-sol-img">').replace(/\[\[IMG:(data\/maths_mania\/[a-zA-Z0-9_.\-]+)\]\]/g, '<img src="$1" loading="lazy" alt="Question" class="wm-mm-img">').replace(/\[\[U:([^\]]+)\]\]/g, '<u style="text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;font-weight:700;color:var(--primary)">$1</u>').replace(/\n/g, "<br>");
+    return esc(txt).replace(/\[\[IMG:(data\/maths_imgs\/[a-zA-Z0-9_.\-]+)\]\]/g, '<img src="$1" loading="lazy" alt="Diagram" class="wm-sol-img">').replace(/\[\[IMG:(data\/maths_mania\/[a-zA-Z0-9_.\-]+)\]\]/g, '<img src="$1" loading="lazy" alt="Question" class="wm-mm-img">').replace(/\[\[GEO:([^\]]+)\]\]/g, (_, s) => renderGeoSvg(s)).replace(/\[\[U:([^\]]+)\]\]/g, '<u style="text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;font-weight:700;color:var(--primary)">$1</u>').replace(/\n/g, "<br>");
   }
 
   function esc(s) {
@@ -13555,7 +14051,7 @@ function renderPortal() {
     const hasOfficialExp = !!(qItem.rec.exp && qItem.rec.exp.trim().length > 10);
     const hasOfficialOpts = qItem.options.some(o => o.official);
     const expPlain = hasOfficialExp ? qItem.rec.exp.trim() : qaToTextbookPlain(qItem.rec.q, qItem.rec.a);
-    const formatInlineMd = (raw) => esc(raw).replace(/\[\[IMG:(data\/maths_imgs\/[a-zA-Z0-9_.\-]+)\]\]/g, '<img src="$1" loading="lazy" alt="Solution diagram" class="wm-sol-img">').replace(/\[\[IMG:(data\/maths_mania\/[a-zA-Z0-9_.\-]+)\]\]/g, '<img src="$1" loading="lazy" alt="Solution" class="wm-mm-img">').replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+    const formatInlineMd = (raw) => esc(raw).replace(/\[\[IMG:(data\/maths_imgs\/[a-zA-Z0-9_.\-]+)\]\]/g, '<img src="$1" loading="lazy" alt="Solution diagram" class="wm-sol-img">').replace(/\[\[IMG:(data\/maths_mania\/[a-zA-Z0-9_.\-]+)\]\]/g, '<img src="$1" loading="lazy" alt="Solution" class="wm-mm-img">').replace(/\[\[GEO:([^\]]+)\]\]/g, (_, s) => renderGeoSvg(s)).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
     const formatOfficialExp = (raw) => {
       const txt = (qItem.rec.isBB && store.lang === "hi" && qItem.rec.hi)
         ? qItem.rec.hi
