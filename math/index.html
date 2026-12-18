@@ -4041,6 +4041,10 @@
       background: var(--text-main);
       border-radius: 2px;
     }
+    .key-btn, .quiz-submit-full, .quiz-frac-box {
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
     .quiz-submit-full {
       grid-column: 1 / -1;
       height: 54px;
@@ -5896,71 +5900,83 @@
       }
 
       function ensureAudio() {
-        if (!settings.sound) return null;
-        if (!audioCtx) {
-          const Ctx = window.AudioContext || window.webkitAudioContext;
-          if (Ctx) audioCtx = new Ctx();
+        try {
+          if (!settings.sound) return null;
+          if (!audioCtx) {
+            const Ctx = window.AudioContext || window.webkitAudioContext;
+            if (Ctx) audioCtx = new Ctx();
+          }
+          if (audioCtx && (audioCtx.state === 'suspended' || audioCtx.state === 'interrupted')) {
+            const p = audioCtx.resume();
+            if (p && typeof p.catch === 'function') p.catch(() => {});
+          }
+          if (!audioCtx || audioCtx.state === 'closed') return null;
+          return audioCtx;
+        } catch (e) {
+          return null;
         }
-        if (audioCtx && audioCtx.state === 'suspended') {
-          audioCtx.resume().catch(() => {});
-        }
-        return audioCtx;
       }
 
       function playCorrectTone() {
-        const ctx = ensureAudio();
-        if (!ctx) return;
-        const now = ctx.currentTime;
-        const freqs = [587.33, 880]; // D5 -> A5 crisp pleasant chime
-        freqs.forEach((f, idx) => {
-          const osc = ctx.createOscillator();
-          const gain = ctx.createGain();
-          osc.type = 'sine';
-          osc.frequency.setValueAtTime(f, now + idx * 0.055);
-          gain.gain.setValueAtTime(0.001, now + idx * 0.055);
-          gain.gain.exponentialRampToValueAtTime(0.14, now + idx * 0.055 + 0.015);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.055 + 0.22);
-          osc.connect(gain);
-          gain.connect(ctx.destination);
-          osc.start(now + idx * 0.055);
-          osc.stop(now + idx * 0.055 + 0.24);
-        });
+        try {
+          const ctx = ensureAudio();
+          if (!ctx) return;
+          const now = ctx.currentTime;
+          const freqs = [587.33, 880]; // D5 -> A5 crisp pleasant chime
+          freqs.forEach((f, idx) => {
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(f, now + idx * 0.055);
+            gain.gain.setValueAtTime(0.001, now + idx * 0.055);
+            gain.gain.exponentialRampToValueAtTime(0.14, now + idx * 0.055 + 0.015);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.055 + 0.22);
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start(now + idx * 0.055);
+            osc.stop(now + idx * 0.055 + 0.24);
+          });
+        } catch (e) {}
       }
 
       function playWrongTone() {
-        const ctx = ensureAudio();
-        if (!ctx) return;
-        const now = ctx.currentTime;
-        const osc = ctx.createOscillator();
-        const gain = ctx.createGain();
-        osc.type = 'triangle';
-        osc.frequency.setValueAtTime(175, now);
-        osc.frequency.exponentialRampToValueAtTime(115, now + 0.16);
-        gain.gain.setValueAtTime(0.18, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.18);
-        osc.connect(gain);
-        gain.connect(ctx.destination);
-        osc.start(now);
-        osc.stop(now + 0.2);
+        try {
+          const ctx = ensureAudio();
+          if (!ctx) return;
+          const now = ctx.currentTime;
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(175, now);
+          osc.frequency.exponentialRampToValueAtTime(115, now + 0.16);
+          gain.gain.setValueAtTime(0.18, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.18);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(now);
+          osc.stop(now + 0.2);
+        } catch (e) {}
       }
 
       function playCompleteTone() {
-        const ctx = ensureAudio();
-        if (!ctx) return;
-        const now = ctx.currentTime;
-        [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => {
-          const osc = ctx.createOscillator();
-          const gain = ctx.createGain();
-          osc.type = 'sine';
-          osc.frequency.setValueAtTime(f, now + i * 0.08);
-          gain.gain.setValueAtTime(0.001, now + i * 0.08);
-          gain.gain.exponentialRampToValueAtTime(0.13, now + i * 0.08 + 0.02);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.08 + 0.32);
-          osc.connect(gain);
-          gain.connect(ctx.destination);
-          osc.start(now + i * 0.08);
-          osc.stop(now + i * 0.08 + 0.35);
-        });
+        try {
+          const ctx = ensureAudio();
+          if (!ctx) return;
+          const now = ctx.currentTime;
+          [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => {
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(f, now + i * 0.08);
+            gain.gain.setValueAtTime(0.001, now + i * 0.08);
+            gain.gain.exponentialRampToValueAtTime(0.13, now + i * 0.08 + 0.02);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.08 + 0.32);
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start(now + i * 0.08);
+            osc.stop(now + i * 0.08 + 0.35);
+          });
+        } catch (e) {}
       }
 
       function triggerHaptic(pattern) {
@@ -5971,20 +5987,22 @@
       }
 
       function playKeyClick() {
-        const ctx = ensureAudio();
-        if (!ctx) return;
-        const now = ctx.currentTime;
-        const osc = ctx.createOscillator();
-        const gain = ctx.createGain();
-        osc.type = 'sine';
-        osc.frequency.setValueAtTime(520, now);
-        osc.frequency.exponentialRampToValueAtTime(340, now + 0.025);
-        gain.gain.setValueAtTime(0.035, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.028);
-        osc.connect(gain);
-        gain.connect(ctx.destination);
-        osc.start(now);
-        osc.stop(now + 0.03);
+        try {
+          const ctx = ensureAudio();
+          if (!ctx) return;
+          const now = ctx.currentTime;
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(520, now);
+          osc.frequency.exponentialRampToValueAtTime(340, now + 0.025);
+          gain.gain.setValueAtTime(0.035, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.028);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(now);
+          osc.stop(now + 0.03);
+        } catch (e) {}
       }
 
       function launchConfetti() {
@@ -7155,15 +7173,24 @@
         timerInterval: null,
         countdownInterval: null,
         memoryTimers: [],
+        actionTimers: [],
         inputLocked: false,
         returnScreen: 'screen-home'
       };
+
+      function clearActionTimers() {
+        if (quiz.actionTimers) {
+          quiz.actionTimers.forEach(t => clearTimeout(t));
+          quiz.actionTimers = [];
+        }
+      }
 
       function clearAllTimers() {
         clearInterval(quiz.timerInterval);
         clearInterval(quiz.countdownInterval);
         quiz.memoryTimers.forEach(t => clearTimeout(t));
         quiz.memoryTimers = [];
+        clearActionTimers();
       }
 
       function formatTime(sec) {
@@ -7290,6 +7317,7 @@
       function loadNextQuestion(previewOnly) {
         quiz.memoryTimers.forEach(t => clearTimeout(t));
         quiz.memoryTimers = [];
+        clearActionTimers();
 
         let q = null;
         if (quiz.retryQueue && quiz.retryQueue.length > 0) {
@@ -7406,7 +7434,7 @@
           leftBottom = `<button class="key-btn" data-key="submit" style="background:var(--success);" aria-label="Submit">✓</button>`;
         }
         const submitBar = (fullSubmit || (showSubmit && extraKey))
-          ? `<button class="quiz-submit-full" data-key="submit" aria-label="Submit">✓</button>`
+          ? `<button type="button" class="quiz-submit-full" data-key="submit" aria-label="Submit">✓</button>`
           : '';
         return `
           ${digits.map(d => `<button class="key-btn" data-key="${d}">${d}</button>`).join('')}
@@ -7466,7 +7494,7 @@
         ansEl.classList.add('correct');
         playCorrectTone();
 
-        setTimeout(() => {
+        const _ct = setTimeout(() => {
           if (!quiz.active) return;
           quiz.currentIndex++;
           if (quiz.mode === 'questions' && quiz.currentIndex >= quiz.totalQuestions) {
@@ -7475,6 +7503,7 @@
             loadNextQuestion(false);
           }
         }, 140);
+        quiz.actionTimers.push(_ct);
       }
 
       function triggerWrongAnswer(ansEl, target) {
@@ -7512,33 +7541,36 @@
           if (penEl) penEl.textContent = `Answer: ${target}${quiz.currentQ.suffix || ''}  •  +3s penalty`;
           const delay = 2 + Math.floor(Math.random() * 3);
           quiz.retryQueue.push({ dueAt: quiz.currentIndex + delay, q: quiz.currentQ });
-          setTimeout(() => {
+          const _wt1 = setTimeout(() => {
             if (!quiz.active) return;
             quiz.currentIndex++;
             quiz.totalQuestions++;
             if (quiz.currentIndex >= quiz.totalQuestions) finishWorkout();
             else loadNextQuestion();
           }, 950);
+          quiz.actionTimers.push(_wt1);
           return;
         }
 
         if (quiz.wrongMode === 'move_on' && quiz.mode === 'questions') {
-          setTimeout(() => {
+          const _wt2 = setTimeout(() => {
             if (!quiz.active) return;
             quiz.currentIndex++;
             if (quiz.currentIndex >= quiz.totalQuestions) finishWorkout();
             else loadNextQuestion();
           }, 360);
+          quiz.actionTimers.push(_wt2);
           return;
         }
 
-        setTimeout(() => {
+        const _wt3 = setTimeout(() => {
           if (!quiz.active) return;
           quiz.typed = '';
           ansEl.textContent = '';
           ansEl.classList.remove('wrong');
           quiz.inputLocked = false;
         }, 340);
+        quiz.actionTimers.push(_wt3);
       }
 
       function setFracActivePart(part) {
@@ -7593,7 +7625,7 @@
             } else {
               numEl.classList.add('wrong');
               denEl.classList.add('wrong');
-              setTimeout(() => {
+              const _ft = setTimeout(() => {
                 if (!quiz.active) return;
                 quiz.fracNum = '';
                 quiz.fracDen = '';
@@ -7602,7 +7634,9 @@
                 numEl.classList.remove('wrong');
                 denEl.classList.remove('wrong');
                 setFracActivePart('num');
+                quiz.inputLocked = false;
               }, 340);
+              quiz.actionTimers.push(_ft);
               triggerWrongAnswer(ansEl, target);
             }
             return;
@@ -9615,7 +9649,8 @@
 
         if (e.key === 'Enter' || e.code === 'NumpadEnter') {
           e.preventDefault();
-          if (quiz.typed) {
+          const hasFrac = quiz.currentQ && quiz.currentQ.isTwoBoxFrac && quiz.fracNum && quiz.fracDen;
+          if (quiz.typed || hasFrac) {
             flashKeypadKey('submit');
             handleKeyInput('submit');
           }
