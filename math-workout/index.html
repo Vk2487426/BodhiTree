@@ -6946,31 +6946,34 @@
           }
         }
 
-        const top3Card = document.getElementById('res-top3-card');
-        const top3Row = document.getElementById('res-top3-row');
-        if (quiz.mode === 'questions' && quiz.correctCount > 0) {
-          if (!settings.bestTimes) settings.bestTimes = {};
-          const modeKey = `${quiz.title}:${quiz.totalQuestions}`;
-          const arr = settings.bestTimes[modeKey] || [];
-          arr.push({ sec: quiz.elapsedSec, acc: accuracy, date: new Date().toLocaleDateString(undefined, { month: 'short', day: 'numeric' }) });
-          arr.sort((a, b) => (b.acc - a.acc) || (a.sec - b.sec));
-          settings.bestTimes[modeKey] = arr.slice(0, 3);
-          saveSettings();
-          document.getElementById('res-top3-mode').textContent = quiz.title;
-          top3Row.innerHTML = settings.bestTimes[modeKey].map((t, idx) => `
-            <div class="top3-pill ${idx === 0 ? 'gold' : ''}">
-              <div class="top3-rank">#${idx + 1} · ${t.acc}%</div>
-              <div class="top3-val">${t.sec}s</div>
-            </div>
-          `).join('');
-          top3Card.style.display = 'block';
-        } else {
-          top3Card.style.display = 'none';
-        }
-
         const totalAttempts = quiz.correctCount + quiz.wrongAttempts;
         const accuracy = totalAttempts > 0 ? Math.round((quiz.correctCount / totalAttempts) * 100) : 0;
         const avgSec = quiz.correctCount > 0 ? (quiz.elapsedSec / quiz.correctCount).toFixed(1) : '0.0';
+
+        const top3Card = document.getElementById('res-top3-card');
+        const top3Row = document.getElementById('res-top3-row');
+        if (top3Card && top3Row) {
+          if (quiz.mode === 'questions' && quiz.correctCount > 0) {
+            if (!settings.bestTimes) settings.bestTimes = {};
+            const modeKey = `${quiz.title}:${quiz.totalQuestions}`;
+            const arr = settings.bestTimes[modeKey] || [];
+            arr.push({ sec: quiz.elapsedSec, acc: accuracy, date: new Date().toLocaleDateString(undefined, { month: 'short', day: 'numeric' }) });
+            arr.sort((a, b) => (b.acc - a.acc) || (a.sec - b.sec));
+            settings.bestTimes[modeKey] = arr.slice(0, 3);
+            saveSettings();
+            const top3ModeEl = document.getElementById('res-top3-mode');
+            if (top3ModeEl) top3ModeEl.textContent = quiz.title;
+            top3Row.innerHTML = settings.bestTimes[modeKey].map((t, idx) => `
+              <div class="top3-pill ${idx === 0 ? 'gold' : ''}">
+                <div class="top3-rank">#${idx + 1} · ${t.acc}%</div>
+                <div class="top3-val">${t.sec}s</div>
+              </div>
+            `).join('');
+            top3Card.style.display = 'block';
+          } else {
+            top3Card.style.display = 'none';
+          }
+        }
 
         let isNewBest = false;
         if (quiz.correctCount > 0) {
