@@ -3503,15 +3503,37 @@ function fmtRich(raw, qObj) {
 
   const PAPER_CACHE = new Map();
   const FILE_CACHE = new Map();
+  const INFLIGHT_CACHE = new Map();
   function fetchPaper(paper) {
     if (!paper) return Promise.reject(new Error("Missing paper"));
     if (PAPER_CACHE.has(paper.id)) return Promise.resolve(PAPER_CACHE.get(paper.id));
     const url = paper.file.startsWith("/") ? paper.file : ("/testseries/" + paper.file.replace(/^\.?\//, ""));
-    const rawP = FILE_CACHE.has(url)
-      ? Promise.resolve(FILE_CACHE.get(url))
-      : fetch(url).then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then(raw => { FILE_CACHE.set(url, raw); return raw; });
-    return rawP.then(raw => {
-      const qs = paper.sectionFilter ? raw.filter(q => (q.sec || "General") === paper.sectionFilter) : raw;
+    let rawP;
+    if (FILE_CACHE.has(url)) {
+      rawP = Promise.resolve(FILE_CACHE.get(url));
+    } else if (INFLIGHT_CACHE.has(url)) {
+      rawP = INFLIGHT_CACHE.get(url);
+    } else {
+      const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+      const tid = ctrl ? setTimeout(() => ctrl.abort(), 12000) : null;
+      rawP = fetch(url, ctrl ? { signal: ctrl.signal } : undefined)
+        .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+        .then(raw => {
+          const arr = Array.isArray(raw) ? raw : (raw && Array.isArray(raw.questions) ? raw.questions : []);
+          FILE_CACHE.set(url, arr);
+          INFLIGHT_CACHE.delete(url);
+          if (tid) clearTimeout(tid);
+          return arr;
+        })
+        .catch(err => {
+          INFLIGHT_CACHE.delete(url);
+          if (tid) clearTimeout(tid);
+          throw err;
+        });
+      INFLIGHT_CACHE.set(url, rawP);
+    }
+    return rawP.then(arr => {
+      const qs = paper.sectionFilter ? arr.filter(q => (q.sec || "General") === paper.sectionFilter) : arr;
       PAPER_CACHE.set(paper.id, qs);
       return qs;
     });
@@ -3635,6 +3657,7 @@ function fmtRich(raw, qObj) {
     const paper = PAPERS.find(p => p.id === paperId);
     if (!paper) return;
     st.pendingPaperId = paperId;
+    fetchPaper(paper).catch(() => {});
     const m = document.getElementById("ifaceModal");
     if (m) {
       m.querySelectorAll("[data-pick-iface]").forEach(btn => {
