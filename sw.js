@@ -1,4 +1,4 @@
-const CACHE_NAME = "bodhitree-offline-v88";
+const CACHE_NAME = "bodhitree-offline-v89";
 const CDN_CACHE = "bodhitree-cdn-v1";
 const SHELL = ["./", "./index.html", "./manifest.json", "./icon.svg", "/math/logo.svg", "/testseries/logo.svg"];
 

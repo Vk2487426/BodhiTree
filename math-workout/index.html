@@ -4034,7 +4034,26 @@
       border-color: var(--primary);
     }
 
-  </style>
+  
+    /* v145: Defined Move on / Retry selector styling */
+    .dropdown-pill.wm-moveon-active {
+      border-color: var(--primary, #0284c7);
+      background: rgba(2, 132, 199, 0.10);
+      color: var(--primary, #0284c7);
+      font-weight: 700;
+    }
+    .wmc-body { flex: 1; min-width: 0; }
+    .wmc-head { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 6px; }
+    .wmc-ico { font-size: 16px; line-height: 1; }
+    .wmc-head .wmc-title { margin-bottom: 0 !important; font-size: 17px !important; }
+    .wmc-tag {
+      font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+      background: rgba(2, 132, 199, 0.12); color: var(--primary, #0284c7);
+    }
+    .wrong-mode-card.selected .wmc-tag {
+      background: rgba(255, 255, 255, 0.22); color: #ffffff;
+    }
+</style>
 
   </head>
 <body>
@@ -5591,7 +5610,7 @@
         questions: 10,
         difficulty: 'Easy',
         rangeId: 'auto',
-        wrongMode: 'retry'
+        wrongMode: (typeof settings !== 'undefined' && settings.wrongMode) ? settings.wrongMode : 'retry'
       };
 
       function openStandardSetup(modeKey) {
@@ -5608,8 +5627,12 @@
         document.getElementById('std-difficulty-label').textContent = stdState.difficulty;
         document.getElementById('btn-std-range').style.display = hasRange ? 'inline-flex' : 'none';
         document.getElementById('std-range-label').textContent = rObj.short;
-        document.getElementById('btn-std-wrongmode').style.display = isPctFrac ? 'inline-flex' : 'none';
-        document.getElementById('std-wrongmode-label').textContent = stdState.wrongMode === 'move_on' ? 'Move on' : 'Retry';
+        const wmBtn = document.getElementById('btn-std-wrongmode');
+        wmBtn.style.display = isBlitz ? 'none' : 'inline-flex';
+        if (settings.wrongMode) stdState.wrongMode = settings.wrongMode;
+        const isMoveOn = stdState.wrongMode === 'move_on';
+        wmBtn.classList.toggle('wm-moveon-active', isMoveOn);
+        document.getElementById('std-wrongmode-label').textContent = isMoveOn ? 'Wrong: Move on' : 'Wrong: Retry';
         document.getElementById('btn-std-cheat').style.display = isPctFrac ? 'inline-flex' : 'none';
         document.getElementById('memory-info-card').style.display = modeKey === 'memory' ? 'flex' : 'none';
         document.getElementById('blitz-info-card').style.display = isBlitz ? 'flex' : 'none';
@@ -6800,11 +6823,13 @@
         }
 
         if (quiz.wrongMode === 'move_on' && quiz.mode === 'questions') {
+          const penEl = document.getElementById('quiz-penalty-toast');
+          if (penEl) penEl.textContent = 'Moved on  •  Review answer at the end';
           setTimeout(() => {
             quiz.currentIndex++;
             if (quiz.currentIndex >= quiz.totalQuestions) finishWorkout();
             else loadNextQuestion();
-          }, 360);
+          }, 340);
           return;
         }
 
@@ -8209,16 +8234,24 @@
           <h3 class="sheet-title">If you answer wrong</h3>
           <div class="sheet-body">
             <button class="wrong-mode-card ${stdState.wrongMode === 'retry' ? 'selected' : ''}" data-wm="retry">
-              <div>
-                <div class="wmc-title">Retry</div>
-                <div class="wmc-desc">Wrong? See the right answer, and the question comes back later. Each mistake adds +3s to your time.</div>
+              <div class="wmc-body">
+                <div class="wmc-head">
+                  <span class="wmc-ico" aria-hidden="true">↻</span>
+                  <span class="wmc-title">Retry</span>
+                  <span class="wmc-tag">+3s · Repeats</span>
+                </div>
+                <div class="wmc-desc">Shows the right answer right away and brings the question back later. Adds +3s penalty per mistake.</div>
               </div>
               <span class="radio-circle">${stdState.wrongMode === 'retry' ? '✓' : ''}</span>
             </button>
             <button class="wrong-mode-card ${stdState.wrongMode === 'move_on' ? 'selected' : ''}" data-wm="move_on">
-              <div>
-                <div class="wmc-title">Move on</div>
-                <div class="wmc-desc">Go straight to the next question. See the right answers at the end. Score: correct answers first, then time.</div>
+              <div class="wmc-body">
+                <div class="wmc-head">
+                  <span class="wmc-ico" aria-hidden="true">⏭</span>
+                  <span class="wmc-title">Move on</span>
+                  <span class="wmc-tag">Exam speed · No repeat</span>
+                </div>
+                <div class="wmc-desc">Moves straight to the next question with zero delay. Review all wrong answers &amp; solutions at the end.</div>
               </div>
               <span class="radio-circle">${stdState.wrongMode === 'move_on' ? '✓' : ''}</span>
             </button>
@@ -8227,7 +8260,12 @@
           root.querySelectorAll('[data-wm]').forEach(btn => {
             btn.addEventListener('click', () => {
               stdState.wrongMode = btn.dataset.wm;
-              document.getElementById('std-wrongmode-label').textContent = stdState.wrongMode === 'move_on' ? 'Move on' : 'Retry';
+              settings.wrongMode = stdState.wrongMode;
+              saveSettings();
+              const isMoveOn = stdState.wrongMode === 'move_on';
+              const wmBtn = document.getElementById('btn-std-wrongmode');
+              if (wmBtn) wmBtn.classList.toggle('wm-moveon-active', isMoveOn);
+              document.getElementById('std-wrongmode-label').textContent = isMoveOn ? 'Wrong: Move on' : 'Wrong: Retry';
               closeSheet();
             });
           });
@@ -8364,7 +8402,7 @@
           title: meta.title,
           mode: 'questions',
           totalQuestions: stdState.questions,
-          wrongMode: PCT_FRAC_MODES.has(stdState.mode) ? stdState.wrongMode : 'default',
+          wrongMode: stdState.wrongMode || 'retry',
           generator: () => generateSingleOpQuestion(pick(meta.ops), stdState.difficulty, customRange),
           returnScreen: 'screen-standard-setup'
         });
