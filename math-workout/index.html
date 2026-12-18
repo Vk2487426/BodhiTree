@@ -5526,8 +5526,9 @@
         document.querySelectorAll('.screen').forEach(sc => {
           sc.classList.remove('active', 'slide-forward', 'slide-back');
         });
-        const target = document.getElementById(id);
+        const target = document.getElementById(id) || document.getElementById('screen-home');
         if (target) {
+          currentScreen = target.id;
           target.classList.add('active', isBack ? 'slide-back' : 'slide-forward');
         }
         if (!_mwHandlingPop && id !== 'screen-home') {
@@ -6587,7 +6588,7 @@
           timerEl.style.display = 'block';
           timerEl.textContent = formatTime(quiz.elapsedSec);
           counterEl.textContent = `${Math.min(quiz.currentIndex + 1, quiz.totalQuestions)} / ${quiz.totalQuestions}`;
-          const pct = (quiz.currentIndex / quiz.totalQuestions) * 100;
+          const pct = quiz.totalQuestions > 0 ? Math.min(100, (quiz.currentIndex / quiz.totalQuestions) * 100) : 0;
           fillEl.style.width = `${pct}%`;
         }
       }
@@ -6957,7 +6958,9 @@
       function finishWorkout() {
         quiz.active = false;
         clearAllTimers();
-        playCompleteTone();
+        let _battleHandled = false;
+        try {
+        try { playCompleteTone(); } catch (_) {}
 
         if (quiz.isDaily) {
           adaptDailyOpLevels(quiz.roundLog);
@@ -7096,9 +7099,14 @@
         }
 
         if (typeof _battleOnMatchFinish === 'function' && _battleOnMatchFinish(accuracy)) {
+          _battleHandled = true;
           return;
         }
-        showScreen('screen-results');
+        } catch (err) {
+          console.error('finishWorkout error:', err);
+        } finally {
+          if (!_battleHandled) showScreen('screen-results');
+        }
       }
 
       // ==================== REFERENCE MODALS (BOOK ICON) ====================
@@ -8373,7 +8381,7 @@
         btn.addEventListener('click', () => renderCheatTableScreen(btn.dataset.ctab));
       });
       document.getElementById('btn-cheat-back')?.addEventListener('click', () => {
-        showScreen('screen-std-setup', 'back');
+        showScreen('screen-standard-setup', 'back');
       });
       document.getElementById('btn-cheat-practice')?.addEventListener('click', () => {
         document.getElementById('btn-std-start')?.click();

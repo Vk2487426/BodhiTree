@@ -1,5 +1,5 @@
-// Math Workout Instant 0ms Offline Service Worker (v29)
-const CACHE_NAME = "math-offline-v33";
+// Math Workout Fast-Update Offline Service Worker (v34)
+const CACHE_NAME = "math-offline-v34";
 const CDN_CACHE = "math-cdn-v1";
 const SHELL = ["/math/", "/math/index.html"];
 
@@ -55,7 +55,23 @@ self.addEventListener("fetch", (e) => {
   if (url.origin !== self.location.origin) return;
   if (!url.pathname.startsWith("/math")) return;
 
-  // Instant 0ms Cache-First + silent background Stale-While-Revalidate
+  // Network-First for HTML so bugfixes apply immediately on first open, with offline cache fallback
+  const isNav = e.request.mode === "navigate" || url.pathname === "/math" || url.pathname === "/math/" || url.pathname.endsWith(".html");
+  if (isNav) {
+    e.respondWith(
+      caches.open(CACHE_NAME).then((cache) =>
+        fetch(e.request, { cache: "no-cache" })
+          .then((resp) => {
+            if (resp && resp.ok) cache.put(e.request, resp.clone()).catch(() => {});
+            return resp;
+          })
+          .catch(() => cache.match(e.request).then((r) => r || cache.match("/math/index.html")))
+      )
+    );
+    return;
+  }
+
+  // Cache-First + background refresh for static assets (logo.svg, etc.)
   e.respondWith(
     caches.open(CACHE_NAME).then((cache) =>
       cache.match(e.request).then((cached) => {
@@ -67,7 +83,7 @@ self.addEventListener("fetch", (e) => {
           e.waitUntil(net);
           return cached;
         }
-        return net.then((r) => r || cache.match("/math/index.html"));
+        return net;
       })
     )
   );
