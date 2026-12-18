@@ -2,8 +2,8 @@
 // - App Shell: Instant 0ms cache-first + silent background update (install pre-caches new index.html)
 // - Book Datasets (*_data.js, /data/*): Instant 0ms cache-first (DATA_CACHE)
 // - CDN Assets (Firebase SDK, KaTeX, Google Fonts): Instant 0ms cache-first
-const CACHE_NAME = "warbook-offline-v231";
-const DATA_CACHE = "warbook-datasets-v30";
+const CACHE_NAME = "warbook-offline-v232";
+const DATA_CACHE = "warbook-datasets-v31";
 const CDN_CACHE = "warbook-cdn-v1";
 const SHELL_URLS = ["/warmock/", "/warmock/index.html", "/warmock/manifest.json", "/warmock/logo.png"];
 
