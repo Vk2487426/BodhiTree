@@ -10604,7 +10604,7 @@ const BUILTIN_BOOK_TOC = {"blackbook":[{"id":0,"n":"ONE WORD SUBSTITUTION","r":"
     }, 1000);
   }
 
-  function launchExam({ title, subtitle, pool, mode, timeMin, returnView, skipInst, setKey, book, optMode, reattemptOf }) {
+  function launchExam({ title, subtitle, pool, mode, timeMin, returnView, skipInst, setKey, book, optMode, reattemptOf, parentSession }) {
     stopTimer();
     if (!pool.length) return;
     if (mode === "cbt" && !skipInst) {
@@ -10629,7 +10629,7 @@ const BUILTIN_BOOK_TOC = {"blackbook":[{"id":0,"n":"ONE WORD SUBSTITUTION","r":"
     state.session = {
       sessionId: "s_" + Date.now() + "_" + Math.random().toString(36).slice(2, 6),
       title, subtitle, mode, returnView: returnView || "hub",
-      setKey: setKey || "", book: book || state.activeBook || "warbook", reattemptOf: reattemptOf || "",
+      setKey: setKey || "", book: book || state.activeBook || "warbook", reattemptOf: reattemptOf || "", parentSession: parentSession || null,
       questions, curIdx: 0, totalSec, remSec: totalSec, elapsedSec: 0,
       submitted: false, paletteOpen: false
     };
@@ -14110,6 +14110,7 @@ function renderPortal() {
         </div>
 
         <div class="rep-actions">
+          ${s.parentSession ? `<button type="button" class="rep-cta-primary" id="backToParentSolBtn" style="margin-bottom:8px;background:linear-gradient(135deg,#0f766e,#0d9488);">&larr; Back to Full Test (${s.parentSession.questions.length} Qs) Solutions</button>` : ""}
           <button type="button" class="rep-cta-primary" id="openSolBtn">View Detailed Solutions &rarr;</button>
           <div class="rep-act-row2">
             <button type="button" class="rep-act-btn wrg" id="repWrongBtn" ${wrg === 0 ? "disabled" : ""}>${ICO.repeat} Wrong (${wrg})</button>
@@ -14301,6 +14302,7 @@ function renderPortal() {
 
     document.getElementById("appRoot").innerHTML = `
       <div class="sol-sec-bar no-print">
+        ${s.parentSession ? `<button type="button" class="sol-sec-tab" id="backToParentSolBtn" style="background:#0f766e;color:#fff;border-color:#0f766e;font-weight:800;">&larr; Full Test (${s.parentSession.questions.length} Qs)</button>` : ""}
         <span class="sol-sec-lbl">SECTIONS</span>
         ${[["all", "All", s.questions.length], ["cor", "Correct", cCor], ["wrg", "Wrong", cWrg], ["skp", "Skipped", cSkp], ["mrk", "Marked", cMrk]].map(([k, l, cnt]) => `<button type="button" class="sol-sec-tab f-${k} ${state.solFilter === k ? "active" : ""}" data-sfilter="${k}"><span>${l}</span><span class="sol-fcnt">${cnt}</span></button>`).join("")}
       </div>
@@ -15817,13 +15819,28 @@ function renderPortal() {
     const sf = t.closest("[data-sfilter]");
     if (sf) { state.solFilter = sf.getAttribute("data-sfilter"); state.solIdx = 0; renderSolutions(); return; }
     if (t.closest("#repWrongBtn") && state.session) {
+      const origSess = state.session.parentSession || state.session;
       const pool = state.session.questions.filter(q => q.selectedIdx !== -1 && q.selectedIdx !== q.correctIdx).map(q => q.rec);
-      launchExam({ title: "Wrong Qs — " + state.session.title, subtitle: "Instant Revision", pool, mode: "practice", returnView: "hub" });
+      const usedSl = state.session.questions.some(q => q.rec && Array.isArray(q.rec.sl) && Array.isArray(q.rec.sl[0]) && Array.isArray(q.options) && q.options.length === 4 && q.rec.sl[0].every((txt, oi) => q.options[oi] && q.options[oi].text === txt));
+      launchExam({ title: "Wrong Qs — " + origSess.title, subtitle: "Instant Revision", pool, mode: "practice", returnView: "report", book: origSess.book || state.activeBook || "warbook", optMode: usedSl ? "same_letter" : "exam", parentSession: origSess });
       return;
     }
     if (t.closest("#repSkipBtn") && state.session) {
+      const origSess = state.session.parentSession || state.session;
       const pool = state.session.questions.filter(q => q.selectedIdx === -1).map(q => q.rec);
-      launchExam({ title: "Skipped Qs — " + state.session.title, subtitle: "Instant Revision", pool, mode: "practice", returnView: "hub" });
+      const usedSl = state.session.questions.some(q => q.rec && Array.isArray(q.rec.sl) && Array.isArray(q.rec.sl[0]) && Array.isArray(q.options) && q.options.length === 4 && q.rec.sl[0].every((txt, oi) => q.options[oi] && q.options[oi].text === txt));
+      launchExam({ title: "Skipped Qs — " + origSess.title, subtitle: "Instant Revision", pool, mode: "practice", returnView: "report", book: origSess.book || state.activeBook || "warbook", optMode: usedSl ? "same_letter" : "exam", parentSession: origSess });
+      return;
+    }
+    if (t.closest("#backToParentSolBtn") && state.session && state.session.parentSession) {
+      state.session = state.session.parentSession;
+      state.solFilter = "all";
+      state.solIdx = 0;
+      state.reattemptMode = false;
+      state.reattemptPicks = {};
+      state.view = "solutions";
+      render();
+      window.scrollTo({ top: 0 });
       return;
     }
     if (t.closest("#reattemptBtn") && state.session) {
