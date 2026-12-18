@@ -520,6 +520,22 @@ body {
 .ts-theme .p-open-btn { color: #1d4ed8; }
 .ts-theme .p-cl { color: rgba(219, 234, 254, 0.90); }
 
+
+.gk-theme {
+  background:
+    radial-gradient(circle at 92% 8%, rgba(45, 212, 191, 0.38) 0%, transparent 50%),
+    linear-gradient(135deg, #134e4a 0%, #0f766e 54%, #0d9488 100%);
+  box-shadow: 0 12px 26px rgba(15, 118, 110, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+}
+.gk-theme .p-open-btn { color: #0f766e; }
+.gk-theme .p-cl { color: rgba(204, 251, 241, 0.92); }
+.gk-temp-badge {
+  display: inline-block; font-size: 10px; font-weight: 800; letter-spacing: 0.06em;
+  text-transform: uppercase; padding: 2px 7px; border-radius: 999px;
+  background: rgba(253, 224, 71, 0.22); color: #fde047;
+  border: 1px solid rgba(253, 224, 71, 0.45); vertical-align: middle; margin-left: 6px;
+}
+
 </style>
 </head>
 <body>
@@ -646,6 +662,24 @@ body {
         <div class="p-chip"><span class="p-cv">10</span><span class="p-cl">Exams</span></div>
         <div class="p-chip"><span class="p-cv">243</span><span class="p-cl">Papers</span></div>
         <div class="p-chip"><span class="p-cv">CBT</span><span class="p-cl">Analysis</span></div>
+      </div>
+    </section>
+    <section class="p-tile gk-theme" id="gkTile">
+      <div class="p-deco" aria-hidden="true"></div>
+      <div class="p-row">
+        <div class="p-logo"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZ2tCZyIgeDE9IjEwIiB5MT0iOCIgeDI9IjExOCIgeTI9IjEyMCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGQ5NDg4Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iNTUlIiBzdG9wLWNvbG9yPSIjMGY3NjZlIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzEzNGU0YSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZ2tHb2xkIiB4MT0iMjgiIHkxPSIyNCIgeDI9IjEwMCIgeTI9IjEwNCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjZmRlMDQ3Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2Y1OWUwYiIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMjAiIHJ4PSIyOCIgZmlsbD0idXJsKCNna0JnKSIvPgogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxMTYiIGhlaWdodD0iMTE2IiByeD0iMjYiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLW9wYWNpdHk9IjAuMjQiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPGNpcmNsZSBjeD0iNjQiIGN5PSI2NCIgcj0iMzYiIHN0cm9rZT0iI2NjZmJmMSIgc3Ryb2tlLXdpZHRoPSI0IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMSIvPgogIDxlbGxpcHNlIGN4PSI2NCIgY3k9IjY0IiByeD0iMTgiIHJ5PSIzNiIgc3Ryb2tlPSIjOTlmNmU0IiBzdHJva2Utd2lkdGg9IjMuMiIvPgogIDxwYXRoIGQ9Ik0yOSA1Mkg5OU0yOSA3Nkg5OU02NCAyOFYxMDAiIHN0cm9rZT0iIzk5ZjZlNCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8Y2lyY2xlIGN4PSI5NCIgY3k9IjM0IiByPSIxNCIgZmlsbD0idXJsKCNna0dvbGQpIi8+CiAgPHBhdGggZD0iTTk0IDI1TDk2LjYgMzEuNEwxMDMgMzRMOTYuNiAzNi42TDk0IDQzTDkxLjQgMzYuNkw4NSAzNEw5MS40IDMxLjRMOTQgMjVaIiBmaWxsPSIjMTM0ZTRhIi8+Cjwvc3ZnPg==" alt="General Knowledge" decoding="sync"></div>
+        <div class="p-info">
+          <div class="p-head-line">
+            <h2 class="p-title">GENERAL KNOWLEDGE <span class="gk-temp-badge">Temp</span></h2>
+          </div>
+          <p class="p-sub">States, Countries, Capitals &amp; Currencies</p>
+        </div>
+        <a class="p-open-btn" href="/gk/" id="gkLaunchBtn">Open &rarr;</a>
+      </div>
+      <div class="p-strip">
+        <div class="p-chip"><span class="p-cv">36</span><span class="p-cl">India States/UTs</span></div>
+        <div class="p-chip"><span class="p-cv">105</span><span class="p-cl">World Capitals</span></div>
+        <div class="p-chip"><span class="p-cv">Learn</span><span class="p-cl">&amp; MCQ</span></div>
       </div>
     </section>
 

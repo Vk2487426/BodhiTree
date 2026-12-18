@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="gkBg" x1="10" y1="8" x2="118" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d9488"/>
+      <stop offset="55%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#134e4a"/>
+    </linearGradient>
+    <linearGradient id="gkGold" x1="28" y1="24" x2="100" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#gkBg)"/>
+  <rect x="6" y="6" width="116" height="116" rx="26" stroke="#ffffff" stroke-opacity="0.24" stroke-width="2.5"/>
+  <circle cx="64" cy="64" r="36" stroke="#ccfbf1" stroke-width="4" fill="#ffffff" fill-opacity="0.1"/>
+  <ellipse cx="64" cy="64" rx="18" ry="36" stroke="#99f6e4" stroke-width="3.2"/>
+  <path d="M29 52H99M29 76H99M64 28V100" stroke="#99f6e4" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="94" cy="34" r="14" fill="url(#gkGold)"/>
+  <path d="M94 25L96.6 31.4L103 34L96.6 36.6L94 43L91.4 36.6L85 34L91.4 31.4L94 25Z" fill="#134e4a"/>
+</svg>
