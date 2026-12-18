@@ -1,6 +1,6 @@
-const CACHE_NAME = "bodhitree-offline-v91";
+const CACHE_NAME = "bodhitree-offline-v92";
 const CDN_CACHE = "bodhitree-cdn-v1";
-const SHELL = ["./", "./index.html", "./manifest.json", "./icon.svg", "/math/logo.svg", "/testseries/logo.svg"];
+const SHELL = ["./", "./index.html", "./manifest.json", "./icon.svg", "/warmock/logo.png", "/math/logo.svg", "/testseries/logo.svg"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(
@@ -54,12 +54,13 @@ self.addEventListener("fetch", (e) => {
   }
 
   if (url.origin !== self.location.origin) return;
-  if (
+  const isPortalLogo = url.pathname === "/warmock/logo.png" || url.pathname === "/math/logo.svg" || url.pathname === "/testseries/logo.svg";
+  if (!isPortalLogo && (
     url.pathname === "/warmock" || url.pathname.startsWith("/warmock/") ||
     url.pathname === "/math" || url.pathname.startsWith("/math/") ||
     url.pathname === "/math-workout" || url.pathname.startsWith("/math-workout/") ||
     url.pathname === "/testseries" || url.pathname.startsWith("/testseries/")
-  ) return;
+  )) return;
   if (e.request.mode === "navigate" && url.pathname !== "/" && url.pathname !== "/index.html") return;
 
   // Network-First for home HTML so updates show immediately, with offline cache fallback
