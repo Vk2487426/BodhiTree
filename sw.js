@@ -1,4 +1,4 @@
-const CACHE_NAME = "bodhitree-offline-v90";
+const CACHE_NAME = "bodhitree-offline-v91";
 const CDN_CACHE = "bodhitree-cdn-v1";
 const SHELL = ["./", "./index.html", "./manifest.json", "./icon.svg", "/math/logo.svg", "/testseries/logo.svg"];
 
@@ -62,7 +62,22 @@ self.addEventListener("fetch", (e) => {
   ) return;
   if (e.request.mode === "navigate" && url.pathname !== "/" && url.pathname !== "/index.html") return;
 
-  // Instant 0ms Cache-First + silent background Stale-While-Revalidate
+  // Network-First for home HTML so updates show immediately, with offline cache fallback
+  if (e.request.mode === "navigate" || url.pathname === "/" || url.pathname === "/index.html") {
+    e.respondWith(
+      caches.open(CACHE_NAME).then((cache) =>
+        fetch(e.request, { cache: "no-cache" })
+          .then((resp) => {
+            if (resp && resp.ok) cache.put(e.request, resp.clone()).catch(() => {});
+            return resp;
+          })
+          .catch(() => cache.match(e.request).then((r) => r || cache.match("./index.html")))
+      )
+    );
+    return;
+  }
+
+  // Instant 0ms Cache-First + silent background Stale-While-Revalidate for assets
   e.respondWith(
     caches.open(CACHE_NAME).then((cache) =>
       cache.match(e.request).then((cached) => {

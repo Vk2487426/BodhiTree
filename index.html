@@ -546,7 +546,48 @@ body {
   <div class="greet">
     <div class="date-pill"><span class="date-dot"></span><span id="dateLabel">STUDY PORTAL</span></div>
     <h1 class="greet-h1" id="greetText">Ready to focus?</h1>
-    <p class="greet-sub" id="greetSub">One account synced across WARMOCK, Math Workout &amp; upcoming portals.</p>
+    <p class="greet-sub" id="greetSub">Small daily discipline beats occasional bursts of motivation.</p>
+    <script>
+      (function () {
+        var quotes = [
+          "Small daily discipline beats occasional bursts of motivation.",
+          "Consistency turns average preparation into an unbeatable rank.",
+          "One focused hour today is worth ten anxious hours tomorrow.",
+          "Don't watch the clock; do what it does — keep moving.",
+          "Every mock you analyze today saves five marks on exam day.",
+          "Master the basics until they feel effortless under pressure.",
+          "Silence the noise, trust your routine, and finish today's target.",
+          "Success is the sum of small efforts repeated day in and day out.",
+          "Speed comes from accuracy practiced until it becomes instinct.",
+          "Your only real competition is the version of you from yesterday.",
+          "Hard questions don't defeat you — skipping the review does.",
+          "Stay patient, stay sharp, and let your preparation speak.",
+          "Discipline is choosing what you want most over what you want now.",
+          "Show up even on low-energy days; those sessions count double.",
+          "Clarity of concepts beats memorizing shortcuts every single time.",
+          "A calm mind solves faster than a rushed one.",
+          "Win the morning, and the rest of your study plan falls in line.",
+          "Turn every weak topic into a scored mark before exam day.",
+          "Progress is quiet — keep stacking clean days.",
+          "You don't need to be perfect today, just better than yesterday.",
+          "Focus on the next question, not the last mistake.",
+          "Great ranks are built in ordinary, distraction-free afternoons.",
+          "Keep your syllabus simple, your revision tight, and your mind steady.",
+          "Effort never goes wasted; it compounds until the results show.",
+          "Start where you are, use what you have, finish what you planned.",
+          "Precision first, pace second — both grow together with daily drills.",
+          "Every revision cycle makes the exam hall feel like home.",
+          "Protect your focus; it is your highest-value asset.",
+          "Doubt kills more dreams than difficulty ever will.",
+          "Do the work today that your future self will thank you for.",
+          "One chapter mastered is better than five chapters skimmed."
+        ];
+        var d = new Date();
+        var dayNum = Math.floor(new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime() / 86400000);
+        var el = document.getElementById("greetSub");
+        if (el) el.textContent = quotes[((dayNum % quotes.length) + quotes.length) % quotes.length];
+      })();
+    </script>
   </div>
 
   <div class="section-lbl">Active Portals</div>
