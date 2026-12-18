@@ -8720,11 +8720,16 @@ try {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 32px;
-  height: 32px;
+  width: 36px;
+  height: 36px;
   border-radius: 10px;
   margin-right: 8px;
   flex-shrink: 0;
+  position: relative;
+  z-index: 10;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
   text-decoration: none;
   color: var(--text);
   background: var(--surface-alt, rgba(148, 163, 184, 0.14));
@@ -8732,7 +8737,7 @@ try {
   transition: transform 0.15s ease, background 0.15s ease;
 }
 .bt-main-back:active { transform: scale(0.92); }
-.bt-main-back svg { width: 17px; height: 17px; }
+.bt-main-back svg { width: 18px; height: 18px; pointer-events: none; }
 </style>
 <link rel="preload" as="style" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" onload="this.onload=null;this.rel='stylesheet'">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
@@ -10922,7 +10927,7 @@ const BUILTIN_BOOK_TOC = {"blackbook":[{"id":0,"n":"ONE WORD SUBSTITUTION","r":"
       nextCls = "topbar";
       nextHtml = `
         <div style="display:flex;align-items:center;min-width:0;flex-shrink:0;">
-          ${inPortal ? `<a href="/" class="bt-main-back" title="Back to BodhiTree" aria-label="Back to BodhiTree"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></a>` : `<button type="button" class="bt-main-back" id="appNavBackBtn" title="Back" aria-label="Back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>`}
+          ${inPortal ? `<a href="/" class="bt-main-back" id="btHomeBackBtn" title="Back to BodhiTree" aria-label="Back to BodhiTree"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></a>` : `<button type="button" class="bt-main-back" id="appNavBackBtn" title="Back" aria-label="Back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>`}
           <div class="brand" id="goPortalBtn" style="gap:8px;flex-shrink:0;">
             <span class="tb-brand-txt" style="font-family:'Outfit',sans-serif;font-weight:900;font-size:17px;letter-spacing:0.3px;color:var(--text);">WARMOCK</span>
           </div>
@@ -18942,6 +18947,13 @@ function renderPortal() {
   });
 
   document.addEventListener("click", (e) => {
+    if (e.target.closest("#btHomeBackBtn")) {
+      e.preventDefault();
+      e.stopPropagation();
+      try { stopTimer(); } catch (_) {}
+      window.location.assign(window.location.origin + "/");
+      return;
+    }
     if (e.target.closest("#appNavBackBtn")) {
       e.preventDefault();
       appGoBack();
@@ -19580,7 +19592,7 @@ function renderPortal() {
     if (refreshing) return false;
     if (typeof state !== "undefined" && state && state.view === "exam") return false;
     if (document.querySelector(".modal-overlay.show, .html-viewer-overlay.show, .rf-sheet-backdrop, .rf-modal-backdrop")) return false;
-    if (target && target.closest && target.closest("#rfFlashCard, input, textarea, select")) return false;
+    if (target && target.closest && target.closest("#rfFlashCard, .topbar, .bt-main-back, input, textarea, select")) return false;
     if ((window.scrollY || document.documentElement.scrollTop || 0) > 2) return false;
     if (hasScrolledAncestor(target)) return false;
     return true;

@@ -14,5 +14,5 @@
       "purpose": "any maskable"
     }
   ],
-  "scope": "/warmock/"
+  "scope": "/"
 }

@@ -2,7 +2,7 @@
 // - App Shell: Instant 0ms cache-first + silent background update (install pre-caches new index.html)
 // - Book Datasets (*_data.js, /data/*): Instant 0ms cache-first (DATA_CACHE)
 // - CDN Assets (Firebase SDK, KaTeX, Google Fonts): Instant 0ms cache-first
-const CACHE_NAME = "warbook-offline-v234";
+const CACHE_NAME = "warbook-offline-v235";
 const DATA_CACHE = "warbook-datasets-v31";
 const CDN_CACHE = "warbook-cdn-v1";
 const SHELL_URLS = ["/warmock/", "/warmock/index.html", "/warmock/manifest.json", "/warmock/logo.png"];
@@ -27,7 +27,7 @@ self.addEventListener("activate", (event) => {
     caches.keys().then((keys) =>
       Promise.all(
         keys
-          .filter((k) => k !== CACHE_NAME && k !== DATA_CACHE && k !== CDN_CACHE)
+          .filter((k) => k.startsWith("warbook-") && k !== CACHE_NAME && k !== DATA_CACHE && k !== CDN_CACHE)
           .map((k) => caches.delete(k))
       )
     )
@@ -67,6 +67,7 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin) return;
 
   const path = url.pathname;
+  if (path !== "/warmock" && !path.startsWith("/warmock/")) return;
   const isDataset = path.endsWith("_data.js") || path.includes("/data/");
 
   if (isDataset) {
