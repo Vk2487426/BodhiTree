@@ -2472,6 +2472,32 @@ body.tcs-mode .cbt-sec-pill.active {
   box-shadow: 0 4px 12px rgba(5, 150, 105, 0.32) !important;
 }
 
+
+/* v166: Instant figure shimmer placeholder & retry badge */
+@keyframes figShimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+.q-fig-img.fig-loading {
+  min-width: 110px;
+  min-height: 54px;
+  background: linear-gradient(90deg, #f1f5f9 25%, #e2e8f0 50%, #f1f5f9 75%) !important;
+  background-size: 200% 100% !important;
+  animation: figShimmer 1.2s ease-in-out infinite;
+  border-radius: 6px !important;
+}
+.cbt-opt-body .q-fig-img.fig-loading {
+  min-width: 72px;
+  min-height: 44px;
+}
+.q-fig-retry {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 5px 10px; border-radius: 6px;
+  border: 1px dashed var(--border-strong, #cbd5e1);
+  background: var(--surface-2, #f8fafc); color: var(--text-soft, #475569);
+  font-size: 12px; font-weight: 600; cursor: pointer;
+}
+
 </style>
 <link rel="preload" as="style" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"></noscript>
@@ -2756,6 +2782,67 @@ body.tcs-mode .cbt-sec-pill.active {
   }, { passive: true });
 
   let _katexState = 0;
+  window.onFigLoad = function(img) {
+    if (!img) return;
+    img.classList.remove("fig-loading");
+    if (img.closest(".q-fig-wrap")) window.fitQFig(img);
+  };
+  window.onFigErr = function(img) {
+    if (!img) return;
+    const tries = Number(img.dataset.retry || 0);
+    if (tries < 2) {
+      img.dataset.retry = String(tries + 1);
+      const base = img.dataset.origSrc || img.src.split("?")[0];
+      img.dataset.origSrc = base;
+      setTimeout(() => { img.src = base + "?r=" + Date.now(); }, tries === 0 ? 450 : 1200);
+      return;
+    }
+    img.classList.remove("fig-loading");
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "q-fig-retry";
+    btn.textContent = "↻ Tap to reload figure";
+    btn.onclick = function(ev) {
+      ev.stopPropagation();
+      img.dataset.retry = "0";
+      img.classList.add("fig-loading");
+      const base = img.dataset.origSrc || img.src.split("?")[0];
+      img.src = base + "?r=" + Date.now();
+      btn.replaceWith(img);
+    };
+    img.replaceWith(btn);
+  };
+  const _preloadedFigs = new Set();
+  function preloadUpcomingFigs(qs, curIdx) {
+    if (!Array.isArray(qs) || !qs.length) return;
+    const end = Math.min(qs.length, curIdx + 10);
+    const urls = [];
+    for (let i = Math.max(0, curIdx); i < end; i++) {
+      const item = qs[i];
+      if (!item) continue;
+      const texts = [item.q || ""].concat(Array.isArray(item.opts) ? item.opts : []);
+      for (const t of texts) {
+        const s = String(t || "");
+        if (s.indexOf("[[IMG:") === -1) continue;
+        let m;
+        const re = /\[\[IMG:([^\]]+)\]\]/g;
+        while ((m = re.exec(s)) !== null) {
+          const raw = m[1];
+          const clean = raw.startsWith("/") || raw.startsWith("http") ? raw : ("/testseries/" + raw.replace(/^\/+/, ""));
+          if (!_preloadedFigs.has(clean)) {
+            _preloadedFigs.add(clean);
+            urls.push(clean);
+          }
+        }
+      }
+    }
+    urls.slice(0, 18).forEach((u) => {
+      const im = new Image();
+      im.decoding = "async";
+      im.src = u;
+    });
+  }
+
   window.fitQFig = function(img) {
     if (!img || !img.naturalWidth) return;
     const wrap = img.closest(".q-fig-wrap");
@@ -2972,7 +3059,7 @@ body.tcs-mode .cbt-sec-pill.active {
     if (s.indexOf("[[IMG:") !== -1) {
       return esc(s).replace(/\[\[IMG:([^\]]+)\]\]/g, (_, src) => {
         const cleanSrc = src.startsWith("/") || src.startsWith("http") ? src : ("/testseries/" + src.replace(/^\/+/, ""));
-        return `<img class="q-fig-img" style="max-height:90px" src="${cleanSrc}" loading="lazy" alt="Option figure" onclick="event.stopPropagation();openImgZoom(this.src)">`;
+        return `<img class="q-fig-img fig-loading" style="max-height:90px" src="${cleanSrc}" loading="eager" decoding="async" alt="Option figure" onload="onFigLoad(this)" onerror="onFigErr(this)" onclick="event.stopPropagation();openImgZoom(this.src)">`;
       });
     }
     return esc(s);
@@ -3461,7 +3548,7 @@ function fmtRich(raw, qObj) {
         seg = seg.replace(/\[\[GEO:([^\]]+)\]\]/g, (_, s) => renderGeoSvg(s));
         seg = seg.replace(/\[\[IMG:([^\]]+)\]\]/g, (_, src) => {
           const cleanSrc = src.startsWith("/") || src.startsWith("http") ? src : ("/testseries/" + src.replace(/^\/+/, ""));
-          return `<div class="q-fig-wrap"><img class="q-fig-img" src="${cleanSrc}" loading="eager" alt="Question figure" onload="fitQFig(this)" onclick="openImgZoom(this.src)"></div><div class="q-fig-swipe-hint">↔ Swipe to read full line · Tap to zoom</div>`;
+          return `<div class="q-fig-wrap"><img class="q-fig-img fig-loading" src="${cleanSrc}" loading="eager" decoding="async" alt="Question figure" onload="onFigLoad(this)" onerror="onFigErr(this)" onclick="openImgZoom(this.src)"></div><div class="q-fig-swipe-hint">↔ Swipe to read full line · Tap to zoom</div>`;
         });
         // Add clean visual breaks before Statement / Conclusion markers
         // Clean formatting for SSC coded blood-relation & statement-based questions
@@ -4107,6 +4194,7 @@ function fmtRich(raw, qObj) {
 
   function renderTest() {
     const q = st.qs[st.cur];
+    preloadUpcomingFigs(st.qs, st.cur);
     st.vis[st.cur] = true;
     const picked = st.ans[st.cur];
     const secs = Array.from(new Set(st.qs.map(x => x.sec || "General")));
