@@ -7178,14 +7178,14 @@
 
       function diffScale(difficulty) {
         switch (difficulty) {
-          case 'Beginner': return { add: [1, 10], mul: [2, 6], sqrt: [1, 10], exp: [1, 6], cbrt: [1, 5] };
-          case 'Easy': return { add: [2, 20], mul: [2, 10], sqrt: [1, 12], exp: [2, 10], cbrt: [1, 6] };
-          case 'Medium': return { add: [10, 60], mul: [3, 15], sqrt: [4, 20], exp: [2, 15], cbrt: [2, 10] };
-          case 'Hard': return { add: [25, 150], mul: [6, 25], sqrt: [10, 35], exp: [3, 20], cbrt: [3, 12] };
-          case 'Challenging': return { add: [50, 400], mul: [11, 35], sqrt: [15, 50], exp: [4, 25], cbrt: [4, 15] };
-          case 'Expert': return { add: [120, 999], mul: [12, 55], sqrt: [20, 75], exp: [5, 35], cbrt: [5, 20] };
-          case 'Genius': return { add: [300, 2500], mul: [15, 90], sqrt: [30, 100], exp: [6, 45], cbrt: [6, 25] };
-          default: return { add: [2, 20], mul: [2, 10], sqrt: [1, 12], exp: [2, 10], cbrt: [1, 6] };
+          case 'Beginner':    return { add: [1, 10],    mul: [2, 6],   div: [2, 6],   sqrt: [2, 10],  exp: [2, 10],  cube: [2, 6],   pow4: [2, 4],  cbrt: [2, 6] };
+          case 'Easy':        return { add: [2, 25],    mul: [2, 12],  div: [2, 10],  sqrt: [2, 15],  exp: [2, 15],  cube: [2, 10],  pow4: [2, 5],  cbrt: [2, 10] };
+          case 'Medium':      return { add: [15, 75],   mul: [6, 19],  div: [4, 15],  sqrt: [11, 30], exp: [11, 30], cube: [5, 15],  pow4: [3, 8],  cbrt: [5, 15] };
+          case 'Hard':        return { add: [35, 199],  mul: [11, 29], div: [7, 22],  sqrt: [21, 45], exp: [21, 45], cube: [8, 20],  pow4: [4, 11], cbrt: [8, 20] };
+          case 'Challenging': return { add: [75, 499],  mul: [15, 45], div: [11, 30], sqrt: [31, 65], exp: [31, 65], cube: [11, 25], pow4: [6, 14], cbrt: [11, 25] };
+          case 'Expert':      return { add: [150, 999], mul: [21, 75], div: [13, 45], sqrt: [45, 99], exp: [45, 99], cube: [15, 35], pow4: [8, 18], cbrt: [15, 35] };
+          case 'Genius':      return { add: [300, 2500],mul: [25, 99], div: [15, 60], sqrt: [55, 120],exp: [55, 120],cube: [18, 45], pow4: [9, 22], cbrt: [18, 45] };
+          default:            return { add: [2, 25],    mul: [2, 12],  div: [2, 10],  sqrt: [2, 15],  exp: [2, 15],  cube: [2, 10],  pow4: [2, 5],  cbrt: [2, 10] };
         }
       }
 
@@ -7281,12 +7281,13 @@
         }
         if (op === 'mul') {
           const a = randInt(Math.max(2, rMin ?? s.mul[0]), rMax ?? s.mul[1]);
-          const b = randInt(Math.max(2, rMin ?? s.mul[0]), rMax ?? Math.min(s.mul[1], 25));
+          const b = randInt(Math.max(2, rMin ?? s.mul[0]), rMax ?? s.mul[1]);
           return { html: `${a} × ${b}`, plain: `${a} × ${b}`, answer: String(a * b) };
         }
         if (op === 'div') {
-          const b = randInt(Math.max(2, rMin ?? s.mul[0]), rMax ? Math.min(rMax, 25) : Math.min(s.mul[1], 19));
-          const ans = randInt(Math.max(2, rMin ?? s.mul[0]), rMax ?? Math.min(s.mul[1], 25));
+          const dRange = s.div || s.mul;
+          const b = randInt(Math.max(2, rMin ?? dRange[0]), rMax ?? dRange[1]);
+          const ans = randInt(Math.max(2, rMin ?? s.mul[0]), rMax ?? s.mul[1]);
           const a = b * ans;
           return { html: `${a} ÷ ${b}`, plain: `${a} ÷ ${b}`, answer: String(ans) };
         }
@@ -7300,8 +7301,8 @@
         }
         if (op === 'exp') {
           const p = difficulty === 'Beginner' || difficulty === 'Easy' ? 2 : pick([2, 3]);
-          const maxBase = p === 3 ? Math.min(s.exp[1], 12) : s.exp[1];
-          const base = randInt(Math.max(2, s.exp[0]), Math.max(2, maxBase));
+          const rng = p === 3 ? (s.cube || [2, 12]) : s.exp;
+          const base = randInt(Math.max(2, rng[0]), Math.max(2, rng[1]));
           return { html: `${base}<sup>${p}</sup>`, plain: `${base}^${p}`, answer: String(Math.pow(base, p)) };
         }
         if (op === 'cbrt') {
@@ -10205,14 +10206,6 @@
           const filtered = customOps.filter(o => validOps.has(o));
           if (filtered.length > 0) ops = filtered;
         }
-        const sqRangeMap = {
-          Easy: [2, 20],
-          Medium: [2, 30],
-          Hard: [5, 40],
-          Challenging: [8, 50],
-          Expert: [11, 65]
-        };
-        const sqRange = sqRangeMap[normDiff] || [2, 30];
         const validExpP = (Array.isArray(expPowers) ? expPowers.map(Number).filter(p => p === 2 || p === 3 || p === 4) : []);
         const perOpCount = Math.ceil(count / Math.max(1, ops.length));
 
@@ -10229,32 +10222,30 @@
           const op = opSeq[i];
           let q = null;
           const s = diffScale(normDiff);
-          for (let attempt = 0; attempt < 36; attempt++) {
+          for (let attempt = 0; attempt < 48; attempt++) {
             let cand;
             if (op === 'sq2') {
-              const minB = sqRange[0];
-              const maxB = Math.max(sqRange[1], minB + perOpCount + 3);
+              const minB = s.exp[0];
+              const maxB = Math.max(s.exp[1], minB + perOpCount - 1);
               const base = randInt(minB, maxB);
               cand = { op: 'sq2', html: `${base}<sup>2</sup>`, plain: `${base}^2`, answer: String(base * base) };
             } else if (op === 'exp') {
               const powers = validExpP.length > 0 ? validExpP : (normDiff === 'Easy' ? [2] : [2, 3]);
               const p = pick(powers);
-              let minB = p === 2 ? sqRange[0] : Math.max(2, s.exp[0]);
-              let maxB = p === 4 ? Math.min(s.exp[1], 10) : (p === 3 ? Math.min(s.exp[1], 15) : sqRange[1]);
+              const rng = p === 4 ? (s.pow4 || [2, 8]) : (p === 3 ? (s.cube || [2, 12]) : s.exp);
               const needPerP = Math.ceil(perOpCount / powers.length);
-              if (p === 2) maxB = Math.max(maxB, minB + needPerP + 3);
-              else if (p === 3) maxB = Math.max(maxB, Math.min(30, minB + needPerP + 2));
-              else maxB = Math.max(maxB, Math.min(18, minB + needPerP + 1));
+              const minB = rng[0];
+              const maxB = Math.max(rng[1], minB + needPerP - 1);
               const base = randInt(minB, maxB);
               cand = { op: 'exp', html: `${base}<sup>${p}</sup>`, plain: `${base}^${p}`, answer: String(Math.pow(base, p)) };
             } else if (op === 'sqrt') {
-              const minR = Math.max(2, s.sqrt[0]);
-              const maxR = Math.max(s.sqrt[1], minR + perOpCount + 3);
+              const minR = s.sqrt[0];
+              const maxR = Math.max(s.sqrt[1], minR + perOpCount - 1);
               const root = randInt(minR, maxR);
               cand = { op: 'sqrt', html: `√${root * root}`, plain: `√${root * root}`, answer: String(root) };
             } else if (op === 'cbrt') {
-              const minR = Math.max(2, s.cbrt[0]);
-              const maxR = Math.max(s.cbrt[1], minR + perOpCount + 3);
+              const minR = s.cbrt[0];
+              const maxR = Math.max(s.cbrt[1], minR + perOpCount - 1);
               const root = randInt(minR, maxR);
               cand = { op: 'cbrt', html: `∛${root * root * root}`, plain: `∛${root * root * root}`, answer: String(root) };
             } else {
