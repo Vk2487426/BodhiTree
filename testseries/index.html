@@ -5088,7 +5088,7 @@ function fmtRich(raw, qObj) {
       const btn = document.getElementById("tsRefreshBtn");
       if (btn) btn.classList.add("spinning");
       let done = false;
-      const go = () => { if (done) return; done = true; window.location.reload(); };
+      const go = () => { if (done) return; done = true; if (window.__tsSaveNavState) window.__tsSaveNavState(); window.location.reload(); };
       setTimeout(go, 700);
       setTimeout(() => { if (btn) btn.classList.remove("spinning"); }, 3000);
       if ("serviceWorker" in navigator) {
@@ -5393,7 +5393,7 @@ function fmtRich(raw, qObj) {
     navigator.serviceWorker.addEventListener("controllerchange", () => {
       if (!_hadCtrl || _reloaded) return;
       _reloaded = true;
-      if (st.view !== "test") window.location.reload();
+      if (st.view !== "test") { if (window.__tsSaveNavState) window.__tsSaveNavState(); window.location.reload(); }
     });
     navigator.serviceWorker.register("/testseries/sw.js", { scope: "/testseries/", updateViaCache: "none" })
       .then(r => { try { r.update(); } catch (_) {} }).catch(() => {});
@@ -5443,7 +5443,62 @@ function fmtRich(raw, qObj) {
     }, { passive: true });
   })();
 
+  const NAV_STATE_KEY = "ts_nav_state_v1";
+  window.__tsSaveNavState = function () {
+    try {
+      const saveView = (st.view === "org" || st.view === "exam" || st.view === "home")
+        ? st.view
+        : (st.examId ? "exam" : (st.orgId ? "org" : "home"));
+      sessionStorage.setItem(NAV_STATE_KEY, JSON.stringify({
+        view: saveView,
+        orgId: st.orgId || null,
+        examId: st.examId || null,
+        tab: st.tab || "pyq",
+        sub: st.sub || "all",
+        subject: st.subject || "All",
+        year: st.year || "All",
+        q: st.q || "",
+        limit: st.limit || 40,
+        scrollY: Math.round(window.scrollY || document.documentElement.scrollTop || 0)
+      }));
+    } catch (_) {}
+  };
+  window.addEventListener("pagehide", () => { window.__tsSaveNavState(); });
+  window.addEventListener("beforeunload", () => { window.__tsSaveNavState(); });
+
+  let _restoreScrollY = 0;
+  try {
+    const rawNav = sessionStorage.getItem(NAV_STATE_KEY);
+    if (rawNav) {
+      const nav = JSON.parse(rawNav);
+      if (nav && (nav.view === "org" || nav.view === "exam")) {
+        if (nav.orgId) st.orgId = nav.orgId;
+        if (nav.examId && EXAMS.some(e => e.id === nav.examId)) {
+          st.examId = nav.examId;
+          const exObj = EXAMS.find(e => e.id === nav.examId);
+          if (exObj && !st.orgId) st.orgId = exObj.cat;
+        }
+        if (nav.view === "exam" && st.examId) {
+          st.view = "exam";
+          st.tab = nav.tab || "pyq";
+          st.sub = nav.sub || "all";
+          st.subject = nav.subject || "All";
+          st.year = nav.year || "All";
+          st.q = nav.q || "";
+          st.limit = nav.limit || 40;
+          _restoreScrollY = nav.scrollY || 0;
+        } else if (nav.view === "org" && st.orgId) {
+          st.view = "org";
+          _restoreScrollY = nav.scrollY || 0;
+        }
+      }
+    }
+  } catch (_) {}
+
   render();
+  if (_restoreScrollY > 0) {
+    requestAnimationFrame(() => window.scrollTo({ top: _restoreScrollY, behavior: "instant" }));
+  }
 })();
 </script>
 
@@ -5517,7 +5572,7 @@ function fmtRich(raw, qObj) {
       refreshing = true; pill.classList.add("refreshing");
       pill.style.transform = ""; pill.style.opacity = ""; if (svg) svg.style.transform = "";
       let reloaded = false;
-      const doReload = () => { if (reloaded) return; reloaded = true; window.location.reload(); };
+      const doReload = () => { if (reloaded) return; reloaded = true; if (window.__tsSaveNavState) window.__tsSaveNavState(); window.location.reload(); };
       setTimeout(doReload, 700);
       setTimeout(() => resetPill(true), 3000);
       if ("serviceWorker" in navigator) {
