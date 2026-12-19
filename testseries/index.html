@@ -3332,6 +3332,18 @@ body {
     }</tbody></table></div><div class="ts-tbl-hint">↔ Scroll table sideways to see all columns</div>`;
   }
 
+  function renderInlineSvg(spec, isOpt) {
+    const parts = String(spec || "").split(":");
+    if (parts.length < 3) return "";
+    const w = parseInt(parts[0], 10);
+    const h = parseInt(parts[1], 10);
+    const d = parts.slice(2).join(":");
+    if (!w || !h || !d) return "";
+    const cls = isOpt ? "ts-vec-svg opt-vec-svg" : "ts-vec-svg stem-vec-svg";
+    const maxW = isOpt ? "" : ` style="max-width:min(100%, ${Math.max(120, Math.round(w / 2))}px)"`;
+    return `<svg class="${cls}" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Diagram"${maxW}><g transform="translate(0,${h}) scale(0.1,-0.1)" fill="currentColor" stroke="none"><path d="${d}"/></g></svg>`;
+  }
+
   function renderMirrorStem(spec) {
     const parts = String(spec || "").split("|");
     const chars = (parts[0] || "").trim().split(/\s+/).filter(Boolean);
@@ -3356,6 +3368,10 @@ body {
     let s = String(raw == null ? "" : raw);
     if (/^\[Figure Option [A-D]\]$/i.test(s.trim())) {
       return `<span class="q-fig-note">📐 ${esc(s.trim().slice(1, -1))}</span>`;
+    }
+    // Support [[SVG:W:H:D]] crisp inline vector diagrams
+    if (s.indexOf("[[SVG:") !== -1) {
+      return s.replace(/\[\[SVG:([^\]]+)\]\]/g, (_, spec) => renderInlineSvg(spec, true));
     }
     // Support [[MOPT:...]] true CSS-flipped mirror text options
     if (s.indexOf("[[MOPT:") !== -1) {
@@ -3852,6 +3868,7 @@ function fmtRich(raw, qObj) {
         let seg = esc(lines[i]);
         // Render [[IMG:...]] tags
         seg = seg.replace(/\[\[GEO:([^\]]+)\]\]/g, (_, s) => renderGeoSvg(s));
+        seg = seg.replace(/\[\[SVG:([^\]]+)\]\]/g, (_, s) => `<div class="ts-vec-wrap">${renderInlineSvg(s, false)}</div>`);
         seg = seg.replace(/\[\[MIRROR:([^\]]+)\]\]/g, (_, s) => renderMirrorStem(s.replace(/&gt;/g, ">").replace(/&lt;/g, "<").replace(/&amp;/g, "&")));
         seg = seg.replace(/\[\[MOPT:([^\]]+)\]\]/g, (_, s) => renderMirrorOpt(s.replace(/&gt;/g, ">").replace(/&lt;/g, "<").replace(/&amp;/g, "&")));
         seg = seg.replace(/\[\[IMG:([^\]]+)\]\]/g, (_, src) => {
@@ -6748,6 +6765,36 @@ body.cbt-active .q-stem,
 [data-theme="dark"] .q-fig-img {
   filter: invert(1) hue-rotate(180deg) contrast(1.08) !important;
   mix-blend-mode: screen !important;
+}
+
+
+/* =========================================================
+   v180: Crisp Inline Vector SVG Diagrams (Light & Dark)
+   ========================================================= */
+.ts-vec-wrap {
+  margin: 8px 0 6px 0;
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.ts-vec-svg {
+  display: block;
+  color: var(--text);
+  height: auto;
+  max-width: 100%;
+  shape-rendering: geometricPrecision;
+}
+.stem-vec-svg {
+  max-height: calc(250px * var(--ui-scale, 1));
+  width: auto;
+  max-width: 100%;
+}
+.opt-vec-svg {
+  max-height: calc(76px * var(--ui-scale, 1));
+  width: auto;
+  max-width: 100%;
+  pointer-events: none !important;
 }
 
 </style>
