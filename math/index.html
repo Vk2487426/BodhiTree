@@ -7261,17 +7261,35 @@
         return a;
       }
 
+      // Exact io.ts.mathworkout master range table (from old-math.service.ts)
+      const MW_RANGES = {
+        Beginner:    { add: [1, 9],             sub: [1, 12],            mul: [1, 6],     div: [2, 24],       sqrt: [1, 10],  exp: [1, 10],  cube: [2, 6],   pow4: [2, 4],  cbrt: [2, 6],  memFirst: [3, 8],     memMax: 8,    memCeil: 40   },
+        Easy:        { add: [1, 11],            sub: [1, 23],            mul: [1, 9],     div: [1, 50],       sqrt: [1, 12],  exp: [2, 15],  cube: [2, 10],  pow4: [2, 5],  cbrt: [2, 10], memFirst: [5, 10],    memMax: 9,    memCeil: 68   },
+        Medium:      { add: [10, 88],           sub: [1, 113],           mul: [2, 12],    div: [2, 121],      sqrt: [11, 30], exp: [11, 30], cube: [5, 15],  pow4: [3, 8],  cbrt: [5, 15], memFirst: [8, 11],    memMax: 12,   memCeil: 121  },
+        Hard:        { add: [59, 230],          sub: [1, 450],           mul: [5, 18],    div: [7, 324],      sqrt: [21, 45], exp: [21, 45], cube: [8, 20],  pow4: [4, 11], cbrt: [8, 20], memFirst: [10, 18],   memMax: 18,   memCeil: 380  },
+        Challenging: { add: [500, 1500],        sub: [500, 3000],        mul: [21, 99],   div: [21, 3000],    sqrt: [31, 60], exp: [31, 60], cube: [11, 25], pow4: [6, 14], cbrt: [11, 25],memFirst: [100, 200], memMax: 500,  memCeil: 1000 },
+        Expert:      { add: [300000, 900000],   sub: [111111, 999999],   mul: [233, 999], div: [211, 999999], sqrt: [45, 99], exp: [45, 99], cube: [15, 35], pow4: [8, 18], cbrt: [15, 35],memFirst: [600, 1000],memMax: 1000, memCeil: 4000 },
+        Genius:      { add: [1000000, 9999999], sub: [1000000, 9999999], mul: [500, 2500],div: [500, 2500000],sqrt: [60, 150],exp: [60, 150],cube: [18, 45], pow4: [9, 22], cbrt: [18, 45],memFirst: [1000, 2500],memMax: 2500,memCeil: 9000 }
+      };
+
       function diffScale(difficulty) {
-        switch (difficulty) {
-          case 'Beginner':    return { add: [1, 9],             mulA: [2, 9],     mulB: [2, 9],    divD: [2, 9],   divQ: [2, 9],     sqrt: [2, 10],  exp: [2, 10],  cube: [2, 6],   pow4: [2, 4],  cbrt: [2, 6] };
-          case 'Easy':        return { add: [10, 99],           mulA: [11, 20],   mulB: [2, 9],    divD: [2, 9],   divQ: [2, 15],    sqrt: [2, 15],  exp: [2, 15],  cube: [2, 10],  pow4: [2, 6],  cbrt: [2, 10] };
-          case 'Medium':      return { add: [100, 999],         mulA: [12, 49],   mulB: [3, 19],   divD: [4, 19],  divQ: [10, 49],   sqrt: [11, 30], exp: [11, 30], cube: [5, 15],  pow4: [3, 9],  cbrt: [5, 15] };
-          case 'Hard':        return { add: [1000, 9999],       mulA: [15, 99],   mulB: [12, 69],  divD: [7, 29],  divQ: [20, 120],  sqrt: [21, 50], exp: [21, 50], cube: [8, 22],  pow4: [5, 12], cbrt: [8, 22] };
-          case 'Challenging': return { add: [10000, 99999],     mulA: [101, 699], mulB: [12, 89],  divD: [11, 49], divQ: [40, 299],  sqrt: [35, 75], exp: [35, 75], cube: [12, 30], pow4: [7, 16], cbrt: [12, 30] };
-          case 'Expert':      return { add: [100000, 999999],   mulA: [150, 999], mulB: [25, 299], divD: [15, 89], divQ: [80, 699],  sqrt: [50, 120],exp: [50, 120],cube: [16, 45], pow4: [9, 20], cbrt: [16, 45] };
-          case 'Genius':      return { add: [1000000, 9999999], mulA: [300, 2999],mulB: [101, 599],divD: [19, 99], divQ: [150, 999], sqrt: [75, 200],exp: [75, 200],cube: [21, 60], pow4: [11, 25],cbrt: [21, 60] };
-          default:            return { add: [10, 99],           mulA: [11, 20],   mulB: [2, 9],    divD: [2, 9],   divQ: [2, 15],    sqrt: [2, 15],  exp: [2, 15],  cube: [2, 10],  pow4: [2, 6],  cbrt: [2, 10] };
+        return MW_RANGES[difficulty] || MW_RANGES.Easy;
+      }
+
+      // Exact listDivisors() from io.ts.mathworkout (ascending, includes 1 and n)
+      function mwListDivisors(n) {
+        if (n === 0) return [randInt(1, 10)];
+        const small = [];
+        const large = [];
+        const end = Math.floor(Math.sqrt(n));
+        for (let i = 1; i <= end; i++) {
+          if (n % i === 0) {
+            small.push(i);
+            if (i * i !== n) large.push(n / i);
+          }
         }
+        large.reverse();
+        return small.concat(large);
       }
 
       function gcd(a, b) {
@@ -7353,27 +7371,49 @@
         const rMin = customRange && customRange.min !== null ? customRange.min : null;
         const rMax = customRange && customRange.max !== null ? customRange.max : null;
         if (op === 'add') {
-          const a = randInt(Math.max(1, rMin ?? s.add[0]), rMax ?? s.add[1]);
-          const b = randInt(Math.max(1, rMin ?? s.add[0]), rMax ?? s.add[1]);
-          return { html: `${a} + ${b}`, plain: `${a} + ${b}`, answer: String(a + b) };
+          const lo = rMin !== null ? Math.max(1, rMin) : s.add[0];
+          const hi = rMax !== null ? rMax : s.add[1];
+          const first = randInt(lo, hi);
+          const second = randInt(lo, hi);
+          return { first, second, html: `${first} + ${second}`, plain: `${first} + ${second}`, answer: String(first + second) };
         }
         if (op === 'sub') {
-          let a = randInt(Math.max(2, rMin ?? s.add[0]), rMax ?? s.add[1]);
-          let b = randInt(Math.max(1, rMin ?? s.add[0]), rMax ?? s.add[1]);
-          if (a < b) [a, b] = [b, a];
-          if (a === b) a += randInt(1, 9);
-          return { html: `${a} − ${b}`, plain: `${a} − ${b}`, answer: String(a - b) };
+          const lo = rMin !== null ? Math.max(1, rMin) : s.sub[0];
+          const hi = rMax !== null ? rMax : s.sub[1];
+          // Exact rejection sampler from io.ts.mathworkout: re-roll whenever second > first (never negative, >= 0)
+          for (let tries = 0; tries < 200; tries++) {
+            const first = randInt(lo, hi);
+            const second = randInt(lo, hi);
+            if (second <= first) {
+              return { first, second, html: `${first} − ${second}`, plain: `${first} − ${second}`, answer: String(first - second) };
+            }
+          }
+          const a = randInt(lo, hi), b = randInt(lo, a);
+          return { first: a, second: b, html: `${a} − ${b}`, plain: `${a} − ${b}`, answer: String(a - b) };
         }
         if (op === 'mul') {
-          const a = randInt(Math.max(2, rMin ?? s.mulA[0]), rMax ?? s.mulA[1]);
-          const b = randInt(Math.max(2, rMin ?? s.mulB[0]), rMax ?? s.mulB[1]);
-          return { html: `${a} × ${b}`, plain: `${a} × ${b}`, answer: String(a * b) };
+          const lo = rMin !== null ? Math.max(1, rMin) : s.mul[0];
+          const hi = rMax !== null ? rMax : s.mul[1];
+          const first = randInt(lo, hi);
+          const second = randInt(lo, hi);
+          return { first, second, html: `${first} × ${second}`, plain: `${first} × ${second}`, answer: String(first * second) };
         }
         if (op === 'div') {
-          const b = randInt(Math.max(2, rMin ?? s.divD[0]), rMax ?? s.divD[1]);
-          const ans = randInt(Math.max(2, rMin ?? s.divQ[0]), rMax ?? s.divQ[1]);
-          const a = b * ans;
-          return { html: `${a} ÷ ${b}`, plain: `${a} ÷ ${b}`, answer: String(ans) };
+          const lo = rMin !== null ? Math.max(4, rMin) : s.div[0];
+          const hi = rMax !== null ? Math.max(lo + 4, rMax) : s.div[1];
+          // Exact divisor-list generator from io.ts.mathworkout: skip primes (<3 divisors), pick randInt(1, len-2) so ÷1 and n÷n never appear & quotient >= 2
+          for (let tries = 0; tries < 300; tries++) {
+            const first = randInt(lo, hi);
+            const divisors = mwListDivisors(first);
+            if (divisors.length >= 3) {
+              const key = randInt(1, divisors.length - 2);
+              const second = divisors[key];
+              const value = first / second;
+              return { first, second, html: `${first} ÷ ${second}`, plain: `${first} ÷ ${second}`, answer: String(value) };
+            }
+          }
+          const fallbackDiv = 2, fallbackQ = randInt(2, 10), fallbackFirst = fallbackDiv * fallbackQ;
+          return { first: fallbackFirst, second: fallbackDiv, html: `${fallbackFirst} ÷ ${fallbackDiv}`, plain: `${fallbackFirst} ÷ ${fallbackDiv}`, answer: String(fallbackQ) };
         }
         if (op === 'sq2') {
           const base = randInt(Math.max(2, s.exp[0]), Math.max(2, s.exp[1]));
@@ -7492,21 +7532,39 @@
           };
         }
         if (op === 'memory') {
-          const memCfg = {
-            Beginner: [3, 6], Easy: [3, 9], Medium: [4, 15],
-            Hard: [5, 25], Challenging: [6, 40], Expert: [7, 60], Genius: [8, 99]
-          }[difficulty] || [3, 9];
-          const [stepsCount, maxNum] = memCfg;
-          const start = randInt(2, maxNum);
+          const stepsMap = { Beginner: 3, Easy: 3, Medium: 4, Hard: 5, Challenging: 5, Expert: 6, Genius: 6 };
+          const stepsCount = stepsMap[difficulty] || 4;
+          const start = randInt(s.memFirst[0], s.memFirst[1]);
           let total = start;
           const chain = [String(start)];
           for (let i = 1; i < stepsCount; i++) {
-            const doSub = total > 4 && Math.random() < 0.42;
-            const n = randInt(1, doSub ? Math.min(maxNum, total - 1) : maxNum);
-            if (doSub) {
+            let kind = randInt(1, 4); // 1:+, 2:-, 3:*, 4:/
+            if (total > s.memMax) kind = pick([1, 2, 4]);
+            if (total === 0) kind = pick([1, 4]);
+            if (total > s.memCeil) kind = pick([2, 4]);
+
+            if (kind === 4) {
+              const divs = mwListDivisors(total);
+              if (divs.length >= 3) {
+                const d = divs[randInt(1, divs.length - 2)];
+                total = total / d;
+                chain.push(`÷ ${d}`);
+                continue;
+              }
+              kind = total >= 2 ? 2 : 1;
+            }
+            if (kind === 3) {
+              const m = randInt(Math.max(2, s.mul[0]), Math.min(s.mul[1], 12));
+              total = total * m;
+              chain.push(`× ${m}`);
+            } else if (kind === 2 && total >= 2) {
+              const subMax = Math.min(s.sub[1], total);
+              const subMin = Math.min(s.sub[0], subMax);
+              const n = randInt(subMin, subMax);
               total -= n;
               chain.push(`− ${n}`);
             } else {
+              const n = randInt(s.add[0], Math.min(s.add[1], Math.max(20, s.memMax * 2)));
               total += n;
               chain.push(`+ ${n}`);
             }
