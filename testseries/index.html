@@ -4838,22 +4838,7 @@ function fmtRich(raw, qObj) {
         </div>` : ""}
         <div class="exp-body">${fmtRich(rawExp, null)}</div>
         ${q.pts && q.pts.length ? `<ul class="exp-pts">${q.pts.map(pt => `<li>${fmtRichOpt(pt)}</li>`).join("")}</ul>` : ""}
-        ${isStub ? `
-          <div class="exp-ai-bar">
-            <button type="button" class="exp-ai-btn" data-gen-exp="${esc(cKey)}" data-q-idx="${qIdx}">✨ Get Step-by-Step Solution</button>
-            <button type="button" class="exp-key-btn" id="setAiKeyBtn" title="Set Gemini API Key">⚙ API Key</button>
-          </div>
-          <div class="exp-key-drawer" id="aiKeyDrawer" style="display:none;">
-            <div style="font-size:12px;color:#475569;margin-bottom:6px;line-height:1.45;">
-              Paste your free Gemini API key once (stored only in your browser):
-              <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener" style="color:#3725b8;font-weight:700;">Get free key →</a>
-            </div>
-            <div style="display:flex;gap:6px;">
-              <input type="password" id="aiKeyInput" placeholder="AIza..." value="${esc(localStorage.getItem("ts_gemini_api_key") || "")}" style="flex:1;height:36px;padding:0 10px;border-radius:8px;border:1px solid #cbd5e1;font-size:13px;">
-              <button type="button" id="saveAiKeyBtn" style="height:36px;padding:0 14px;border-radius:8px;border:none;background:#3725b8;color:#fff;font-weight:700;font-size:12.5px;cursor:pointer;">Save</button>
-            </div>
-          </div>
-        ` : ""}
+
       </div>`;
   }
 
@@ -5186,11 +5171,7 @@ function fmtRich(raw, qObj) {
       </div>`;
     document.getElementById("app").innerHTML = html;
     runKatex();
-    // Auto-load step-by-step solution from start if user saved a Gemini API key
-    if ((localStorage.getItem("ts_gemini_api_key") || "").trim()) {
-      const autoBtn = document.querySelector("#app .exp-ai-btn[data-gen-exp]");
-      if (autoBtn && !autoBtn.disabled) generateStepSolution(autoBtn);
-    }
+
   }
 
   function render() {
