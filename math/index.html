@@ -3233,6 +3233,136 @@
       color: var(--text-muted);
     }
 
+  
+    /* ==================== v173: ADAPTIVE SCREEN OPTIMIZATION (ALL DEVICES) ==================== */
+    html, body {
+      height: 100%;
+      height: 100dvh;
+      max-height: 100dvh;
+    }
+    .app-shell {
+      height: 100%;
+      height: 100dvh;
+      max-height: 100dvh;
+      padding-top: env(safe-area-inset-top, 0px);
+    }
+    /* Fluid width for large phones, foldables & small tablets (481px - 767px) */
+    @media (min-width: 481px) and (max-width: 767px) {
+      .app-shell {
+        max-width: min(100%, 560px);
+      }
+    }
+    /* Safe-area bottom padding on scrollable screens & battle views */
+    .scroll-content,
+    #screen-battle-lobby .scroll-content,
+    #screen-battle-room .scroll-content,
+    #screen-battle-results .scroll-content {
+      padding-bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+      -webkit-overflow-scrolling: touch;
+    }
+
+    /* Zero-scroll adaptive Quiz + 1v1 Battle screen layout */
+    #screen-quiz {
+      display: none;
+      flex-direction: column;
+      height: 100%;
+      overflow-y: auto;
+      overflow-x: hidden;
+    }
+    #screen-quiz.active {
+      display: flex;
+    }
+    #screen-quiz .quiz-stage {
+      flex: 1 1 auto;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: clamp(6px, 1.4dvh, 14px) 16px clamp(4px, 1dvh, 10px);
+    }
+    #screen-quiz .quiz-card {
+      padding: clamp(12px, 2.4dvh, 24px) clamp(14px, 3vw, 20px);
+    }
+    #screen-quiz .question-text {
+      font-size: clamp(24px, 5.2vw, 38px);
+      line-height: 1.22;
+    }
+    #screen-quiz .answer-display {
+      min-height: clamp(44px, 6.4dvh, 58px);
+      font-size: clamp(22px, 4.4vw, 30px);
+    }
+    #screen-quiz .keypad {
+      flex-shrink: 0;
+      padding: clamp(6px, 1.1dvh, 10px) 14px calc(clamp(10px, 1.6dvh, 16px) + env(safe-area-inset-bottom, 0px));
+      gap: clamp(6px, 1dvh, 9px);
+    }
+    #screen-quiz .key-btn {
+      height: clamp(46px, 6.8dvh, 62px);
+      font-size: clamp(19px, 2.8dvh, 24px);
+    }
+    #screen-quiz .keypad.size-large .key-btn {
+      height: clamp(48px, 7.4dvh, 66px);
+      font-size: clamp(21px, 3dvh, 26px);
+    }
+    #screen-quiz .keypad .quiz-submit-full {
+      height: clamp(42px, 5.8dvh, 52px);
+    }
+
+    /* Compact automatically when 1v1 / Group Battle live HUD is active so nothing clips */
+    #screen-quiz:has(.battle-live-bar.active) .battle-live-bar {
+      padding: 6px 12px;
+    }
+    #screen-quiz:has(.battle-live-bar.active) .quiz-card {
+      padding: clamp(10px, 1.8dvh, 18px) 16px;
+    }
+    #screen-quiz:has(.battle-live-bar.active) .key-btn {
+      height: clamp(42px, 6.2dvh, 56px);
+    }
+    #screen-quiz:has(.battle-live-bar.active) .keypad.size-large .key-btn {
+      height: clamp(44px, 6.6dvh, 60px);
+    }
+
+    /* Short mobile screens (<= 680px height) */
+    @media (max-height: 680px) {
+      #screen-quiz .quiz-header {
+        padding-top: 6px;
+        padding-bottom: 6px;
+      }
+      #screen-quiz .quiz-card {
+        padding: 10px 14px;
+      }
+      #screen-quiz .question-text {
+        font-size: clamp(22px, 4.8vw, 30px);
+      }
+      #screen-quiz .key-btn,
+      #screen-quiz .keypad.size-large .key-btn {
+        height: 44px;
+        font-size: 19px;
+      }
+      #screen-quiz .keypad .quiz-submit-full {
+        height: 40px;
+      }
+    }
+
+    /* Landscape phone layout: side-by-side Question + Keypad */
+    @media (max-height: 520px) and (orientation: landscape) {
+      #screen-quiz .quiz-stage {
+        padding: 4px 12px;
+      }
+      #screen-quiz .quiz-card {
+        padding: 8px 14px;
+      }
+      #screen-quiz .key-btn,
+      #screen-quiz .keypad.size-large .key-btn {
+        height: 38px;
+        font-size: 17px;
+      }
+      #screen-quiz .keypad {
+        padding: 4px 12px 8px;
+        gap: 5px;
+      }
+    }
+
   </style>
   <style>
     .bt-home-link {
