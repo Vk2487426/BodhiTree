@@ -3881,31 +3881,52 @@ function fmtRich(raw, qObj) {
     }).replace(/[ \t]{2,}/g, " ").trim();
   }
 
-  async function _trSingleProvider(maskedTxt) {
-    // Provider 1: Google Translate GTX
+  let _gtxCooldownUntil = 0;
+
+  async function _fetchJsonTimeout(url, ms) {
+    const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+    const tid = ctrl ? setTimeout(() => ctrl.abort(), ms) : null;
     try {
-      const u1 = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=hi&dt=t&q=" + encodeURIComponent(maskedTxt);
-      const r1 = await fetch(u1);
-      if (r1.ok) {
-        const d1 = await r1.json();
-        const t1 = Array.isArray(d1 && d1[0]) ? d1[0].map(seg => (seg && seg[0]) ? seg[0] : "").join("").trim() : "";
-        if (t1) return t1;
+      const res = await fetch(url, ctrl ? { signal: ctrl.signal } : undefined);
+      if (tid) clearTimeout(tid);
+      return res;
+    } catch (e) {
+      if (tid) clearTimeout(tid);
+      throw e;
+    }
+  }
+
+  async function _trSingleFast(maskedTxt) {
+    // 1. Try Google GTX only if not in cooldown (2.2s timeout)
+    if (Date.now() >= _gtxCooldownUntil) {
+      try {
+        const u1 = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=hi&dt=t&q=" + encodeURIComponent(maskedTxt);
+        const r1 = await _fetchJsonTimeout(u1, 2200);
+        if (r1.status === 429 || r1.status === 403) {
+          _gtxCooldownUntil = Date.now() + 300000;
+        } else if (r1.ok) {
+          const d1 = await r1.json();
+          const t1 = Array.isArray(d1 && d1[0]) ? d1[0].map(seg => (seg && seg[0]) ? seg[0] : "").join("").trim() : "";
+          if (t1) return t1;
+        }
+      } catch (_) {
+        _gtxCooldownUntil = Date.now() + 120000;
       }
-    } catch (_) {}
-    // Provider 2: MyMemory (free CORS-enabled fallback)
+    }
+    // 2. Fast CORS fallback: MyMemory (3.5s timeout)
     try {
       const u2 = "https://api.mymemory.translated.net/get?q=" + encodeURIComponent(maskedTxt.slice(0, 480)) + "&langpair=en|hi";
-      const r2 = await fetch(u2);
+      const r2 = await _fetchJsonTimeout(u2, 3500);
       if (r2.ok) {
         const d2 = await r2.json();
         const t2 = d2 && d2.responseData && d2.responseData.translatedText ? String(d2.responseData.translatedText).trim() : "";
         if (t2 && !/MYMEMORY WARNING/i.test(t2)) return t2;
       }
     } catch (_) {}
-    // Provider 3: Lingva public fallback
+    // 3. Final fallback: Lingva (3.5s timeout)
     try {
       const u3 = "https://lingva.ml/api/v1/en/hi/" + encodeURIComponent(maskedTxt.slice(0, 600));
-      const r3 = await fetch(u3);
+      const r3 = await _fetchJsonTimeout(u3, 3500);
       if (r3.ok) {
         const d3 = await r3.json();
         if (d3 && d3.translation) return String(d3.translation).trim();
@@ -3928,37 +3949,44 @@ function fmtRich(raw, qObj) {
     if (!missing.length) return true;
 
     const maskedItems = missing.map(s => _maskForTr(s));
-    // Fast path: 1 single batched request to Google Translate GTX
-    try {
-      const sep = "\n|||\n";
-      const joined = maskedItems.map(x => x.masked).join(sep);
-      if (joined.length <= 3500) {
-        const url = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=hi&dt=t&q=" + encodeURIComponent(joined);
-        const res = await fetch(url);
-        if (res.ok) {
-          const data = await res.json();
-          const full = Array.isArray(data && data[0]) ? data[0].map(seg => (seg && seg[0]) ? seg[0] : "").join("") : "";
-          const parts = full.split(/\s*\|\|\|\s*/);
-          if (parts.length === missing.length && parts.every(p => p.trim())) {
-            missing.forEach((orig, idx) => {
-              cache[orig] = _unmaskFromTr(parts[idx].trim(), maskedItems[idx].tokens);
-            });
-            _saveHiCache();
-            return true;
+
+    // Fast path: 1 single batched request to Google GTX (skipped immediately if in cooldown)
+    if (Date.now() >= _gtxCooldownUntil) {
+      try {
+        const sep = "\n|||\n";
+        const joined = maskedItems.map(x => x.masked).join(sep);
+        if (joined.length <= 3500) {
+          const url = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=hi&dt=t&q=" + encodeURIComponent(joined);
+          const res = await _fetchJsonTimeout(url, 2200);
+          if (res.status === 429 || res.status === 403) {
+            _gtxCooldownUntil = Date.now() + 300000;
+          } else if (res.ok) {
+            const data = await res.json();
+            const full = Array.isArray(data && data[0]) ? data[0].map(seg => (seg && seg[0]) ? seg[0] : "").join("") : "";
+            const parts = full.split(/\s*\|\|\|\s*/);
+            if (parts.length === missing.length && parts.every(p => p.trim())) {
+              missing.forEach((orig, idx) => {
+                cache[orig] = _unmaskFromTr(parts[idx].trim(), maskedItems[idx].tokens);
+              });
+              _saveHiCache();
+              return true;
+            }
           }
         }
-      }
-    } catch (_) {}
-
-    // Fallback path: sequential per-item across Google GTX -> MyMemory -> Lingva
-    let anyOk = false;
-    for (let i = 0; i < missing.length; i++) {
-      const tr = await _trSingleProvider(maskedItems[i].masked);
-      if (tr) {
-        cache[missing[i]] = _unmaskFromTr(tr, maskedItems[i].tokens);
-        anyOk = true;
+      } catch (_) {
+        _gtxCooldownUntil = Date.now() + 120000;
       }
     }
+
+    // Parallel fallback across all missing items at once (5x faster than sequential!)
+    const results = await Promise.all(maskedItems.map(item => _trSingleFast(item.masked)));
+    let anyOk = false;
+    results.forEach((tr, idx) => {
+      if (tr) {
+        cache[missing[idx]] = _unmaskFromTr(tr, maskedItems[idx].tokens);
+        anyOk = true;
+      }
+    });
     if (anyOk) _saveHiCache();
     return anyOk;
   }
@@ -3968,6 +3996,18 @@ function fmtRich(raw, qObj) {
     if (!s || _isPureMathOrNum(s)) return raw;
     const cache = _getHiCache();
     return cache[s] || raw;
+  }
+
+  function _prefetchUpcomingHindi(startIdx) {
+    if (st.lang !== "hi" || !st.qs || !st.qs.length) return;
+    const items = [];
+    for (let offset = 1; offset <= 3; offset++) {
+      const nq = st.qs[startIdx + offset];
+      if (!nq) break;
+      items.push(nq.q);
+      if (Array.isArray(nq.opts)) items.push(...nq.opts);
+    }
+    if (items.length) trBatchEnToHi(items).catch(() => {});
   }
 
   function applyQuestionTranslation(q, expRaw) {
@@ -4009,11 +4049,8 @@ function fmtRich(raw, qObj) {
         }
       }
       runKatex();
-      // Silently prefetch next question in Hindi so Next feels instant
-      if (ok && st.view === "test" && st.qs && st.qs[st.cur + 1]) {
-        const nq = st.qs[st.cur + 1];
-        trBatchEnToHi([nq.q, ...(Array.isArray(nq.opts) ? nq.opts : [])]).catch(() => {});
-      }
+      // Silently prefetch next 3 questions so Next feels 0ms instant!
+      if (ok && st.view === "test") _prefetchUpcomingHindi(st.cur);
     }).catch(() => {
       if (seq !== st._trSeq) return;
       const p2 = document.getElementById("langPillBtn");
