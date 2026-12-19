@@ -3363,6 +3363,38 @@
       }
     }
 
+  
+    /* v174: Battle Skip Button */
+    .battle-skip-wrap {
+      display: none;
+      justify-content: flex-end;
+      margin-top: 8px;
+      width: 100%;
+    }
+    .battle-skip-wrap.active {
+      display: flex;
+    }
+    .battle-skip-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.12s, background 0.15s, color 0.15s;
+    }
+    .battle-skip-btn:active {
+      transform: scale(0.95);
+      background: var(--bg-app);
+      color: var(--text-main);
+    }
+
   </style>
   <style>
     .bt-home-link {
@@ -4752,6 +4784,10 @@
                 <span class="tile-icon" style="font-size:18px;">X<sup style="font-size:11px;top:-4px;position:relative;">2</sup></span>
                 <span class="tile-label">Exponents</span>
               </button>
+              <button class="tile-btn teal" data-mode="square_root">
+                <span class="tile-icon" style="font-size:15px;font-weight:800;">x<sup style="font-size:10px;top:-3px;position:relative;">2</sup>·√x</span>
+                <span class="tile-label">Sq &amp; Root</span>
+              </button>
             </div>
           </div>
 
@@ -5285,6 +5321,12 @@
             <div class="quiz-hint" id="quiz-hint"></div>
             <div class="penalty-toast" id="quiz-penalty-toast"></div>
           </div>
+          <div class="battle-skip-wrap" id="battle-skip-wrap">
+            <button type="button" class="battle-skip-btn" id="btn-battle-skip" title="Skip this question">
+              Skip Question
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
+            </button>
+          </div>
           <div class="kb-hint-bar" aria-hidden="true">⌨️ Keyboard ready &middot; 0&ndash;9, Backspace, Enter, Esc</div>
         </div>
 
@@ -5757,7 +5799,8 @@
                   <button type="button" class="battle-chip active" data-btopic="mixed">Mixed</button>
                   <button type="button" class="battle-chip" data-btopic="addsub">Add &amp; Sub</button>
                   <button type="button" class="battle-chip" data-btopic="muldiv">Multiply &amp; Div</button>
-                  <button type="button" class="battle-chip" data-btopic="powers">Squares &amp; Roots</button>
+                  <button type="button" class="battle-chip" data-btopic="sqroot">x² &amp; √x Only</button>
+                  <button type="button" class="battle-chip" data-btopic="powers">Powers &amp; Cubes</button>
                   <button type="button" class="battle-chip" data-btopic="percent">Percentages</button>
                   <button type="button" class="battle-chip" data-btopic="custom">Custom Mix</button>
                 </div>
@@ -6270,6 +6313,7 @@
         add_sub: { title: 'Addition & Subtraction', ops: ['add', 'sub'] },
         mult_div: { title: 'Multiplication & Division', ops: ['mul', 'div'] },
         mixed: { title: 'Mixed', ops: ['add', 'sub', 'mul', 'div'] },
+        square_root: { title: 'Squares & Roots', ops: ['sq2', 'sqrt'] },
         frac_to_pct: { title: 'Fraction → %', ops: ['frac_to_pct'] },
         pct_to_frac: { title: '% → Fraction', ops: ['pct_to_frac'] },
         pct_of_num: { title: '% of a number', ops: ['pct_of_num'] },
@@ -7134,6 +7178,10 @@
           const ans = randInt(Math.max(2, rMin ?? s.mul[0]), rMax ?? Math.min(s.mul[1], 25));
           const a = b * ans;
           return { html: `${a} ÷ ${b}`, plain: `${a} ÷ ${b}`, answer: String(ans) };
+        }
+        if (op === 'sq2') {
+          const base = randInt(Math.max(2, s.exp[0]), Math.max(2, s.exp[1]));
+          return { html: `${base}<sup>2</sup>`, plain: `${base}^2`, answer: String(base * base) };
         }
         if (op === 'sqrt') {
           const root = randInt(Math.max(2, s.sqrt[0]), s.sqrt[1]);
@@ -9987,6 +10035,7 @@
           mixed: ['add', 'sub', 'mul', 'div', 'exp', 'sqrt', 'cbrt', 'pct_of_num', 'frac_to_pct', 'pct_to_frac'],
           addsub: ['add', 'sub'],
           muldiv: ['mul', 'div'],
+          sqroot: ['sq2', 'sqrt'],
           powers: ['exp', 'sqrt', 'cbrt'],
           percent: ['pct_of_num', 'frac_to_pct', 'pct_to_frac']
         };
@@ -10073,11 +10122,14 @@
       function _battleRenderLiveHud() {
         const bar = document.getElementById('battle-live-bar');
         if (!bar) return;
+        const skipWrap = document.getElementById('battle-skip-wrap');
         if (!battleState.inMatch || !battleState.roomData) {
           bar.classList.remove('active');
+          if (skipWrap) skipWrap.classList.remove('active');
           return;
         }
         bar.classList.add('active');
+        if (skipWrap) skipWrap.classList.add('active');
         const rd = battleState.roomData;
         const me = _battleGetMyProfile();
         const total = Number(rd.count) || 10;
@@ -10116,6 +10168,34 @@
           }).join('')}</div>`;
         }
       }
+
+
+      function _battleSkipCurrentQuestion() {
+        if (!battleState.inMatch || !quiz.active || quiz.inputLocked || !quiz.currentQ) return;
+        quiz.wrongAttempts++;
+        quiz.combo = 0;
+        updateComboUI();
+        if (quiz.roundLog) {
+          quiz.roundLog.push({
+            html: quiz.currentQ.html,
+            plain: quiz.currentQ.plain,
+            userAns: 'Skipped',
+            rightAns: String(quiz.currentQ.answer || '') + (quiz.currentQ.suffix || ''),
+            ok: false,
+            op: quiz.currentQ.op || ''
+          });
+        }
+        quiz.typed = '';
+        if (typeof _battlePushProgress === 'function') _battlePushProgress(false);
+        triggerHaptic(10);
+        quiz.currentIndex++;
+        if (quiz.mode === 'questions' && quiz.currentIndex >= quiz.totalQuestions) {
+          finishWorkout();
+        } else {
+          loadNextQuestion(false);
+        }
+      }
+      document.getElementById('btn-battle-skip')?.addEventListener('click', _battleSkipCurrentQuestion);
 
       function _battleRenderResults() {
         const rd = battleState.roomData;
@@ -10279,6 +10359,8 @@
           battleState.inMatch = false;
           const bar = document.getElementById('battle-live-bar');
           if (bar) bar.classList.remove('active');
+          const sw = document.getElementById('battle-skip-wrap');
+          if (sw) sw.classList.remove('active');
           _battleRenderResults();
           showScreen('screen-battle-results');
           if (rd.status === 'closed' && rd.winnerId) {
@@ -10319,6 +10401,8 @@
         battleState.inMatch = false;
         const bar = document.getElementById('battle-live-bar');
         if (bar) bar.classList.remove('active');
+        const sw = document.getElementById('battle-skip-wrap');
+        if (sw) sw.classList.remove('active');
         _battleRecordHistory(battleState.roomData);
         _battleRenderResults();
         showScreen('screen-battle-results');
@@ -10420,6 +10504,8 @@
               battleState.inMatch = false;
               const bar = document.getElementById('battle-live-bar');
               if (bar) bar.classList.remove('active');
+              const sw = document.getElementById('battle-skip-wrap');
+              if (sw) sw.classList.remove('active');
               // Push final partial score if we were not the winner
               if (rd.winnerId !== me.id && battleState.roomCode && _btFbDb) {
                 const pPatch = {};
