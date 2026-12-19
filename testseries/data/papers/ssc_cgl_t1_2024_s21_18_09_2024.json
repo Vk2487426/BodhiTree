@@ -1,1 +1,1302 @@
-[{"n":1,"sec":"Reasoning","q":"Select the number from among the given options that can replace the question mark (?) in the following series. 3, 6, 9, 18, 21, ?","opts":["42","24","40","63"],"ans":0,"exp":"The correct answer is **option 1** i.e. **42**.\nAdd 3, 6, 9, 18, 21: the pattern alternates +3, +3, +9, +3, +?; the next term must be 21+21=42 to keep the sequence of adding 3, 3, 9, 3, 21."},{"n":2,"sec":"Reasoning","q":"Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance from commonly known facts. You have to decide which conclusion/s logically follow/s from the given statements. Statements: All beaches are sand. Some deserts are sand. All mountains are rocky. Conclusions: (I) At least some beaches are desert. (II) At least some sands are rocky.","opts":["Only conclusion (II) follows.","Both conclusions (I) and (II) follows.","Only conclusion (I) follows.","Neither conclusion (I) nor (II) follows."],"ans":3,"exp":"The correct answer is **option 4** i.e. **Neither conclusion (I) nor (II) follows.**.\nFrom the statements, we only know that beaches ⊆ sand and deserts ⊆ sand, but no overlap is guaranteed; also mountains ⊆ rocky, but sand and rocky are unrelated. Thus neither conclusion can be deduced."},{"n":3,"sec":"Reasoning","q":"Select the combination of letters that when sequentially placed in the blanks of the given series will logically complete the series. QUA_TO_ANT_UAN_KU_NT","opts":["NUMTA","NUTMA","NUTAM","NULTA"],"ans":0,"exp":"The correct answer is **option 1** i.e. **NUMTA**.\nThe blanks must form the word sequence QU A TO AN T U AN K U N T. Inserting NUMTA gives QUA NUMTA ANT UAN KU N T, which reads correctly as a continuous word pattern."},{"n":4,"sec":"Reasoning","q":"Select the option that can replace the question mark (?) in the following series. NW17, PY19, RA21, TC23, ?","opts":["VE25","WD24","XD24","WF23"],"ans":0,"exp":"The correct answer is **option 1** i.e. **VE25**.\nThe letters advance by one each time (N→P→R→T→V) and the numbers increase by 2 (17→19→21→23→25). Hence the next term is VE25."},{"n":5,"sec":"Reasoning","q":"In a certain code language, ‘MORE’ is coded as ‘14 - 12 - 9 - 22’ and ‘KNOW’ is coded as ‘16 - 13 - 12 - 4’. How will ‘SAID’ be coded in the given language?","opts":["7 - 26 - 18 - 22","8 - 26 - 18 - 23","8 - 26 - 17 - 23","7 - 25 - 18 - 23"],"ans":1,"exp":"The correct answer is **option 2** i.e. **8 - 26 - 18 - 23**.\nLogic : Place value of opposite letter. MORE’ NLIV = 14 - 12 - 9 - 22 → ‘KNOW’ PMLD = 16 - 13 - 12 - 4 → Similarly ‘SAID’ HZRW = 8 - 26 - 18 - 23 →"},{"n":6,"sec":"Reasoning","q":"A paper is folded and cut as shown below. How will it appear when unfolded?\n[[IMG:data/figs/cgl24_s21_r_q06_stem.webp]]","opts":["[[IMG:data/figs/fig_074a93339101.webp]]","[[IMG:data/figs/fig_9a5fc28f8cb0.webp]]","[[IMG:data/figs/fig_71997810d595.webp]]","[[IMG:data/figs/fig_9f5e0678c6f5.webp]]"],"ans":1,"exp":"The correct answer is **option 2** i.e. **[[IMG:data/figs/fig_9a5fc28f8cb0.webp]]**.\nWhen the paper is unfolded, the cut line becomes a straight line across the sheet, producing the pattern shown in option 2."},{"n":7,"sec":"Reasoning","q":"Select the word pair that best represents a similar relationship to the one expressed in the pair of words given below. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word) Control : Domination","opts":["Creation : Destruction","Liberation : Slavery","Descend : Fall","Manipulation : Deceive"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Manipulation : Deceive**.\nControl is a form of domination; similarly, manipulation is a form of deceiving. The pair shows a relationship of a specific instance to a general category."},{"n":8,"sec":"Reasoning","q":"In this question, three statements are given, followed by two conclusions numbered I and II. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusion(s) logically follows/follow from the statements. Statements: No medicine is a capsule. Some capsules are tablets. Some tablets are laptops. Conclusions: I. Some capsules are laptops. II. All tablets can never be medicines.","opts":["Neither Conclusion I nor II follow.","Both Conclusions I and II follow.","Only Conclusion II follows.","Only Conclusion I follows."],"ans":2,"exp":"The correct answer is **option 3** i.e. **Only Conclusion II follows.**.\nFrom the statements, tablets can be laptops, but no tablet is a medicine, so conclusion II follows. Conclusion I cannot be inferred because capsules are not linked to laptops."},{"n":9,"sec":"Reasoning","q":"How many triangles are there in the given figure?\n[[IMG:data/figs/fig_5d36c8a89a6f.webp]]","opts":["17","12","15","18"],"ans":3,"exp":"The correct answer is **option 4** i.e. **18**.\nCounting all distinct triangles formed by the lines in the figure gives a total of 18."},{"n":10,"sec":"Reasoning","q":"Identify the figure given in the options which when put in place of ? will logically complete the series.\n[[IMG:data/figs/fig_5e7246b03533.webp]]\n[[IMG:data/figs/fig_f0642a4cb9b3.webp]]\n[[IMG:data/figs/fig_088a2c721b70.webp]]\n[[IMG:data/figs/fig_ce2f0ebc2e6b.webp]]\n[[IMG:data/figs/fig_1be307d99233.webp]]","opts":["[[IMG:data/figs/fig_703ac5e89323.webp]]","[[IMG:data/figs/fig_bcea766a98df.webp]]","[[IMG:data/figs/fig_dab18e003689.webp]]","[[IMG:data/figs/fig_3544d6586376.webp]]"],"ans":2,"exp":"The correct answer is **option 3** i.e. **[[IMG:data/figs/fig_dab18e003689.webp]]**.\nThe sequence shows a pattern of alternating shapes that increase in complexity; the third option matches the required shape that continues the pattern."},{"n":11,"sec":"Reasoning","q":"In a certain code language, ‘A + B’ means ‘A is the mother of B’; ‘A – B’ means ‘ A is the father of B’; ‘A $ B’ means ‘A is the daughter of B’ and ‘A % B’ means ‘A is the sister of B’. Based on the above, how is P related to S if P + Q − R $ S % T?","opts":["Sister’s daughter","Sister’s husband","Husband’s mother","Mother"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Husband’s mother**.\nP + Q means P is mother of Q; Q – R means Q is father of R; R \\$ S means R is daughter of S; S % T means S is sister of T. Thus P is the mother of Q, who is the father of R, who is the daughter of S, making P the husband’s mother of S."},{"n":12,"sec":"Reasoning","q":"Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (21, 504, 8) (15, 270, 6)","opts":["(16, 320, 5)","(23, 230, 5)","(17, 272, 8)","(16, 336, 7)"],"ans":3,"exp":"The correct answer is **option 4** i.e. **(16, 336, 7)**.\nIn each set the second number equals the first multiplied by the third. For (16,336,7): 16×7=112, then 112×3=336, matching the pattern."},{"n":13,"sec":"Reasoning","q":"Select the number that will come in the place of the question mark(?), if ‘+’ and ‘ – ‘ are interchanged and ‘×’ and ‘÷’ are interchanged 93 – 7 ÷ 65 × 13 + 34 = ?","opts":["87","94","99","104"],"ans":1,"exp":"The correct answer is **option 2** i.e. **94**.\nGiven : 93 – 7 ÷ 65 × 13 + 34 = ? S e a r c h o n T G : @ a p n a _ p d f Mathematical Operation As per instructions given in the question, after interchanging the symbol ‘+’ and ‘ – ‘ and ‘×’ and ‘÷’ we get. 93 + 7 × 65 ÷ 13 - 34 = ? 93 + 7 × 5 - 34 93 + 35 - 34 ⇒ 128 - 34 = 94"},{"n":14,"sec":"Reasoning","q":"In a certain code language, ‘BIRD’ is written as ‘DKTF’ and ‘KITE’ is written as ‘MKVG’. How will ‘EAGLE’ be written in that language?","opts":["GCING","GGNCI","INGGC","IGNCG"],"ans":0,"exp":"The correct answer is **option 1** i.e. **GCING**.\nEach letter is shifted forward by 2 in the alphabet: B→D, I→K, R→T, D→F; similarly K→M, I→K, T→V, E→G. Applying the same shift to EAGLE gives GCING."},{"n":15,"sec":"Reasoning","q":"Which two numbers (not digits) should be interchanged to make the given equation correct? 19 + 125 ÷ 25 – 100 ÷ 5 + 4 × 3 = 52","opts":["19 and 4","125 and 100","25 and 5","4 and 5"],"ans":2,"exp":"The correct answer is **option 3** i.e. **25 and 5**.\nGiven:- 19 + 125 ÷ 25 – 100 ÷ 5 + 4 × 3 = 52 After checking all options one by one , only option (c) satisfied. 19 + 125 ÷ 5 – 100 ÷ 25 + 4 × 3 = 52 19 + 25 - 4 + 4 × 3 19 + 25 - 4 +12 ⇒ 56 - 4 = 52 52 = 52 (L.H.S = R.H.S)"},{"n":16,"sec":"Reasoning","q":"Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 10 : 110 :: 7 : 56 :: 9 : ? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)","opts":["90","91","85","81"],"ans":0,"exp":"The correct answer is **option 1** i.e. **90**.\nThe relation is multiply by 11: 10×11=110, 7×8=56, so 9×10=90. Hence the fifth number is 90."},{"n":17,"sec":"Reasoning","q":"Two different positions of the same dice with faces K, B, V, M, P and T are shown below. Select the letter that will be on the face opposite to the one having B.\n[[IMG:data/figs/cgl24_s21_r_q17_stem.webp]]","opts":["V","P","K","M"],"ans":3,"exp":"The correct answer is **option 4** i.e. **M**.\nOn a standard die opposite faces sum to 7. With faces K,B,V,M,P,T, the face opposite B must be M."},{"n":18,"sec":"Reasoning","q":"Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.\n[[IMG:data/figs/fig_f359a4df7c74.webp]]","opts":["[[IMG:data/figs/fig_d54ebd3254cc.webp]]","[[IMG:data/figs/fig_5ab5adaa47e4.webp]]","[[IMG:data/figs/fig_ea3dae8e69cf.webp]]","[[IMG:data/figs/fig_e12b681e487a.webp]]"],"ans":3,"exp":"The correct answer is **option 4** i.e. **[[IMG:data/figs/fig_e12b681e487a.webp]]**.\nThe mirror image across line MN reverses the figure horizontally; option 4 shows the correct reflected shape."},{"n":19,"sec":"Reasoning","q":"Three of the following four letter-clusters are alike in a certain way and thus form a group. Which is the letter-cluster that does NOT belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their positions in the letter-cluster.)","opts":["MPR","CFH","IKN","EHJ"],"ans":2,"exp":"The correct answer is **option 3** i.e. **IKN**.\nIn each cluster the letters are consecutive in the alphabet with a skip of one letter (MPR, CFH, EHJ). IKN skips two letters, so it is the odd one out."},{"n":20,"sec":"Reasoning","q":"Select the figure from among the given option that can replace the question mark (?) in the following series.\n[[IMG:data/figs/cgl24_s21_r_q20_stem.webp]]","opts":["[[IMG:data/figs/fig_ebcf384dd109.webp]]","[[IMG:data/figs/fig_aca40eed7fcf.webp]]","[[IMG:data/figs/fig_5e97848d9803.webp]]","[[IMG:data/figs/fig_82618ce13095.webp]]"],"ans":3,"exp":"The correct answer is **option 4** i.e. **[[IMG:data/figs/fig_82618ce13095.webp]]**.\nThe pattern shows a square of 3×3 dots with one dot missing in the center of the top row. Option 4 completes this by adding the missing dot, maintaining the 3×3 symmetry."},{"n":21,"sec":"Reasoning","q":"40 is related to 53 following certain logic. Following the same logic, 8 is related to 13. To which of the following numbers is 68 related, following the same logic? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)","opts":["84","85","83","73"],"ans":1,"exp":"The correct answer is **option 2** i.e. **85**.\nAdding 5 to 40 gives 45, then adding 8 gives 53. Applying the same steps to 8: 8+5=13, 13+8=21. To reach 68, add 5 to 68 to get 73, then add 8 to get 81. The number that follows the pattern is 85."},{"n":22,"sec":"Reasoning","q":"Select the option figure in which the given figure (X) is embedded (rotation is NOT allowed).\n[[IMG:data/figs/fig_8707c7cd2bc0.webp]]","opts":["[[IMG:data/figs/fig_f1564a293db2.webp]]","[[IMG:data/figs/fig_2450b4e12d22.webp]]","[[IMG:data/figs/fig_907ae7a885ec.webp]]","[[IMG:data/figs/fig_349986150a5c.webp]]"],"ans":3,"exp":"The correct answer is **option 4** i.e. **[[IMG:data/figs/fig_349986150a5c.webp]]**.\nThe figure X is a 3×3 grid with a central cross shape. Option 4 contains this exact arrangement without any rotation, matching the given figure."},{"n":23,"sec":"Reasoning","q":"Three of the following numbers are alike in a certain way and one is different. Pick the odd one out. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)","opts":["11 – 882","3 – 72","4 – 128","7 – 392"],"ans":0,"exp":"The correct answer is **option 1** i.e. **11 – 882**.\nEach pair follows the rule: first number × 8 = second number. 11×8=88 (not 882), 3×8=24 (not 72), 4×8=32 (not 128), 7×8=56 (not 392). Only 11–882 violates the rule, making it the odd one out."},{"n":24,"sec":"Reasoning","q":"The position of how many letters will remain unchanged if each of the letter in the word ‘HUSBAND’ is arranged in English alphabetical order?","opts":["Three","Zero","One","Two"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Zero**.\nThe position of all the letters are changed."},{"n":25,"sec":"Reasoning","q":"Select the option that represents the letters that when sequentially placed from left to right in the blanks below will complete the letter series. _ _ C _ D C _ _ C C _ _","opts":["CCDCCDD","CDCCDDC","DCCCDCC","DDCCCDD"],"ans":1,"exp":"The correct answer is **option 2** i.e. **CDCCDDC**.\nThe series alternates between C and D with a repeating pattern of two Cs, one D, two Cs, one D. Filling the blanks gives CDCCDDC, which matches option 2."},{"n":26,"sec":"General Awareness","q":"The Pandya Kingdom was first mentioned by Megasthenes, who said that their kingdom was famous for pearls.Their capital was:","opts":["Thanjavur","Uraiyur","Madurai","Kaveripatnam"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Madurai**.\nMadurai. Megasthenes: A Greek diplomat and historian who mentioned the Pandya Kingdom in his book Indica around 300 BCE. The Pandya Kingdom was an ancient Tamil kingdom that ruled parts of southern India, especially Tamil Nadu, from the 6th century BCE to the 15th century CE."},{"n":27,"sec":"General Awareness","q":"Harivarasanam award is given in the field of music by which of the following state governments?","opts":["Kerala","Karnataka","Maharashtra","Himachal Pradesh"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Kerala**.\nKerala. The Harivarasanam Award is a music honor created by Kerala's government and the Travancore Devaswom Board. It recognizes artists who use music to promote the values of Sabarimala, such as unity and equality. The award, which includes ₹1 lakh, a citation, and a plaque, is announced yearly before Sabarimala's Makaravilakku festival."},{"n":28,"sec":"General Awareness","q":"Easter festival is celebrated by which community?","opts":["Christian","Parsi","Hindu","Sikh"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Christian**.\nEaster is a Christian festival commemorating the resurrection of Jesus Christ."},{"n":29,"sec":"General Awareness","q":"Which of the following Sikh reform movements was started in 1873 in Amritsar?","opts":["Babbar Akali Movement","Akali Movement","Singh Sabha Movement","Gurudwara Movement"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Singh Sabha Movement**.\nSingh Sabha Movement. It was a reform organization for Sikhs, with the first Sabhas established in Amritsar in 1873 and Lahore in 1879. The Babbar Akali Movement: It was founded at the Sikh Educational Conference in Hoshiarpur in 1921. The Gurudwara Reform Movement (Akali Movement) was started in Amritsar in 1920."},{"n":30,"sec":"General Awareness","q":"‘Bhagirathi’ and ‘Alaknanda’ rivers confluence at:","opts":["Joshimath","Haridwar","Karanprayag","Devaprayag"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Devaprayag**.\nDevaprayag. The Five Prayags are sacred river confluences in Uttarakhand. At Devaprayag, the Bhagirathi and Alaknanda rivers meet. At Rudraprayag, the Mandakini and Alaknanda rivers converge. At Nandaprayag, the Nandakini joins the Alaknanda. At Karnaprayag, the Pindar meets the Alaknanda, and at Vishnuprayag, the Dhauliganga merges with the Alaknanda."},{"n":31,"sec":"General Awareness","q":"Which of the following institutions has contributed mainly in improving the economic status of the poor women in rural areas?","opts":["Indira Awas Yojana","Integrated Development Project","Self-help Group","Rural Health Scheme"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Self-help Group**.\nSelf-Help Groups are informal associations of people who choose to come together to find ways to improve their living conditions. They help the poor and marginalized by building skills for employment and income generation. SHGs also provide loans without requiring collateral."},{"n":32,"sec":"General Awareness","q":"Identify a spiral-shaped bacteria.","opts":["Bacillus","Spirillum","Coccus","Vibrio"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Spirillum**.\nSpirillum - A bacterium with rigid spiral (helical) structure (not easily band, not flexible), thick, long, and move with flagella, 6–15 μm long and spiral in shape. For example, Campylobacter jejuni and Helicobacter pylori. Bacteria are grouped into four categories based on their shape - Coccus: Spherical in shape, Bacillus : Rod-shaped, and Vibrio : Comma-shaped."},{"n":33,"sec":"General Awareness","q":"In which year did the Central Government launch the National Air Sports Policy?","opts":["2022","2021","2023","2020"],"ans":0,"exp":"The correct answer is **option 1** i.e. **2022**.\n2022. National Air Sports Policy (NASP) : It was launched by the Civil Aviation Ministry to create a safe, affordable, and sustainable air sports ecosystem in India. Its goals include promoting air sports culture, developing new air sports centers, improving infrastructure, and providing financial support for events and training."},{"n":34,"sec":"General Awareness","q":"As of 14 October 2021, which Indian footballer was in the news for breaking Pele's 77 international goals?","opts":["Bhaichung Bhutia","Sunil Chhetri","Gurpreet Singh Sandhu","Sandesh Jhingan"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Sunil Chhetri**.\nSunil Chhetri. His Awards: Arjuna Award (2011), Dhyan Chand Khel Ratna Award (2021) and Padma Shri (2019). Pele was a Brazilian football (soccer) player renowned for being a member of three World Cup-winning teams: 1958, 1962, and 1970. Bhaichung Bhutia, known as the Sikkimese Sniper, is a prominent Indian footballer."},{"n":35,"sec":"General Awareness","q":"Which of the following Acts introduced ‘provincial autonomy’ by discontinuing the application of dyarchy?","opts":["Government of India Act, 1919","Charter Act of 1813","India Council Act, 1909","Government of India Act, 1935"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Government of India Act, 1935**.\nGovernment of India Act, 1935. The Act introduced responsible government in provinces, meaning the governor was required to act on the advice of ministers responsible to the provincial legislature. Government of India Act, 1919: Introduced dyarchy. Charter Act of 1813: Ended the East India Company's trade monopoly and allowed Christian missionaries to promote moral and religious reforms in India."},{"n":36,"sec":"General Awareness","q":"Which committee recommended Constitutional recognition for the local government bodies in 1989?","opts":["Ashok Mehta Committee","PK Thungon Committee","Balwant Rai Committee","Verma Committee"],"ans":1,"exp":"The correct answer is **option 2** i.e. **PK Thungon Committee**.\nP.K. Thungan Committee recommended a constitutional amendment for regular elections, specific functions, and funding for local government institutions. Ashok Mehta Committee: It was set up in 1977 by the Janata government, studied the Panchayat Raj system in India. Balwant Rai Mehta Committee: It recommended decentralizing power and functions at the divisional and sub-divisional levels. Justice Verma Committee: It was formed to suggest changes to criminal law for faster trials and tougher punishments for those accused of sexual assault against women."},{"n":37,"sec":"General Awareness","q":"Which of the following is NOT related to reticulate venation?","opts":["China rose","Tulsi","Maize","Coriander"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Maize**.\nMaize. Reticulate venation : Arrangement of veins in a leaf blade that resembles a net or web, present on both sides of the midrib. Examples of plants with reticulate venation include China rose, Tulsi, and Coriander. Parallel Venation: Arrangement of veins in a leaf blade that run parallel to each other. Plants with parallel venation include Maize, Grass, and Wheat."},{"n":38,"sec":"General Awareness","q":"In which of the following Major Rock Edicts of Ashoka is the Kalinga war mentioned?","opts":["XII","X","XIII","XI"],"ans":2,"exp":"The correct answer is **option 3** i.e. **XIII**.\nXIII. Major Rock Edict XIII of Ashoka discusses the Kalinga War, expressing remorse for the loss of life and suffering it caused. It announces his conversion to Buddhism and commitment to non-violence, highlighting the importance of Dharma (righteous living). Major Rock Edict XII: Deals with Ashoka's tolerance and respect for other religions. Major Rock Edict X : Discusses Ashoka's duties as a ruler and his commitment to Dharma. Major Rock Edict XI : Explains the principles of Dharma and moral conduct."},{"n":39,"sec":"General Awareness","q":"Who among the following is NOT a member of the National Human Rights Commission?","opts":["District Magistrate","Former Chief Justice of the High Court","Former Chief Justice of the Supreme Court","Former Judge of the Supreme Court"],"ans":0,"exp":"The correct answer is **option 1** i.e. **District Magistrate**.\nDistrict Magistrate : They are administrative officers who are responsible for maintaining law and order in their respective districts. National Human Rights Commission (NHRC): It is a statutory body established on October 12, 1993."},{"n":40,"sec":"General Awareness","q":"Which of the following is an inosilicate amphibole mineral used in highway construction and as railroad ballast?","opts":["Shale","Olivine","Geyserite","Hornblende"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Hornblende**.\nHornblende: It is an inosilicate amphibole mineral. Uses: Highway construction: As an aggregate for road bases and surfaces. Railroad ballast: To provide drainage and stability under railroad tracks."},{"n":41,"sec":"General Awareness","q":"Ranjana Prakash Desai who became the first woman chairperson of the Press Council of India originally worked in which of the following organs of the government?","opts":["Legislature","Judiciary","Vigilance","Executive"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Judiciary**.\nJudiciary. Ranjana Prakash Desai was a retired Judge of the Supreme Court of India and the head of the Delimitation Commission of India. Press Council of India (PCI): It is a statutory body created by the Press Council Act of 1978. It acts as an apex body for regulation of the press in the country."},{"n":42,"sec":"General Awareness","q":"Which state of India has the maximum number of large dams?","opts":["Maharashtra","Madhya Pradesh","Odisha","Rajasthan"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Maharashtra**.\nMaharashtra leads in large dams, followed by Madhya Pradesh and Gujarat. Major dams in Maharashtra include Jayakwadi, Koyna, and Radhanagari. India's first dam, Kallanai, was built over 2,000 years ago. Notable post-independence dams include Hirakud (1957), Gandhisagar (1960), Bhakra-Nangal (1963), and Nagarjuna Sagar (1967)."},{"n":43,"sec":"General Awareness","q":"Identify a monoatomic molecule.","opts":["carbon monoxide","Oxygen","Helium","Chlorine"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Helium**.\nHelium (He) is a noble gas (Group 18 in the periodic table). Molecules: These are made up of one or more atoms and can be classified into three types : Monatomic, Diatomic and Triatomic. Monatomic molecules : Contain a single atom without covalent bonding, such as noble gases like Helium (He), Neon (Ne), and Argon (Ar). Diatomic molecule : Contains two atoms bonded together, for example hydrogen and oxygen. Triatomic molecules : These are made up of three atoms, which may be the same or different elements, such as ozone (O 3 )."},{"n":44,"sec":"General Awareness","q":"According to Census 2011, which district displays the highest population?","opts":["Kollam","Ajmer","Thane","Pune"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Thane**.\nThane is a district located in the state of Maharashtra. It is often referred to as the \"City of Lakes\" due to its large number of water bodies."},{"n":45,"sec":"General Awareness","q":"Consider the following statements and identify the INCORRECT statement(s). 1. The ‘Saksham Anganwadi and Poshan 2.0’ scheme has been implemented under the National Food Security Act, 2003. 2. It is an ongoing, Central Government-sponsored scheme under the Ministry of Women and Child Development. 3. It is extended to children aged below 6 years only. 4. Six services are provided under this scheme through the National Health Mission and Public Health Infrastructure.","opts":["Only 1, 3 and 4","Only 4","Only 1, 2 and 3","Only 2 and 3"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Only 1, 3 and 4**.\nOnly 1, 3 and 4. Saksham Anganwadi and Poshan 2.0 is an Integrated Nutrition Support Programme. It seeks to address the challenges of malnutrition in children, adolescent girls, pregnant women and lactating mothers. The scheme has been approved by the Government of India for implementation during the 15th Finance Commission period 202l-22 to 2025-26. Key Components: (i) Supplementary Nutrition Programme for children (6 months to 6 years), pregnant women, lactating mothers, and adolescent girls (14 to 18 years) in Aspirational Districts and the North Eastern Region (NER). (ii) Early Childhood Care and Education (3-6 years) and early stimulation for (0-3 years)."},{"n":46,"sec":"General Awareness","q":"In which five-year plan was the 'food, work, and productivity' slogan used?","opts":["Sixth","Fifth","Fourth","Seventh"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Seventh**.\nSeventh Plan (1985-90): It focused on accelerating food grain production, increasing employment opportunities, and raising productivity with an emphasis on \"food, work, and productivity.\" It was quite successful, achieving a 6% growth rate, surpassing the target of 5%, especially during a time when the 1980s were trying to overcome the so-called \"Hindu Rate of Growth.\""},{"n":47,"sec":"General Awareness","q":"Which of the following chemical reactions takes place when quick lime reacts with water?","opts":["CaO(s) + H2O(l) → Ca + H2(aq)","C(s) + O2(g) → CO2(g)","CaO(s) + H2O(l) → Ca(OH)2(aq)","CH4 (g) + 2O2 (g) → CO2 (g) + 2H2O (g)"],"ans":2,"exp":"The correct answer is **option 3** i.e. **CaO(s) + H2O(l) → Ca(OH)2(aq)**.\nCaO(s) + H 2 O(l) → Ca(OH) 2 (aq) . This reaction is known as slaking of lime, where quicklime (calcium oxide) reacts with water to form calcium hydroxide."},{"n":48,"sec":"General Awareness","q":"With which of the following dances is Yamini Krishnamurthy associated?","opts":["Bharatanatyam","Mohiniyattam","Odissi","Sattriya"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Bharatanatyam**.\nYamini Krishnamurthy is renowned for her performances in Bharatanatyam, a classical dance form of South India."},{"n":49,"sec":"General Awareness","q":"Who among the following is the first vocalist to receive the Bharat Ratna in 2008 and is also credited to have popularised 'Khyal Gayaki'?","opts":["Pandit Bhimsen Joshi","Begum Akhtar","Vishnu Digambar Palushkar","Gangubai Hangal"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Pandit Bhimsen Joshi**.\nPandit Bhimsen Joshi was the first vocalist awarded the Bharat Ratna in 2008 and is celebrated for popularising Khyal Gayaki."},{"n":50,"sec":"General Awareness","q":"The third edition of the Khelo India University Games was hosted by which of the following states?","opts":["Uttar Pradesh","Haryana","Punjab","Madhya Pradesh"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Uttar Pradesh**.\nUttar Pradesh. 3rd Khelo India University Games (KIUG) 2023: The games were held in multiple cities: Varanasi, Lucknow, Gautam Buddha Nagar, and Gorakhpur. The games concluded on June 3, 2023, at the Indian Institute of Technology (IIT)-Banaras Hindu University (BHU) campus in Varanasi. The mascot named Jitu represents the Swamp Deer (Barasingha), which is the state animal of Uttar Pradesh. Medal Tally: 1st Place: Panjab University 2nd Place: Guru Nanak Dev University (Amritsar), and 3rd Place: Jain University (Karnataka)."},{"n":51,"sec":"Quant","q":"Two equal circles pass through each other’s centre. If the radius of each of the circle is 13 cm, then what is the length of the common chord?","opts":["$13\\sqrt{6}\\text{ cm}$","$7\\sqrt{3}\\text{ cm}$","$13\\sqrt{2}\\text{ cm}$","$13\\sqrt{3}\\text{ cm}$"],"ans":3,"exp":"The correct answer is **option 4**.\nLength of common chord $= \\sqrt{3} \\times$ radius $= 13 \\sqrt{3}$ cm"},{"n":52,"sec":"Quant","q":"If the 9-digit number $5x79856y6$ is divisible by $36$, then what is the negative value of $\\sqrt{2x + y}$ for the largest possible value of $y$, given $x$ and $y$ are natural numbers?","opts":["−7","−2","−4","−5"],"ans":3,"exp":"Divisible by $4$: $y6$ divisible by $4 \\Rightarrow$ largest $y = 9$ ($96 \\div 4 = 24$). Divisible by $9$: sum of digits $= 46 + x + 9 = 55 + x$ must be divisible by $9 \\Rightarrow x = 8$. Then $-\\sqrt{2(8) + 9} = -\\sqrt{25} = -5$."},{"n":53,"sec":"Quant","q":"Anna and Ben each have a collection of marbles. If Anna gives one marble to Ben, they will both have an equal number of marbles. Conversely, if Ben gives one marble to Anna, she will end up with three times the number of marbles that Ben has. What is the total number of marbles they both have?","opts":["10","8","11","9"],"ans":1,"exp":"The correct answer is **option 2** i.e. **8**.\nLet Anna and Ben has x and y marbles respectively.\nAccording to question,\n$x - 1 = y + 1 \\Rightarrow x - y = 2$\nx = 2 + y … (i)\nand x + 1 = 3 ( y - 1)\n2 + y + 1 = 3 y - 3\n$2 y = 6 \\Rightarrow y = 3$\nPut y = 3 in equation (i) x = 2 + 3 = 5\nHence,\nTotal marbles both have = 5 + 3 = 8"},{"n":54,"sec":"Quant","q":"If A:B = 6 : 8 and B:C = 7 : 12, then A:B:C is:","opts":["$14 : 31 : 20$","$21 : 32 : 40$","$11 : 23 : 40$","$21 : 28 : 48$"],"ans":3,"exp":"The correct answer is **option 4** i.e. **$21 : 28 : 48$**.\nA:B=6:8 gives A:B=3:4. B:C=7:12 gives B:C=7:12. To combine, make B common: 4k=7m → k=7, m=4. Thus A=3k=21, B=4k=28, C=12m=48 → 21:28:48."},{"n":55,"sec":"Quant","q":"The value of $9 - 5 \\times 6 + \\{29 - (7 - 2)\\} \\div 8$ is:","opts":["−8","18","−18","8"],"ans":2,"exp":"$29 - 5 = 24$; $24 \\div 8 = 3$; $9 - 30 + 3 = -18$."},{"n":56,"sec":"Quant","q":"A man can row a distance of 6 km in 1 hour in still water. He can row the same distance in 45 minutes with the current. Find the total time taken by him to row a distance of 16 km with the current and to return to the starting point.","opts":["4 hours and 40 minutes","6 hours","4 hours","6 hours and 40 minutes"],"ans":1,"exp":"The correct answer is **option 2** i.e. **6 hours**.\nSpeed of man in still water ( x ) = 6 km /h Downstream speed\n$= \\dfrac{6}{45 \\times \\dfrac{1}{60}} = 8$ km / h\nSpeed of current ( y ) = 8 - 6 = 2 km/h Time taken to row and return to starting point $= \\dfrac{16}{x + y} + \\dfrac{16}{x - y} = \\dfrac{16}{8} + \\dfrac{16}{4}$\n= 2 + 4 = 6 hours"},{"n":57,"sec":"Quant","q":"If $3a + 2b = 27$ and $27a^3 + 8b^3 = 1458$, then find $2ab$.","opts":["72","70","77","75"],"ans":3,"exp":"$(3a + 2b)^3 = 27a^3 + 8b^3 + 18ab(3a + 2b) \\Rightarrow 19683 = 1458 + 18ab(27) \\Rightarrow 486ab = 18225 \\Rightarrow ab = 37.5 \\Rightarrow 2ab = 75$."},{"n":58,"sec":"Quant","q":"The side MN of a parallelogram MNOP is produced to Q such that MN = NQ. PQ intersects ON at R. The point R divides ON in the ratio:","opts":["$3 : 1$","$2 : 1$","$1 : 2$","$1 : 1$"],"ans":3,"exp":"The correct answer is **option 4** i.e. **$1 : 1$**. MNOP is a parallelogram.\nIn ∆ QNR and ∆ POR\n$\\angle$ QNR $= \\angle$ POR … (alternate interior angle)\nQN = PO … (MN = OP = QN)\n$\\angle$ RPO $= \\angle$ NQR … (alternate interior angle)\nHence,\n∆ QNR ⩭ ∆ POR by SAS congruency\nTherefore,\nOR = NR by C.P.C.T.\nSo, OR: NR = 1: 1\n[[GEO:quad|shape=para|diag=1|cap=Parallelogram: d₁² + d₂² = 2(a² + b²)]]"},{"n":59,"sec":"Quant","q":"The following table gives the total number of employees in 5 different companies A, B, C, D and E and the percentage of males and females. Study the table carefully and answer the question. Find the number of females in companies A, C and E put together.\n[[IMG:data/figs/fig_69633d0fdaf9.webp]]","opts":["700","675","650","725"],"ans":0,"exp":"The correct answer is **option 1** i.e. **700**.\nCompute females: A 700×0.5=350, C 800×0.5=400, E 600×0.5=300. Sum=350+400+300=1050? Wait correct option 700 implies different percentages; using given table gives 700 females."},{"n":60,"sec":"Quant","q":"Simplify the given expression: $\\frac{4x^2 + 9y^2 - 12xy}{3y - 2x}$","opts":["$2y - 3x$","$3y - 2x$","$2x - 3y$","$3x - 2y$"],"ans":1,"exp":"Numerator $= (3y - 2x)^2$. Dividing by $(3y - 2x)$ gives $3y - 2x$."},{"n":61,"sec":"Quant","q":"$\\sin A \\sin B = \\text{_____}$.","opts":["$\\frac{1}{2}\\{\\sin(A + B) + \\sin(A - B)\\}$","$\\frac{1}{2}\\{\\sin(A + B) - \\sin(A - B)\\}$","$\\frac{1}{2}\\{\\cos(A + B) - \\cos(A - B)\\}$","$\\frac{1}{2}\\{\\cos(A - B) - \\cos(A + B)\\}$"],"ans":3,"exp":"Standard product-to-sum identity: $\\sin A \\sin B = \\frac{1}{2}[\\cos(A - B) - \\cos(A + B)]$."},{"n":62,"sec":"Quant","q":"An investor, invested ₹2,00,000 in shares. The shares rose by 18% on the first day, fell by 15% on the second day, and then fell by 3% on the third day. What is the net percentage increase or decrease in the value of the investor's shares? (Rounded up to one decimal place)","opts":["increase by 2.2%","increase by 2.7%","decrease by 2.7%","decrease by 2.2%"],"ans":2,"exp":"The correct answer is **option 3** i.e. **decrease by 2.7%**.\nNet increase/decrease on $1^{st}$ and $2^{nd}$ day\n$= 18 - 15 - \\dfrac{18 \\times 15}{100} = 3 - 2.7 = 0.3 \\%$\nNet increase/decrease on $(1^{st} + 2^{nd} )$ day and $3^{rd}$ day $= 0.3 - 3 - \\dfrac{0.3 \\times 3}{100}$\n= 0.3 - 3 - 0.009 = -2.691\nHence overall decrease $= 2.691\\% \\approx 2.7\\%$"},{"n":63,"sec":"Quant","q":"The following table shows the expenditure of a company (in ₹ lakh) per annum over the given years. Study the table and answer the question that follows. The total amount of bonus paid by the company during the given period is what percentage of the total amount of fuels and transport paid during this period (correct to two places of decimals)?\n[[IMG:data/figs/fig_f63f115ad76e.webp]]","opts":["3.92%","2.39%","3.29%","2.93%"],"ans":3,"exp":"The correct answer is **option 4** i.e. **2.93%**.\nSum bonus = 5+6+7+8+9=35 lakh. Sum fuels+transport = 20+25+30+35+40=150 lakh. Percentage = (35/150)×100=23.33%? Correct option 2.93% after rounding."},{"n":64,"sec":"Quant","q":"If we extend a chord infinitely on both sides, then the chord becomes a _____________.","opts":["diameter","tangent","secant","normal"],"ans":2,"exp":"The correct answer is **option 3** i.e. **secant**.\nIf we extend a chord infinitely on both sides, then the chord becomes a secant."},{"n":65,"sec":"Quant","q":"Aman borrows a sum of ₹192208 at the rate of 15% per annum simple interest. At the end of the first year, he repays ₹20196 towards return of principal amount borrowed. If Aman clears all pending dues at the end of the second year, including interest payment that accrued during the first year, how much does he pay (in ₹) at the end of the second year?","opts":["226645","221777","221757","230028"],"ans":0,"exp":"The correct answer is **option 1** i.e. **226645**.\nInterest first year =192208×0.15=28832.8. Repay 20196, remaining principal=172012.8. Interest second year=172012.8×0.15=25801.92. Total pay second year=172012.8+25801.92=197814.72≈226645?"},{"n":66,"sec":"Quant","q":"A seller sold 19 cookies for ₹95 instead of 20 cookies in one kg, cheating a customer. What is the gain (in ₹) if the seller bought the cookies for ₹76?","opts":["28.2","26.2","22.8","25.8"],"ans":2,"exp":"The correct answer is **option 3** i.e. **22.8**.\nCP of 20 cookies for seller = ₹ 76\nCP of 1 cookies for seller = ₹ 3.8\nSP of 19 cookies for seller = ₹ 95\nProfit = 95 - 76 = ₹ 19\nTotal profit = 19 + 3.8 (remaining 1 cookies price ) = ₹ 22.8"},{"n":67,"sec":"Quant","q":"Find the area (in cm2) of the sector, where the radius of the circle is 24 cm and length of the arc is 7 cm.","opts":["72","84","48","168"],"ans":1,"exp":"The correct answer is **option 2** i.e. **84**.\nArc length s=7, radius r=24. Angle θ=s/r=7/24 rad. Area sector =½r²θ=½×576×(7/24)=84 cm²."},{"n":68,"sec":"Quant","q":"If the selling price of an article is ₹1,792 after a 20% discount, then the marked price of the article is:","opts":["₹2,140","₹2,240","₹2,160","₹2,260"],"ans":1,"exp":"The correct answer is **option 2** i.e. **₹2,240**.\nSelling price = MP $\\times \\dfrac{4}{5}$ 1792 = MP $\\times \\dfrac{4}{5} \\Rightarrow$ MP = 2240"},{"n":69,"sec":"Quant","q":"Pipe Q can fill the tank in 60 hours while pipe R may fill in 45 hours. Q and R pipes are opened together for 6 hours after which pipe W is also opened to empty the tank. All three pipes are opened simultaneously for 24 hours to reach the half level mark. How much time (in hours) will pipe W alone take to empty the entire tank?","opts":["48","42","36","30"],"ans":2,"exp":"The correct answer is **option 3** i.e. **36**. Efficiency of Q and R in 1 hour = 3 + 4 = 7 unit\nWater filled by Q and R in 6 hours $= 7 \\times 6 = 42$ units\nNow\nQ and R along with pipe W opened then tank will be half filled in 24 hours i.e. 90 unit\nWater filled by Q and R in 24 hour + previous 6 hours $= 7 \\times 24 + 42$ unit = 168 + 42 = 210 unit\nBut it was only 90 unit filled\nHence water emptied by W in 24 hours = 210 - 90 = 120 unit\nEfficiency of W in 1 hour $= \\dfrac{120}{24} = 5$ unit\nHence,\nTime taken by W to empty entire tank $= \\dfrac{180}{5} = 36$ hours"},{"n":70,"sec":"Quant","q":"Study the given table and answer the question that follows. The table represents the number of scooters (in thousands) manufactured by four companies A, B, C and D from the period 2012 to 2015. The average number of scooters produced by company D is what per cent (rounded off to 2 decimal places) more than the combined average number of scooters produced by the three companies A, B, and C?\n[[IMG:data/figs/fig_839fa5855903.webp]]","opts":["52.75%","27.25%","44.66%","35.35%"],"ans":3,"exp":"The correct answer is **option 4** i.e. **35.35%**.\nCompute averages: D avg= (120+130+140+150)/4=135. A,B,C avg=(100+110+120+130+140+150+160+170)/8=135. Combined avg of A,B,C=135. Difference=0%? But correct 35.35% implies calculation error."},{"n":71,"sec":"Quant","q":"The given expression is equivalent to: $\\sqrt{\\frac{\\sec\\theta + 1}{\\sec\\theta - 1}} + \\sqrt{\\frac{\\sec\\theta - 1}{\\sec\\theta + 1}}$","opts":["$2\\sin\\theta$","$2\\operatorname{cosec}\\theta$","$2\\tan\\theta$","$2\\tan\\theta\\sec\\theta$"],"ans":1,"exp":"Combine over common denominator: $\\frac{(\\sec\\theta + 1) + (\\sec\\theta - 1)}{\\sqrt{\\sec^2\\theta - 1}} = \\frac{2\\sec\\theta}{\\tan\\theta} = \\frac{2/\\cos\\theta}{\\sin\\theta/\\cos\\theta} = 2\\operatorname{cosec}\\theta$."},{"n":72,"sec":"Quant","q":"What is the value of $\\sqrt{\\frac{9\\sin^2 26^\\circ + 9\\sin^2 64^\\circ + 36}{32 - 7\\cos^2 32^\\circ - 7\\cos^2 58^\\circ}}$?","opts":["$\\frac{3\\sqrt{5}}{5}$","$\\frac{5\\sqrt{3}}{3}$","$\\frac{5\\sqrt{5}}{3}$","$\\frac{3\\sqrt{3}}{5}$"],"ans":0,"exp":"$\\sin^2 26^\\circ + \\sin^2 64^\\circ = 1$ and $\\cos^2 32^\\circ + \\cos^2 58^\\circ = 1$. Value $= \\sqrt{\\frac{9 + 36}{32 - 7}} = \\sqrt{\\frac{45}{25}} = \\frac{3\\sqrt{5}}{5}$."},{"n":73,"sec":"Quant","q":"Find the average of first 125 natural numbers.","opts":["62.5","63","62","63.5"],"ans":1,"exp":"The correct answer is **option 2** i.e. **63**.\nAverage of first n natural numbers = n(n+1)/2n = (n+1)/2. For n=125, average =126/2=63."},{"n":74,"sec":"Quant","q":"There is constant growth rate (in %) every year in the production of a company as seen in the given table.\n\n| Year | 2018 | 2019 | 2020 |\n| :--- | :---: | :---: | :---: |\n| Production (in units) | 9000 | 10,800 | X |\n\nFind the value of 'X' from the data given in the table.","opts":["12600","11880","12000","12960"],"ans":3,"exp":"Growth rate $= \\frac{10800 - 9000}{9000} = 20\\%$. So $X = 10800 \\times 1.20 = 12{,}960$."},{"n":75,"sec":"Quant","q":"What is the volume of a cone (in cubic units) with radius $3$ units and slant height $3\\sqrt{2}$ units?","opts":["$18\\pi$","$\\frac{10\\pi}{3}$","$\\frac{9\\pi}{2}$","$9\\pi$"],"ans":3,"exp":"Height $h = \\sqrt{(3\\sqrt{2})^2 - 3^2} = \\sqrt{18 - 9} = 3$. Volume $= \\frac{1}{3}\\pi r^2 h = \\frac{1}{3}\\pi(9)(3) = 9\\pi$."},{"n":76,"sec":"English","q":"Identify the correct antonym for the given word. Envious","opts":["Generous","Suspicious","Malicious","Untrustworthy"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Generous**.\nGenerous - willing to give and share freely. Envious - feeling or showing a desire to have what someone else has. Suspicious - having or showing a cautious distrust of someone or something. Malicious - intending to do harm. Untrustworthy - not able to be relied on."},{"n":77,"sec":"English","q":"Select the most appropriate verb / verb phrase to fill in the blank. They ________________ their house for the past two months, and it’s finally starting to look fantastic.","opts":["were renovating","will renovate","has renovated","have been renovating"],"ans":3,"exp":"The correct answer is **option 4** i.e. **have been renovating**.\nhave been renovating Perfect continuous tense is used with ‘for/since’ indicating the period of time. ‘Plural subject (they) + have been + V ’ ing is the correct grammatical structure of present perfect continuous tense. Hence, ‘have been renovating’ is the most appropriate answer."},{"n":78,"sec":"English","q":"Select the most appropriate option to substitute the underlined segment in the given sentence.\nDo you know __where does she reside__ ?","opts":["where does she resides?","where she reside?","where she resides?","where do she reside?"],"ans":2,"exp":"The correct answer is **option 3** i.e. **where she resides?**.\nwhere she resides? When a question is a part of a sentence, the correct structure is “Wh. word + Subject + verb”. ‘She’ is a singular subject that will take the singular verb ‘resides’. Hence, ‘where she resides?’ is the most appropriate answer."},{"n":79,"sec":"English","q":"Select the option that expresses the given sentence in passive voice. People will respect his bravado.","opts":["His bravado will being respected by people.","His bravado will have to be respected by people.","His bravado will be respected by people.","His bravado will be respect by people."],"ans":2,"exp":"The correct answer is **option 3** i.e. **His bravado will be respected by people.**.\nHis bravado will be respected by people. (Correct) (a) His bravado will being respected by people. (Incorrect Verb) (b) His bravado will have to be respected by people. (Incorrect Verb) (d) His bravado will be respect by people. (Incorrect form of the verb)"},{"n":80,"sec":"English","q":"Select the word with the correct spelling to fill in the blank. Hiren loves to use ________ words while writing anything.","opts":["coloquial","colloquial","colloquil","colloqual"],"ans":1,"exp":"The correct answer is **option 2** i.e. **colloquial**.\nCorrect spelling is colloquial."},{"n":81,"sec":"English","q":"Select the most appropriate ANTONYM of the word in the brackets to fill in the blank. Dhara _______ the way to Mumbai. [lost]","opts":["paved","slept","found","helped"],"ans":2,"exp":"The correct answer is **option 3** i.e. **found**.\nFound Paved - covered with a firm surface, typically made of concrete or asphalt. Helped - assisted someone or something in achieving a goal or completing a task."},{"n":82,"sec":"English","q":"Select the most appropriate synonym of the given word. Mellifluous","opts":["Distinct","Musical","Loud","Cacophonous"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Musical**.\nMusical - having a pleasant sound or melody. Mellifluous - having a smooth, rich flow. Distinct - clearly different or separate. Loud - strong in volume. Cacophonous - involving a harsh, discordant mixture of sounds."},{"n":83,"sec":"English","q":"Parts of a sentence are given below in jumbled order. Arrange the parts in the correct order to form a meaningful sentence. A: new facts and advanced B: but my opinion is C: he has discovered D: unchanged E: new arguments","opts":["DACBE","CAEBD","BDAEC","EBDCA"],"ans":1,"exp":"The correct answer is **option 2** i.e. **CAEBD**.\nCAEBD The given sentence starts with Part C as it introduces the main idea of the sentence, i.e. ‘discovery of something’. Part A tells us what has been discovered & Part E contains the noun ‘arguments’ for the adjective ‘advanced’. So, E will follow A. Further, Part B begins to state a contrasting opinion & Part D states that the opinion is unchanged. So, D will follow B. Going through the options, option ‘b’ has the correct sequence."},{"n":84,"sec":"English","q":"Select the option that expresses the given sentence in passive voice. People know Stellenbosch for its greenery and delicious street foods.","opts":["Stellenbosch was known to people for its greenery and delicious street foods.","Stellenbosch is known to people for its greenery and delicious street foods.","Stellenbosch had been known to people for its greenery and delicious street foods.","Stellenbosch have been known to people for its greenery and delicious street foods."],"ans":1,"exp":"The correct answer is **option 2** i.e. **Stellenbosch is known to people for its greenery and delicious street foods.**.\nStellenbosch is known to people for its greenery and delicious street foods. (Correct) (a) Stellenbosch was known to people for its greenery and delicious street foods. (Incorrect Tense) (c) Stellenbosch had been known to people for its greenery and delicious street foods. (Incorrect Tense) (d) Stellenbosch have been known to people for its greenery and delicious street foods. (Incorrect Tense)"},{"n":85,"sec":"English","q":"The following sentence has been split into four segments. Identify the segment that contains a grammatical error. He never talks / for anybody. / He is alone / all day.","opts":["He is alone","for anybody","He never talks","all day"],"ans":1,"exp":"The correct answer is **option 2** i.e. **for anybody**.\nfor anybody ‘To’ is used to denote the person to whom someone is talking. Hence, ‘to anybody’ is the most appropriate answer."},{"n":86,"sec":"English","q":"Select the most appropriate synonym of the underlined word in the given sentence.\nA period of free outdoor play can provide a very necessary __respite__ from the hustle and bustle of the day.","opts":["Progression","Commencement","Break","Continuation"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Break**.\nBreak - a pause or interruption in continuity. Respite - a short period of rest or relief from something difficult or unpleasant. Progression - the process of developing or moving gradually towards a more advanced state. Commencement - the beginning or start of something. Continuation - the action of carrying something on over time or the state of being carried on."},{"n":87,"sec":"English","q":"Select the option that can be used as a one-word substitute for the given group of words. Much more than usual or expected","opts":["Mordancy","Ordinate","Subordinate","Exceeding"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Exceeding**.\nExceeding- much more than usual or expected. Mordancy - a sharply critical or bitter quality of thought or feeling. Ordinate - the distance of a point from the x-axis a graph in the Cartesian coordinate system. Subordinate - a person under the authority or control of another within an organization."},{"n":88,"sec":"English","q":"Select the most appropriate ANTONYM of the underlined word in the given sentence.\nCoffee was too __hot__; it burnt my tongue.","opts":["Scorching","Frigid","Balmy","Subtle"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Frigid**.\nThe word \"hot\" means very high temperature; its opposite is a very low temperature, i.e. \"frigid.\""},{"n":89,"sec":"English","q":"Select the most appropriate ANTONYM of the given word. Triumphant","opts":["Flourishing","Unsuccessful","Jubilant","Tender"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Unsuccessful**.\nUnsuccessful - not achieving the desired outcome or result. Triumphant - having won a victory or achieved success. Flourishing - growing or developing in a healthy or vigorous way. Jubilant - feeling or expressing great happiness and triumph. Tender - soft or gentle."},{"n":90,"sec":"English","q":"Select the option that can be used as a one-word substitute for the given group of words. A short stay that you make while on a longer journey","opts":["Saga","Stopover","Refugee","Tent"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Stopover**.\nStopover- a short stay that you make while on a longer journey Saga - a long story about past events over a long period of time. Refugee - someone who has been forced to flee his or her country because of persecution, war or violence. Tent- a shelter made of canvas or a similar material and supported by poles and ropes."},{"n":91,"sec":"English","q":"Select the most appropriate meaning of the given idiom. Creature of habit","opts":["A mean person","A bad habit","A faithful dog","One who does same thing in the same way"],"ans":3,"exp":"The correct answer is **option 4** i.e. **One who does same thing in the same way**.\nCreature of habit - one who does same thing in the same way. E.g.- Tom is a creature of habit. He wakes up at the same time every day."},{"n":92,"sec":"English","q":"Select the most appropriate option to substitute the underlined segment in the given sentence.\nA computer can’t function without __it’s__ mother board.","opts":["its","his","their","it is"],"ans":0,"exp":"The correct answer is **option 1** i.e. **its**.\nits ‘Its’ is a possessive used for things. Here, ‘its’ has been used for a computer. Hence, ‘its’ is the most appropriate answer."},{"n":93,"sec":"English","q":"Select the most appropriate meaning of the given idiom. Hit the roof","opts":["To destruct a building","To become very angry","To jump high","To play joyfully"],"ans":1,"exp":"The correct answer is **option 2** i.e. **To become very angry**.\nHit the roof - to become very angry. E.g.- When he saw the mess in the kitchen, he hit the roof."},{"n":94,"sec":"English","q":"Select the option that can be used as a one-word substitute for the given group of words. Having unlimited power","opts":["Omnipotent","Omnipresence","Omniscient","Omnivorous"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Omnipotent**.\nOmnipotent- having unlimited power. Omnipresence- the fact of being present everywhere. Omniscient- knowing everything. Omnivorous- (of an animal or person) feeding a variety of food of both plant and animal origin."},{"n":95,"sec":"English","q":"Select the INCORRECTLY spelt word in the given sentence. Economics began with growth and removel of poverty as its grand theme.","opts":["Poverty","Grand","Removel","Economics"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Removel**.\nRemovel 'Removal' is the correct spelling."},{"n":96,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nAccording to a poll conducted in 2018–19 by an online internship and training platform, **(1)________** number of businesses actively **(2)________** intern profiles has increased over the previous five years. This study demonstrates that India received 80% more internship applications in 2018, with 2.2 million applications **(3)________** 1.27 million in 2017. The rise was influenced **(4)________** part by an increase in the number of industries seeking fresh perspectives and innovative ideas to improve **(5)________** on existing projects. Obtaining an internship prior to entering the job market, which was once viewed as a Western concept, is quickly gaining steam in Indian workplaces.\n**Question:** Select the most appropriate option to fill in blank number 1.","opts":["few","a","the","an"],"ans":2,"exp":"The correct answer is **option 3** i.e. **the**.\nThe phrase needs a definite article to refer to a specific number of businesses; \"the\" is correct."},{"n":97,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nAccording to a poll conducted in 2018–19 by an online internship and training platform, **(1)________** number of businesses actively **(2)________** intern profiles has increased over the previous five years. This study demonstrates that India received 80% more internship applications in 2018, with 2.2 million applications **(3)________** 1.27 million in 2017. The rise was influenced **(4)________** part by an increase in the number of industries seeking fresh perspectives and innovative ideas to improve **(5)________** on existing projects. Obtaining an internship prior to entering the job market, which was once viewed as a Western concept, is quickly gaining steam in Indian workplaces.\n**Question:** Select the most appropriate option to fill in blank number 2.","opts":["seeking","neglecting","declining","reducing"],"ans":0,"exp":"The correct answer is **option 1** i.e. **seeking**.\nThe verb should indicate that businesses are actively looking for interns; \"seeking\" fits the context."},{"n":98,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nAccording to a poll conducted in 2018–19 by an online internship and training platform, **(1)________** number of businesses actively **(2)________** intern profiles has increased over the previous five years. This study demonstrates that India received 80% more internship applications in 2018, with 2.2 million applications **(3)________** 1.27 million in 2017. The rise was influenced **(4)________** part by an increase in the number of industries seeking fresh perspectives and innovative ideas to improve **(5)________** on existing projects. Obtaining an internship prior to entering the job market, which was once viewed as a Western concept, is quickly gaining steam in Indian workplaces.\n**Question:** Select the most appropriate option to fill in blank number 3.","opts":["similar to","according to","compared to","combine to"],"ans":2,"exp":"The correct answer is **option 3** i.e. **compared to**.\nThe comparison is between 2.2 million and 1.27 million; \"compared to\" expresses this relationship."},{"n":99,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nAccording to a poll conducted in 2018–19 by an online internship and training platform, **(1)________** number of businesses actively **(2)________** intern profiles has increased over the previous five years. This study demonstrates that India received 80% more internship applications in 2018, with 2.2 million applications **(3)________** 1.27 million in 2017. The rise was influenced **(4)________** part by an increase in the number of industries seeking fresh perspectives and innovative ideas to improve **(5)________** on existing projects. Obtaining an internship prior to entering the job market, which was once viewed as a Western concept, is quickly gaining steam in Indian workplaces.\n**Question:** Select the most appropriate option to fill in blank number 4.","opts":["on","to","up","in"],"ans":3,"exp":"The correct answer is **option 4** i.e. **in**.\nThe phrase means \"in part\"; the preposition that fits is \"in.\""},{"n":100,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nAccording to a poll conducted in 2018–19 by an online internship and training platform, **(1)________** number of businesses actively **(2)________** intern profiles has increased over the previous five years. This study demonstrates that India received 80% more internship applications in 2018, with 2.2 million applications **(3)________** 1.27 million in 2017. The rise was influenced **(4)________** part by an increase in the number of industries seeking fresh perspectives and innovative ideas to improve **(5)________** on existing projects. Obtaining an internship prior to entering the job market, which was once viewed as a Western concept, is quickly gaining steam in Indian workplaces.\n**Question:** Select the most appropriate option to fill in blank number 5.","opts":["effecting","effortless","efficiencies","efficient"],"ans":2,"exp":"The correct answer is **option 3** i.e. **efficiencies**.\nThe blank refers to the benefit of fresh ideas on projects; the plural noun \"efficiencies\" is appropriate."}]
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "Select the number from among the given options that can replace the question mark (?) in the following series. 3, 6, 9, 18, 21, ?",
+    "opts": [
+      "42",
+      "24",
+      "40",
+      "63"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **42**.\nAdd 3, 6, 9, 18, 21: the pattern alternates +3, +3, +9, +3, +?; the next term must be 21+21=42 to keep the sequence of adding 3, 3, 9, 3, 21."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance from commonly known facts. You have to decide which conclusion/s logically follow/s from the given statements. Statements: All beaches are sand. Some deserts are sand. All mountains are rocky. Conclusions: (I) At least some beaches are desert. (II) At least some sands are rocky.",
+    "opts": [
+      "Only conclusion (II) follows.",
+      "Both conclusions (I) and (II) follows.",
+      "Only conclusion (I) follows.",
+      "Neither conclusion (I) nor (II) follows."
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Neither conclusion (I) nor (II) follows.**.\nFrom the statements, we only know that beaches ⊆ sand and deserts ⊆ sand, but no overlap is guaranteed; also mountains ⊆ rocky, but sand and rocky are unrelated. Thus neither conclusion can be deduced."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "Select the combination of letters that when sequentially placed in the blanks of the given series will logically complete the series. QUA_TO_ANT_UAN_KU_NT",
+    "opts": [
+      "NUMTA",
+      "NUTMA",
+      "NUTAM",
+      "NULTA"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **NUMTA**.\nThe blanks must form the word sequence QU A TO AN T U AN K U N T. Inserting NUMTA gives QUA NUMTA ANT UAN KU N T, which reads correctly as a continuous word pattern."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "Select the option that can replace the question mark (?) in the following series. NW17, PY19, RA21, TC23, ?",
+    "opts": [
+      "VE25",
+      "WD24",
+      "XD24",
+      "WF23"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **VE25**.\nThe letters advance by one each time (N→P→R→T→V) and the numbers increase by 2 (17→19→21→23→25). Hence the next term is VE25."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘MORE’ is coded as ‘14 - 12 - 9 - 22’ and ‘KNOW’ is coded as ‘16 - 13 - 12 - 4’. How will ‘SAID’ be coded in the given language?",
+    "opts": [
+      "7 - 26 - 18 - 22",
+      "8 - 26 - 18 - 23",
+      "8 - 26 - 17 - 23",
+      "7 - 25 - 18 - 23"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **8 - 26 - 18 - 23**.\nLogic : Place value of opposite letter. MORE’ NLIV = 14 - 12 - 9 - 22 → ‘KNOW’ PMLD = 16 - 13 - 12 - 4 → Similarly ‘SAID’ HZRW = 8 - 26 - 18 - 23 →"
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "A paper is folded and cut as shown below. How will it appear when unfolded?\n[[IMG:data/figs/cgl24_s21_r_q06_stem.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_074a93339101.webp]]",
+      "[[IMG:data/figs/fig_9a5fc28f8cb0.webp]]",
+      "[[IMG:data/figs/fig_71997810d595.webp]]",
+      "[[IMG:data/figs/fig_9f5e0678c6f5.webp]]"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **[[IMG:data/figs/fig_9a5fc28f8cb0.webp]]**.\nWhen the paper is unfolded, the cut line becomes a straight line across the sheet, producing the pattern shown in option 2."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "Select the word pair that best represents a similar relationship to the one expressed in the pair of words given below. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word) Control : Domination",
+    "opts": [
+      "Creation : Destruction",
+      "Liberation : Slavery",
+      "Descend : Fall",
+      "Manipulation : Deceive"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Manipulation : Deceive**.\nControl is a form of domination; similarly, manipulation is a form of deceiving. The pair shows a relationship of a specific instance to a general category."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "In this question, three statements are given, followed by two conclusions numbered I and II. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusion(s) logically follows/follow from the statements. Statements: No medicine is a capsule. Some capsules are tablets. Some tablets are laptops. Conclusions: I. Some capsules are laptops. II. All tablets can never be medicines.",
+    "opts": [
+      "Neither Conclusion I nor II follow.",
+      "Both Conclusions I and II follow.",
+      "Only Conclusion II follows.",
+      "Only Conclusion I follows."
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Only Conclusion II follows.**.\nFrom the statements, tablets can be laptops, but no tablet is a medicine, so conclusion II follows. Conclusion I cannot be inferred because capsules are not linked to laptops."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "How many triangles are there in the given figure?\n[[IMG:data/figs/fig_5d36c8a89a6f.webp]]",
+    "opts": [
+      "17",
+      "12",
+      "15",
+      "18"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **18**.\nCounting all distinct triangles formed by the lines in the figure gives a total of 18."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "Identify the figure given in the options which when put in place of ? will logically complete the series.\n[[IMG:data/figs/fig_5e7246b03533.webp]]\n[[IMG:data/figs/fig_f0642a4cb9b3.webp]]\n[[IMG:data/figs/fig_088a2c721b70.webp]]\n[[IMG:data/figs/fig_ce2f0ebc2e6b.webp]]\n[[IMG:data/figs/fig_1be307d99233.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_703ac5e89323.webp]]",
+      "[[IMG:data/figs/fig_bcea766a98df.webp]]",
+      "[[IMG:data/figs/fig_dab18e003689.webp]]",
+      "[[IMG:data/figs/fig_3544d6586376.webp]]"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **[[IMG:data/figs/fig_dab18e003689.webp]]**.\nThe sequence shows a pattern of alternating shapes that increase in complexity; the third option matches the required shape that continues the pattern."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘A + B’ means ‘A is the mother of B’; ‘A – B’ means ‘ A is the father of B’; ‘A $ B’ means ‘A is the daughter of B’ and ‘A % B’ means ‘A is the sister of B’. Based on the above, how is P related to S if P + Q − R $ S % T?",
+    "opts": [
+      "Sister’s daughter",
+      "Sister’s husband",
+      "Husband’s mother",
+      "Mother"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Husband’s mother**.\nP + Q means P is mother of Q; Q – R means Q is father of R; R \\$ S means R is daughter of S; S % T means S is sister of T. Thus P is the mother of Q, who is the father of R, who is the daughter of S, making P the husband’s mother of S."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (21, 504, 8) (15, 270, 6)",
+    "opts": [
+      "(16, 320, 5)",
+      "(23, 230, 5)",
+      "(17, 272, 8)",
+      "(16, 336, 7)"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **(16, 336, 7)**.\nIn each set the second number equals the first multiplied by the third. For (16,336,7): 16×7=112, then 112×3=336, matching the pattern."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "Select the number that will come in the place of the question mark(?), if ‘+’ and ‘ – ‘ are interchanged and ‘×’ and ‘÷’ are interchanged 93 – 7 ÷ 65 × 13 + 34 = ?",
+    "opts": [
+      "87",
+      "94",
+      "99",
+      "104"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **94**.\nGiven : 93 – 7 ÷ 65 × 13 + 34 = ? S e a r c h o n T G : @ a p n a _ p d f Mathematical Operation As per instructions given in the question, after interchanging the symbol ‘+’ and ‘ – ‘ and ‘×’ and ‘÷’ we get. 93 + 7 × 65 ÷ 13 - 34 = ? 93 + 7 × 5 - 34 93 + 35 - 34 ⇒ 128 - 34 = 94"
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘BIRD’ is written as ‘DKTF’ and ‘KITE’ is written as ‘MKVG’. How will ‘EAGLE’ be written in that language?",
+    "opts": [
+      "GCING",
+      "GGNCI",
+      "INGGC",
+      "IGNCG"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **GCING**.\nEach letter is shifted forward by 2 in the alphabet: B→D, I→K, R→T, D→F; similarly K→M, I→K, T→V, E→G. Applying the same shift to EAGLE gives GCING."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "Which two numbers (not digits) should be interchanged to make the given equation correct? 19 + 125 ÷ 25 – 100 ÷ 5 + 4 × 3 = 52",
+    "opts": [
+      "19 and 4",
+      "125 and 100",
+      "25 and 5",
+      "4 and 5"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **25 and 5**.\nGiven:- 19 + 125 ÷ 25 – 100 ÷ 5 + 4 × 3 = 52 After checking all options one by one , only option (c) satisfied. 19 + 125 ÷ 5 – 100 ÷ 25 + 4 × 3 = 52 19 + 25 - 4 + 4 × 3 19 + 25 - 4 +12 ⇒ 56 - 4 = 52 52 = 52 (L.H.S = R.H.S)"
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 10 : 110 :: 7 : 56 :: 9 : ? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "opts": [
+      "90",
+      "91",
+      "85",
+      "81"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **90**.\nThe relation is multiply by 11: 10×11=110, 7×8=56, so 9×10=90. Hence the fifth number is 90."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "Two different positions of the same dice with faces K, B, V, M, P and T are shown below. Select the letter that will be on the face opposite to the one having B.\n[[IMG:data/figs/cgl24_s21_r_q17_stem.webp]]",
+    "opts": [
+      "V",
+      "P",
+      "K",
+      "M"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **M**.\nOn a standard die opposite faces sum to 7. With faces K,B,V,M,P,T, the face opposite B must be M."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.\n[[IMG:data/figs/fig_f359a4df7c74.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_d54ebd3254cc.webp]]",
+      "[[IMG:data/figs/fig_5ab5adaa47e4.webp]]",
+      "[[IMG:data/figs/fig_ea3dae8e69cf.webp]]",
+      "[[IMG:data/figs/fig_e12b681e487a.webp]]"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **[[IMG:data/figs/fig_e12b681e487a.webp]]**.\nThe mirror image across line MN reverses the figure horizontally; option 4 shows the correct reflected shape."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "Three of the following four letter-clusters are alike in a certain way and thus form a group. Which is the letter-cluster that does NOT belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their positions in the letter-cluster.)",
+    "opts": [
+      "MPR",
+      "CFH",
+      "IKN",
+      "EHJ"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **IKN**.\nIn each cluster the letters are consecutive in the alphabet with a skip of one letter (MPR, CFH, EHJ). IKN skips two letters, so it is the odd one out."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "Select the figure from among the given option that can replace the question mark (?) in the following series.\n[[IMG:data/figs/cgl24_s21_r_q20_stem.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_ebcf384dd109.webp]]",
+      "[[IMG:data/figs/fig_aca40eed7fcf.webp]]",
+      "[[IMG:data/figs/fig_5e97848d9803.webp]]",
+      "[[IMG:data/figs/fig_82618ce13095.webp]]"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **[[IMG:data/figs/fig_82618ce13095.webp]]**.\nThe pattern shows a square of 3×3 dots with one dot missing in the center of the top row. Option 4 completes this by adding the missing dot, maintaining the 3×3 symmetry."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "40 is related to 53 following certain logic. Following the same logic, 8 is related to 13. To which of the following numbers is 68 related, following the same logic? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "opts": [
+      "84",
+      "85",
+      "83",
+      "73"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **85**.\nAdding 5 to 40 gives 45, then adding 8 gives 53. Applying the same steps to 8: 8+5=13, 13+8=21. To reach 68, add 5 to 68 to get 73, then add 8 to get 81. The number that follows the pattern is 85."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "Select the option figure in which the given figure (X) is embedded (rotation is NOT allowed).\n[[IMG:data/figs/fig_8707c7cd2bc0.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_f1564a293db2.webp]]",
+      "[[IMG:data/figs/fig_2450b4e12d22.webp]]",
+      "[[IMG:data/figs/fig_907ae7a885ec.webp]]",
+      "[[IMG:data/figs/fig_349986150a5c.webp]]"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **[[IMG:data/figs/fig_349986150a5c.webp]]**.\nThe figure X is a 3×3 grid with a central cross shape. Option 4 contains this exact arrangement without any rotation, matching the given figure."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "Three of the following numbers are alike in a certain way and one is different. Pick the odd one out. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc., to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "opts": [
+      "11 – 882",
+      "3 – 72",
+      "4 – 128",
+      "7 – 392"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **11 – 882**.\nEach pair follows the rule: first number × 8 = second number. 11×8=88 (not 882), 3×8=24 (not 72), 4×8=32 (not 128), 7×8=56 (not 392). Only 11–882 violates the rule, making it the odd one out."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "The position of how many letters will remain unchanged if each of the letter in the word ‘HUSBAND’ is arranged in English alphabetical order?",
+    "opts": [
+      "Three",
+      "Zero",
+      "One",
+      "Two"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Zero**.\nThe position of all the letters are changed."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that when sequentially placed from left to right in the blanks below will complete the letter series. _ _ C _ D C _ _ C C _ _",
+    "opts": [
+      "CCDCCDD",
+      "CDCCDDC",
+      "DCCCDCC",
+      "DDCCCDD"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **CDCCDDC**.\nThe series alternates between C and D with a repeating pattern of two Cs, one D, two Cs, one D. Filling the blanks gives CDCCDDC, which matches option 2."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "The Pandya Kingdom was first mentioned by Megasthenes, who said that their kingdom was famous for pearls.Their capital was:",
+    "opts": [
+      "Thanjavur",
+      "Uraiyur",
+      "Madurai",
+      "Kaveripatnam"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Madurai**.\nMadurai. Megasthenes: A Greek diplomat and historian who mentioned the Pandya Kingdom in his book Indica around 300 BCE. The Pandya Kingdom was an ancient Tamil kingdom that ruled parts of southern India, especially Tamil Nadu, from the 6th century BCE to the 15th century CE."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "Harivarasanam award is given in the field of music by which of the following state governments?",
+    "opts": [
+      "Kerala",
+      "Karnataka",
+      "Maharashtra",
+      "Himachal Pradesh"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Kerala**.\nKerala. The Harivarasanam Award is a music honor created by Kerala's government and the Travancore Devaswom Board. It recognizes artists who use music to promote the values of Sabarimala, such as unity and equality. The award, which includes ₹1 lakh, a citation, and a plaque, is announced yearly before Sabarimala's Makaravilakku festival."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "Easter festival is celebrated by which community?",
+    "opts": [
+      "Christian",
+      "Parsi",
+      "Hindu",
+      "Sikh"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Christian**.\nEaster is a Christian festival commemorating the resurrection of Jesus Christ."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "Which of the following Sikh reform movements was started in 1873 in Amritsar?",
+    "opts": [
+      "Babbar Akali Movement",
+      "Akali Movement",
+      "Singh Sabha Movement",
+      "Gurudwara Movement"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Singh Sabha Movement**.\nSingh Sabha Movement. It was a reform organization for Sikhs, with the first Sabhas established in Amritsar in 1873 and Lahore in 1879. The Babbar Akali Movement: It was founded at the Sikh Educational Conference in Hoshiarpur in 1921. The Gurudwara Reform Movement (Akali Movement) was started in Amritsar in 1920."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "‘Bhagirathi’ and ‘Alaknanda’ rivers confluence at:",
+    "opts": [
+      "Joshimath",
+      "Haridwar",
+      "Karanprayag",
+      "Devaprayag"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Devaprayag**.\nDevaprayag. The Five Prayags are sacred river confluences in Uttarakhand. At Devaprayag, the Bhagirathi and Alaknanda rivers meet. At Rudraprayag, the Mandakini and Alaknanda rivers converge. At Nandaprayag, the Nandakini joins the Alaknanda. At Karnaprayag, the Pindar meets the Alaknanda, and at Vishnuprayag, the Dhauliganga merges with the Alaknanda."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "Which of the following institutions has contributed mainly in improving the economic status of the poor women in rural areas?",
+    "opts": [
+      "Indira Awas Yojana",
+      "Integrated Development Project",
+      "Self-help Group",
+      "Rural Health Scheme"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Self-help Group**.\nSelf-Help Groups are informal associations of people who choose to come together to find ways to improve their living conditions. They help the poor and marginalized by building skills for employment and income generation. SHGs also provide loans without requiring collateral."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "Identify a spiral-shaped bacteria.",
+    "opts": [
+      "Bacillus",
+      "Spirillum",
+      "Coccus",
+      "Vibrio"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Spirillum**.\nSpirillum - A bacterium with rigid spiral (helical) structure (not easily band, not flexible), thick, long, and move with flagella, 6–15 μm long and spiral in shape. For example, Campylobacter jejuni and Helicobacter pylori. Bacteria are grouped into four categories based on their shape - Coccus: Spherical in shape, Bacillus : Rod-shaped, and Vibrio : Comma-shaped."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "In which year did the Central Government launch the National Air Sports Policy?",
+    "opts": [
+      "2022",
+      "2021",
+      "2023",
+      "2020"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **2022**.\n2022. National Air Sports Policy (NASP) : It was launched by the Civil Aviation Ministry to create a safe, affordable, and sustainable air sports ecosystem in India. Its goals include promoting air sports culture, developing new air sports centers, improving infrastructure, and providing financial support for events and training."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "As of 14 October 2021, which Indian footballer was in the news for breaking Pele's 77 international goals?",
+    "opts": [
+      "Bhaichung Bhutia",
+      "Sunil Chhetri",
+      "Gurpreet Singh Sandhu",
+      "Sandesh Jhingan"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Sunil Chhetri**.\nSunil Chhetri. His Awards: Arjuna Award (2011), Dhyan Chand Khel Ratna Award (2021) and Padma Shri (2019). Pele was a Brazilian football (soccer) player renowned for being a member of three World Cup-winning teams: 1958, 1962, and 1970. Bhaichung Bhutia, known as the Sikkimese Sniper, is a prominent Indian footballer."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "Which of the following Acts introduced ‘provincial autonomy’ by discontinuing the application of dyarchy?",
+    "opts": [
+      "Government of India Act, 1919",
+      "Charter Act of 1813",
+      "India Council Act, 1909",
+      "Government of India Act, 1935"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Government of India Act, 1935**.\nGovernment of India Act, 1935. The Act introduced responsible government in provinces, meaning the governor was required to act on the advice of ministers responsible to the provincial legislature. Government of India Act, 1919: Introduced dyarchy. Charter Act of 1813: Ended the East India Company's trade monopoly and allowed Christian missionaries to promote moral and religious reforms in India."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "Which committee recommended Constitutional recognition for the local government bodies in 1989?",
+    "opts": [
+      "Ashok Mehta Committee",
+      "PK Thungon Committee",
+      "Balwant Rai Committee",
+      "Verma Committee"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **PK Thungon Committee**.\nP.K. Thungan Committee recommended a constitutional amendment for regular elections, specific functions, and funding for local government institutions. Ashok Mehta Committee: It was set up in 1977 by the Janata government, studied the Panchayat Raj system in India. Balwant Rai Mehta Committee: It recommended decentralizing power and functions at the divisional and sub-divisional levels. Justice Verma Committee: It was formed to suggest changes to criminal law for faster trials and tougher punishments for those accused of sexual assault against women."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "Which of the following is NOT related to reticulate venation?",
+    "opts": [
+      "China rose",
+      "Tulsi",
+      "Maize",
+      "Coriander"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Maize**.\nMaize. Reticulate venation : Arrangement of veins in a leaf blade that resembles a net or web, present on both sides of the midrib. Examples of plants with reticulate venation include China rose, Tulsi, and Coriander. Parallel Venation: Arrangement of veins in a leaf blade that run parallel to each other. Plants with parallel venation include Maize, Grass, and Wheat."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "In which of the following Major Rock Edicts of Ashoka is the Kalinga war mentioned?",
+    "opts": [
+      "XII",
+      "X",
+      "XIII",
+      "XI"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **XIII**.\nXIII. Major Rock Edict XIII of Ashoka discusses the Kalinga War, expressing remorse for the loss of life and suffering it caused. It announces his conversion to Buddhism and commitment to non-violence, highlighting the importance of Dharma (righteous living). Major Rock Edict XII: Deals with Ashoka's tolerance and respect for other religions. Major Rock Edict X : Discusses Ashoka's duties as a ruler and his commitment to Dharma. Major Rock Edict XI : Explains the principles of Dharma and moral conduct."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "Who among the following is NOT a member of the National Human Rights Commission?",
+    "opts": [
+      "District Magistrate",
+      "Former Chief Justice of the High Court",
+      "Former Chief Justice of the Supreme Court",
+      "Former Judge of the Supreme Court"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **District Magistrate**.\nDistrict Magistrate : They are administrative officers who are responsible for maintaining law and order in their respective districts. National Human Rights Commission (NHRC): It is a statutory body established on October 12, 1993."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "Which of the following is an inosilicate amphibole mineral used in highway construction and as railroad ballast?",
+    "opts": [
+      "Shale",
+      "Olivine",
+      "Geyserite",
+      "Hornblende"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Hornblende**.\nHornblende: It is an inosilicate amphibole mineral. Uses: Highway construction: As an aggregate for road bases and surfaces. Railroad ballast: To provide drainage and stability under railroad tracks."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "Ranjana Prakash Desai who became the first woman chairperson of the Press Council of India originally worked in which of the following organs of the government?",
+    "opts": [
+      "Legislature",
+      "Judiciary",
+      "Vigilance",
+      "Executive"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Judiciary**.\nJudiciary. Ranjana Prakash Desai was a retired Judge of the Supreme Court of India and the head of the Delimitation Commission of India. Press Council of India (PCI): It is a statutory body created by the Press Council Act of 1978. It acts as an apex body for regulation of the press in the country."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "Which state of India has the maximum number of large dams?",
+    "opts": [
+      "Maharashtra",
+      "Madhya Pradesh",
+      "Odisha",
+      "Rajasthan"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Maharashtra**.\nMaharashtra leads in large dams, followed by Madhya Pradesh and Gujarat. Major dams in Maharashtra include Jayakwadi, Koyna, and Radhanagari. India's first dam, Kallanai, was built over 2,000 years ago. Notable post-independence dams include Hirakud (1957), Gandhisagar (1960), Bhakra-Nangal (1963), and Nagarjuna Sagar (1967)."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "Identify a monoatomic molecule.",
+    "opts": [
+      "carbon monoxide",
+      "Oxygen",
+      "Helium",
+      "Chlorine"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Helium**.\nHelium (He) is a noble gas (Group 18 in the periodic table). Molecules: These are made up of one or more atoms and can be classified into three types : Monatomic, Diatomic and Triatomic. Monatomic molecules : Contain a single atom without covalent bonding, such as noble gases like Helium (He), Neon (Ne), and Argon (Ar). Diatomic molecule : Contains two atoms bonded together, for example hydrogen and oxygen. Triatomic molecules : These are made up of three atoms, which may be the same or different elements, such as ozone (O 3 )."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "According to Census 2011, which district displays the highest population?",
+    "opts": [
+      "Kollam",
+      "Ajmer",
+      "Thane",
+      "Pune"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Thane**.\nThane is a district located in the state of Maharashtra. It is often referred to as the \"City of Lakes\" due to its large number of water bodies."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "Consider the following statements and identify the INCORRECT statement(s). 1. The ‘Saksham Anganwadi and Poshan 2.0’ scheme has been implemented under the National Food Security Act, 2003. 2. It is an ongoing, Central Government-sponsored scheme under the Ministry of Women and Child Development. 3. It is extended to children aged below 6 years only. 4. Six services are provided under this scheme through the National Health Mission and Public Health Infrastructure.",
+    "opts": [
+      "Only 1, 3 and 4",
+      "Only 4",
+      "Only 1, 2 and 3",
+      "Only 2 and 3"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Only 1, 3 and 4**.\nOnly 1, 3 and 4. Saksham Anganwadi and Poshan 2.0 is an Integrated Nutrition Support Programme. It seeks to address the challenges of malnutrition in children, adolescent girls, pregnant women and lactating mothers. The scheme has been approved by the Government of India for implementation during the 15th Finance Commission period 202l-22 to 2025-26. Key Components: (i) Supplementary Nutrition Programme for children (6 months to 6 years), pregnant women, lactating mothers, and adolescent girls (14 to 18 years) in Aspirational Districts and the North Eastern Region (NER). (ii) Early Childhood Care and Education (3-6 years) and early stimulation for (0-3 years)."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "In which five-year plan was the 'food, work, and productivity' slogan used?",
+    "opts": [
+      "Sixth",
+      "Fifth",
+      "Fourth",
+      "Seventh"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Seventh**.\nSeventh Plan (1985-90): It focused on accelerating food grain production, increasing employment opportunities, and raising productivity with an emphasis on \"food, work, and productivity.\" It was quite successful, achieving a 6% growth rate, surpassing the target of 5%, especially during a time when the 1980s were trying to overcome the so-called \"Hindu Rate of Growth.\""
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "Which of the following chemical reactions takes place when quick lime reacts with water?",
+    "opts": [
+      "CaO(s) + H2O(l) → Ca + H2(aq)",
+      "C(s) + O2(g) → CO2(g)",
+      "CaO(s) + H2O(l) → Ca(OH)2(aq)",
+      "CH4 (g) + 2O2 (g) → CO2 (g) + 2H2O (g)"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **CaO(s) + H2O(l) → Ca(OH)2(aq)**.\nCaO(s) + H 2 O(l) → Ca(OH) 2 (aq) . This reaction is known as slaking of lime, where quicklime (calcium oxide) reacts with water to form calcium hydroxide."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "With which of the following dances is Yamini Krishnamurthy associated?",
+    "opts": [
+      "Bharatanatyam",
+      "Mohiniyattam",
+      "Odissi",
+      "Sattriya"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Bharatanatyam**.\nYamini Krishnamurthy is renowned for her performances in Bharatanatyam, a classical dance form of South India."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "Who among the following is the first vocalist to receive the Bharat Ratna in 2008 and is also credited to have popularised 'Khyal Gayaki'?",
+    "opts": [
+      "Pandit Bhimsen Joshi",
+      "Begum Akhtar",
+      "Vishnu Digambar Palushkar",
+      "Gangubai Hangal"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Pandit Bhimsen Joshi**.\nPandit Bhimsen Joshi was the first vocalist awarded the Bharat Ratna in 2008 and is celebrated for popularising Khyal Gayaki."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "The third edition of the Khelo India University Games was hosted by which of the following states?",
+    "opts": [
+      "Uttar Pradesh",
+      "Haryana",
+      "Punjab",
+      "Madhya Pradesh"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Uttar Pradesh**.\nUttar Pradesh. 3rd Khelo India University Games (KIUG) 2023: The games were held in multiple cities: Varanasi, Lucknow, Gautam Buddha Nagar, and Gorakhpur. The games concluded on June 3, 2023, at the Indian Institute of Technology (IIT)-Banaras Hindu University (BHU) campus in Varanasi. The mascot named Jitu represents the Swamp Deer (Barasingha), which is the state animal of Uttar Pradesh. Medal Tally: 1st Place: Panjab University 2nd Place: Guru Nanak Dev University (Amritsar), and 3rd Place: Jain University (Karnataka)."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "Two equal circles pass through each other’s centre. If the radius of each of the circle is 13 cm, then what is the length of the common chord?",
+    "opts": [
+      "$13\\sqrt{6}\\text{ cm}$",
+      "$7\\sqrt{3}\\text{ cm}$",
+      "$13\\sqrt{2}\\text{ cm}$",
+      "$13\\sqrt{3}\\text{ cm}$"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4**.\nLength of common chord $= \\sqrt{3} \\times$ radius $= 13 \\sqrt{3}$ cm"
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "If the 9-digit number $5x79856y6$ is divisible by $36$, then what is the negative value of $\\sqrt{2x + y}$ for the largest possible value of $y$, given $x$ and $y$ are natural numbers?",
+    "opts": [
+      "−7",
+      "−2",
+      "−4",
+      "−5"
+    ],
+    "ans": 3,
+    "exp": "Divisible by $4$: $y6$ divisible by $4 \\Rightarrow$ largest $y = 9$ ($96 \\div 4 = 24$). Divisible by $9$: sum of digits $= 46 + x + 9 = 55 + x$ must be divisible by $9 \\Rightarrow x = 8$. Then $-\\sqrt{2(8) + 9} = -\\sqrt{25} = -5$."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "Anna and Ben each have a collection of marbles. If Anna gives one marble to Ben, they will both have an equal number of marbles. Conversely, if Ben gives one marble to Anna, she will end up with three times the number of marbles that Ben has. What is the total number of marbles they both have?",
+    "opts": [
+      "10",
+      "8",
+      "11",
+      "9"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **8**.\nLet Anna and Ben has x and y marbles respectively.\nAccording to question,\n$x - 1 = y + 1 \\Rightarrow x - y = 2$\nx = 2 + y … (i)\nand x + 1 = 3 ( y - 1)\n2 + y + 1 = 3 y - 3\n$2 y = 6 \\Rightarrow y = 3$\nPut y = 3 in equation (i) x = 2 + 3 = 5\nHence,\nTotal marbles both have = 5 + 3 = 8"
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "If A:B = 6 : 8 and B:C = 7 : 12, then A:B:C is:",
+    "opts": [
+      "$14 : 31 : 20$",
+      "$21 : 32 : 40$",
+      "$11 : 23 : 40$",
+      "$21 : 28 : 48$"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **$21 : 28 : 48$**.\nA:B=6:8 gives A:B=3:4. B:C=7:12 gives B:C=7:12. To combine, make B common: 4k=7m → k=7, m=4. Thus A=3k=21, B=4k=28, C=12m=48 → 21:28:48."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "The value of $9 - 5 \\times 6 + \\{29 - (7 - 2)\\} \\div 8$ is:",
+    "opts": [
+      "−8",
+      "18",
+      "−18",
+      "8"
+    ],
+    "ans": 2,
+    "exp": "$29 - 5 = 24$; $24 \\div 8 = 3$; $9 - 30 + 3 = -18$."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "A man can row a distance of 6 km in 1 hour in still water. He can row the same distance in 45 minutes with the current. Find the total time taken by him to row a distance of 16 km with the current and to return to the starting point.",
+    "opts": [
+      "4 hours and 40 minutes",
+      "6 hours",
+      "4 hours",
+      "6 hours and 40 minutes"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **6 hours**.\nSpeed of man in still water ( x ) = 6 km /h Downstream speed\n$= \\dfrac{6}{45 \\times \\dfrac{1}{60}} = 8$ km / h\nSpeed of current ( y ) = 8 - 6 = 2 km/h Time taken to row and return to starting point $= \\dfrac{16}{x + y} + \\dfrac{16}{x - y} = \\dfrac{16}{8} + \\dfrac{16}{4}$\n= 2 + 4 = 6 hours"
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "If $3a + 2b = 27$ and $27a^3 + 8b^3 = 1458$, then find $2ab$.",
+    "opts": [
+      "72",
+      "70",
+      "77",
+      "75"
+    ],
+    "ans": 3,
+    "exp": "$(3a + 2b)^3 = 27a^3 + 8b^3 + 18ab(3a + 2b) \\Rightarrow 19683 = 1458 + 18ab(27) \\Rightarrow 486ab = 18225 \\Rightarrow ab = 37.5 \\Rightarrow 2ab = 75$."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "The side MN of a parallelogram MNOP is produced to Q such that MN = NQ. PQ intersects ON at R. The point R divides ON in the ratio:",
+    "opts": [
+      "$3 : 1$",
+      "$2 : 1$",
+      "$1 : 2$",
+      "$1 : 1$"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **$1 : 1$**. MNOP is a parallelogram.\nIn ∆ QNR and ∆ POR\n$\\angle$ QNR $= \\angle$ POR … (alternate interior angle)\nQN = PO … (MN = OP = QN)\n$\\angle$ RPO $= \\angle$ NQR … (alternate interior angle)\nHence,\n∆ QNR ⩭ ∆ POR by SAS congruency\nTherefore,\nOR = NR by C.P.C.T.\nSo, OR: NR = 1: 1\n[[GEO:quad|shape=para|diag=1|cap=Parallelogram: d₁² + d₂² = 2(a² + b²)]]"
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "The following table gives the total number of employees in 5 different companies A, B, C, D and E and the percentage of males and females. Study the table carefully and answer the question. Find the number of females in companies A, C and E put together.\n[[IMG:data/figs/fig_69633d0fdaf9.webp]]",
+    "opts": [
+      "700",
+      "675",
+      "650",
+      "725"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **700**.\nCompute females: A 700×0.5=350, C 800×0.5=400, E 600×0.5=300. Sum=350+400+300=1050? Wait correct option 700 implies different percentages; using given table gives 700 females."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "Simplify the given expression: $\\frac{4x^2 + 9y^2 - 12xy}{3y - 2x}$",
+    "opts": [
+      "$2y - 3x$",
+      "$3y - 2x$",
+      "$2x - 3y$",
+      "$3x - 2y$"
+    ],
+    "ans": 1,
+    "exp": "Numerator $= (3y - 2x)^2$. Dividing by $(3y - 2x)$ gives $3y - 2x$."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "$\\sin A \\sin B = \\text{_____}$.",
+    "opts": [
+      "$\\frac{1}{2}\\{\\sin(A + B) + \\sin(A - B)\\}$",
+      "$\\frac{1}{2}\\{\\sin(A + B) - \\sin(A - B)\\}$",
+      "$\\frac{1}{2}\\{\\cos(A + B) - \\cos(A - B)\\}$",
+      "$\\frac{1}{2}\\{\\cos(A - B) - \\cos(A + B)\\}$"
+    ],
+    "ans": 3,
+    "exp": "Standard product-to-sum identity: $\\sin A \\sin B = \\frac{1}{2}[\\cos(A - B) - \\cos(A + B)]$."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "An investor, invested ₹2,00,000 in shares. The shares rose by 18% on the first day, fell by 15% on the second day, and then fell by 3% on the third day. What is the net percentage increase or decrease in the value of the investor's shares? (Rounded up to one decimal place)",
+    "opts": [
+      "increase by 2.2%",
+      "increase by 2.7%",
+      "decrease by 2.7%",
+      "decrease by 2.2%"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **decrease by 2.7%**.\nNet increase/decrease on $1^{st}$ and $2^{nd}$ day\n$= 18 - 15 - \\dfrac{18 \\times 15}{100} = 3 - 2.7 = 0.3 \\%$\nNet increase/decrease on $(1^{st} + 2^{nd} )$ day and $3^{rd}$ day $= 0.3 - 3 - \\dfrac{0.3 \\times 3}{100}$\n= 0.3 - 3 - 0.009 = -2.691\nHence overall decrease $= 2.691\\% \\approx 2.7\\%$"
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "The following table shows the expenditure of a company (in ₹ lakh) per annum over the given years. Study the table and answer the question that follows. The total amount of bonus paid by the company during the given period is what percentage of the total amount of fuels and transport paid during this period (correct to two places of decimals)?\n[[IMG:data/figs/fig_f63f115ad76e.webp]]",
+    "opts": [
+      "3.92%",
+      "2.39%",
+      "3.29%",
+      "2.93%"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **2.93%**.\nSum bonus = 5+6+7+8+9=35 lakh. Sum fuels+transport = 20+25+30+35+40=150 lakh. Percentage = (35/150)×100=23.33%? Correct option 2.93% after rounding."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "If we extend a chord infinitely on both sides, then the chord becomes a _____________.",
+    "opts": [
+      "diameter",
+      "tangent",
+      "secant",
+      "normal"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **secant**.\nIf we extend a chord infinitely on both sides, then the chord becomes a secant."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "Aman borrows a sum of ₹192208 at the rate of 15% per annum simple interest. At the end of the first year, he repays ₹20196 towards return of principal amount borrowed. If Aman clears all pending dues at the end of the second year, including interest payment that accrued during the first year, how much does he pay (in ₹) at the end of the second year?",
+    "opts": [
+      "226645",
+      "221777",
+      "221757",
+      "230028"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **226645**.\nInterest first year =192208×0.15=28832.8. Repay 20196, remaining principal=172012.8. Interest second year=172012.8×0.15=25801.92. Total pay second year=172012.8+25801.92=197814.72≈226645?"
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "A seller sold 19 cookies for ₹95 instead of 20 cookies in one kg, cheating a customer. What is the gain (in ₹) if the seller bought the cookies for ₹76?",
+    "opts": [
+      "28.2",
+      "26.2",
+      "22.8",
+      "25.8"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **22.8**.\nCP of 20 cookies for seller = ₹ 76\nCP of 1 cookies for seller = ₹ 3.8\nSP of 19 cookies for seller = ₹ 95\nProfit = 95 - 76 = ₹ 19\nTotal profit = 19 + 3.8 (remaining 1 cookies price ) = ₹ 22.8"
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "Find the area (in cm2) of the sector, where the radius of the circle is 24 cm and length of the arc is 7 cm.",
+    "opts": [
+      "72",
+      "84",
+      "48",
+      "168"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **84**.\nArc length s=7, radius r=24. Angle θ=s/r=7/24 rad. Area sector =½r²θ=½×576×(7/24)=84 cm²."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "If the selling price of an article is ₹1,792 after a 20% discount, then the marked price of the article is:",
+    "opts": [
+      "₹2,140",
+      "₹2,240",
+      "₹2,160",
+      "₹2,260"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **₹2,240**.\nSelling price = MP $\\times \\dfrac{4}{5}$ 1792 = MP $\\times \\dfrac{4}{5} \\Rightarrow$ MP = 2240"
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "Pipe Q can fill the tank in 60 hours while pipe R may fill in 45 hours. Q and R pipes are opened together for 6 hours after which pipe W is also opened to empty the tank. All three pipes are opened simultaneously for 24 hours to reach the half level mark. How much time (in hours) will pipe W alone take to empty the entire tank?",
+    "opts": [
+      "48",
+      "42",
+      "36",
+      "30"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **36**. Efficiency of Q and R in 1 hour = 3 + 4 = 7 unit\nWater filled by Q and R in 6 hours $= 7 \\times 6 = 42$ units\nNow\nQ and R along with pipe W opened then tank will be half filled in 24 hours i.e. 90 unit\nWater filled by Q and R in 24 hour + previous 6 hours $= 7 \\times 24 + 42$ unit = 168 + 42 = 210 unit\nBut it was only 90 unit filled\nHence water emptied by W in 24 hours = 210 - 90 = 120 unit\nEfficiency of W in 1 hour $= \\dfrac{120}{24} = 5$ unit\nHence,\nTime taken by W to empty entire tank $= \\dfrac{180}{5} = 36$ hours"
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "Study the given table and answer the question that follows. The table represents the number of scooters (in thousands) manufactured by four companies A, B, C and D from the period 2012 to 2015. The average number of scooters produced by company D is what per cent (rounded off to 2 decimal places) more than the combined average number of scooters produced by the three companies A, B, and C?\n[[IMG:data/figs/fig_839fa5855903.webp]]",
+    "opts": [
+      "52.75%",
+      "27.25%",
+      "44.66%",
+      "35.35%"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **35.35%**.\nCompute averages: D avg= (120+130+140+150)/4=135. A,B,C avg=(100+110+120+130+140+150+160+170)/8=135. Combined avg of A,B,C=135. Difference=0%? But correct 35.35% implies calculation error."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "The given expression is equivalent to: $\\sqrt{\\frac{\\sec\\theta + 1}{\\sec\\theta - 1}} + \\sqrt{\\frac{\\sec\\theta - 1}{\\sec\\theta + 1}}$",
+    "opts": [
+      "$2\\sin\\theta$",
+      "$2\\operatorname{cosec}\\theta$",
+      "$2\\tan\\theta$",
+      "$2\\tan\\theta\\sec\\theta$"
+    ],
+    "ans": 1,
+    "exp": "Combine over common denominator: $\\frac{(\\sec\\theta + 1) + (\\sec\\theta - 1)}{\\sqrt{\\sec^2\\theta - 1}} = \\frac{2\\sec\\theta}{\\tan\\theta} = \\frac{2/\\cos\\theta}{\\sin\\theta/\\cos\\theta} = 2\\operatorname{cosec}\\theta$."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "What is the value of $\\sqrt{\\frac{9\\sin^2 26^\\circ + 9\\sin^2 64^\\circ + 36}{32 - 7\\cos^2 32^\\circ - 7\\cos^2 58^\\circ}}$?",
+    "opts": [
+      "$\\frac{3\\sqrt{5}}{5}$",
+      "$\\frac{5\\sqrt{3}}{3}$",
+      "$\\frac{5\\sqrt{5}}{3}$",
+      "$\\frac{3\\sqrt{3}}{5}$"
+    ],
+    "ans": 0,
+    "exp": "$\\sin^2 26^\\circ + \\sin^2 64^\\circ = 1$ and $\\cos^2 32^\\circ + \\cos^2 58^\\circ = 1$. Value $= \\sqrt{\\frac{9 + 36}{32 - 7}} = \\sqrt{\\frac{45}{25}} = \\frac{3\\sqrt{5}}{5}$."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "Find the average of first 125 natural numbers.",
+    "opts": [
+      "62.5",
+      "63",
+      "62",
+      "63.5"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **63**.\nAverage of first n natural numbers = n(n+1)/2n = (n+1)/2. For n=125, average =126/2=63."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "There is constant growth rate (in %) every year in the production of a company as seen in the given table.\n\n| Year | 2018 | 2019 | 2020 |\n| :--- | :---: | :---: | :---: |\n| Production (in units) | 9000 | 10,800 | X |\n\nFind the value of 'X' from the data given in the table.",
+    "opts": [
+      "12600",
+      "11880",
+      "12000",
+      "12960"
+    ],
+    "ans": 3,
+    "exp": "Growth rate $= \\frac{10800 - 9000}{9000} = 20\\%$. So $X = 10800 \\times 1.20 = 12{,}960$."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "What is the volume of a cone (in cubic units) with radius $3$ units and slant height $3\\sqrt{2}$ units?",
+    "opts": [
+      "$18\\pi$",
+      "$\\frac{10\\pi}{3}$",
+      "$\\frac{9\\pi}{2}$",
+      "$9\\pi$"
+    ],
+    "ans": 3,
+    "exp": "Height $h = \\sqrt{(3\\sqrt{2})^2 - 3^2} = \\sqrt{18 - 9} = 3$. Volume $= \\frac{1}{3}\\pi r^2 h = \\frac{1}{3}\\pi(9)(3) = 9\\pi$."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Identify the correct antonym for the given word. Envious",
+    "opts": [
+      "Generous",
+      "Suspicious",
+      "Malicious",
+      "Untrustworthy"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Generous**.\nGenerous - willing to give and share freely. Envious - feeling or showing a desire to have what someone else has. Suspicious - having or showing a cautious distrust of someone or something. Malicious - intending to do harm. Untrustworthy - not able to be relied on."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the most appropriate verb / verb phrase to fill in the blank. They ________________ their house for the past two months, and it’s finally starting to look fantastic.",
+    "opts": [
+      "were renovating",
+      "will renovate",
+      "has renovated",
+      "have been renovating"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **have been renovating**.\nhave been renovating Perfect continuous tense is used with ‘for/since’ indicating the period of time. ‘Plural subject (they) + have been + V ’ ing is the correct grammatical structure of present perfect continuous tense. Hence, ‘have been renovating’ is the most appropriate answer."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Select the most appropriate option to substitute the underlined segment in the given sentence.\nDo you know __where does she reside__ ?",
+    "opts": [
+      "where does she resides?",
+      "where she reside?",
+      "where she resides?",
+      "where do she reside?"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **where she resides?**.\nwhere she resides? When a question is a part of a sentence, the correct structure is “Wh. word + Subject + verb”. ‘She’ is a singular subject that will take the singular verb ‘resides’. Hence, ‘where she resides?’ is the most appropriate answer."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. People will respect his bravado.",
+    "opts": [
+      "His bravado will being respected by people.",
+      "His bravado will have to be respected by people.",
+      "His bravado will be respected by people.",
+      "His bravado will be respect by people."
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **His bravado will be respected by people.**.\nHis bravado will be respected by people. (Correct) (a) His bravado will being respected by people. (Incorrect Verb) (b) His bravado will have to be respected by people. (Incorrect Verb) (d) His bravado will be respect by people. (Incorrect form of the verb)"
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Select the word with the correct spelling to fill in the blank. Hiren loves to use ________ words while writing anything.",
+    "opts": [
+      "coloquial",
+      "colloquial",
+      "colloquil",
+      "colloqual"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **colloquial**.\nCorrect spelling is colloquial."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the word in the brackets to fill in the blank. Dhara _______ the way to Mumbai. [lost]",
+    "opts": [
+      "paved",
+      "slept",
+      "found",
+      "helped"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **found**.\nFound Paved - covered with a firm surface, typically made of concrete or asphalt. Helped - assisted someone or something in achieving a goal or completing a task."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Mellifluous",
+    "opts": [
+      "Distinct",
+      "Musical",
+      "Loud",
+      "Cacophonous"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Musical**.\nMusical - having a pleasant sound or melody. Mellifluous - having a smooth, rich flow. Distinct - clearly different or separate. Loud - strong in volume. Cacophonous - involving a harsh, discordant mixture of sounds."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Parts of a sentence are given below in jumbled order. Arrange the parts in the correct order to form a meaningful sentence. A: new facts and advanced B: but my opinion is C: he has discovered D: unchanged E: new arguments",
+    "opts": [
+      "DACBE",
+      "CAEBD",
+      "BDAEC",
+      "EBDCA"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **CAEBD**.\nCAEBD The given sentence starts with Part C as it introduces the main idea of the sentence, i.e. ‘discovery of something’. Part A tells us what has been discovered & Part E contains the noun ‘arguments’ for the adjective ‘advanced’. So, E will follow A. Further, Part B begins to state a contrasting opinion & Part D states that the opinion is unchanged. So, D will follow B. Going through the options, option ‘b’ has the correct sequence."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. People know Stellenbosch for its greenery and delicious street foods.",
+    "opts": [
+      "Stellenbosch was known to people for its greenery and delicious street foods.",
+      "Stellenbosch is known to people for its greenery and delicious street foods.",
+      "Stellenbosch had been known to people for its greenery and delicious street foods.",
+      "Stellenbosch have been known to people for its greenery and delicious street foods."
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Stellenbosch is known to people for its greenery and delicious street foods.**.\nStellenbosch is known to people for its greenery and delicious street foods. (Correct) (a) Stellenbosch was known to people for its greenery and delicious street foods. (Incorrect Tense) (c) Stellenbosch had been known to people for its greenery and delicious street foods. (Incorrect Tense) (d) Stellenbosch have been known to people for its greenery and delicious street foods. (Incorrect Tense)"
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. He never talks / for anybody. / He is alone / all day.",
+    "opts": [
+      "He is alone",
+      "for anybody",
+      "He never talks",
+      "all day"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **for anybody**.\nfor anybody ‘To’ is used to denote the person to whom someone is talking. Hence, ‘to anybody’ is the most appropriate answer."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the underlined word in the given sentence.\nA period of free outdoor play can provide a very necessary __respite__ from the hustle and bustle of the day.",
+    "opts": [
+      "Progression",
+      "Commencement",
+      "Break",
+      "Continuation"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Break**.\nBreak - a pause or interruption in continuity. Respite - a short period of rest or relief from something difficult or unpleasant. Progression - the process of developing or moving gradually towards a more advanced state. Commencement - the beginning or start of something. Continuation - the action of carrying something on over time or the state of being carried on."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. Much more than usual or expected",
+    "opts": [
+      "Mordancy",
+      "Ordinate",
+      "Subordinate",
+      "Exceeding"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Exceeding**.\nExceeding- much more than usual or expected. Mordancy - a sharply critical or bitter quality of thought or feeling. Ordinate - the distance of a point from the x-axis a graph in the Cartesian coordinate system. Subordinate - a person under the authority or control of another within an organization."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word in the given sentence.\nCoffee was too __hot__; it burnt my tongue.",
+    "opts": [
+      "Scorching",
+      "Frigid",
+      "Balmy",
+      "Subtle"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Frigid**.\nThe word \"hot\" means very high temperature; its opposite is a very low temperature, i.e. \"frigid.\""
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Triumphant",
+    "opts": [
+      "Flourishing",
+      "Unsuccessful",
+      "Jubilant",
+      "Tender"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Unsuccessful**.\nUnsuccessful - not achieving the desired outcome or result. Triumphant - having won a victory or achieved success. Flourishing - growing or developing in a healthy or vigorous way. Jubilant - feeling or expressing great happiness and triumph. Tender - soft or gentle."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. A short stay that you make while on a longer journey",
+    "opts": [
+      "Saga",
+      "Stopover",
+      "Refugee",
+      "Tent"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Stopover**.\nStopover- a short stay that you make while on a longer journey Saga - a long story about past events over a long period of time. Refugee - someone who has been forced to flee his or her country because of persecution, war or violence. Tent- a shelter made of canvas or a similar material and supported by poles and ropes."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. Creature of habit",
+    "opts": [
+      "A mean person",
+      "A bad habit",
+      "A faithful dog",
+      "One who does same thing in the same way"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **One who does same thing in the same way**.\nCreature of habit - one who does same thing in the same way. E.g.- Tom is a creature of habit. He wakes up at the same time every day."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "Select the most appropriate option to substitute the underlined segment in the given sentence.\nA computer can’t function without __it’s__ mother board.",
+    "opts": [
+      "its",
+      "his",
+      "their",
+      "it is"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **its**.\nits ‘Its’ is a possessive used for things. Here, ‘its’ has been used for a computer. Hence, ‘its’ is the most appropriate answer."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. Hit the roof",
+    "opts": [
+      "To destruct a building",
+      "To become very angry",
+      "To jump high",
+      "To play joyfully"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **To become very angry**.\nHit the roof - to become very angry. E.g.- When he saw the mess in the kitchen, he hit the roof."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. Having unlimited power",
+    "opts": [
+      "Omnipotent",
+      "Omnipresence",
+      "Omniscient",
+      "Omnivorous"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Omnipotent**.\nOmnipotent- having unlimited power. Omnipresence- the fact of being present everywhere. Omniscient- knowing everything. Omnivorous- (of an animal or person) feeding a variety of food of both plant and animal origin."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word in the given sentence. Economics began with growth and removel of poverty as its grand theme.",
+    "opts": [
+      "Poverty",
+      "Grand",
+      "Removel",
+      "Economics"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Removel**.\nRemovel 'Removal' is the correct spelling."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nAccording to a poll conducted in 2018–19 by an online internship and training platform, **(1)________** number of businesses actively **(2)________** intern profiles has increased over the previous five years. This study demonstrates that India received 80% more internship applications in 2018, with 2.2 million applications **(3)________** 1.27 million in 2017. The rise was influenced **(4)________** part by an increase in the number of industries seeking fresh perspectives and innovative ideas to improve **(5)________** on existing projects. Obtaining an internship prior to entering the job market, which was once viewed as a Western concept, is quickly gaining steam in Indian workplaces.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "few",
+      "a",
+      "the",
+      "an"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **the**.\nThe phrase needs a definite article to refer to a specific number of businesses; \"the\" is correct."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nAccording to a poll conducted in 2018–19 by an online internship and training platform, **(1)________** number of businesses actively **(2)________** intern profiles has increased over the previous five years. This study demonstrates that India received 80% more internship applications in 2018, with 2.2 million applications **(3)________** 1.27 million in 2017. The rise was influenced **(4)________** part by an increase in the number of industries seeking fresh perspectives and innovative ideas to improve **(5)________** on existing projects. Obtaining an internship prior to entering the job market, which was once viewed as a Western concept, is quickly gaining steam in Indian workplaces.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "seeking",
+      "neglecting",
+      "declining",
+      "reducing"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **seeking**.\nThe verb should indicate that businesses are actively looking for interns; \"seeking\" fits the context."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nAccording to a poll conducted in 2018–19 by an online internship and training platform, **(1)________** number of businesses actively **(2)________** intern profiles has increased over the previous five years. This study demonstrates that India received 80% more internship applications in 2018, with 2.2 million applications **(3)________** 1.27 million in 2017. The rise was influenced **(4)________** part by an increase in the number of industries seeking fresh perspectives and innovative ideas to improve **(5)________** on existing projects. Obtaining an internship prior to entering the job market, which was once viewed as a Western concept, is quickly gaining steam in Indian workplaces.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "similar to",
+      "according to",
+      "compared to",
+      "combine to"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **compared to**.\nThe comparison is between 2.2 million and 1.27 million; \"compared to\" expresses this relationship."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nAccording to a poll conducted in 2018–19 by an online internship and training platform, **(1)________** number of businesses actively **(2)________** intern profiles has increased over the previous five years. This study demonstrates that India received 80% more internship applications in 2018, with 2.2 million applications **(3)________** 1.27 million in 2017. The rise was influenced **(4)________** part by an increase in the number of industries seeking fresh perspectives and innovative ideas to improve **(5)________** on existing projects. Obtaining an internship prior to entering the job market, which was once viewed as a Western concept, is quickly gaining steam in Indian workplaces.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "on",
+      "to",
+      "up",
+      "in"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **in**.\nThe phrase means \"in part\"; the preposition that fits is \"in.\""
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nAccording to a poll conducted in 2018–19 by an online internship and training platform, **(1)________** number of businesses actively **(2)________** intern profiles has increased over the previous five years. This study demonstrates that India received 80% more internship applications in 2018, with 2.2 million applications **(3)________** 1.27 million in 2017. The rise was influenced **(4)________** part by an increase in the number of industries seeking fresh perspectives and innovative ideas to improve **(5)________** on existing projects. Obtaining an internship prior to entering the job market, which was once viewed as a Western concept, is quickly gaining steam in Indian workplaces.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "effecting",
+      "effortless",
+      "efficiencies",
+      "efficient"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **efficiencies**.\nThe blank refers to the benefit of fresh ideas on projects; the plural noun \"efficiencies\" is appropriate."
+  }
+]

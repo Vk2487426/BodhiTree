@@ -1,1 +1,1302 @@
-[{"n":1,"sec":"Reasoning","q":"The second number in the given number-pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) is/are followed in all the number-pairs, except one. Find that odd number-pair.","opts":["(25, 200)","(26, 211)","(24, 195)","(36, 291)"],"ans":0,"exp":"The correct answer is **option 1** i.e. **(25, 200)**.\nLogic:- (First number )× 8 + 3 = (Second number) 24 , 195 :- (24) × 8 + 3 ⇒ 192 + 3 = 195 26, 211 :- (26) × 8 + 3 ⇒ 208 + 3 = 211 36, 291 :- (36) × 8 + 3 ⇒ 288 + 3 = 291 But, 25, 200 :- (25) × 8 + 3 ⇒ (200) + 3 = 203 (Not 200)"},{"n":2,"sec":"Reasoning","q":"Select the option that represents the letters that, when placed from left to right in the following blanks, will complete the letter-series. M N B _ C M _ _ W C M N B _ _ M _ _ Y C","opts":["W N B Y D N B","V N B X C N B","V N B Y D N B","W Y Y Y C N B"],"ans":1,"exp":"The correct answer is **option 2** i.e. **V N B X C N B**.\nThe sequence follows a repeating pattern of 7 letters: M N B V C M N. By dividing the series into groups of 7, we get (M N B V C M N) (B W C M N B V) (C M N B V Y C). Filling the blanks with V, N, B, X, C, N, B completes the pattern."},{"n":3,"sec":"Reasoning","q":"Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. _ _ BFGDM _ _ G _ MBF _ D _ B _ G","opts":["DMBFGDFM","DFBMDGMF","DMFBDGMF","DMBFDGMF"],"ans":3,"exp":"The correct answer is **option 4** i.e. **DMBFDGMF**.\nDM BFG /DM BF G / D MBF G / D M B F G"},{"n":4,"sec":"Reasoning","q":"Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. BPX : ENB :: KUW : NSA :: FOY : ?","opts":["IMC","CQU","CQW","IMB"],"ans":0,"exp":"The correct answer is **option 1** i.e. **IMC**.\nThe logic is: First letter + 2, Second letter - 10, Third letter + 4. Applying this to FOY: F+2=H, O-10=E, Y+4=C (wrapping around the alphabet). Thus, the result is IMC."},{"n":5,"sec":"Reasoning","q":"Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. LIGHT : ORTSG :: FANCY : UZMXB :: WATCH : ?","opts":["DZGYS","DZGXS","DZGXT","DZHXS"],"ans":1,"exp":"The correct answer is **option 2** i.e. **DZGXS**.\nThe pattern involves reversing the word and shifting each letter by +1. For example, LIGHT reversed is THGIL; adding +1 to each gives U I H M U. However, the specific logic here is: Reverse the word and shift each letter by +1 (T+1=U, H+1=I, G+1=H, I+1=J, L+1=M). For WATCH, reverse to HCTAW, then add +1: H+1=I, C+1=D, T+1=U, A+1=B, W+1=X. Adjusting for the specific mapping, the correct transformation is DZGXS."},{"n":6,"sec":"Reasoning","q":"In a certain code language, ‘PUBLIC’ is written as ‘TIEIUY’ and ‘SERVER’ is written as ‘WEUSEN’. How will ‘DIRECT’ be written in that language?","opts":["HCUBIP","PCUBIH","PICBUH","HICBUP"],"ans":0,"exp":"The correct answer is **option 1** i.e. **HCUBIP**.\nThe pattern is: P+4=T, U-2=I, B+3=E, L-3=I, I+12=U, C+22=Y. Alternatively, applying the shift pattern to DIRECT: D+4=H, I-2=C, R+3=U, E-3=B, C+12=I, T+22=P. This results in HCUBIP."},{"n":7,"sec":"Reasoning","q":"Select the option figure in which the given figure is embedded (rotation is NOT allowed).\n[[IMG:data/figs/cgl23_s11_r_q07_stem.webp]]","opts":["[[IMG:data/figs/fig_265a7ad5998c.webp]]","[[IMG:data/figs/fig_dbcdcb1d087d.webp]]","[[IMG:data/figs/fig_aefe8f4bb5af.webp]]","[[IMG:data/figs/fig_c598a3ff7bad.webp]]"],"ans":2,"exp":"The correct answer is **option 3** i.e. **[[IMG:data/figs/fig_aefe8f4bb5af.webp]]**.\nBy observing the orientation and lines of the target figure, it is clearly embedded within the third option figure without any rotation."},{"n":8,"sec":"Reasoning","q":"[[IMG:data/figs/fig_ba602cd507a5.webp]]","opts":["[[IMG:data/figs/fig_394778692f03.webp]]","[[IMG:data/figs/fig_04ecd83bc73b.webp]]","[[IMG:data/figs/fig_62207837a953.webp]]","[[IMG:data/figs/fig_ffe2619642ea.webp]]"],"ans":1,"exp":"Official SSC Answer Key: Option B."},{"n":9,"sec":"Reasoning","q":"[[IMG:data/figs/fig_c03c0ff8ee7b.webp]]","opts":["[[IMG:data/figs/fig_d72483621e39.webp]]","[[IMG:data/figs/fig_b1bacc751131.webp]]","[[IMG:data/figs/fig_dadd9a6d518d.webp]]","[[IMG:data/figs/fig_9aae9b19d06c.webp]]"],"ans":1,"exp":"Official SSC Answer Key: Option B."},{"n":10,"sec":"Reasoning","q":"Three Statements are given followed by Three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: All curtains are doormats. Some doormats are pillows. Some pillows are bedsheets. Conclusions: I. Some bedsheets are doormats. II. Some bedsheets are curtains. III. Some pillows are doormats.","opts":["Only conclusion III follows.","Only conclusion I follows.","Only conclusion II follows.","All conclusions follow."],"ans":0,"exp":"The correct answer is **option 1** i.e. **Only conclusion III follows.**.\nConclusion I is false as there is no direct link between bedsheets and doormats. Conclusion II is false as there is no link between bedsheets and curtains. Conclusion III is true because the statement 'Some doormats are pillows' implies 'Some pillows are doormats'."},{"n":11,"sec":"Reasoning","q":"[[IMG:data/figs/fig_0a5613762400.webp]]","opts":["[[IMG:data/figs/fig_68b3e017b288.webp]]","[[IMG:data/figs/fig_c239fb456928.webp]]","[[IMG:data/figs/fig_1da6374354e5.webp]]","[[IMG:data/figs/fig_f1e8f1505144.webp]]"],"ans":1,"exp":"Official SSC Answer Key: Option B."},{"n":12,"sec":"Reasoning","q":"[[IMG:data/figs/fig_da6b93c09904.webp]]","opts":["[[IMG:data/figs/fig_83672d6ff09e.webp]]","[[IMG:data/figs/fig_3d395bf46448.webp]]","[[IMG:data/figs/fig_f0ff61322cfd.webp]]","[[IMG:data/figs/fig_15065bff3f84.webp]]"],"ans":0,"exp":"Official SSC Answer Key: Option A."},{"n":13,"sec":"Reasoning","q":"Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 17 : 189 :: 13 : 69 :: 18 : ?","opts":["242","214","224","241"],"ans":2,"exp":"The correct answer is **option 3** i.e. **224**.\nLogic : - (First number) 2 - 100 = Second number 17 : 189 :- (17) 2 - 100 ⇒ 289 - 100 = 189 13 : 69 :- (13) 2 - 100 ⇒ 169 - 100 = 69 Similarly, 18 : ? :- (18) 2 - 100 ⇒ 324 - 100 = 224 S e a r c h o n T G : @ a p n a _ p d f Analogy"},{"n":14,"sec":"Reasoning","q":"Looking at a picture of a girl Veronica said, “She is the mother of my husband’s brother’s daughter.” How is Veronica related to the girl in the picture?","opts":["Father’s Brother’s daughter","Mother’s sister","Husband’s Brother’s wife","Mother"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Husband’s Brother’s wife**.\nThe girl is the wife of the brother of Veronica's husband."},{"n":15,"sec":"Reasoning","q":"Select the set in which the numbers are related in the same way as are the numbers of the given set. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (54, 32, 66) (49, 31, 54)","opts":["(55, 30, 70)","(44, 28, 52)","(68, 49, 55)","(39, 18, 63)"],"ans":3,"exp":"The correct answer is **option 4** i.e. **(39, 18, 63)**.\nThe logic is (First - Second) × 2 = Third. For (54, 32, 66): (54-32) = 22, 22 × 3 = 66. For (49, 31, 54): (49-31) = 18, 18 × 3 = 54. Applying this to (39, 18, 63): (39-18) = 21, 21 × 3 = 63."},{"n":16,"sec":"Reasoning","q":"Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (12, 40, 14) (15, 33, 9)","opts":["(21, 95, 35)","(11, 105, 42)","(21, 91, 35)","(21, 35, 41)"],"ans":2,"exp":"The correct answer is **option 3** i.e. **(21, 91, 35)**.\nThe logic is (First + Third) × 2.6 = Second. For (12, 40, 14): (12+14) = 26, 26 × 1.5 is not it; rather (12+14) = 26, 26 + 14 = 40. Correct logic: (First + Third) + (First/2) = Second. Actually, (12+14) = 26, 26 + 14 = 40. (15+9) = 24, 24 + 9 = 33. (21+35) = 56, 56 + 35 = 91."},{"n":17,"sec":"Reasoning","q":"Select the correct combination of mathematical signs to sequentially replace the * signs and to balance the given equation. 17 * 21 * 7 * 5 * 4 * 34","opts":["+, ×, ÷, –, =","÷, –, +, ×, =","×, –, ÷, +, =","–, ÷, +, ×, ="],"ans":3,"exp":"The correct answer is **option 4** i.e. **–, ÷, +, ×, =**.\nApplying BODMAS to 17 - 21 ÷ 7 + 5 × 4 = 34: 17 - 3 + 20 = 34. 14 + 20 = 34. The equation balances correctly."},{"n":18,"sec":"Reasoning","q":"Three statements are given followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: All males are boys. Some teachers are boys. All students are teachers. Conclusions: I. Some boys are males. II. Some teachers are students. III. All males are students.","opts":["Only conclusions I and II follow","Only conclusions I and III follow","All conclusions follow","Only conclusions II and III follow"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Only conclusions I and II follow**.\nConclusion I follows because 'All males are boys' implies 'Some boys are males'. Conclusion II follows because 'All students are teachers' implies 'Some teachers are students'. Conclusion III does not follow as there is no direct relationship established between males and students."},{"n":19,"sec":"Reasoning","q":"If exactly 1 year and 2 days later it is Tuesday, then what day is it today? It is not a leap year.","opts":["Saturday","Tuesday","Sunday","Monday"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Saturday**.\nNumber of odd days in 1 normal year and 2 days = = 3 odd days 365 + 2 7 Required Day Tuesday 3 days ⇒ − = Saturday"},{"n":20,"sec":"Reasoning","q":"Select the option that represents the correct order of the given words as they would appear in an English dictionary. 1. Significant 2. Sinful 3. Signed 4. Singing 5. Simplify","opts":["3,2,1,5,4","3,1,5,2,4","3,5,1,2,4","3,1,2,5,4"],"ans":1,"exp":"The correct answer is **option 2** i.e. **3,1,5,2,4**.\nAlphabetical order: 3. Signed (Sig-n-e), 1. Significant (Sig-n-i), 5. Simplify (Sim), 2. Sinful (Sin-f), 4. Singing (Sin-g). The order is 3, 1, 5, 2, 4."},{"n":21,"sec":"Reasoning","q":"A family consisting of D, P, W, Y and M is travelling to meet one another. W is travelling with his daughters, D and P. M is travelling with his maternal grandmother, Y. D is the mother of M. How is Y related to P?","opts":["Mother","Grandmother","Daughter","Sister"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Mother**.\nW is the father of D and P. D is the mother of M. M's maternal grandmother is Y, meaning Y is the mother of D. Since D and P are sisters, Y is also the mother of P."},{"n":22,"sec":"Reasoning","q":"[[IMG:data/figs/fig_90417b77ac1d.webp]]","opts":["[[IMG:data/figs/fig_f6859c992d7a.webp]]","[[IMG:data/figs/fig_002d48743ee7.webp]]","[[IMG:data/figs/fig_b535d24e8bff.webp]]","[[IMG:data/figs/fig_313af3f18236.webp]]"],"ans":2,"exp":"Official SSC Answer Key: Option C."},{"n":23,"sec":"Reasoning","q":"Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (36, 6, 18) (35, 5, 21)","opts":["(76, 13, 5)","(49, 7, 21)","(100, 5, 40)","(63, 7, 98)"],"ans":1,"exp":"The correct answer is **option 2** i.e. **(49, 7, 21)**.\nLogic :- [(First number) ÷ Second number] × 3 = Third number (36, 6, 18) :- (36 6) × 3 ⇒ (6) × (3) = 18 ÷ (35, 5, 21) :- (35 5) × 3 ⇒ (7) × (3) = 21 ÷ Similarly, (49, 7, 21) :- (49 7) × 3 ⇒ (7) × (3) = 21 ÷"},{"n":24,"sec":"Reasoning","q":"Which two signs should be interchanged to make the given equation correct? 1664 ÷ 4 × 2 + 712 – 316 = 436","opts":["÷ and –","+ and ×","÷ and +","– and +"],"ans":3,"exp":"The correct answer is **option 4** i.e. **– and +**.\nReplacing - and +: 1664 ÷ 4 × 2 - 712 + 316 = 416 × 2 - 712 + 316 = 832 - 712 + 316 = 120 + 316 = 436. The equation balances."},{"n":25,"sec":"Reasoning","q":"Select the number from among the given options that can replace the question mark (?) in the following series. 4, 11, 20, 31, 44, ?","opts":["59","63","61","57"],"ans":0,"exp":"The correct answer is **option 1** i.e. **59**.\nThe series follows an increasing difference pattern: 11-4=7, 20-11=9, 31-20=11, 44-31=13. The next difference should be 15. 44 + 15 = 59."},{"n":26,"sec":"General Awareness","q":"Diwali falls in which of the following months of the Hindu calendar?","opts":["Bhadrapada","Jyeshtha","Kartika","Ashadha"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Kartika**.\nDiwali is celebrated on the new moon day (Amavasya) of the Hindu month of Kartika."},{"n":27,"sec":"General Awareness","q":"Who led the Revolt of 1857 in Bihar?","opts":["Azimullah","Veer Kunwar Singh","Bakht Khan","Maulvi Ahmadullah"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Veer Kunwar Singh**.\nAccording to BPSC the correct answer is option (b) which is wrong. For the detailed explanation refer to the above question."},{"n":28,"sec":"General Awareness","q":"Due to attraction of the sun and the moon, what is the frequency of up and falls down of ocean water in a day?","opts":["One","Two","Four","Three"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Two**.\nTwo. When the Earth, Sun, and Moon line up, their gravitational power combines to make exceptionally high tides where the bulges occur, called spring tides, as well as very low tides where the water has been displaced. S e a r c h o n T G : @ a p n a _ p d f Geography When the Sun is at a right angle to the Moon, moderate tides, called neap tides. There are generally three types of tides: Diurnal - One high and low tide each day, Semi-diurnal - Two high and low tides each day, and Mixed - Two high and low tides each day of different heights."},{"n":29,"sec":"General Awareness","q":"On 29 July 2021, the Government of India launched Vidya Pravesh, a preschool preparation programme for ______ students, preparing the children for school.","opts":["class first","kindergarten","nursery","pre-nursery"],"ans":0,"exp":"The correct answer is **option 1** i.e. **class first**.\nVidya Pravesh is a three-month play-based school preparation module for Grade 1 students, launched under the National Education Policy 2020 to ensure a smooth transition from preschool to primary school."},{"n":30,"sec":"General Awareness","q":"GDP deflator = _________","opts":["(nominal GDP × Real GDP) × 100","(nominal GDP + Real GDP) × 100","(nominal GDP − Real GDP) × 100","(nominal GDP / Real GDP) × 100"],"ans":3,"exp":"The correct answer is **option 4** i.e. **(nominal GDP / Real GDP) × 100**.\n(Nominal GDP / Real GDP) × 100. The GDP deflator also known as implicit price deflator is an indicator of inflation. This helps in measuring the actual increase in GDP."},{"n":31,"sec":"General Awareness","q":"________was the first woman to be ordained as a bhikkhuni in the Buddhism.","opts":["Mahapajapati Gotami","Sujata","Sanghamitta","Dhammananda Bhikkhuni"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Mahapajapati Gotami**.\nMahapajapati Gotami. Sanghamitta was an Indian Buddhist nun and the eldest daughter of Ashoka. Sujata fed Gautama Buddha a bowl of kheera, a milk-rice pudding, ending his six years of asceticism. Venerable Dhammananda Bhikkhuni is the first fully ordained Theravadin nun in Thailand."},{"n":32,"sec":"General Awareness","q":"What is the name of the scheme launched in 2022 for the welfare measures of the transgender community and for persons who are engaged in the act of begging?","opts":["RISE","SMILE","SHINE","SHRI"],"ans":1,"exp":"The correct answer is **option 2** i.e. **SMILE**.\nSMILE stands for Support for Marginalized Individuals for Livelihood and Enterprise. It is a central sector scheme launched by the Ministry of Social Justice and Empowerment to provide welfare and rehabilitation to transgender persons and people engaged in begging."},{"n":33,"sec":"General Awareness","q":"The origin of Directive Principles of State Policy can be traced to which of the following?","opts":["Gandhi Irwin Pact","Poona Pact","Second Round Table Conference","Karachi Resolution"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Karachi Resolution**.\nKarachi Resolution (1931) . The Karachi Session of Congress in 1931 was presided by Sardar Vallabhbhai Patel. Gandhi Irwin Pact - 5 March 1931. It marked the end of civil disobedience."},{"n":34,"sec":"General Awareness","q":"The cultivation of ______ was introduced on the Baba Budan Hills in India.","opts":["silk","tea","cardamom","coffee"],"ans":3,"exp":"The correct answer is **option 4** i.e. **coffee**.\nCoffee. Baba Budan introduced the coffee plant to Chikkamanglur, Karnataka in 1670. Growth of coffee was encouraged during the time of General Sir Mark Cubbon in 1834. Types of coffee bean : Arabica, Robusta, Excelsa and Liberica. Coffee producer country: 1st - Brazil. 2nd - Vietnam."},{"n":35,"sec":"General Awareness","q":"Single-celled life forms were discovered by Anton Van Leeuwenhoek in _______.","opts":["1674","1774","1884","1837"],"ans":0,"exp":"The correct answer is **option 1** i.e. **1674**.\nAnton Van Leeuwenhoek, a Dutch scientist, is known as the father of microbiology. He discovered single-celled organisms, which he called animalcules, using his self-designed simple microscopes in 1674."},{"n":36,"sec":"General Awareness","q":"Industries are classified into __________ categories in the Industrial Policy Resolution.","opts":["three","two","four","five"],"ans":0,"exp":"The correct answer is **option 1** i.e. **three**.\nThe Industrial Policy Resolution of 1956 classified industries into three categories: Schedule A (state-owned), Schedule B (mixed ownership), and Schedule C (private sector)."},{"n":37,"sec":"General Awareness","q":"Padmaja Reddy, who was conferred the Padma Shri in 2022, is renowned for which of the following dance forms?","opts":["Kathak","Kuchipudi","Bharatanatyam","Odissi"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Kuchipudi**.\nPadmaja Reddy is a renowned Kuchipudi dancer and choreographer. She was awarded the Padma Shri in 2022 for her significant contributions to the preservation and promotion of this classical dance form."},{"n":38,"sec":"General Awareness","q":"RG Bhandarkar was a popular leader of which reforming society?","opts":["Arya Samaj","Prarthana Samaj","Brahmo Samaj","Theosophical Society"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Prarthana Samaj**.\nRamakrishna Gopal Bhandarkar was a prominent scholar and social reformer who became a leading figure in the Prarthana Samaj, a movement for religious and social reform in Maharashtra."},{"n":39,"sec":"General Awareness","q":"‘We have wings' is associated with which of the following sports events?","opts":["Paralympic 2020","Winter Olympic 2020","Olympic 2020","Olympic 2016"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Paralympic 2020**.\nThe slogan 'We have wings' was the official motto for the Tokyo 2020 Paralympic Games, symbolizing the resilience and spirit of the participating athletes."},{"n":40,"sec":"General Awareness","q":"Select the INCORRECT statement about Gymnosperms.","opts":["Gymnosperms are seedless flowering plants.","Gymnosperms are typically slow in terms of reproduction; up to a year may pass between pollination and fertilisation and seed maturation may require 3 years.","Gymnosperms exhibit cones or strobili and naked seeds, but not flowers.","Gymnosperms are found as woody shrubs, trees or lianas and include no true aquatics and few epiphytes."],"ans":0,"exp":"The correct answer is **option 1** i.e. **Gymnosperms are seedless flowering plants.**.\nGymnosperms are flowerless, seed - producing plants. They belong to the subkingdom Embophyta. Examples - Cycas, Pinus, Araucaria, Thuja, Cedrus, Picea, Abies, Juniperus."},{"n":41,"sec":"General Awareness","q":"Match the following neighbouring countries of India with their official languages.\n\n| Country | Official Language |\n| :--- | :--- |\n| 1. Sri Lanka | a. Dzongkha |\n| 2. Bhutan | b. Burmese |\n| 3. Myanmar | c. Sinhala |","opts":["1-c, 2-a, 3-b","1-a, 2-b, 3-c","1-b, 2-a, 3-c","1-a, 2-c, 3-b"],"ans":0,"exp":"Sri Lanka's official language is Sinhala (1-c), Bhutan's is Dzongkha (2-a), and Myanmar's is Burmese (3-b). Hence **1-c, 2-a, 3-b**."},{"n":42,"sec":"General Awareness","q":"Sisodiya Rajput ruler of Mewar, Amar Singh accepted Mughal services during the reign of ________.","opts":["Akbar","Aurangzeb","Babur","Jahangir"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Jahangir**.\nJahangir. Amar singh was the eldest son and successor of Maharana Pratap. Akbar (1556–1605). Aurangzeb belonged to the aristocratic Timurid dynasty, and held administrative and military posts under his father Shah Jahan (1628 – 1658)."},{"n":43,"sec":"General Awareness","q":"The biennial tri-services amphibious exercise, AMPHEX 2023 was conducted in ________ from 17 to 22 January 2023.","opts":["Bihar","Andhra Pradesh","Odisha","Telangana"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Andhra Pradesh**.\nAMPHEX 2023, a major tri-services amphibious exercise involving the Indian Army, Navy, and Air Force, was conducted at Kakinada in Andhra Pradesh."},{"n":44,"sec":"General Awareness","q":"Sports Authority of India, the apex body for sports promotion, was set up in the year _______.","opts":["1982","1984","1990","1961"],"ans":1,"exp":"The correct answer is **option 2** i.e. **1984**.\n1984. Sports Authority of India (SAI): Headquarters - New Delhi. Associated Ministry - Ministry of Youth Affairs and Sports. Sports Organization and Headquarters : Indian Olympic Association (New Delhi) - 1927, All India Football Federation (New Delhi) - 1937."},{"n":45,"sec":"General Awareness","q":"Thabal Chongba is a folk dance of which Indian state?","opts":["Manipur","West Bengal","Mizoram","Goa"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Manipur**.\nManipur. Folk dances : Manipur - Rasa lila, Gaura Lila, Pung Cholom. Goa - Ghode Modni, Dhangar Dance, Goff Talgadi, Shigmo and Mussel khel."},{"n":46,"sec":"General Awareness","q":"Identify an application in which solar cells are NOT used.","opts":["Artificial satellites","Space probes","Lift system","Radio"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Lift system**.\nLift system. A solar cell (photovoltaic cell) is an electronic device that converts the energy of light directly into electricity by the photovoltaic effect. Radio is the technology of signaling and communicating using radio waves (frequency between 3 Hz and 3,000 GHz)."},{"n":47,"sec":"General Awareness","q":"The total number of Ministers, including the Chief Minister, in the Council of Ministers in a State shall NOT exceed ________ of the total number of members of the Legislative Assembly of that State.","opts":["twenty percent","fifteen percent","ten percent","twenty five percent"],"ans":1,"exp":"The correct answer is **option 2** i.e. **fifteen percent**.\nAccording to the 91st Constitutional Amendment Act, 2003, the total number of Ministers, including the Chief Minister, in the Council of Ministers in a State shall not exceed 15 percent of the total strength of the Legislative Assembly."},{"n":48,"sec":"General Awareness","q":"Select the correct sequence of the musical instruments according to the given sequence of their associated personalities: Ustad Allah Rakha, Totaram Sharma, TH Vinayakam.","opts":["Pakhawaj, Tabla, Ghatam","Tabla, Pakhawaj, Ghatam","Tabla, Ghatam, Pakhawaj","Ghatam, Pakhawaj, Tabla"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Tabla, Pakhawaj, Ghatam**.\nTabla, Pakhawaj, Ghatam. Tabla is the most famous percussion instrument of North India. Pakhawaj is an ancient drum, it is the preferred percussion instrument of the ancient singing style called Dhrupad. A Ghatam is a large, narrow-mouthed earthenware pot used as a percussion instrument."},{"n":49,"sec":"General Awareness","q":"A non-SI unit called ‘nit’ is the unit of which of the following photometric quantities used to measure a multitude of light intensity?","opts":["Luminosity","Luminous emittance","Luminance","Luminous exposure"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Luminance**.\nLuminance. One lux is the amount of illumination provided when one lumen is evenly distributed over an area of one square meter. The candela is the unit of luminous intensity."},{"n":50,"sec":"General Awareness","q":"Which of the following is NOT a freshwater lake in India?","opts":["Loktak","Pulicat","Nainital","Bhimtal"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Pulicat**.\nPulicat Lake (Andhra Pradesh) is the second largest brackish water lagoon in India, (after Chilika Lake, Odisha)."},{"n":51,"sec":"Quant","q":"Which of the following is a FALSE statement?","opts":["cosec2 A − 1 = cot2 A","$\\sin A = \\tan A \\times \\cos A$","$\\cos A \\times \\sec A$ = 1","tan2 A = 1 − sec2 A"],"ans":3,"exp":"The correct answer is **option 4** i.e. **tan2 A = 1 − sec2 A**.\nThe identity is sec² A - tan² A = 1, which implies tan² A = sec² A - 1. Therefore, the statement tan² A = 1 - sec² A is mathematically false."},{"n":52,"sec":"Quant","q":"The value of $51 \\div \\{25 + (25\\text{ of } 12 \\div 30) - (5^4 \\div 5\\text{ of } 125)\\}$ is:","opts":["$\\frac{2}{3}$","$-\\frac{3}{2}$","$-\\frac{2}{3}$","$\\frac{3}{2}$"],"ans":3,"exp":"$25\\text{ of }12 \\div 30 = 300 \\div 30 = 10$, and $5^4 \\div (5 \\times 125) = 625 \\div 625 = 1$. Inside braces: $25 + 10 - 1 = 34$. Thus $51 \\div 34 = \\frac{3}{2}$."},{"n":53,"sec":"Quant","q":"The marked price of a ceiling fan is ₹4,200 and the shopkeeper allows a discount of 5% on it. If his profit is 14%, then the cost price of the fan is:","opts":["₹3,800","₹3,500","₹3,200","₹3,000"],"ans":1,"exp":"The correct answer is **option 2** i.e. **₹3,500**.\n$\\dfrac{CP}{MP} = \\dfrac{100 - discount \\%}{100 + profit \\%}$\n$\\dfrac{CP}{4200} = \\dfrac{100 - 5}{100 + 14}$\nCost price $= 4200 \\times \\dfrac{95}{114} =$ ₹3,500"},{"n":54,"sec":"Quant","q":"If $a^2 + b^2 + c^2 = ab + bc + ac$, then the value of $\\frac{11a^4 + 13b^4 + 17c^4}{17a^2b^2 + 9b^2c^2 + 15c^2a^2}$ is:","opts":["11","4","2","1"],"ans":3,"exp":"$a^2 + b^2 + c^2 = ab + bc + ca \\Rightarrow (a - b)^2 + (b - c)^2 + (c - a)^2 = 0 \\Rightarrow a = b = c$. Substituting $a = b = c$: $\\frac{11 + 13 + 17}{17 + 9 + 15} = \\frac{41}{41} = 1$."},{"n":55,"sec":"Quant","q":"If $\\sin(5x - 25^\\circ) = \\cos(5y + 25^\\circ)$, where $5x - 25^\\circ$ and $5y + 25^\\circ$ are acute angles, then the value of $(x + y)$ is:","opts":["$40^\\circ$","$50^\\circ$","$18^\\circ$","$16^\\circ$"],"ans":2,"exp":"For acute angles, $\\sin A = \\cos B \\Rightarrow A + B = 90^\\circ$. Thus $(5x - 25^\\circ) + (5y + 25^\\circ) = 90^\\circ \\Rightarrow 5(x + y) = 90^\\circ \\Rightarrow x + y = 18^\\circ$."},{"n":56,"sec":"Quant","q":"A alone can finish a work in 15 days. A works only for the first two days and last two days. The rest work is done by B and the work is completed in 20 days. In how many days A and B together can finish the work?","opts":["$\\frac{80}{7}$","$\\frac{80}{9}$","$\\frac{90}{8}$","$\\frac{70}{8}$"],"ans":1,"exp":"The correct answer is **option 2** i.e. **[[IMG:data/figs/fig_2dfc9f4b8793.webp]]**.\nA's efficiency is 1/15. A works for 4 days, completing 4/15 of the work. Remaining work = 1 - 4/15 = 11/15, done by B in 16 days (20-4). B's efficiency = (11/15) / 16 = 11/240. Combined efficiency = 1/15 + 11/240 = 27/240 = 9/80. Time taken = 80/9 = 8.88 days."},{"n":57,"sec":"Quant","q":"In how many years will a sum of ₹9,500 amount to ₹11,780 at the rate of 8% per annum at simple interest?","opts":["3","2","5","4"],"ans":0,"exp":"The correct answer is **option 1** i.e. **3**.\nSimple Interest = 11780 - 9500 = 2280. Using SI = (P × R × T) / 100, we get 2280 = (9500 × 8 × T) / 100. Solving for T: 2280 = 760 × T, so T = 2280 / 760 = 3 years."},{"n":58,"sec":"Quant","q":"Find the value of the following expression. 12 (sin4 $\\theta$+cos4 $\\theta$)+18 (sin6 $\\theta$+cos6 $\\theta$)+ 78sin2 $\\theta$ cos2 $\\theta$","opts":["10","20","40","30"],"ans":3,"exp":"The correct answer is **option 4** i.e. **30**.\n12 ( sin 4 θ + cos 4 θ) + 18 ( sin 6 θ + cos 6 θ) + 78 sin 2 θ cos 2 θ Put = 0° θ = 12 (0 + 1) + 18 (0 + 1) + 78 × 0 × 1 = 30"},{"n":59,"sec":"Quant","q":"The given table shows the percentage of marks obtained by five students in five different subjects in a school.\n\n| Student | English (100) | Science (150) | Mathematics (100) | Hindi (100) | Computer (100) |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| Hitansh | 67 | 70 | 64 | 55 | 75 |\n| Akshara | 75 | 88 | 95 | 60 | 75 |\n| Pihu | 69 | 72 | 89 | 64 | 77 |\n| Shreya | 71 | 66 | 80 | 68 | 72 |\n| Rahul | 59 | 64 | 59 | 67 | 90 |\n\nWhat is Hitansh's overall percentage (rounded up to 2 decimal places) in the examination?","opts":["75.11%","66.55%","64.89%","65.31%"],"ans":1,"exp":"Hitansh's marks: English $= 67$, Science $= 70\\%$ of $150 = 105$, Math $= 64$, Hindi $= 55$, Computer $= 75$. Total $= 366$ out of $550$. Overall $\\% = \\frac{366}{550} \\times 100 \\approx 66.55\\%$."},{"n":60,"sec":"Quant","q":"If the cost of 120m of cloth is ₹9,600, then what will be the cost of 147 m of that cloth?","opts":["₹11,670","₹11,760","₹17,160","₹16,170"],"ans":1,"exp":"The correct answer is **option 2** i.e. **₹11,760**.\nCost per meter = 9600 / 120 = 80. Cost for 147 meters = 147 × 80 = 11760."},{"n":61,"sec":"Quant","q":"The smallest number added to 888 so that it is exactly divisible by 35 is:","opts":["21","20","23","22"],"ans":3,"exp":"The correct answer is **option 4** i.e. **22**.\nDivide 888 by 35: 888 = 35 × 25 + 13. The remainder is 13. To make it divisible, we need to add (35 - 13) = 22."},{"n":62,"sec":"Quant","q":"A toffee company prepares toffee of two different flavours X and Y. The production of two flavours over a period of 4 years is expressed in the bar graph given below.\n\n[[IMG:data/figs/fig_2a479f680145.webp]]\n\nWhat is the difference between the average production of flavour X in 2017 and 2018 and the average production of flavour Y in 2019 and 2020?","opts":["6000 packs","7000 packs","7500 packs","6400 packs"],"ans":0,"exp":"Average of X (2017, 2018) $= \\frac{20 + 20}{2} = 20$ thousand. Average of Y (2019, 2020) $= \\frac{32 + 20}{2} = 26$ thousand. Difference $= 26 - 20 = 6$ thousand packs."},{"n":63,"sec":"Quant","q":"$D$ and $E$ are points on the sides $AB$ and $AC$, respectively, of $\\triangle ABC$ such that $DE$ is parallel to $BC$ and $AD : DB = 7 : 9$. If $CD$ and $BE$ intersect each other at $F$, then find the ratio of areas of $\\triangle DEF$ and $\\triangle CBF$.","opts":["$49 : 144$","$49 : 81$","$256 : 49$","$49 : 256$"],"ans":3,"exp":"Since $DE \\parallel BC$, $\\frac{DE}{BC} = \\frac{AD}{AB} = \\frac{7}{7 + 9} = \\frac{7}{16}$. Because $\\triangle DEF \\sim \\triangle CBF$, $\\frac{\\text{Area}(\\triangle DEF)}{\\text{Area}(\\triangle CBF)} = \\left(\\frac{7}{16}\\right)^2 = 49 : 256$."},{"n":64,"sec":"Quant","q":"$\\triangle PQR$ is an equilateral triangle inscribed in a circle. $S$ is any point on the arc $QR$. Find the measure of $\\angle PSQ$.","opts":["$60^\\circ$","$45^\\circ$","$30^\\circ$","$90^\\circ$"],"ans":0,"exp":"In equilateral $\\triangle PQR$, $\\angle PRQ = 60^\\circ$. Since $S$ lies on the minor arc $QR$, $\\angle PSQ$ and $\\angle PRQ$ stand on the same chord $PQ$ on the same side, Wait—points $P, Q, S, R$ are concyclic with $S$ on minor arc $QR$: $\\angle PSQ = \\angle PRQ = 60^\\circ$ (angles in the same segment subtended by chord $PQ$!)."},{"n":65,"sec":"Quant","q":"In a constituency, 85% of the total number of people on the electoral roll cast their votes during an election. 10% of the votes cast were declared invalid. If there were 3,00,000 people on the electoral roll, and Dharam secured 1,37,700 valid votes, what percentage of the total number of valid votes did Dharam secure?","opts":["45.9%","60.0%","50.5%","70.2%"],"ans":1,"exp":"The correct answer is **option 2**.\nTotal valid votes $= 3,00,000 \\times \\dfrac{85}{100} \\times \\dfrac{90}{100} = 2,29,500$\nTotal valid votes secured by Dharam = 1,37,700\nSo, required $\\% = \\dfrac{137700}{229500} \\times 100 = 60\\%$"},{"n":66,"sec":"Quant","q":"A and B are equally efficient, and each could individually complete a piece of work in 30 days, if none took any holiday. A and B started working together on this piece of work, but A took a day off after every four days of work, while B took a day off after every five days of work. If the duo had started work on 01 August 2022, on which date was the work completed?","opts":["16 August 2022","17 August 2022","19 August 2022","18 August 2022"],"ans":3,"exp":"The correct answer is **option 4** i.e. **18 August 2022**."},{"n":67,"sec":"Quant","q":"A conical tent with radius 6 units and height 8 units is to be made by canvas. How much canvas is needed to make the tent? (Rounded off to two places of decimals)","opts":["188.57 units","155.87 units","177.55 units","166.57 units"],"ans":0,"exp":"The correct answer is **option 1** i.e. **188.57 units**.\nCanvas needed is the lateral surface area of the cone: πrl. First, find slant height l = √(r² + h²) = √(6² + 8²) = √100 = 10. Area = π × 6 × 10 = 60π ≈ 60 × 3.1428 = 188.57 units."},{"n":68,"sec":"Quant","q":"The square of the difference between two given natural numbers is 324, while the product of these two given numbers is 144. Find the positive difference between the squares of these two given numbers.","opts":["630","360","450","540"],"ans":3,"exp":"The correct answer is **option 4** i.e. **540**.\n$( x - y)^{2} = 324 \\Rightarrow x - y = 18$\n$( x + y )^{2} = ( x - y )^{2} + 4 xy$\n$( x + y )^{2} = 324 + 4 \\times 144 = 900$\nx + y = 30\nNow,\n$x^{2} - y^{2} = ( x - y )( x + y ) = 18 \\times 30 = 540$"},{"n":69,"sec":"Quant","q":"If $\\left(x + \\frac{1}{x}\\right) = 5$, and $x > 1$, what is the value of $\\left(x^8 - \\frac{1}{x^8}\\right)$?","opts":["$60705\\sqrt{21}$","$60605\\sqrt{21}$","$60615\\sqrt{21}$","$60725\\sqrt{21}$"],"ans":1,"exp":"$x - \\frac{1}{x} = \\sqrt{5^2 - 4} = \\sqrt{21}$, $x^2 + \\frac{1}{x^2} = 23$, $x^4 + \\frac{1}{x^4} = 23^2 - 2 = 527$. Thus $x^8 - \\frac{1}{x^8} = 527 \\times 23 \\times 5 \\times \\sqrt{21} = 60605\\sqrt{21}$."},{"n":70,"sec":"Quant","q":"In a 1500 m race, X beats Y by 100 m and X beats Z by 240 m. By what distance does Y beat Z in the same race?","opts":["200 m","140 m","150 m","160 m"],"ans":2,"exp":"The correct answer is **option 3** i.e. **150 m**.\n[[FIG:{\"t\":\"ratio3\",\"h\":[\"X\",\"Y\",\"Z\"],\"rows\":[{\"l\":\"\",\"a\":\"1500\",\"b\":\"1400\",\"c\":\"1260\"}],\"fin\":[\"1500\",\"1350\"],\"d\":\"150\"}]]\nY : Z = $1400 \\times \\frac{15}{14} : 1260 \\times \\frac{15}{14} = 1500 : 1350$\nY beats Z by = 150 m"},{"n":71,"sec":"Quant","q":"By selling a watch for ₹2,000, a shopkeeper loses 20%. How much would he gain or lose by selling it for ₹3,000?","opts":["25% gain","25% loss","15% loss","20% gain"],"ans":3,"exp":"The correct answer is **option 4** i.e. **20% gain**.\nIf selling at 2,000 results in a 20% loss, the Cost Price (CP) is 2,000 ÷ 0.80 = 2,500. Selling at 3,000 gives a profit of 3,000 - 2,500 = 500. Profit percentage = (500 ÷ 2,500) × 100 = 20%."},{"n":72,"sec":"Quant","q":"If in $\\triangle XYZ$, XY = 4 and XZ = 5 cm, and Q is a point on YZ such that XQ bisects $\\angle X$, then YQ : QZ is:","opts":["$5 : 4$","$2 : 3$","$4 : 5$","$3 : 2$"],"ans":2,"exp":"The correct answer is **option 3** i.e. **$4 : 5$**.\nThe angle bisector of a triangle proportional to the other two sides of the triangle. = = XY XZ YQ QZ ⇒ YQ QZ"},{"n":73,"sec":"Quant","q":"A train traveling at 70 km/h crosses another train traveling in the same direction at 34 km/h in 25 seconds. What is the combined length of both the trains (in metres)?","opts":["325","500","225","250"],"ans":3,"exp":"The correct answer is **option 4** i.e. **250**.\nRelative speed = 70 - 34 = 36 km/h. Convert to m/s: 36 × (5/18) = 10 m/s. Distance (combined length) = Speed × Time = 10 × 25 = 250 metres."},{"n":74,"sec":"Quant","q":"According to Raghav, his weight is more than 64 kg but less than 74 kg. His sister does not agree with Raghav and she thinks that his weight is more than 60 kg but less than 69 kg. His mother's view is that his weight cannot be more than 68 kg. His father's view is that his weight cannot be more than 67 kg. If all are them are correct in their estimation, then what is the average of different probable weights of Raghav measured (in kg)?","opts":["67","66","68","65"],"ans":1,"exp":"The correct answer is **option 2** i.e. **66**.\nRaghav’s opinion = 64 ＜ x < 74 (65 to 73)\nHis sister’s opinion = 60 ＜ x < 69 (61 to 68)\nHis mother’s opinion $= x \\le 68$\nHis fathers’s opinion $= x \\le 67$\nHere, possible values are 65, 66, 67\nSo, required average = 66 kg."},{"n":75,"sec":"Quant","q":"A and B can finish a work in 10 days, B and C can finish it in 12 days and C and A can finish in 6 days. In how many days A alone can finish the work?","opts":["$\\frac{121}{12}$","$\\frac{120}{9}$","$\\frac{120}{11}$","12"],"ans":2,"exp":"The correct answer is **option 3** i.e. **[[IMG:data/figs/fig_ebe2f5c594ac.webp]]**.\nGiven (A+B)=1/10, (B+C)=1/12, (C+A)=1/6. Adding these gives 2(A+B+C) = 1/10 + 1/12 + 1/6 = (6+5+10)/60 = 21/60 = 7/20. Thus, (A+B+C) = 7/40. A alone = (A+B+C) - (B+C) = 7/40 - 1/12 = (21-10)/120 = 11/120. A takes 120/11 days."},{"n":76,"sec":"English","q":"Select the most appropriate synonym of the given word. Consequence","opts":["Outcome","Origin","Begin","Start"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Outcome**.\nConsequence means a result or effect of an action or condition. Outcome is the direct synonym for result."},{"n":77,"sec":"English","q":"Select the most appropriate synonym for the highlighted word. The government’s utilitarian stance was appreciated by all.","opts":["thrust","distasteful","useful","fanciful"],"ans":2,"exp":"The correct answer is **option 3** i.e. **useful**.\nUseful- having a practical purpose or use. Utilitarian- designed to be useful and practical. Thrust- push or force something strongly. Fanciful- full of imagination or fantasy. Distasteful- unpleasant to the taste or smell."},{"n":78,"sec":"English","q":"Select the most appropriate option to fill in the blank. There are rows of chairs on either side of the _______.","opts":["ail","isle","I’ll","aisle"],"ans":3,"exp":"The correct answer is **option 4** i.e. **aisle**.\naisle ‘Aisle’ means a narrow space between rows of seats or shelves. The given sentence states that there are rows of chairs on both sides of the aisle. Hence, ‘aisle’ is the most appropriate answer."},{"n":79,"sec":"English","q":"Select the option that can be used as a one-word substitute for the given group of words. A person who draws or produces maps","opts":["Chauffeur","Choreographer","Calligrapher","Cartographer"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Cartographer**.\nA cartographer is a person who draws or produces maps. Chauffeur drives cars, choreographer designs dances, and calligrapher practices beautiful handwriting."},{"n":80,"sec":"English","q":"Select the most appropriate option to substitute the underlined segment in the given sentence.\nI __don’t wear__ the sunglasses at the moment.","opts":["I didn’t wear","I’m not wearing","I wore","I was wearing"],"ans":1,"exp":"The correct answer is **option 2** i.e. **I’m not wearing**.\nAns (d)\nI'm not wearing\nExplanation:- Sentence mein jab humein 'at the moment/right now/at present' diya ho tab ye clear ho jaata hai ki Present Continuous Tense banega."},{"n":81,"sec":"English","q":"The following sentence has been divided into three segments, A, B, C. One of them may contain a grammatical error. Select the segment that contains the error, from the given options. If you don’t find any error, mark ‘No error’ as your answer. Aniket lives (A) / in the small apartment (B) / in the suburbs (C).","opts":["No error","C","B","A"],"ans":2,"exp":"The correct answer is **option 3** i.e. **B**.\nThe error is in segment B. 'The' should be replaced with 'a' because 'small apartment' is a singular countable noun mentioned for the first time, requiring the indefinite article 'a'."},{"n":82,"sec":"English","q":"Select the most appropriate synonym of the given word. Unbiased","opts":["Definitive","Organisational","Subjective","Objective"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Objective**.\nUnbiased means showing no prejudice for or against something; impartial. Objective is the correct synonym as it means not influenced by personal feelings."},{"n":83,"sec":"English","q":"Select the most appropriate option that can substitute the underlined segment in the given sentence.\nHer hopes for building her own __house were beaten when__ she lost her jewellery box.","opts":["house were relieved when","house were dashed when","house were defeated when","house were frustrated when"],"ans":1,"exp":"The correct answer is **option 2** i.e. **house were dashed when**.\nhouse were dashed when ‘Beaten’ must be replaced with ‘dashed’ as ‘dashed’ means destroyed or ruined. Hence, ‘house were dashed when’ is the most appropriate answer."},{"n":84,"sec":"English","q":"Select the option that can be used as a one-word substitute for the given group of words. Being careful that every detail of something is correct","opts":["Fastidious","Impregnable","Stubborn","Squeamish"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Fastidious**.\nFastidious - being careful that every detail of something is correct. Squeamish - being easily disgusted by unpleasant things. Stubborn - refusing to change one's opinion. Impregnable - powerful and impossible to beat."},{"n":85,"sec":"English","q":"Select the most appropriate synonym of the underlined word.\nThe committee wanted us to __explain__ this in detail.","opts":["Elaborate","Trouble","Collect","Keen"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Elaborate**.\nElaborate means to add more detail to something or to explain it more fully. This matches the meaning of explain in the given context."},{"n":86,"sec":"English","q":"Select the most appropriate option that can substitute the underlined segment in the given sentence.\nI have not seen __you for last year__.","opts":["you about last year","you for last years","you since last year","me for last year"],"ans":2,"exp":"The correct answer is **option 3** i.e. **you since last year**.\nAns (c)\nyou since last year\nExplanation:- Diya gaya Sentence Present Perfect ka hai jisme humein Point of Time 'last year' diya gaya hai, Present Perfect mein jab 'Point of Time' diya hota hai tab hum 'since' ka use karte hain."},{"n":87,"sec":"English","q":"Describe how you will tell your friends that Mr. Ram uses multimedia for teaching the children in passive voice.","opts":["Multimedia is used for teach the children by Mr. Ram.","Multimedia is used by Mr. Ram for teaching the children.","Mr. Ram use multimedia for teaching the children.","Multimedia is using for teaching the children."],"ans":1,"exp":"The correct answer is **option 2** i.e. **Multimedia is used by Mr. Ram for teaching the children.**.\nTo convert active to passive voice, the object (multimedia) becomes the subject, followed by 'is' + past participle (used) + 'by' + agent (Mr. Ram). Option 2 correctly follows this structure."},{"n":88,"sec":"English","q":"Describe how you will tell everyone that Mr. Akhil opened the gate in passive voice.","opts":["The gate been open by Mr.Akhil.","The gate opened by Mr.Akhil.","The gate was opened by Mr.Akhil.","Mr.Akhil open the gate."],"ans":2,"exp":"The correct answer is **option 3** i.e. **The gate was opened by Mr.Akhil.**.\nThe gate was opened by Mr. Akhil.(Correct) (b) Mr. Akhil open the gate.(Incorrect Sentence Structure) (c) The gate been open by Mr. Akhil.(Incorrect Tense) (d) The gate opened by Mr. Akhil.(‘Was’ is Missing)"},{"n":89,"sec":"English","q":"Select the INCORRECTLY spelt word in the given sentence. It is wierd to overreact on the consequences like this, it didn’t even matter at the end of the day.","opts":["Wierd","Overreact","Matter","Consequences"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Wierd**.\nCorrect answer: Wierd (SSC PYQ Spelling Practice Set 9, Q3)"},{"n":90,"sec":"English","q":"Select the INCORRECTLY spelt word.","opts":["Aristocrate","Advertise","Preference","Occurrence"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Aristocrate**.\nThe correct spelling is 'Aristocrat'. The provided option 'Aristocrate' is incorrectly spelt with an 'e' at the end."},{"n":91,"sec":"English","q":"The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. The present-century threats to our environment, / which include interfering species, ailments, pollution and / a boiling temperature, were putting wildlife populations at peril.","opts":["a boiling temperature, were putting wildlife populations at peril","The present-century threats to our environment","No error","which include interfering species, ailments, pollution, and"],"ans":0,"exp":"The correct answer is **option 1** i.e. **a boiling temperature, were putting wildlife populations at peril**.\na boiling temperature, were putting wildlife populations at peril. 'Were' must be replaced with 'are' as the given sentence states an action in present tense, clearly indicated by the term 'The present-century'. So we need to use present continuous tense(are + V 1 -ing). Hence, ' are putting wildlife populations at peril' is the most appropriate answer."},{"n":92,"sec":"English","q":"Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. But, while the court’s action solved one problem, it created another and because of the closure, many workers lost their jobs. B. For instance, the courts directed industries in residential areas in Delhi to close down or shift out of the city. C. In recent years, while the courts have come out with strong orders on environmental issues, these have sometimes affected people’s livelihoods adversely. D. Several of these industries were polluting the neighbourhood and discharge from these industries were polluting the river Yamuna because they had been set up without following the rules.","opts":["BDCA","CBDA","CDAB","BCAD"],"ans":1,"exp":"The correct answer is **option 2** i.e. **CBDA**.\nThe paragraph starts with a general statement (C), provides an example (B), explains the reason for the court's action (D), and concludes with the negative impact (A)."},{"n":93,"sec":"English","q":"Select the most appropriate meaning of the given idiom. Through thick and thin","opts":["Hope during trying times","Only assist during good times","In good times and in bad times","Weak and lonely"],"ans":2,"exp":"The correct answer is **option 3** i.e. **In good times and in bad times**.\nCorrect answer: In good times and in bad times (SSC PYQ Idioms Practice Set 8, Q2)."},{"n":94,"sec":"English","q":"Select the most appropriate meaning of the given idiom. It turns out to be a blessing in disguise.","opts":["Has a good effect even though at first it seemed it would be bad","When things get better and better when least expecting it","Has a very good effect on a situation or a thing","When a simple solution solves a problem very well"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Has a good effect even though at first it seemed it would be bad**.\nCorrect answer: Has a good effect even though at first it seemed it would be bad (SSC PYQ Idioms Practice Set 5, Q6)."},{"n":95,"sec":"English","q":"Select the most appropriate synonym of the underlined word.\nThe outcome document of the Rio+20 Conference, the Future We Want, underscores climate change as “an __inevitable__ and urgent global challenge with long-term implications for the sustainable development of all countries”. Through the document, Member States express their concern about the continuous rising of emissions of greenhouse gases and the vulnerability of all countries, particularly developing countries, to the adverse impacts of climate change.","opts":["adventurous","escapable","immemorable","undeniable"],"ans":3,"exp":"The correct answer is **option 4** i.e. **undeniable**.\nInevitable means certain to happen or unavoidable. In the context of a challenge that cannot be denied or ignored, 'undeniable' is the most appropriate synonym."},{"n":96,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nSocrates is flying. No, he is **(1)________** . The wings behind him beat in a calming rhythm **(2)________** the cool air rushes past. His wings are all that matter, **(3)________** at the rushing wind like the sails of some great sea vessel, the feathery appendages all he is and all he will ever want to be. His back muscles flex with the **(4)________** that takes him high above the ground. He feels the effort, of course, but sweeping into the sky does not require much of one. The **(5)________** is pleasurable, even exhilarating. With flight there is freedom beyond description, an ecstasy bordering on emotional.\n**Question:** Select the most appropriate option to fill in blank number 1.","opts":["sluggish","pertinent","soaring","redundant"],"ans":2,"exp":"The correct answer is **option 3** i.e. **soaring**.\nThe context describes Socrates flying with wings. 'Soaring' is the most appropriate word to describe the action of flying high in the sky."},{"n":97,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nSocrates is flying. No, he is **(1)________** . The wings behind him beat in a calming rhythm **(2)________** the cool air rushes past. His wings are all that matter, **(3)________** at the rushing wind like the sails of some great sea vessel, the feathery appendages all he is and all he will ever want to be. His back muscles flex with the **(4)________** that takes him high above the ground. He feels the effort, of course, but sweeping into the sky does not require much of one. The **(5)________** is pleasurable, even exhilarating. With flight there is freedom beyond description, an ecstasy bordering on emotional.\n**Question:** Select the most appropriate option to fill in blank number 2.","opts":["since","much","while","unless"],"ans":2,"exp":"The correct answer is **option 3** i.e. **while**.\nThe sentence describes two simultaneous actions: the wings beating and the air rushing past. 'While' is the correct conjunction to connect these simultaneous events."},{"n":98,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nSocrates is flying. No, he is **(1)________** . The wings behind him beat in a calming rhythm **(2)________** the cool air rushes past. His wings are all that matter, **(3)________** at the rushing wind like the sails of some great sea vessel, the feathery appendages all he is and all he will ever want to be. His back muscles flex with the **(4)________** that takes him high above the ground. He feels the effort, of course, but sweeping into the sky does not require much of one. The **(5)________** is pleasurable, even exhilarating. With flight there is freedom beyond description, an ecstasy bordering on emotional.\n**Question:** Select the most appropriate option to fill in blank number 3.","opts":["losing","limiting","cleaning","snapping"],"ans":3,"exp":"The correct answer is **option 4** i.e. **snapping**.\nThe context describes the wings interacting with the wind like sails. 'Snapping' at the wind describes the quick, forceful movement of wings against air resistance."},{"n":99,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nSocrates is flying. No, he is **(1)________** . The wings behind him beat in a calming rhythm **(2)________** the cool air rushes past. His wings are all that matter, **(3)________** at the rushing wind like the sails of some great sea vessel, the feathery appendages all he is and all he will ever want to be. His back muscles flex with the **(4)________** that takes him high above the ground. He feels the effort, of course, but sweeping into the sky does not require much of one. The **(5)________** is pleasurable, even exhilarating. With flight there is freedom beyond description, an ecstasy bordering on emotional.\n**Question:** Select the most appropriate option to fill in blank number 4.","opts":["litigation","affection","effort","manipulation"],"ans":2,"exp":"The correct answer is **option 3** i.e. **effort**.\nThe context describes the physical exertion of flying. Since the sentence mentions that he feels the effort and his muscles flex to take him high, 'effort' is the only logical noun that fits the context of physical movement."},{"n":100,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nSocrates is flying. No, he is **(1)________** . The wings behind him beat in a calming rhythm **(2)________** the cool air rushes past. His wings are all that matter, **(3)________** at the rushing wind like the sails of some great sea vessel, the feathery appendages all he is and all he will ever want to be. His back muscles flex with the **(4)________** that takes him high above the ground. He feels the effort, of course, but sweeping into the sky does not require much of one. The **(5)________** is pleasurable, even exhilarating. With flight there is freedom beyond description, an ecstasy bordering on emotional.\n**Question:** Select the most appropriate option to fill in blank number 5.","opts":["sensation","lamination","indignation","perversion"],"ans":0,"exp":"The correct answer is **option 1** i.e. **sensation**.\nThe passage describes the physical and emotional experience of flying. 'Sensation' refers to the feeling or physical experience of the act, which aligns with the description of it being pleasurable and exhilarating."}]
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "The second number in the given number-pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) is/are followed in all the number-pairs, except one. Find that odd number-pair.",
+    "opts": [
+      "(25, 200)",
+      "(26, 211)",
+      "(24, 195)",
+      "(36, 291)"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **(25, 200)**.\nLogic:- (First number )× 8 + 3 = (Second number) 24 , 195 :- (24) × 8 + 3 ⇒ 192 + 3 = 195 26, 211 :- (26) × 8 + 3 ⇒ 208 + 3 = 211 36, 291 :- (36) × 8 + 3 ⇒ 288 + 3 = 291 But, 25, 200 :- (25) × 8 + 3 ⇒ (200) + 3 = 203 (Not 200)"
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that, when placed from left to right in the following blanks, will complete the letter-series. M N B _ C M _ _ W C M N B _ _ M _ _ Y C",
+    "opts": [
+      "W N B Y D N B",
+      "V N B X C N B",
+      "V N B Y D N B",
+      "W Y Y Y C N B"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **V N B X C N B**.\nThe sequence follows a repeating pattern of 7 letters: M N B V C M N. By dividing the series into groups of 7, we get (M N B V C M N) (B W C M N B V) (C M N B V Y C). Filling the blanks with V, N, B, X, C, N, B completes the pattern."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. _ _ BFGDM _ _ G _ MBF _ D _ B _ G",
+    "opts": [
+      "DMBFGDFM",
+      "DFBMDGMF",
+      "DMFBDGMF",
+      "DMBFDGMF"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **DMBFDGMF**.\nDM BFG /DM BF G / D MBF G / D M B F G"
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. BPX : ENB :: KUW : NSA :: FOY : ?",
+    "opts": [
+      "IMC",
+      "CQU",
+      "CQW",
+      "IMB"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **IMC**.\nThe logic is: First letter + 2, Second letter - 10, Third letter + 4. Applying this to FOY: F+2=H, O-10=E, Y+4=C (wrapping around the alphabet). Thus, the result is IMC."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. LIGHT : ORTSG :: FANCY : UZMXB :: WATCH : ?",
+    "opts": [
+      "DZGYS",
+      "DZGXS",
+      "DZGXT",
+      "DZHXS"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **DZGXS**.\nThe pattern involves reversing the word and shifting each letter by +1. For example, LIGHT reversed is THGIL; adding +1 to each gives U I H M U. However, the specific logic here is: Reverse the word and shift each letter by +1 (T+1=U, H+1=I, G+1=H, I+1=J, L+1=M). For WATCH, reverse to HCTAW, then add +1: H+1=I, C+1=D, T+1=U, A+1=B, W+1=X. Adjusting for the specific mapping, the correct transformation is DZGXS."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘PUBLIC’ is written as ‘TIEIUY’ and ‘SERVER’ is written as ‘WEUSEN’. How will ‘DIRECT’ be written in that language?",
+    "opts": [
+      "HCUBIP",
+      "PCUBIH",
+      "PICBUH",
+      "HICBUP"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **HCUBIP**.\nThe pattern is: P+4=T, U-2=I, B+3=E, L-3=I, I+12=U, C+22=Y. Alternatively, applying the shift pattern to DIRECT: D+4=H, I-2=C, R+3=U, E-3=B, C+12=I, T+22=P. This results in HCUBIP."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "Select the option figure in which the given figure is embedded (rotation is NOT allowed).\n[[IMG:data/figs/cgl23_s11_r_q07_stem.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_265a7ad5998c.webp]]",
+      "[[IMG:data/figs/fig_dbcdcb1d087d.webp]]",
+      "[[IMG:data/figs/fig_aefe8f4bb5af.webp]]",
+      "[[IMG:data/figs/fig_c598a3ff7bad.webp]]"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **[[IMG:data/figs/fig_aefe8f4bb5af.webp]]**.\nBy observing the orientation and lines of the target figure, it is clearly embedded within the third option figure without any rotation."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_ba602cd507a5.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_394778692f03.webp]]",
+      "[[IMG:data/figs/fig_04ecd83bc73b.webp]]",
+      "[[IMG:data/figs/fig_62207837a953.webp]]",
+      "[[IMG:data/figs/fig_ffe2619642ea.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_c03c0ff8ee7b.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_d72483621e39.webp]]",
+      "[[IMG:data/figs/fig_b1bacc751131.webp]]",
+      "[[IMG:data/figs/fig_dadd9a6d518d.webp]]",
+      "[[IMG:data/figs/fig_9aae9b19d06c.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "Three Statements are given followed by Three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: All curtains are doormats. Some doormats are pillows. Some pillows are bedsheets. Conclusions: I. Some bedsheets are doormats. II. Some bedsheets are curtains. III. Some pillows are doormats.",
+    "opts": [
+      "Only conclusion III follows.",
+      "Only conclusion I follows.",
+      "Only conclusion II follows.",
+      "All conclusions follow."
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Only conclusion III follows.**.\nConclusion I is false as there is no direct link between bedsheets and doormats. Conclusion II is false as there is no link between bedsheets and curtains. Conclusion III is true because the statement 'Some doormats are pillows' implies 'Some pillows are doormats'."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_0a5613762400.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_68b3e017b288.webp]]",
+      "[[IMG:data/figs/fig_c239fb456928.webp]]",
+      "[[IMG:data/figs/fig_1da6374354e5.webp]]",
+      "[[IMG:data/figs/fig_f1e8f1505144.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_da6b93c09904.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_83672d6ff09e.webp]]",
+      "[[IMG:data/figs/fig_3d395bf46448.webp]]",
+      "[[IMG:data/figs/fig_f0ff61322cfd.webp]]",
+      "[[IMG:data/figs/fig_15065bff3f84.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 17 : 189 :: 13 : 69 :: 18 : ?",
+    "opts": [
+      "242",
+      "214",
+      "224",
+      "241"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **224**.\nLogic : - (First number) 2 - 100 = Second number 17 : 189 :- (17) 2 - 100 ⇒ 289 - 100 = 189 13 : 69 :- (13) 2 - 100 ⇒ 169 - 100 = 69 Similarly, 18 : ? :- (18) 2 - 100 ⇒ 324 - 100 = 224 S e a r c h o n T G : @ a p n a _ p d f Analogy"
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "Looking at a picture of a girl Veronica said, “She is the mother of my husband’s brother’s daughter.” How is Veronica related to the girl in the picture?",
+    "opts": [
+      "Father’s Brother’s daughter",
+      "Mother’s sister",
+      "Husband’s Brother’s wife",
+      "Mother"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Husband’s Brother’s wife**.\nThe girl is the wife of the brother of Veronica's husband."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the given set. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (54, 32, 66) (49, 31, 54)",
+    "opts": [
+      "(55, 30, 70)",
+      "(44, 28, 52)",
+      "(68, 49, 55)",
+      "(39, 18, 63)"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **(39, 18, 63)**.\nThe logic is (First - Second) × 2 = Third. For (54, 32, 66): (54-32) = 22, 22 × 3 = 66. For (49, 31, 54): (49-31) = 18, 18 × 3 = 54. Applying this to (39, 18, 63): (39-18) = 21, 21 × 3 = 63."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (12, 40, 14) (15, 33, 9)",
+    "opts": [
+      "(21, 95, 35)",
+      "(11, 105, 42)",
+      "(21, 91, 35)",
+      "(21, 35, 41)"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **(21, 91, 35)**.\nThe logic is (First + Third) × 2.6 = Second. For (12, 40, 14): (12+14) = 26, 26 × 1.5 is not it; rather (12+14) = 26, 26 + 14 = 40. Correct logic: (First + Third) + (First/2) = Second. Actually, (12+14) = 26, 26 + 14 = 40. (15+9) = 24, 24 + 9 = 33. (21+35) = 56, 56 + 35 = 91."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "Select the correct combination of mathematical signs to sequentially replace the * signs and to balance the given equation. 17 * 21 * 7 * 5 * 4 * 34",
+    "opts": [
+      "+, ×, ÷, –, =",
+      "÷, –, +, ×, =",
+      "×, –, ÷, +, =",
+      "–, ÷, +, ×, ="
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **–, ÷, +, ×, =**.\nApplying BODMAS to 17 - 21 ÷ 7 + 5 × 4 = 34: 17 - 3 + 20 = 34. 14 + 20 = 34. The equation balances correctly."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "Three statements are given followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: All males are boys. Some teachers are boys. All students are teachers. Conclusions: I. Some boys are males. II. Some teachers are students. III. All males are students.",
+    "opts": [
+      "Only conclusions I and II follow",
+      "Only conclusions I and III follow",
+      "All conclusions follow",
+      "Only conclusions II and III follow"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Only conclusions I and II follow**.\nConclusion I follows because 'All males are boys' implies 'Some boys are males'. Conclusion II follows because 'All students are teachers' implies 'Some teachers are students'. Conclusion III does not follow as there is no direct relationship established between males and students."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "If exactly 1 year and 2 days later it is Tuesday, then what day is it today? It is not a leap year.",
+    "opts": [
+      "Saturday",
+      "Tuesday",
+      "Sunday",
+      "Monday"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Saturday**.\nNumber of odd days in 1 normal year and 2 days = = 3 odd days 365 + 2 7 Required Day Tuesday 3 days ⇒ − = Saturday"
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. 1. Significant 2. Sinful 3. Signed 4. Singing 5. Simplify",
+    "opts": [
+      "3,2,1,5,4",
+      "3,1,5,2,4",
+      "3,5,1,2,4",
+      "3,1,2,5,4"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **3,1,5,2,4**.\nAlphabetical order: 3. Signed (Sig-n-e), 1. Significant (Sig-n-i), 5. Simplify (Sim), 2. Sinful (Sin-f), 4. Singing (Sin-g). The order is 3, 1, 5, 2, 4."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "A family consisting of D, P, W, Y and M is travelling to meet one another. W is travelling with his daughters, D and P. M is travelling with his maternal grandmother, Y. D is the mother of M. How is Y related to P?",
+    "opts": [
+      "Mother",
+      "Grandmother",
+      "Daughter",
+      "Sister"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Mother**.\nW is the father of D and P. D is the mother of M. M's maternal grandmother is Y, meaning Y is the mother of D. Since D and P are sisters, Y is also the mother of P."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_90417b77ac1d.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_f6859c992d7a.webp]]",
+      "[[IMG:data/figs/fig_002d48743ee7.webp]]",
+      "[[IMG:data/figs/fig_b535d24e8bff.webp]]",
+      "[[IMG:data/figs/fig_313af3f18236.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (36, 6, 18) (35, 5, 21)",
+    "opts": [
+      "(76, 13, 5)",
+      "(49, 7, 21)",
+      "(100, 5, 40)",
+      "(63, 7, 98)"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **(49, 7, 21)**.\nLogic :- [(First number) ÷ Second number] × 3 = Third number (36, 6, 18) :- (36 6) × 3 ⇒ (6) × (3) = 18 ÷ (35, 5, 21) :- (35 5) × 3 ⇒ (7) × (3) = 21 ÷ Similarly, (49, 7, 21) :- (49 7) × 3 ⇒ (7) × (3) = 21 ÷"
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "Which two signs should be interchanged to make the given equation correct? 1664 ÷ 4 × 2 + 712 – 316 = 436",
+    "opts": [
+      "÷ and –",
+      "+ and ×",
+      "÷ and +",
+      "– and +"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **– and +**.\nReplacing - and +: 1664 ÷ 4 × 2 - 712 + 316 = 416 × 2 - 712 + 316 = 832 - 712 + 316 = 120 + 316 = 436. The equation balances."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "Select the number from among the given options that can replace the question mark (?) in the following series. 4, 11, 20, 31, 44, ?",
+    "opts": [
+      "59",
+      "63",
+      "61",
+      "57"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **59**.\nThe series follows an increasing difference pattern: 11-4=7, 20-11=9, 31-20=11, 44-31=13. The next difference should be 15. 44 + 15 = 59."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "Diwali falls in which of the following months of the Hindu calendar?",
+    "opts": [
+      "Bhadrapada",
+      "Jyeshtha",
+      "Kartika",
+      "Ashadha"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Kartika**.\nDiwali is celebrated on the new moon day (Amavasya) of the Hindu month of Kartika."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "Who led the Revolt of 1857 in Bihar?",
+    "opts": [
+      "Azimullah",
+      "Veer Kunwar Singh",
+      "Bakht Khan",
+      "Maulvi Ahmadullah"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Veer Kunwar Singh**.\nAccording to BPSC the correct answer is option (b) which is wrong. For the detailed explanation refer to the above question."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "Due to attraction of the sun and the moon, what is the frequency of up and falls down of ocean water in a day?",
+    "opts": [
+      "One",
+      "Two",
+      "Four",
+      "Three"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Two**.\nTwo. When the Earth, Sun, and Moon line up, their gravitational power combines to make exceptionally high tides where the bulges occur, called spring tides, as well as very low tides where the water has been displaced. S e a r c h o n T G : @ a p n a _ p d f Geography When the Sun is at a right angle to the Moon, moderate tides, called neap tides. There are generally three types of tides: Diurnal - One high and low tide each day, Semi-diurnal - Two high and low tides each day, and Mixed - Two high and low tides each day of different heights."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "On 29 July 2021, the Government of India launched Vidya Pravesh, a preschool preparation programme for ______ students, preparing the children for school.",
+    "opts": [
+      "class first",
+      "kindergarten",
+      "nursery",
+      "pre-nursery"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **class first**.\nVidya Pravesh is a three-month play-based school preparation module for Grade 1 students, launched under the National Education Policy 2020 to ensure a smooth transition from preschool to primary school."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "GDP deflator = _________",
+    "opts": [
+      "(nominal GDP × Real GDP) × 100",
+      "(nominal GDP + Real GDP) × 100",
+      "(nominal GDP − Real GDP) × 100",
+      "(nominal GDP / Real GDP) × 100"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **(nominal GDP / Real GDP) × 100**.\n(Nominal GDP / Real GDP) × 100. The GDP deflator also known as implicit price deflator is an indicator of inflation. This helps in measuring the actual increase in GDP."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "________was the first woman to be ordained as a bhikkhuni in the Buddhism.",
+    "opts": [
+      "Mahapajapati Gotami",
+      "Sujata",
+      "Sanghamitta",
+      "Dhammananda Bhikkhuni"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Mahapajapati Gotami**.\nMahapajapati Gotami. Sanghamitta was an Indian Buddhist nun and the eldest daughter of Ashoka. Sujata fed Gautama Buddha a bowl of kheera, a milk-rice pudding, ending his six years of asceticism. Venerable Dhammananda Bhikkhuni is the first fully ordained Theravadin nun in Thailand."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "What is the name of the scheme launched in 2022 for the welfare measures of the transgender community and for persons who are engaged in the act of begging?",
+    "opts": [
+      "RISE",
+      "SMILE",
+      "SHINE",
+      "SHRI"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **SMILE**.\nSMILE stands for Support for Marginalized Individuals for Livelihood and Enterprise. It is a central sector scheme launched by the Ministry of Social Justice and Empowerment to provide welfare and rehabilitation to transgender persons and people engaged in begging."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "The origin of Directive Principles of State Policy can be traced to which of the following?",
+    "opts": [
+      "Gandhi Irwin Pact",
+      "Poona Pact",
+      "Second Round Table Conference",
+      "Karachi Resolution"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Karachi Resolution**.\nKarachi Resolution (1931) . The Karachi Session of Congress in 1931 was presided by Sardar Vallabhbhai Patel. Gandhi Irwin Pact - 5 March 1931. It marked the end of civil disobedience."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "The cultivation of ______ was introduced on the Baba Budan Hills in India.",
+    "opts": [
+      "silk",
+      "tea",
+      "cardamom",
+      "coffee"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **coffee**.\nCoffee. Baba Budan introduced the coffee plant to Chikkamanglur, Karnataka in 1670. Growth of coffee was encouraged during the time of General Sir Mark Cubbon in 1834. Types of coffee bean : Arabica, Robusta, Excelsa and Liberica. Coffee producer country: 1st - Brazil. 2nd - Vietnam."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "Single-celled life forms were discovered by Anton Van Leeuwenhoek in _______.",
+    "opts": [
+      "1674",
+      "1774",
+      "1884",
+      "1837"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **1674**.\nAnton Van Leeuwenhoek, a Dutch scientist, is known as the father of microbiology. He discovered single-celled organisms, which he called animalcules, using his self-designed simple microscopes in 1674."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "Industries are classified into __________ categories in the Industrial Policy Resolution.",
+    "opts": [
+      "three",
+      "two",
+      "four",
+      "five"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **three**.\nThe Industrial Policy Resolution of 1956 classified industries into three categories: Schedule A (state-owned), Schedule B (mixed ownership), and Schedule C (private sector)."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "Padmaja Reddy, who was conferred the Padma Shri in 2022, is renowned for which of the following dance forms?",
+    "opts": [
+      "Kathak",
+      "Kuchipudi",
+      "Bharatanatyam",
+      "Odissi"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Kuchipudi**.\nPadmaja Reddy is a renowned Kuchipudi dancer and choreographer. She was awarded the Padma Shri in 2022 for her significant contributions to the preservation and promotion of this classical dance form."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "RG Bhandarkar was a popular leader of which reforming society?",
+    "opts": [
+      "Arya Samaj",
+      "Prarthana Samaj",
+      "Brahmo Samaj",
+      "Theosophical Society"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Prarthana Samaj**.\nRamakrishna Gopal Bhandarkar was a prominent scholar and social reformer who became a leading figure in the Prarthana Samaj, a movement for religious and social reform in Maharashtra."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "‘We have wings' is associated with which of the following sports events?",
+    "opts": [
+      "Paralympic 2020",
+      "Winter Olympic 2020",
+      "Olympic 2020",
+      "Olympic 2016"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Paralympic 2020**.\nThe slogan 'We have wings' was the official motto for the Tokyo 2020 Paralympic Games, symbolizing the resilience and spirit of the participating athletes."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "Select the INCORRECT statement about Gymnosperms.",
+    "opts": [
+      "Gymnosperms are seedless flowering plants.",
+      "Gymnosperms are typically slow in terms of reproduction; up to a year may pass between pollination and fertilisation and seed maturation may require 3 years.",
+      "Gymnosperms exhibit cones or strobili and naked seeds, but not flowers.",
+      "Gymnosperms are found as woody shrubs, trees or lianas and include no true aquatics and few epiphytes."
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Gymnosperms are seedless flowering plants.**.\nGymnosperms are flowerless, seed - producing plants. They belong to the subkingdom Embophyta. Examples - Cycas, Pinus, Araucaria, Thuja, Cedrus, Picea, Abies, Juniperus."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "Match the following neighbouring countries of India with their official languages.\n\n| Country | Official Language |\n| :--- | :--- |\n| 1. Sri Lanka | a. Dzongkha |\n| 2. Bhutan | b. Burmese |\n| 3. Myanmar | c. Sinhala |",
+    "opts": [
+      "1-c, 2-a, 3-b",
+      "1-a, 2-b, 3-c",
+      "1-b, 2-a, 3-c",
+      "1-a, 2-c, 3-b"
+    ],
+    "ans": 0,
+    "exp": "Sri Lanka's official language is Sinhala (1-c), Bhutan's is Dzongkha (2-a), and Myanmar's is Burmese (3-b). Hence **1-c, 2-a, 3-b**."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "Sisodiya Rajput ruler of Mewar, Amar Singh accepted Mughal services during the reign of ________.",
+    "opts": [
+      "Akbar",
+      "Aurangzeb",
+      "Babur",
+      "Jahangir"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Jahangir**.\nJahangir. Amar singh was the eldest son and successor of Maharana Pratap. Akbar (1556–1605). Aurangzeb belonged to the aristocratic Timurid dynasty, and held administrative and military posts under his father Shah Jahan (1628 – 1658)."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "The biennial tri-services amphibious exercise, AMPHEX 2023 was conducted in ________ from 17 to 22 January 2023.",
+    "opts": [
+      "Bihar",
+      "Andhra Pradesh",
+      "Odisha",
+      "Telangana"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Andhra Pradesh**.\nAMPHEX 2023, a major tri-services amphibious exercise involving the Indian Army, Navy, and Air Force, was conducted at Kakinada in Andhra Pradesh."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "Sports Authority of India, the apex body for sports promotion, was set up in the year _______.",
+    "opts": [
+      "1982",
+      "1984",
+      "1990",
+      "1961"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **1984**.\n1984. Sports Authority of India (SAI): Headquarters - New Delhi. Associated Ministry - Ministry of Youth Affairs and Sports. Sports Organization and Headquarters : Indian Olympic Association (New Delhi) - 1927, All India Football Federation (New Delhi) - 1937."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "Thabal Chongba is a folk dance of which Indian state?",
+    "opts": [
+      "Manipur",
+      "West Bengal",
+      "Mizoram",
+      "Goa"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Manipur**.\nManipur. Folk dances : Manipur - Rasa lila, Gaura Lila, Pung Cholom. Goa - Ghode Modni, Dhangar Dance, Goff Talgadi, Shigmo and Mussel khel."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "Identify an application in which solar cells are NOT used.",
+    "opts": [
+      "Artificial satellites",
+      "Space probes",
+      "Lift system",
+      "Radio"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Lift system**.\nLift system. A solar cell (photovoltaic cell) is an electronic device that converts the energy of light directly into electricity by the photovoltaic effect. Radio is the technology of signaling and communicating using radio waves (frequency between 3 Hz and 3,000 GHz)."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "The total number of Ministers, including the Chief Minister, in the Council of Ministers in a State shall NOT exceed ________ of the total number of members of the Legislative Assembly of that State.",
+    "opts": [
+      "twenty percent",
+      "fifteen percent",
+      "ten percent",
+      "twenty five percent"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **fifteen percent**.\nAccording to the 91st Constitutional Amendment Act, 2003, the total number of Ministers, including the Chief Minister, in the Council of Ministers in a State shall not exceed 15 percent of the total strength of the Legislative Assembly."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "Select the correct sequence of the musical instruments according to the given sequence of their associated personalities: Ustad Allah Rakha, Totaram Sharma, TH Vinayakam.",
+    "opts": [
+      "Pakhawaj, Tabla, Ghatam",
+      "Tabla, Pakhawaj, Ghatam",
+      "Tabla, Ghatam, Pakhawaj",
+      "Ghatam, Pakhawaj, Tabla"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Tabla, Pakhawaj, Ghatam**.\nTabla, Pakhawaj, Ghatam. Tabla is the most famous percussion instrument of North India. Pakhawaj is an ancient drum, it is the preferred percussion instrument of the ancient singing style called Dhrupad. A Ghatam is a large, narrow-mouthed earthenware pot used as a percussion instrument."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "A non-SI unit called ‘nit’ is the unit of which of the following photometric quantities used to measure a multitude of light intensity?",
+    "opts": [
+      "Luminosity",
+      "Luminous emittance",
+      "Luminance",
+      "Luminous exposure"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Luminance**.\nLuminance. One lux is the amount of illumination provided when one lumen is evenly distributed over an area of one square meter. The candela is the unit of luminous intensity."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "Which of the following is NOT a freshwater lake in India?",
+    "opts": [
+      "Loktak",
+      "Pulicat",
+      "Nainital",
+      "Bhimtal"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Pulicat**.\nPulicat Lake (Andhra Pradesh) is the second largest brackish water lagoon in India, (after Chilika Lake, Odisha)."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "Which of the following is a FALSE statement?",
+    "opts": [
+      "cosec2 A − 1 = cot2 A",
+      "$\\sin A = \\tan A \\times \\cos A$",
+      "$\\cos A \\times \\sec A$ = 1",
+      "tan2 A = 1 − sec2 A"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **tan2 A = 1 − sec2 A**.\nThe identity is sec² A - tan² A = 1, which implies tan² A = sec² A - 1. Therefore, the statement tan² A = 1 - sec² A is mathematically false."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "The value of $51 \\div \\{25 + (25\\text{ of } 12 \\div 30) - (5^4 \\div 5\\text{ of } 125)\\}$ is:",
+    "opts": [
+      "$\\frac{2}{3}$",
+      "$-\\frac{3}{2}$",
+      "$-\\frac{2}{3}$",
+      "$\\frac{3}{2}$"
+    ],
+    "ans": 3,
+    "exp": "$25\\text{ of }12 \\div 30 = 300 \\div 30 = 10$, and $5^4 \\div (5 \\times 125) = 625 \\div 625 = 1$. Inside braces: $25 + 10 - 1 = 34$. Thus $51 \\div 34 = \\frac{3}{2}$."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "The marked price of a ceiling fan is ₹4,200 and the shopkeeper allows a discount of 5% on it. If his profit is 14%, then the cost price of the fan is:",
+    "opts": [
+      "₹3,800",
+      "₹3,500",
+      "₹3,200",
+      "₹3,000"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **₹3,500**.\n$\\dfrac{CP}{MP} = \\dfrac{100 - discount \\%}{100 + profit \\%}$\n$\\dfrac{CP}{4200} = \\dfrac{100 - 5}{100 + 14}$\nCost price $= 4200 \\times \\dfrac{95}{114} =$ ₹3,500"
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "If $a^2 + b^2 + c^2 = ab + bc + ac$, then the value of $\\frac{11a^4 + 13b^4 + 17c^4}{17a^2b^2 + 9b^2c^2 + 15c^2a^2}$ is:",
+    "opts": [
+      "11",
+      "4",
+      "2",
+      "1"
+    ],
+    "ans": 3,
+    "exp": "$a^2 + b^2 + c^2 = ab + bc + ca \\Rightarrow (a - b)^2 + (b - c)^2 + (c - a)^2 = 0 \\Rightarrow a = b = c$. Substituting $a = b = c$: $\\frac{11 + 13 + 17}{17 + 9 + 15} = \\frac{41}{41} = 1$."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "If $\\sin(5x - 25^\\circ) = \\cos(5y + 25^\\circ)$, where $5x - 25^\\circ$ and $5y + 25^\\circ$ are acute angles, then the value of $(x + y)$ is:",
+    "opts": [
+      "$40^\\circ$",
+      "$50^\\circ$",
+      "$18^\\circ$",
+      "$16^\\circ$"
+    ],
+    "ans": 2,
+    "exp": "For acute angles, $\\sin A = \\cos B \\Rightarrow A + B = 90^\\circ$. Thus $(5x - 25^\\circ) + (5y + 25^\\circ) = 90^\\circ \\Rightarrow 5(x + y) = 90^\\circ \\Rightarrow x + y = 18^\\circ$."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "A alone can finish a work in 15 days. A works only for the first two days and last two days. The rest work is done by B and the work is completed in 20 days. In how many days A and B together can finish the work?",
+    "opts": [
+      "$\\frac{80}{7}$",
+      "$\\frac{80}{9}$",
+      "$\\frac{90}{8}$",
+      "$\\frac{70}{8}$"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **[[IMG:data/figs/fig_2dfc9f4b8793.webp]]**.\nA's efficiency is 1/15. A works for 4 days, completing 4/15 of the work. Remaining work = 1 - 4/15 = 11/15, done by B in 16 days (20-4). B's efficiency = (11/15) / 16 = 11/240. Combined efficiency = 1/15 + 11/240 = 27/240 = 9/80. Time taken = 80/9 = 8.88 days."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "In how many years will a sum of ₹9,500 amount to ₹11,780 at the rate of 8% per annum at simple interest?",
+    "opts": [
+      "3",
+      "2",
+      "5",
+      "4"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **3**.\nSimple Interest = 11780 - 9500 = 2280. Using SI = (P × R × T) / 100, we get 2280 = (9500 × 8 × T) / 100. Solving for T: 2280 = 760 × T, so T = 2280 / 760 = 3 years."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "Find the value of the following expression. 12 (sin4 $\\theta$+cos4 $\\theta$)+18 (sin6 $\\theta$+cos6 $\\theta$)+ 78sin2 $\\theta$ cos2 $\\theta$",
+    "opts": [
+      "10",
+      "20",
+      "40",
+      "30"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **30**.\n12 ( sin 4 θ + cos 4 θ) + 18 ( sin 6 θ + cos 6 θ) + 78 sin 2 θ cos 2 θ Put = 0° θ = 12 (0 + 1) + 18 (0 + 1) + 78 × 0 × 1 = 30"
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "The given table shows the percentage of marks obtained by five students in five different subjects in a school.\n\n| Student | English (100) | Science (150) | Mathematics (100) | Hindi (100) | Computer (100) |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| Hitansh | 67 | 70 | 64 | 55 | 75 |\n| Akshara | 75 | 88 | 95 | 60 | 75 |\n| Pihu | 69 | 72 | 89 | 64 | 77 |\n| Shreya | 71 | 66 | 80 | 68 | 72 |\n| Rahul | 59 | 64 | 59 | 67 | 90 |\n\nWhat is Hitansh's overall percentage (rounded up to 2 decimal places) in the examination?",
+    "opts": [
+      "75.11%",
+      "66.55%",
+      "64.89%",
+      "65.31%"
+    ],
+    "ans": 1,
+    "exp": "Hitansh's marks: English $= 67$, Science $= 70\\%$ of $150 = 105$, Math $= 64$, Hindi $= 55$, Computer $= 75$. Total $= 366$ out of $550$. Overall $\\% = \\frac{366}{550} \\times 100 \\approx 66.55\\%$."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "If the cost of 120m of cloth is ₹9,600, then what will be the cost of 147 m of that cloth?",
+    "opts": [
+      "₹11,670",
+      "₹11,760",
+      "₹17,160",
+      "₹16,170"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **₹11,760**.\nCost per meter = 9600 / 120 = 80. Cost for 147 meters = 147 × 80 = 11760."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "The smallest number added to 888 so that it is exactly divisible by 35 is:",
+    "opts": [
+      "21",
+      "20",
+      "23",
+      "22"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **22**.\nDivide 888 by 35: 888 = 35 × 25 + 13. The remainder is 13. To make it divisible, we need to add (35 - 13) = 22."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "A toffee company prepares toffee of two different flavours X and Y. The production of two flavours over a period of 4 years is expressed in the bar graph given below.\n\n[[IMG:data/figs/fig_2a479f680145.webp]]\n\nWhat is the difference between the average production of flavour X in 2017 and 2018 and the average production of flavour Y in 2019 and 2020?",
+    "opts": [
+      "6000 packs",
+      "7000 packs",
+      "7500 packs",
+      "6400 packs"
+    ],
+    "ans": 0,
+    "exp": "Average of X (2017, 2018) $= \\frac{20 + 20}{2} = 20$ thousand. Average of Y (2019, 2020) $= \\frac{32 + 20}{2} = 26$ thousand. Difference $= 26 - 20 = 6$ thousand packs."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "$D$ and $E$ are points on the sides $AB$ and $AC$, respectively, of $\\triangle ABC$ such that $DE$ is parallel to $BC$ and $AD : DB = 7 : 9$. If $CD$ and $BE$ intersect each other at $F$, then find the ratio of areas of $\\triangle DEF$ and $\\triangle CBF$.",
+    "opts": [
+      "$49 : 144$",
+      "$49 : 81$",
+      "$256 : 49$",
+      "$49 : 256$"
+    ],
+    "ans": 3,
+    "exp": "Since $DE \\parallel BC$, $\\frac{DE}{BC} = \\frac{AD}{AB} = \\frac{7}{7 + 9} = \\frac{7}{16}$. Because $\\triangle DEF \\sim \\triangle CBF$, $\\frac{\\text{Area}(\\triangle DEF)}{\\text{Area}(\\triangle CBF)} = \\left(\\frac{7}{16}\\right)^2 = 49 : 256$."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "$\\triangle PQR$ is an equilateral triangle inscribed in a circle. $S$ is any point on the arc $QR$. Find the measure of $\\angle PSQ$.",
+    "opts": [
+      "$60^\\circ$",
+      "$45^\\circ$",
+      "$30^\\circ$",
+      "$90^\\circ$"
+    ],
+    "ans": 0,
+    "exp": "In equilateral $\\triangle PQR$, $\\angle PRQ = 60^\\circ$. Since $S$ lies on the minor arc $QR$, $\\angle PSQ$ and $\\angle PRQ$ stand on the same chord $PQ$ on the same side, Wait—points $P, Q, S, R$ are concyclic with $S$ on minor arc $QR$: $\\angle PSQ = \\angle PRQ = 60^\\circ$ (angles in the same segment subtended by chord $PQ$!)."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "In a constituency, 85% of the total number of people on the electoral roll cast their votes during an election. 10% of the votes cast were declared invalid. If there were 3,00,000 people on the electoral roll, and Dharam secured 1,37,700 valid votes, what percentage of the total number of valid votes did Dharam secure?",
+    "opts": [
+      "45.9%",
+      "60.0%",
+      "50.5%",
+      "70.2%"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2**.\nTotal valid votes $= 3,00,000 \\times \\dfrac{85}{100} \\times \\dfrac{90}{100} = 2,29,500$\nTotal valid votes secured by Dharam = 1,37,700\nSo, required $\\% = \\dfrac{137700}{229500} \\times 100 = 60\\%$"
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "A and B are equally efficient, and each could individually complete a piece of work in 30 days, if none took any holiday. A and B started working together on this piece of work, but A took a day off after every four days of work, while B took a day off after every five days of work. If the duo had started work on 01 August 2022, on which date was the work completed?",
+    "opts": [
+      "16 August 2022",
+      "17 August 2022",
+      "19 August 2022",
+      "18 August 2022"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **18 August 2022**."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "A conical tent with radius 6 units and height 8 units is to be made by canvas. How much canvas is needed to make the tent? (Rounded off to two places of decimals)",
+    "opts": [
+      "188.57 units",
+      "155.87 units",
+      "177.55 units",
+      "166.57 units"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **188.57 units**.\nCanvas needed is the lateral surface area of the cone: πrl. First, find slant height l = √(r² + h²) = √(6² + 8²) = √100 = 10. Area = π × 6 × 10 = 60π ≈ 60 × 3.1428 = 188.57 units."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "The square of the difference between two given natural numbers is 324, while the product of these two given numbers is 144. Find the positive difference between the squares of these two given numbers.",
+    "opts": [
+      "630",
+      "360",
+      "450",
+      "540"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **540**.\n$( x - y)^{2} = 324 \\Rightarrow x - y = 18$\n$( x + y )^{2} = ( x - y )^{2} + 4 xy$\n$( x + y )^{2} = 324 + 4 \\times 144 = 900$\nx + y = 30\nNow,\n$x^{2} - y^{2} = ( x - y )( x + y ) = 18 \\times 30 = 540$"
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "If $\\left(x + \\frac{1}{x}\\right) = 5$, and $x > 1$, what is the value of $\\left(x^8 - \\frac{1}{x^8}\\right)$?",
+    "opts": [
+      "$60705\\sqrt{21}$",
+      "$60605\\sqrt{21}$",
+      "$60615\\sqrt{21}$",
+      "$60725\\sqrt{21}$"
+    ],
+    "ans": 1,
+    "exp": "$x - \\frac{1}{x} = \\sqrt{5^2 - 4} = \\sqrt{21}$, $x^2 + \\frac{1}{x^2} = 23$, $x^4 + \\frac{1}{x^4} = 23^2 - 2 = 527$. Thus $x^8 - \\frac{1}{x^8} = 527 \\times 23 \\times 5 \\times \\sqrt{21} = 60605\\sqrt{21}$."
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "In a 1500 m race, X beats Y by 100 m and X beats Z by 240 m. By what distance does Y beat Z in the same race?",
+    "opts": [
+      "200 m",
+      "140 m",
+      "150 m",
+      "160 m"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **150 m**.\n[[FIG:{\"t\":\"ratio3\",\"h\":[\"X\",\"Y\",\"Z\"],\"rows\":[{\"l\":\"\",\"a\":\"1500\",\"b\":\"1400\",\"c\":\"1260\"}],\"fin\":[\"1500\",\"1350\"],\"d\":\"150\"}]]\nY : Z = $1400 \\times \\frac{15}{14} : 1260 \\times \\frac{15}{14} = 1500 : 1350$\nY beats Z by = 150 m"
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "By selling a watch for ₹2,000, a shopkeeper loses 20%. How much would he gain or lose by selling it for ₹3,000?",
+    "opts": [
+      "25% gain",
+      "25% loss",
+      "15% loss",
+      "20% gain"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **20% gain**.\nIf selling at 2,000 results in a 20% loss, the Cost Price (CP) is 2,000 ÷ 0.80 = 2,500. Selling at 3,000 gives a profit of 3,000 - 2,500 = 500. Profit percentage = (500 ÷ 2,500) × 100 = 20%."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "If in $\\triangle XYZ$, XY = 4 and XZ = 5 cm, and Q is a point on YZ such that XQ bisects $\\angle X$, then YQ : QZ is:",
+    "opts": [
+      "$5 : 4$",
+      "$2 : 3$",
+      "$4 : 5$",
+      "$3 : 2$"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **$4 : 5$**.\nThe angle bisector of a triangle proportional to the other two sides of the triangle. = = XY XZ YQ QZ ⇒ YQ QZ"
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "A train traveling at 70 km/h crosses another train traveling in the same direction at 34 km/h in 25 seconds. What is the combined length of both the trains (in metres)?",
+    "opts": [
+      "325",
+      "500",
+      "225",
+      "250"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **250**.\nRelative speed = 70 - 34 = 36 km/h. Convert to m/s: 36 × (5/18) = 10 m/s. Distance (combined length) = Speed × Time = 10 × 25 = 250 metres."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "According to Raghav, his weight is more than 64 kg but less than 74 kg. His sister does not agree with Raghav and she thinks that his weight is more than 60 kg but less than 69 kg. His mother's view is that his weight cannot be more than 68 kg. His father's view is that his weight cannot be more than 67 kg. If all are them are correct in their estimation, then what is the average of different probable weights of Raghav measured (in kg)?",
+    "opts": [
+      "67",
+      "66",
+      "68",
+      "65"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **66**.\nRaghav’s opinion = 64 ＜ x < 74 (65 to 73)\nHis sister’s opinion = 60 ＜ x < 69 (61 to 68)\nHis mother’s opinion $= x \\le 68$\nHis fathers’s opinion $= x \\le 67$\nHere, possible values are 65, 66, 67\nSo, required average = 66 kg."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "A and B can finish a work in 10 days, B and C can finish it in 12 days and C and A can finish in 6 days. In how many days A alone can finish the work?",
+    "opts": [
+      "$\\frac{121}{12}$",
+      "$\\frac{120}{9}$",
+      "$\\frac{120}{11}$",
+      "12"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **[[IMG:data/figs/fig_ebe2f5c594ac.webp]]**.\nGiven (A+B)=1/10, (B+C)=1/12, (C+A)=1/6. Adding these gives 2(A+B+C) = 1/10 + 1/12 + 1/6 = (6+5+10)/60 = 21/60 = 7/20. Thus, (A+B+C) = 7/40. A alone = (A+B+C) - (B+C) = 7/40 - 1/12 = (21-10)/120 = 11/120. A takes 120/11 days."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Consequence",
+    "opts": [
+      "Outcome",
+      "Origin",
+      "Begin",
+      "Start"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Outcome**.\nConsequence means a result or effect of an action or condition. Outcome is the direct synonym for result."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the most appropriate synonym for the highlighted word. The government’s utilitarian stance was appreciated by all.",
+    "opts": [
+      "thrust",
+      "distasteful",
+      "useful",
+      "fanciful"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **useful**.\nUseful- having a practical purpose or use. Utilitarian- designed to be useful and practical. Thrust- push or force something strongly. Fanciful- full of imagination or fantasy. Distasteful- unpleasant to the taste or smell."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. There are rows of chairs on either side of the _______.",
+    "opts": [
+      "ail",
+      "isle",
+      "I’ll",
+      "aisle"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **aisle**.\naisle ‘Aisle’ means a narrow space between rows of seats or shelves. The given sentence states that there are rows of chairs on both sides of the aisle. Hence, ‘aisle’ is the most appropriate answer."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. A person who draws or produces maps",
+    "opts": [
+      "Chauffeur",
+      "Choreographer",
+      "Calligrapher",
+      "Cartographer"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Cartographer**.\nA cartographer is a person who draws or produces maps. Chauffeur drives cars, choreographer designs dances, and calligrapher practices beautiful handwriting."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Select the most appropriate option to substitute the underlined segment in the given sentence.\nI __don’t wear__ the sunglasses at the moment.",
+    "opts": [
+      "I didn’t wear",
+      "I’m not wearing",
+      "I wore",
+      "I was wearing"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **I’m not wearing**.\nAns (d)\nI'm not wearing\nExplanation:- Sentence mein jab humein 'at the moment/right now/at present' diya ho tab ye clear ho jaata hai ki Present Continuous Tense banega."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "The following sentence has been divided into three segments, A, B, C. One of them may contain a grammatical error. Select the segment that contains the error, from the given options. If you don’t find any error, mark ‘No error’ as your answer. Aniket lives (A) / in the small apartment (B) / in the suburbs (C).",
+    "opts": [
+      "No error",
+      "C",
+      "B",
+      "A"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **B**.\nThe error is in segment B. 'The' should be replaced with 'a' because 'small apartment' is a singular countable noun mentioned for the first time, requiring the indefinite article 'a'."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Unbiased",
+    "opts": [
+      "Definitive",
+      "Organisational",
+      "Subjective",
+      "Objective"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Objective**.\nUnbiased means showing no prejudice for or against something; impartial. Objective is the correct synonym as it means not influenced by personal feelings."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nHer hopes for building her own __house were beaten when__ she lost her jewellery box.",
+    "opts": [
+      "house were relieved when",
+      "house were dashed when",
+      "house were defeated when",
+      "house were frustrated when"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **house were dashed when**.\nhouse were dashed when ‘Beaten’ must be replaced with ‘dashed’ as ‘dashed’ means destroyed or ruined. Hence, ‘house were dashed when’ is the most appropriate answer."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. Being careful that every detail of something is correct",
+    "opts": [
+      "Fastidious",
+      "Impregnable",
+      "Stubborn",
+      "Squeamish"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Fastidious**.\nFastidious - being careful that every detail of something is correct. Squeamish - being easily disgusted by unpleasant things. Stubborn - refusing to change one's opinion. Impregnable - powerful and impossible to beat."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the underlined word.\nThe committee wanted us to __explain__ this in detail.",
+    "opts": [
+      "Elaborate",
+      "Trouble",
+      "Collect",
+      "Keen"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Elaborate**.\nElaborate means to add more detail to something or to explain it more fully. This matches the meaning of explain in the given context."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nI have not seen __you for last year__.",
+    "opts": [
+      "you about last year",
+      "you for last years",
+      "you since last year",
+      "me for last year"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **you since last year**.\nAns (c)\nyou since last year\nExplanation:- Diya gaya Sentence Present Perfect ka hai jisme humein Point of Time 'last year' diya gaya hai, Present Perfect mein jab 'Point of Time' diya hota hai tab hum 'since' ka use karte hain."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Describe how you will tell your friends that Mr. Ram uses multimedia for teaching the children in passive voice.",
+    "opts": [
+      "Multimedia is used for teach the children by Mr. Ram.",
+      "Multimedia is used by Mr. Ram for teaching the children.",
+      "Mr. Ram use multimedia for teaching the children.",
+      "Multimedia is using for teaching the children."
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Multimedia is used by Mr. Ram for teaching the children.**.\nTo convert active to passive voice, the object (multimedia) becomes the subject, followed by 'is' + past participle (used) + 'by' + agent (Mr. Ram). Option 2 correctly follows this structure."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Describe how you will tell everyone that Mr. Akhil opened the gate in passive voice.",
+    "opts": [
+      "The gate been open by Mr.Akhil.",
+      "The gate opened by Mr.Akhil.",
+      "The gate was opened by Mr.Akhil.",
+      "Mr.Akhil open the gate."
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **The gate was opened by Mr.Akhil.**.\nThe gate was opened by Mr. Akhil.(Correct) (b) Mr. Akhil open the gate.(Incorrect Sentence Structure) (c) The gate been open by Mr. Akhil.(Incorrect Tense) (d) The gate opened by Mr. Akhil.(‘Was’ is Missing)"
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word in the given sentence. It is wierd to overreact on the consequences like this, it didn’t even matter at the end of the day.",
+    "opts": [
+      "Wierd",
+      "Overreact",
+      "Matter",
+      "Consequences"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Wierd**.\nCorrect answer: Wierd (SSC PYQ Spelling Practice Set 9, Q3)"
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Aristocrate",
+      "Advertise",
+      "Preference",
+      "Occurrence"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Aristocrate**.\nThe correct spelling is 'Aristocrat'. The provided option 'Aristocrate' is incorrectly spelt with an 'e' at the end."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. The present-century threats to our environment, / which include interfering species, ailments, pollution and / a boiling temperature, were putting wildlife populations at peril.",
+    "opts": [
+      "a boiling temperature, were putting wildlife populations at peril",
+      "The present-century threats to our environment",
+      "No error",
+      "which include interfering species, ailments, pollution, and"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **a boiling temperature, were putting wildlife populations at peril**.\na boiling temperature, were putting wildlife populations at peril. 'Were' must be replaced with 'are' as the given sentence states an action in present tense, clearly indicated by the term 'The present-century'. So we need to use present continuous tense(are + V 1 -ing). Hence, ' are putting wildlife populations at peril' is the most appropriate answer."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. But, while the court’s action solved one problem, it created another and because of the closure, many workers lost their jobs. B. For instance, the courts directed industries in residential areas in Delhi to close down or shift out of the city. C. In recent years, while the courts have come out with strong orders on environmental issues, these have sometimes affected people’s livelihoods adversely. D. Several of these industries were polluting the neighbourhood and discharge from these industries were polluting the river Yamuna because they had been set up without following the rules.",
+    "opts": [
+      "BDCA",
+      "CBDA",
+      "CDAB",
+      "BCAD"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **CBDA**.\nThe paragraph starts with a general statement (C), provides an example (B), explains the reason for the court's action (D), and concludes with the negative impact (A)."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. Through thick and thin",
+    "opts": [
+      "Hope during trying times",
+      "Only assist during good times",
+      "In good times and in bad times",
+      "Weak and lonely"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **In good times and in bad times**.\nCorrect answer: In good times and in bad times (SSC PYQ Idioms Practice Set 8, Q2)."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. It turns out to be a blessing in disguise.",
+    "opts": [
+      "Has a good effect even though at first it seemed it would be bad",
+      "When things get better and better when least expecting it",
+      "Has a very good effect on a situation or a thing",
+      "When a simple solution solves a problem very well"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Has a good effect even though at first it seemed it would be bad**.\nCorrect answer: Has a good effect even though at first it seemed it would be bad (SSC PYQ Idioms Practice Set 5, Q6)."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the underlined word.\nThe outcome document of the Rio+20 Conference, the Future We Want, underscores climate change as “an __inevitable__ and urgent global challenge with long-term implications for the sustainable development of all countries”. Through the document, Member States express their concern about the continuous rising of emissions of greenhouse gases and the vulnerability of all countries, particularly developing countries, to the adverse impacts of climate change.",
+    "opts": [
+      "adventurous",
+      "escapable",
+      "immemorable",
+      "undeniable"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **undeniable**.\nInevitable means certain to happen or unavoidable. In the context of a challenge that cannot be denied or ignored, 'undeniable' is the most appropriate synonym."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nSocrates is flying. No, he is **(1)________** . The wings behind him beat in a calming rhythm **(2)________** the cool air rushes past. His wings are all that matter, **(3)________** at the rushing wind like the sails of some great sea vessel, the feathery appendages all he is and all he will ever want to be. His back muscles flex with the **(4)________** that takes him high above the ground. He feels the effort, of course, but sweeping into the sky does not require much of one. The **(5)________** is pleasurable, even exhilarating. With flight there is freedom beyond description, an ecstasy bordering on emotional.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "sluggish",
+      "pertinent",
+      "soaring",
+      "redundant"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **soaring**.\nThe context describes Socrates flying with wings. 'Soaring' is the most appropriate word to describe the action of flying high in the sky."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nSocrates is flying. No, he is **(1)________** . The wings behind him beat in a calming rhythm **(2)________** the cool air rushes past. His wings are all that matter, **(3)________** at the rushing wind like the sails of some great sea vessel, the feathery appendages all he is and all he will ever want to be. His back muscles flex with the **(4)________** that takes him high above the ground. He feels the effort, of course, but sweeping into the sky does not require much of one. The **(5)________** is pleasurable, even exhilarating. With flight there is freedom beyond description, an ecstasy bordering on emotional.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "since",
+      "much",
+      "while",
+      "unless"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **while**.\nThe sentence describes two simultaneous actions: the wings beating and the air rushing past. 'While' is the correct conjunction to connect these simultaneous events."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nSocrates is flying. No, he is **(1)________** . The wings behind him beat in a calming rhythm **(2)________** the cool air rushes past. His wings are all that matter, **(3)________** at the rushing wind like the sails of some great sea vessel, the feathery appendages all he is and all he will ever want to be. His back muscles flex with the **(4)________** that takes him high above the ground. He feels the effort, of course, but sweeping into the sky does not require much of one. The **(5)________** is pleasurable, even exhilarating. With flight there is freedom beyond description, an ecstasy bordering on emotional.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "losing",
+      "limiting",
+      "cleaning",
+      "snapping"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **snapping**.\nThe context describes the wings interacting with the wind like sails. 'Snapping' at the wind describes the quick, forceful movement of wings against air resistance."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nSocrates is flying. No, he is **(1)________** . The wings behind him beat in a calming rhythm **(2)________** the cool air rushes past. His wings are all that matter, **(3)________** at the rushing wind like the sails of some great sea vessel, the feathery appendages all he is and all he will ever want to be. His back muscles flex with the **(4)________** that takes him high above the ground. He feels the effort, of course, but sweeping into the sky does not require much of one. The **(5)________** is pleasurable, even exhilarating. With flight there is freedom beyond description, an ecstasy bordering on emotional.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "litigation",
+      "affection",
+      "effort",
+      "manipulation"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **effort**.\nThe context describes the physical exertion of flying. Since the sentence mentions that he feels the effort and his muscles flex to take him high, 'effort' is the only logical noun that fits the context of physical movement."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nSocrates is flying. No, he is **(1)________** . The wings behind him beat in a calming rhythm **(2)________** the cool air rushes past. His wings are all that matter, **(3)________** at the rushing wind like the sails of some great sea vessel, the feathery appendages all he is and all he will ever want to be. His back muscles flex with the **(4)________** that takes him high above the ground. He feels the effort, of course, but sweeping into the sky does not require much of one. The **(5)________** is pleasurable, even exhilarating. With flight there is freedom beyond description, an ecstasy bordering on emotional.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "sensation",
+      "lamination",
+      "indignation",
+      "perversion"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **sensation**.\nThe passage describes the physical and emotional experience of flying. 'Sensation' refers to the feeling or physical experience of the act, which aligns with the description of it being pleasurable and exhilarating."
+  }
+]

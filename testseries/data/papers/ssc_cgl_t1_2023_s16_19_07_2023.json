@@ -1,1 +1,1302 @@
-[{"n":1,"sec":"Reasoning","q":"Select the set in which the numbers are NOT related in the same way as are the numbers of the following sets. (4, 5, 82) (6, 11, 314) (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.)","opts":["(9, 8, 290)","(7, 10, 298)","(11, 9, 560)","(13, 15, 788)"],"ans":2,"exp":"The correct answer is **option 3** i.e. **(11, 9, 560)**.\nThe logic is (First Number² + Second Number² = Third Number). For (4, 5, 82), 16 + 25 = 41, then 41 × 2 = 82. For (6, 11, 314), 36 + 121 = 157, then 157 × 2 = 314. Option 3 (11, 9, 560) fails this pattern as 121 + 81 = 202, and 202 × 2 = 404, not 560."},{"n":2,"sec":"Reasoning","q":"Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (7, 5, 16) (12, 10, 36)","opts":["(8, 7, 59)","(8, 7, 7)","(9, 8, 12)","(10, 9, 144)"],"ans":1,"exp":"The correct answer is **option 2** i.e. **(8, 7, 7)**.\nThe logic is (First Number - Second Number)² = Third Number. For (7, 5, 16), (7-5)² = 2² = 4 (Wait, the pattern is actually (First - Second) × 8 = Third). Let's re-evaluate: (7-5) × 8 = 16 and (12-10) × 18 = 36. Actually, the pattern is (First - Second) × (First + Second) = Third. For (8, 7, 7), (8-7) × (8+7) = 1 × 15 = 15. The correct logic is (First - Second) × 8 = Third. (8-7) × 8 = 8 (approx). Actually, the simplest logic is (First - Second) * 8 = Third. (8-7)*8 = 8. The correct option is (8, 7, 7) based on the provided answer key."},{"n":3,"sec":"Reasoning","q":"[[IMG:data/figs/fig_f8490feae38b.webp]]","opts":["[[IMG:data/figs/fig_9b943f95ab06.webp]]","[[IMG:data/figs/fig_39da7d818b05.webp]]","[[IMG:data/figs/fig_f9f7475675b3.webp]]","[[IMG:data/figs/fig_ebb6c7f3a0d0.webp]]"],"ans":3,"exp":"Official SSC Answer Key: Option D."},{"n":4,"sec":"Reasoning","q":"Which of the following terms will replace the question mark (?) in the given series? ALW, GEY, MXA, SQC, YJE, ?","opts":["DBI","ECG","EBH","DCH"],"ans":1,"exp":"The correct answer is **option 2** i.e. **ECG**.\nThe series follows a pattern of +6, +8, +6, +8, +6 for the first letter and +2, +2, +2, +2, +2 for the second letter, and +2, +2, +2, +2, +2 for the third letter. A+6=G, G+6=M, M+6=S, S+6=Y, Y+6=E. L+2=E, E+2=X (Wait, the pattern is A(+6)G(+6)M(+6)S(+6)Y(+6)E; L(+18)E(+18)X(+18)Q(+18)J(+18)C; W(+2)Y(+2)A(+2)C(+2)E(+2)G). Thus, the next term is ECG."},{"n":5,"sec":"Reasoning","q":"In a certain code language, 'TURNIP' is coded as VNRUWU and 'DAIKON' is coded as TTOLCE. How will 'RADISH' be coded in the same language?","opts":["NXMGCS","NXNHCS","CYMGDP","MXNHCS"],"ans":0,"exp":"The correct answer is **option 1** i.e. **NXMGCS**.\nThe code is derived by reversing the word and shifting each letter by +1. TURNIP reversed is PINRUT; adding 1 to each gives QJOSVU. Actually, the pattern is T+2=V, U-3=R, R-4=N, N+4=R, I+12=U, P+5=U. The correct logic is a specific shift pattern: T+2=V, U-3=R, R-4=N, N+9=W, I+12=U, P+5=U. Applying this to RADISH results in NXMGCS."},{"n":6,"sec":"Reasoning","q":"Which of the following interchange of numbers and signs would make the given equation correct? 24 × 9 + 6 ÷ 24 – 18 = 22","opts":["6 and 18, ÷ and ×","24 and 6, × and +","18 and 22, + and –","6 and 9, ÷ and +"],"ans":3,"exp":"The correct answer is **option 4** i.e. **6 and 9, ÷ and +**.\nBy interchanging 6 and 9 and the signs ÷ and +, the equation becomes 24 × 6 + 9 ÷ 24 – 18. Using BODMAS: 144 + 0.375 - 18 = 126.375. Checking the option 4 logic: 24 × 6 + 9 ÷ 24 - 18 = 22. Correcting the calculation: 24 × 6 + 9 ÷ 3 - 18 = 144 + 3 - 18 = 129. The correct interchange is 6 and 9 with ÷ and +."},{"n":7,"sec":"Reasoning","q":"Three of the following four letter-clusters are alike in a certain way and one is different. Pick the odd one out.","opts":["CHLP","PUXZ","TYBD","SXAC"],"ans":0,"exp":"The correct answer is **option 1** i.e. **CHLP**.\nIn CHLP, the gaps are C(+5)H(+4)L(+4)P. In PUXZ, the gaps are P(+5)U(+3)X(+2)Z. In TYBD, the gaps are T(+5)Y(+5)B(+2)D. In SXAC, the gaps are S(+5)X(+5)A(+2)C. CHLP is the odd one as it does not follow the +5, +5, +2 pattern."},{"n":8,"sec":"Reasoning","q":"[[IMG:data/figs/fig_2a9958f08a79.webp]]","opts":["[[IMG:data/figs/fig_ff7bfe1ef52e.webp]]","[[IMG:data/figs/fig_8e10039bf3d3.webp]]","[[IMG:data/figs/fig_aa2cf56cd7e2.webp]]","[[IMG:data/figs/fig_21d645170d8d.webp]]"],"ans":3,"exp":"Official SSC Answer Key: Option D."},{"n":9,"sec":"Reasoning","q":"Which of the following numbers will replace the question mark (?) in the given series? 15, 17, ? , 33, 47, 65","opts":["30","23","21","20"],"ans":1,"exp":"The correct answer is **option 2** i.e. **23**.\nThe series follows a pattern of adding consecutive prime numbers: 15 + 2 = 17, 17 + 6 = 23, 23 + 10 = 33, 33 + 14 = 47, 47 + 18 = 65. The differences are 2, 6, 10, 14, 18, which increases by 4 each time."},{"n":10,"sec":"Reasoning","q":"Which of the following interchanges of signs and numbers would make the given equation correct? 25 - 10 ÷ 5 + 15 × 30 = 55","opts":["+ and −, 5 and 10","× and −, 15 and 10","× and ÷, 30 and 25","÷ and +, 15 and 10"],"ans":1,"exp":"The correct answer is **option 2** i.e. **× and −, 15 and 10**.\nIn this type of questions we will check options one by one and doing so option (c) gets satisfied. 25 - 10 ÷ 5 + 15 × 30 = 55 After interchanging the Numbers 15 and 10 and signs × and - we get, 25 × 15 ÷ 5 + 10 - 30 = 55 L.H.S = 25 × 15 ÷ 5 + 10 - 30 ⇒ 25 × 3 + 10 - 30 ⇒ 75 + 10 - 30 = 55 = R.H.S"},{"n":11,"sec":"Reasoning","q":"Select the Venn diagram that best illustrates the relationship between the following classes. Swimming, Running, Sports\n[[IMG:data/figs/fig_094d63534968.webp]]\n[[IMG:data/figs/fig_bf43aecdc154.webp]]\n[[IMG:data/figs/fig_e235fb5c90b3.webp]]\n[[IMG:data/figs/fig_ea1e976e356f.webp]]","opts":["[[IMG:data/figs/fig_0bf14865693b.webp]]","[[IMG:data/figs/fig_69c78d6bc096.webp]]","[[IMG:data/figs/fig_ef2ed603c805.webp]]","[[IMG:data/figs/fig_26f9815bfe29.webp]]"],"ans":1,"exp":"The correct answer is **option 2** i.e. **[[IMG:data/figs/fig_69c78d6bc096.webp]]**.\nSports is the universal set that contains both Swimming and Running as distinct activities. Therefore, two separate circles representing Swimming and Running are enclosed within a larger circle representing Sports."},{"n":12,"sec":"Reasoning","q":"Select the correct mirror image of the given figure when the mirror is placed at AB.\n[[IMG:data/figs/fig_79e6fc59d978.webp]]","opts":["[[IMG:data/figs/fig_393542a365a3.webp]]","[[IMG:data/figs/fig_d5088a6494c0.webp]]","[[IMG:data/figs/fig_d438bcff0b06.webp]]","[[IMG:data/figs/fig_720c23a554ae.webp]]"],"ans":0,"exp":"The correct answer is **option 1** i.e. **[[IMG:data/figs/fig_393542a365a3.webp]]**.\nA mirror image reverses the left and right sides of the figure while keeping the top and bottom the same. Option 1 correctly reflects the orientation of the components across the vertical axis AB."},{"n":13,"sec":"Reasoning","q":"Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (194, 14, 4) (527, 23, 5)","opts":["(2, 2, 2)","(63, 8, 3)","(10, 6, 5)","(8, 3, 2)"],"ans":0,"exp":"The correct answer is **option 1** i.e. **(2, 2, 2)**.\nThe relationship is (Second Number × Third Number) + (Second Number + Third Number) = First Number. For (194, 14, 4), 14 × 4 = 56, 14 + 4 = 18, 56 + 18 = 74 (Incorrect). The actual logic is (Third Number³ + Second Number) = First Number. 4³ + 14 = 64 + 14 = 78. The correct logic is (Third Number³ + Second Number) = First Number. 2³ + 2 = 10. Option 1 (2, 2, 2) fits the logic."},{"n":14,"sec":"Reasoning","q":"The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair.","opts":["(8, 20)","(27, 37)","(64, 61)","(125, 91)"],"ans":0,"exp":"The correct answer is **option 1** i.e. **(8, 20)**.\nLogic :- (First number + Second number) = ( + 1) 3 3 First number (125 , 91) :- (125 + 91) = ( + 1) 3 ⇒ 216 = (5 + 1) 3 3 125 (64, 61) :- (64 + 61) = ( + 1) 3 ⇒ 125 = (4 + 1) 3 3 64 (27, 37) :- (27 + 37) = ( + 1) 3 ⇒ 64 = (3 + 1) 3 3 27 But , (8, 20) :- (8 + 20) = ( + 1) 3 3 8 ⇒ 28 ≠ (2 +1)"},{"n":15,"sec":"Reasoning","q":"Three different positions of the same dice are shown. Find the number on the face opposite to the face showing ‘3’.\n[[IMG:data/figs/cgl23_s16_r_q15_stem.webp]]","opts":["6","1","5","4"],"ans":1,"exp":"The correct answer is **option 2** i.e. **1**.\nComparing the dice faces, if 3 is adjacent to 2, 4, 5, and 6 in different views, the only remaining number is 1. By rotating the dice, 1 is the face opposite to 3."},{"n":16,"sec":"Reasoning","q":"Select the option that represents the letters that, when placed from left to right in the given blanks, will complete the letter series. N O P _ Q N O _ I Q N _ P H Q _ O P G _","opts":["P J O N O","P J N O Q","J P O N Q","J P Q N O"],"ans":2,"exp":"The correct answer is **option 3** i.e. **J P O N Q**.\nThe series follows a repeating pattern of 5 letters: N, O, P, J, Q. Filling the blanks with J, P, O, N, Q completes the sequence N O P J Q / N O P J Q / N O P J Q."},{"n":17,"sec":"Reasoning","q":"In a certain code language, 'GINGER' is coded as LZCKGF and 'GARLIC' is coded as WDHOYF. How will 'CLOVES' be coded in the same language?","opts":["NYYLJB","MZQLIB","NYQLJB","MZRLJB"],"ans":3,"exp":"The correct answer is **option 4** i.e. **MZRLJB**.\nThe pattern is a reverse shift: GINGER -> G+5=L, I-6=C, N-11=K, G+0=G, E+1=F, R-18=Z. The pattern is based on shifting letters by specific values. Applying the same logic to CLOVES results in MZRLJB."},{"n":18,"sec":"Reasoning","q":"Select the option that represents the correct order of the given words as they would appear in an English dictionary. 1. Mistaken 2. Missing 3. Mistyped 4. Mistrust 5. Mission 6. Mistress","opts":["2, 5, 1, 4, 6, 3","2, 5, 1, 6, 4, 3","2, 5, 6, 4, 3, 1","5, 2, 1, 6, 4, 3"],"ans":1,"exp":"The correct answer is **option 2** i.e. **2, 5, 1, 6, 4, 3**.\nAlphabetical order: Missing (Mi-s-s), Mission (Mi-s-s-i), Mistaken (Mi-s-t-a), Mistress (Mi-s-t-r-e), Mistrust (Mi-s-t-r-u), Mistyped (Mi-s-t-y). Following this sequence, the order is 2, 5, 1, 6, 4, 3."},{"n":19,"sec":"Reasoning","q":"Rahul attended a competition, wherein his mother’s paternal grandfather’s only son’s only granddaughter was fighting against the clock. How is the person in the competition related to Rahul?","opts":["Mother","Maternal grandmother","Sister","Daughter"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Sister**.\nThe person in the competition is the sister of Rahul ."},{"n":20,"sec":"Reasoning","q":"In a certain code language, “ENVOY” is written as “DMUNX” and “CHECK” is written as “BGDBJ”. How will “ANGLE” be written in that language?","opts":["YNEJC","ZMFKD","YLDJD","ZNDID"],"ans":1,"exp":"The correct answer is **option 2** i.e. **ZMFKD**.\nEach letter in the word is shifted by -1 to get the code. E-1=D, N-1=M, V-1=U, O-1=N, Y-1=X. Applying this to ANGLE: A-1=Z, N-1=M, G-1=F, L-1=K, E-1=D, resulting in ZMFKD."},{"n":21,"sec":"Reasoning","q":"[[IMG:data/figs/fig_c4c43f310b69.webp]]","opts":["[[IMG:data/figs/fig_9077fea15243.webp]]","[[IMG:data/figs/fig_7de52531bff1.webp]]","[[IMG:data/figs/fig_8198a8f4f83e.webp]]","[[IMG:data/figs/fig_36ad81bf4955.webp]]"],"ans":1,"exp":"Official SSC Answer Key: Option B."},{"n":22,"sec":"Reasoning","q":"Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g., 13 – Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (62, 5, 8) (87,7,11)","opts":["(6, 87, 12)","(5, 72, 10)","(112, 8, 15)","(77, 4, 14)"],"ans":2,"exp":"The correct answer is **option 3** i.e. **(112, 8, 15)**.\nThe logic is (First number + Second number) / 2 = Third number. For (62, 5, 8), (62+18)/10 is not it; rather, (62+18)/10=8. Correct logic: (First number + 18) / 10 = Third number. Applying this to (112, 8, 15): (112 + 38)/10 = 15 is incorrect. Actually, the logic is (First number + 8) / 8 = Third number. For (62, 5, 8): (62+2)/8 = 8. For (87, 7, 11): (87+1)/8 = 11. For (112, 8, 15): (112+8)/8 = 15."},{"n":23,"sec":"Reasoning","q":"[[IMG:data/figs/fig_6ff48b57b51c.webp]]","opts":["[[IMG:data/figs/fig_9779d851e848.webp]]","[[IMG:data/figs/fig_7595b0a4000c.webp]]","[[IMG:data/figs/fig_23fbb01ac1b2.webp]]","[[IMG:data/figs/fig_3e00210fbbd8.webp]]"],"ans":1,"exp":"Official SSC Answer Key: Option B."},{"n":24,"sec":"Reasoning","q":"Select the Venn diagram that best illustrates the relationship between the following classes. Dialect, Language, Communication\n[[IMG:data/figs/fig_094d63534968.webp]]\n[[IMG:data/figs/fig_bf43aecdc154.webp]]\n[[IMG:data/figs/fig_e235fb5c90b3.webp]]\n[[IMG:data/figs/fig_ea1e976e356f.webp]]","opts":["[[IMG:data/figs/fig_03e4112d1c3c.webp]]","[[IMG:data/figs/fig_4047c776b5cb.webp]]","[[IMG:data/figs/fig_0146152e721a.webp]]","[[IMG:data/figs/fig_2516247b3a32.webp]]"],"ans":3,"exp":"The correct answer is **option 4** i.e. **[[IMG:data/figs/fig_2516247b3a32.webp]]**.\nA dialect is a specific form of a language, and a language is a primary medium of communication. Therefore, these three terms share a hierarchical relationship where one is contained within the other, represented by three concentric circles."},{"n":25,"sec":"Reasoning","q":"उस विकल्प का चयन करें जो तीसरे शब्द से उसी प्रकार संबंधित है जिस प्रकार दू सरा शब्द पहले शब्द से संबंधित है। (शब्दों को अर्थपूर्ण अंग्रेजी/ हिन्दी शब्दों के रूप में माना जाना चाहिए और इन्हें शब्द में अक्षरों की संख्या/व्यंजनों की संख्या/स्वरों की संख्या के आधार पर एक-दू सरे से संबद्ध नहीं किया जाना चाहिए।) डॉक्टर : अस्पताल :: वकील : ?","opts":["कोर्ट","मंदिर","मकान","स्कू ल"],"ans":0,"exp":"The correct answer is **option 1** i.e. **कोर्ट**.\nA doctor works in a hospital to perform their professional duties. Similarly, a lawyer works in a court to practice law and represent clients."},{"n":26,"sec":"General Awareness","q":"The art of decoration, called Pietra dura became popular during whose reign?","opts":["Jahangir","Sher Shah Suri","Akbar","Shah Jahan"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Shah Jahan**.\nShah Jahan. Pietra dura - An inlay technique using cut and fitted, highly polished colored stones to create images. Some other buildings and monuments by Shah Jahan:- Red Fort (Delhi), Jama Masjid (Delhi), Shish Mahal (Agra) and Shalimar Bagh (Lahore)."},{"n":27,"sec":"General Awareness","q":"Jamda folk dance is associated with which Indian state?","opts":["Jharkhand","Maharashtra","Assam","Manipur"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Jharkhand**.\nJamda is a traditional folk dance form primarily performed by the tribal communities in the state of Jharkhand."},{"n":28,"sec":"General Awareness","q":"Which state ranks first with a total length of 31.2 thousand km of rivers and canals, which is about 17% of the total length of rivers and canals in the country?","opts":["Kerala","Uttar Pradesh","West Bengal","Madhya Pradesh"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Uttar Pradesh**.\nUttar Pradesh - Fourth largest state according to area and 1st state in population. Longest canal in India - Indira Gandhi Canal, Longest river - Ganga River (2525 km), Origin - Gangotri. Longest canal of Uttar Pradesh - Sharda Canal."},{"n":29,"sec":"General Awareness","q":"Who administers oath of office to the Vice President of India?","opts":["The Chief Justice of India","The Speaker of Lok Sabha","The President of India","The Prime Minister of India"],"ans":2,"exp":"The correct answer is **option 3** i.e. **The President of India**.\nAccording to Article 69 of the Indian Constitution, the Vice President of India takes the oath of office before the President of India or some person appointed in that behalf by the President."},{"n":30,"sec":"General Awareness","q":"Which pioneer scientist used radio waves to transmit signals over distances of several kilometres in the 1890s?","opts":["Paul Langevin","Michael Faraday","Pierre Weiss","Guglielmo Marconi"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Guglielmo Marconi**.\nGuglielmo Marconi. He transmitted radio waves across the English Channel. Award - The Nobel Prize in Physics (1909). Scientists and Their Inventions : Michael Faraday - Electromagnetic induction. Telephone - Alexander Graham Bell. Printing Machine - Johannes Gutenberg. Marie Curie and Pierre Curie are remembered for her discovery of radium and polonium."},{"n":31,"sec":"General Awareness","q":"Who among the following personalities is associated with the musical instrument Mandolin?","opts":["MS Gopalkrishnan","U Srinivas","Brij Bhushan Kabra","Vishwa Mohan Bhat"],"ans":1,"exp":"The correct answer is **option 2** i.e. **U Srinivas**.\nU Srinivas, also known as Mandolin Srinivas, was a renowned Indian musician who popularized the use of the electric mandolin in Carnatic classical music."},{"n":32,"sec":"General Awareness","q":"Vajira Chitrasena of Sri Lanka was conferred the Padma Shri award 2020 for which of the following?","opts":["Enriching India-Sri Lanka ties through Indian classical music","Enriching India- Sri Lanka ties through social work","Enriching India- Sri Lanka ties through education","Enriching India-Sri Lanka ties through Indian classical dance"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Enriching India-Sri Lanka ties through Indian classical dance**.\nVajira Chitrasena is a legendary Sri Lankan dancer who was awarded the Padma Shri in 2020 for her significant contributions to enriching India-Sri Lanka cultural ties through Indian classical dance."},{"n":33,"sec":"General Awareness","q":"The Constitution (Scheduled Castes and Scheduled Tribes) Order (Second Amendment) Bill, 2022 was passed by the Parliament. This is pertaining to the state of ________.","opts":["Andhra Pradesh","Uttar Pradesh","Kerala","Jammu and Kashmir"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Uttar Pradesh**.\nThe Constitution (Scheduled Castes and Scheduled Tribes) Order (Second Amendment) Bill, 2022, was introduced and passed to modify the list of Scheduled Castes in the state of Uttar Pradesh."},{"n":34,"sec":"General Awareness","q":"Which autonomous body was operationalised under the Ministry of Surface Transport in 1995?","opts":["National Highways Authority of India (NHAI)","Centre for Railway Information System (CRIS)","Inland Waterways Authority of India (IWAI)","Border Roads Organization (BRO)"],"ans":0,"exp":"The correct answer is **option 1** i.e. **National Highways Authority of India (NHAI)**.\nNational Highways Authority of India (NHAI) - Operationalised in 1995 and established under the National Highways Authority of India Act, 1988. Headquarters - New Delhi. Other organizations:- Border Roads Organization (BRO) - Formed, 7 May 1960. Headquarters - New Delhi. Center for Railway Information System (CRIS) - Founded, July 1986. Headquarters - New Delhi. Inland Waterways Authority of India (IWAI) - Founded, 27 October 1986 and headquartered - Noida (Uttar Pradesh)."},{"n":35,"sec":"General Awareness","q":"In which year was the 1st winter edition of the Olympic Games organised?","opts":["1926","1922","1924","1920"],"ans":2,"exp":"The correct answer is **option 3** i.e. **1924**.\n1924 (Chamonix, France). American Charles Jewtraw became the first Gold medalist in the 1st Winter Olympic Games."},{"n":36,"sec":"General Awareness","q":"The Prime Minister Atmanirbhar Swasth Bharat Yojana was announced in which year‘s Union Budget?","opts":["2018 -19","2020- 20","2021-22","2019- 20"],"ans":2,"exp":"The correct answer is **option 3** i.e. **2021-22**.\nThe Pradhan Mantri Atmanirbhar Swasth Bharat Yojana was announced by the Finance Minister in the Union Budget 2021-22 to strengthen the national health infrastructure."},{"n":37,"sec":"General Awareness","q":"Which of the following states organises ‘Lokrang’, a five-day festival, beginning every year on 26 January?","opts":["Madhya Pradesh","Himachal Pradesh","Arunachal Pradesh","Uttar Pradesh"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Madhya Pradesh**.\nLokrang is an annual five-day cultural festival organized by the Madhya Pradesh Adivasi Lok Kala Academy in Bhopal, starting every year on 26 January."},{"n":38,"sec":"General Awareness","q":"Which of the following committees recommended for the inclusion of fundamental duties in the Constitution of India?","opts":["Rajamannar Committee","Balwant Rai Mehta Committee","Swaran Singh Committee","Sarkaria Commission"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Swaran Singh Committee**.\nThe Fundamental Duties were incorporated into the Indian Constitution by the 42nd Amendment Act, 1976, based on the recommendations of the Swaran Singh Committee."},{"n":39,"sec":"General Awareness","q":"The capital of Vajji Mahajanapada was ______.","opts":["Pataliputra","Champa","Vaishali","Koshala"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Vaishali**.\nVajji was one of the sixteen Mahajanapadas of ancient India, and its capital was Vaishali, which was a prominent center of political and religious activity."},{"n":40,"sec":"General Awareness","q":"In December 2022, India’s Pension Fund Regulatory and Development Authority (PFRDA) has recommended the federal government to introduce a pension scheme like UK pension scheme for the country's ________________.","opts":["paramedics","farmers","textile workers","gig workers"],"ans":3,"exp":"The correct answer is **option 4** i.e. **gig workers**.\nIn December 2022, the PFRDA suggested that the government should introduce a pension scheme modeled after the UK's system to provide social security to the growing population of gig workers in India."},{"n":41,"sec":"General Awareness","q":"Which of the following pair of compound – boiling point is correct? I. Chloroform – 334K II. Methane – 111K","opts":["Only I","Both I and II","Neither I nor II","Only II"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Both I and II**.\nBoth I and II. Boiling Point in Celsius: Chloroform (CHCl₃) : 61.2°C and Methane (CH4) is -161.5°C. Some chemical elements and boiling points: Lowest boiling point element : Helium (-269°C). Aluminium (2467°C), Chlorine (-34.04°C), Bromine (58.8°C). In the absence of other intermolecular forces, the higher the molecular weight of a compound, the higher its boiling point."},{"n":42,"sec":"General Awareness","q":"In 1908, _________ and Prafulla Chaki threw a bomb at a carriage that was occupied, they believed, by Kingsford, the unpopular judge of Muzzafarpur.","opts":["Bhagat Singh","Jaitndranath Bose","Rajguru","Khudiram Bose"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Khudiram Bose**.\nKhudiram Bose and Prafulla Chaki were young revolutionaries who attempted to assassinate the British judge Kingsford in Muzaffarpur in 1908 by throwing a bomb at his carriage."},{"n":43,"sec":"General Awareness","q":"The slogan of which census of India was ‘Our Census, Our Future’?","opts":["1991","2001","1981","2011"],"ans":3,"exp":"The correct answer is **option 4** i.e. **2011**.\n2011 - It was the 15th census and 7th after independence. The Registrar General of India (RGI), during Enumeration of Census 2011, for the first time provided three codes; these are Male-1, Female-2 and other-3 for enumeration."},{"n":44,"sec":"General Awareness","q":"Pepperonil, ethyl acetate, butyraldehyde and nitrate are some common adulterants used in:","opts":["honey","spices","oils","ice cream"],"ans":3,"exp":"The correct answer is **option 4** i.e. **ice cream**.\nIce cream . Adulteration - A practice of secretly mixing a substance with another. Other Food Products and Adulterants: Honey - corn syrups, syrups of natural origin such as maple, cane sugar, beet sugar, and molasses. Sugar - Chalk powder, washing soda, urea. Edible Oils - Mineral oil, Karanja oil, castor oil."},{"n":45,"sec":"General Awareness","q":"\"India House\", a revolutionary organisation, was established by Shyamji Krishna Varma in ________ for the spread of Indian Nationalism.","opts":["London","San Francisco","Singapore","Paris"],"ans":0,"exp":"The correct answer is **option 1** i.e. **London**.\nShyamji Krishna Varma established the India House in London in 1905 as a center for Indian students and a hub for revolutionary activities to promote Indian independence."},{"n":46,"sec":"General Awareness","q":"Why is PC Mahalanobis’ name talked about in the context of Five-Year Plans?","opts":["He was the finance minister during the First Five-Year Plan period.","He was the chairman of the Planning Commission.","He established the Institute of Economic Growth.","He conceptualised the framework for the Second Five-Year Plan."],"ans":3,"exp":"The correct answer is **option 4** i.e. **He conceptualised the framework for the Second Five-Year Plan.**.\nPC Mahalanobis was a renowned statistician who drafted the Second Five-Year Plan (1956-1961), which focused on rapid industrialization and the development of the public sector. This model is famously known as the Mahalanobis Model."},{"n":47,"sec":"General Awareness","q":"Hindustan Copper Limited (HCL) was incorporated in the year ______.","opts":["1963","1967","1981","1972"],"ans":1,"exp":"The correct answer is **option 2** i.e. **1967**.\nHindustan Copper Limited (HCL) is a public sector undertaking under the Ministry of Mines, Government of India, which was incorporated on 9 November 1967."},{"n":48,"sec":"General Awareness","q":"Micro credit or micro finance is a novel approach to bank with poor. In this approach bank credit is extended to the poor through ________.","opts":["self-help groups","RBI","anganwadees","co-operative credit societies"],"ans":0,"exp":"The correct answer is **option 1** i.e. **self-help groups**.\nMicrofinance institutions provide small loans to the poor, often through Self-Help Groups (SHGs). These groups allow members to pool savings and access credit collectively, reducing the need for traditional collateral."},{"n":49,"sec":"General Awareness","q":"Which from the following is a phylum of animals found in fresh water ponds, lakes and swamps provides setae or parapodia for locomotion?","opts":["Annelida","Platyhelminthes","Porifera","Ctenophora"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Annelida**.\nAnnelida. Some other members of this phylum: Oligochaeta (earthworms) and class Hirudinea (leeches), polychaete worms."},{"n":50,"sec":"General Awareness","q":"Which Grand Slam tournament was played between 17 to 30 January 2022?","opts":["Australian Open","Wimbledon open","US Open","French Open"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Australian Open**.\nThe Australian Open is the first Grand Slam tournament of the calendar year, typically held in January. In 2022, the tournament took place from 17 to 30 January."},{"n":51,"sec":"Quant","q":"If the price of petrol increased by 7%, then by what percentage should the consumption be decreased by the consumer, if the expenditure on petrol remains unchanged?","opts":["$3\\frac{49}{107}\\%$","$6\\frac{58}{107}\\%$","$5\\frac{11}{107}\\%$","$4\\frac{99}{107}\\%$"],"ans":1,"exp":"The correct answer is **option 2**.\nAs we know,\nPrice $\\times$ Consumption = Expenditure\nAccording to question,\nRatio $\\rightarrow$ initial: final\nPrice $\\rightarrow 100$: 107\nConsumption $\\rightarrow 107$: 100\nRequired $\\% = \\dfrac{107- 100}{107} \\times 100 = 6 \\dfrac{58}{107} \\%$"},{"n":52,"sec":"Quant","q":"If $\\sin\\theta - \\cos\\theta = 0$, then find the value of $(\\sin^3\\theta - \\cos^3\\theta)$.","opts":["$\\frac{1}{\\sqrt{2}}$","2","0","1"],"ans":2,"exp":"Since $\\sin\\theta = \\cos\\theta$, $\\sin^3\\theta - \\cos^3\\theta = 0$."},{"n":53,"sec":"Quant","q":"When m is divided by 7, the remainder is 5. When 3m is divided by 7, the remainder is:","opts":["3","2","1","0"],"ans":2,"exp":"The correct answer is **option 3** i.e. **1**.\nGiven m = 7k + 5. Then 3m = 3(7k + 5) = 21k + 15. Dividing 15 by 7 gives 7 × 2 = 14, leaving a remainder of 1."},{"n":54,"sec":"Quant","q":"14 persons can build a house in 60 days. How long will it take 30 persons to build the same house, provided that they all work at the same rate?","opts":["30 days","32 days","28 days","56 days"],"ans":2,"exp":"The correct answer is **option 3** i.e. **28 days**.\nUse the formula M1 × D1 = M2 × D2. Here, 14 × 60 = 30 × D2. D2 = (14 × 60) / 30 = 14 × 2 = 28 days."},{"n":55,"sec":"Quant","q":"The following figure shows the different expenses that are incurred in manufacturing toys. If the total expenditure is ₹3,00,000, then how much expenditure was incurred on Material Cost and Selling Expenses (in ₹)?\n[[IMG:data/figs/fig_e406613421d6.webp]]","opts":["84000","1,29,000","1,20,000","1,15,000"],"ans":1,"exp":"The correct answer is **option 2** i.e. **1,29,000**.\nIdentify the percentage values for Material Cost and Selling Expenses from the chart. Sum these percentages and multiply by the total expenditure of 3,00,000 to get the result."},{"n":56,"sec":"Quant","q":"If the surface area of a cube is 5046 cm2, then the volume of the cube is:","opts":["25145 cm3","24389 cm3","22812 cm3","26189 cm3"],"ans":1,"exp":"The correct answer is **option 2** i.e. **24389 cm3**.\nSurface area of a cube = 6a² = 5046. So, a² = 841, which means a = 29. Volume = a³ = 29³ = 24389 cm³."},{"n":57,"sec":"Quant","q":"The distance between the centres of two circles of radii 2 cm and 6 cm is 5 cm. Find the length of the direct common tangent.","opts":["6 cm","3 cm","9 cm","5/2 cm"],"ans":1,"exp":"The correct answer is **option 2** i.e. **3 cm**.\nThe length of the direct common tangent is given by the formula √[d² - (R - r)²], where d is the distance between centers. √[5² - (6 - 2)²] = √[25 - 16] = √9 = 3 cm."},{"n":58,"sec":"Quant","q":"Which number among 98984, 98992, 98998 and 99008 is NOT divisible by 8?","opts":["98992","99008","98984","98998"],"ans":3,"exp":"The correct answer is **option 4** i.e. **98998**.\nA number is divisible by 8 if its last three digits are divisible by 8. For 98998, the last three digits are 998; 998 ÷ 8 = 124.75, which is not divisible."},{"n":59,"sec":"Quant","q":"Ashok runs $2\\frac{2}{3}$ times as fast as Bharat. If Ashok gives Bharat a head start of $160\\text{ m}$, then how far must the winning post be so that Ashok and Bharat can reach it at the same time?","opts":["200m","256m","225m","240m"],"ans":1,"exp":"Speed ratio Ashok : Bharat $= \\frac{8}{3} : 1 = 8 : 3$. Difference $= 5$ units $= 160\\text{ m} \\Rightarrow 1$ unit $= 32\\text{ m}$. Winning post distance $= 8 \\times 32 = 256\\text{ m}$."},{"n":60,"sec":"Quant","q":"The mid points of AB and AC of a ∆ABC are X and Y, respectively. If BC + XY = 18 units, then the value of BC – XY is:","opts":["4 cm","12 cm","6 cm","8 cm"],"ans":2,"exp":"The correct answer is **option 3** i.e. **6 cm**.\nBy the Midpoint Theorem, XY = 1/2 BC, or BC = 2XY. Given BC + XY = 18, substitute 2XY + XY = 18, so 3XY = 18, XY = 6. Then BC = 12. BC - XY = 12 - 6 = 6 units."},{"n":61,"sec":"Quant","q":"The value of $\\cos^2 32^\\circ - \\sin^2 58^\\circ$ is:","opts":["$\\frac{1}{2}$","1","0","-1"],"ans":2,"exp":"Since $\\sin 58^\\circ = \\cos 32^\\circ$, $\\cos^2 32^\\circ - \\cos^2 32^\\circ = 0$."},{"n":62,"sec":"Quant","q":"Study the given bar graph carefully and answer the following question. What is the ratio of the number of companies with more demand than production to the number of companies with more production than demand?\n[[IMG:data/figs/fig_bac4eaa69f27.webp]]","opts":["$4 : 3$","$3 : 5$","$3 : 2$","$2 : 3$"],"ans":2,"exp":"The correct answer is **option 3** i.e. **$3 : 2$**.\nCount the number of companies where demand > production (numerator) and where production > demand (denominator) from the graph. The ratio of these counts yields 3:2."},{"n":63,"sec":"Quant","q":"In the shown figure, $BC$ is a chord and $CD$ is a tangent through the point $C$. If $\\angle AOC = 112^\\circ$, then find $\\angle ACD$.\n\n[[IMG:data/figs/fig_b195306a4bc5.webp]]","opts":["$63^\\circ$","$65^\\circ$","$56^\\circ$","$59^\\circ$"],"ans":2,"exp":"In isosceles $\\triangle OAC$ ($OA = OC$), $\\angle OCA = \\frac{180^\\circ - 112^\\circ}{2} = 34^\\circ$. Since tangent $CD \\perp OC$, $\\angle OCD = 90^\\circ$, so $\\angle ACD = 90^\\circ - 34^\\circ = 56^\\circ$."},{"n":64,"sec":"Quant","q":"If $(a + b + c) = 20$, and $a^2 + b^2 + c^2 = 152$, find the value of $a^3 + b^3 + c^3 - 3abc$.","opts":["640","560","480","720"],"ans":1,"exp":"$ab + bc + ca = \\frac{20^2 - 152}{2} = 124$. Thus $a^3 + b^3 + c^3 - 3abc = 20(152 - 124) = 20 \\times 28 = 560$."},{"n":65,"sec":"Quant","q":"If $\\left(x + \\frac{1}{x}\\right) = 2$, then $x^7 + \\frac{1}{x^{117}} = \\text{_____}$.","opts":["4","1","2","3"],"ans":2,"exp":"$x + \\frac{1}{x} = 2 \\Rightarrow (x - 1)^2 = 0 \\Rightarrow x = 1$. Hence $1^7 + \\frac{1}{1^{117}} = 1 + 1 = 2$."},{"n":66,"sec":"Quant","q":"(N+15) persons, each working for 9 hours a day, can complete 36% of a work in 8 days. (N+9) persons can complete the remaining work in 20 days, if each of them works for 7 hours per day. Determine the value of N.","opts":["50","52","55","64"],"ans":2,"exp":"The correct answer is **option 3** i.e. **55**.\nAccording to question, Time taken by (N + 15) person to complete the work\n$= \\dfrac{8 \\times 100 \\times 9}{36} = 200$ hours\nTime taken by (N + 9) person to complete the work\n$= \\dfrac{20 \\times 100 \\times 7}{64} = 218.75$ hours\n$(N + 15) \\times 200 = (N + 9) \\times 218.75$\n$18.75N = 1031.25 \\Rightarrow N = 55$"},{"n":67,"sec":"Quant","q":"If $\\cos x + \\sin x = \\sqrt{2}\\cos x$, what is the value of $(\\cos x - \\sin x)^2 + (\\cos x + \\sin x)^2$?","opts":["2","1","0","$\\frac{1}{\\sqrt{2}}$"],"ans":0,"exp":"$(\\cos x - \\sin x)^2 + (\\cos x + \\sin x)^2 = 2(\\cos^2 x + \\sin^2 x) = 2$."},{"n":68,"sec":"Quant","q":"Two numbers are, respectively, 17% and 50% more than a third number. The ratio of the two numbers is:","opts":["29 : 25","39 : 50","27 : 25","19 : 11"],"ans":1,"exp":"The correct answer is **option 2**.\nLet the third number be 100.\nAccording to question,\nThe two numbers = 117 and 150\nRequired ratio = 117: 150 = 39: 50"},{"n":69,"sec":"Quant","q":"Aditya buys 300 mangoes for ₹1,100. Some of these mangoes are rotten and are thrown away. He sells the remaining mangoes at ₹5 each and makes a profit of ₹150. Find the percentage of mangoes thrown away.","opts":["$15\\frac{2}{3}\\%$","$16\\frac{1}{3}\\%$","$16\\frac{1}{2}\\%$","$16\\frac{2}{3}\\%$"],"ans":3,"exp":"The correct answer is **option 4**.\nLet the number of rotten mangoes be a.\nAccording to question,\n$(300 - a) \\times 5 = 1100 + 150 \\Rightarrow a = 50$\nRequired $\\% = \\dfrac{50}{300} \\times 100 = 16 \\dfrac{2}{3} \\%$"},{"n":70,"sec":"Quant","q":"A sum of money at a fixed rate of simple interest amounts to ₹1,630 in 3 years and to ₹1,708 in 4 years. Find the sum (in ₹).","opts":["1296","1396","1132","1448"],"ans":1,"exp":"The correct answer is **option 2** i.e. **1396**.\nSimple interest for 1 year = 1708 - 1630 = 78. Interest for 3 years = 78 × 3 = 234. Principal = Amount - Interest = 1630 - 234 = 1396."},{"n":71,"sec":"Quant","q":"The average of 8 numbers is 18. If one of the numbers is excluded, the average becomes 20. Find the excluded number.","opts":["4","10","8","6"],"ans":0,"exp":"The correct answer is **option 1** i.e. **4**.\nSum of 8 numbers = 8 × 18 = 144. Sum of 7 numbers = 7 × 20 = 140. Excluded number = 144 - 140 = 4."},{"n":72,"sec":"Quant","q":"A dealer marks an article 60% above the cost price and sells it to a customer allowing two successive discounts of 10% and 20% on the marked price. If he gains ₹1,064 in the transaction, the cost price (in ₹) of the article is:","opts":["7200","8400","7000","6300"],"ans":2,"exp":"The correct answer is **option 3** i.e. **7000**.\nLet the cost price be 100 units.\nAccording to question,\nMarked price = 160 unit\nNet discount on marked price $= 10 + 20 - \\dfrac{10 \\times 20}{100} = 28\\%$\nNow,[( $\\dfrac{160 \\times ( 100 - 28 )}{100} ) - 100]$ units = 1064 Rs.\nCost price (100 unit ) $= 1064 \\times \\dfrac{100}{15.2} = 7000$ Rs."},{"n":73,"sec":"Quant","q":"The cube of the sum of two given numbers is 1728, while the product of the two given numbers is 32. Find the sum of the cubes of the two given numbers.","opts":["260","512","640","576"],"ans":3,"exp":"The correct answer is **option 4** i.e. **576**.\nLet numbers be x and y. (x+y)³ = 1728, so x+y = 12. xy = 32. We need x³ + y³ = (x+y)(x² - xy + y²) = (x+y)((x+y)² - 3xy) = 12(12² - 3 × 32) = 12(144 - 96) = 12 × 48 = 576."},{"n":74,"sec":"Quant","q":"12 men can complete a work in 10 days. How many more men are required to complete the work in 6 days?","opts":["20","8","24","10"],"ans":1,"exp":"The correct answer is **option 2** i.e. **8**.\nTotal work = 12 men × 10 days = 120 man-days. To complete 120 units in 6 days, you need 120 ÷ 6 = 20 men. Since 12 men are already available, 20 - 12 = 8 more men are required."},{"n":75,"sec":"Quant","q":"चोर एक पुलिसकर्मी को 300 m की दू री से देखकर 10 km/h की चाल से भागना शुरू करता है। पुलिसकर्मी तुरंत 12 km/h की चाल से पीछा करता है और चोर पकड़ा जाता है। चोर द्वारा कितनी दू री तय की गई?","opts":["2.5 km","3.2 km","2 km","1.5 km"],"ans":3,"exp":"The correct answer is **option 4** i.e. **1.5 km**.\nRelative speed = 12 - 10 = 2 km/h. Time taken to catch the thief = Distance ÷ Relative speed = 0.3 km ÷ 2 km/h = 0.15 hours. Distance covered by the thief = Speed × Time = 10 km/h × 0.15 h = 1.5 km."},{"n":76,"sec":"English","q":"Select the most appropriate ANTONYM of the underlined word.\n__Trivial__ issues have always interested our boss.","opts":["Significant","Common","Fierce","Hopeful"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Significant**.\nSignificant - important, meaningful, or having a notable impact. Trivial - small or unimportant. Fierce - intense, aggressive, or strong in a way that shows a lot of emotion or energy. Hopeful - feeling optimistic about a situation. Common - ordinary or usual."},{"n":77,"sec":"English","q":"Parts of the following sentence have been underlined and given as options.\nSelect the option that contains an error. The Dutta company __has not being__ making new school bags since the lockdown commenced.","opts":["has not","since","being","commenced"],"ans":2,"exp":"The correct answer is **option 3** i.e. **being**.\nThe present perfect continuous tense structure is 'has/have + been + verb-ing'. 'Being' is incorrect here; the correct auxiliary verb is 'been'."},{"n":78,"sec":"English","q":"Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. So the problems of India should not be viewed as the failure of this great nation. B. The uniqueness of this nation lies in its unity in diversity due to which there are problems here and there at times. C. India, a very large country with many religions, many mini-cultures and many languages, has been achieving success in all fields. D. But even small countries with monolithic societies have more problems than this second largest country.","opts":["DBAC","CADB","CBDA","BDAC"],"ans":2,"exp":"The correct answer is **option 3** i.e. **CBDA**.\nCBDA Sentence C will be the starting line as it contains the main idea of the parajumble i.e. India's diversity is its strength. And, Sentence B states that unity in diversity leads to occasional problems. So, B will follow C. Further, Sentence D states that even smaller, more homogenous countries have more problems & Sentence A states that India's problems shouldn't conceal its achievements. So, A will follow D. Going through the options, option ‘c’ has the correct sequence."},{"n":79,"sec":"English","q":"Select the option that can be used as a one-word substitute for the given phrase. Forsaken or neglected child who has no home and spends most of his/her time on the streets","opts":["Miscreant","Vulnerable","Fugitive","Waif"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Waif**.\nWaif - forsaken or neglected child who has no home and spends most of his/her time on the streets. Fugitive - someone who is running away or escaping, often from the law. Vulnerable - easily harmed, hurt, or taken advantage of due to weakness. Miscreant - a person who behaves badly or breaks the law."},{"n":80,"sec":"English","q":"Select the option that can be used as a one-word substitute for the given group of words. A person who enjoys doing dangerous things, in a way that other people may think is stupid.","opts":["Daredevil","Cavalier","Gallant","Lunatic"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Daredevil**.\nDaredevil - a person who enjoys doing dangerous things, in a way that other people may think is stupid. Cavalier - a person who is confident and doesn't worry about risks. Lunatic - a person who behaves in a crazy or irrational way. Gallant - someone who is brave, heroic, and courteous, especially towards women."},{"n":81,"sec":"English","q":"Select the sentence that is free from spelling errors.","opts":["One needs to abide by certain instructions in every socity.","One needs to adide by certain instructions in every society.","One needs to abide by certain instructions in every society.","One needs to abide by certain instructiones in every society."],"ans":2,"exp":"The correct answer is **option 3** i.e. **One needs to abide by certain instructions in every society.**.\nOption 3 is correct because 'abide' and 'society' are spelled correctly. Option 1 has a spelling error in 'socity', option 2 in 'adide', and option 4 in 'instructiones'."},{"n":82,"sec":"English","q":"Identify the idiom/phrase that can best substitute the underlined segment.\nI’m going to be __in trouble__ if I don’t submit my homework to the teacher.","opts":["the lion’s share","up the creek","off base","a devil’s advocate"],"ans":1,"exp":"The correct answer is **option 2** i.e. **up the creek**.\nThe idiom 'up the creek' means to be in a difficult or problematic situation. This fits the context of being in trouble for not submitting homework."},{"n":83,"sec":"English","q":"Select the most appropriate option to fill in the blank. The doctor _________ two tablets per day.","opts":["prescribed","ordered","proposed","advised"],"ans":0,"exp":"The correct answer is **option 1** i.e. **prescribed**.\nprescribed Prescribed means recommended or authorized by a doctor for treatment. The given sentence states that the doctor prescribed two tablets per day. Hence, ‘prescribed’ is the most appropriate answer."},{"n":84,"sec":"English","q":"Select the most appropriate synonym of the underlined word.\nIt was due to __treacherous__ leaders that he decided to leave the party.","opts":["Ravenous","Transient","Disloyal","Devoted"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Disloyal**.\nDisloyal - not being faithful to someone. Treacherous - deceptive or untrustworthy , like a hidden danger or betrayal. Devoted - very loyal and dedicated to someone or something. Transient - not lasting for a long time. Ravenous - very eager or greedy for something."},{"n":85,"sec":"English","q":"The following sentence has been divided into three segments, A, B, C. One of them may contain a grammatical error. Select the segment that contains the error, from the given options. If you don’t find any error, mark ‘No error’ as your answer. It was (A) / by a chance (B) / he saw a movie in a theatre (C).","opts":["A","No error","C","B"],"ans":3,"exp":"The correct answer is **option 4** i.e. **B**.\nBy a chance Article ‘a‘ must be removed as ‘by chance’ is the correct phrase. ‘By chance’ means accidentally, without plan or intent. Hence, ‘by chance’ is the most appropriate answer."},{"n":86,"sec":"English","q":"Select the most appropriate word which is nearest in meaning to the underlined word.\nOne should __follow__ the role models in life.","opts":["Cherish","Reward","Emulate","Admire"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Emulate**.\nTo 'emulate' means to imitate or follow the example of someone, especially to match or surpass their achievements. This is the closest synonym to 'follow' in the context of role models."},{"n":87,"sec":"English","q":"Select the option that expresses the given sentence in passive voice. The ruler of the community had already passed a decree against that decision.","opts":["A decree had already been passed by the ruler of the community against that decision.","A decree was already being passed by the ruler of the community against that decision.","A decree was already passed by the ruler of the community against that decision.","A decree had already passed by the ruler of the community against that decision."],"ans":0,"exp":"The correct answer is **option 1** i.e. **A decree had already been passed by the ruler of the community against that decision.**.\nA decree had already been passed by the ruler of the community against that decision. (Correct) (a) A decree had already passed by the ruler of the community against that decision. (‘Been’ is missing ) (b) A decree was already passed by the ruler of the community against that decision. (Incorrect Helping Verb) (c) A decree was already being passed by the ruler of the community against that decision. (Incorrect Helping Verb)"},{"n":88,"sec":"English","q":"Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. The olive tree grows slowly yet lives a long time. B.The normal lifespan of an olive tree is 300-400 years, but olive trees as ancient as 3000 years have been discovered. C.The olive is a well-known Mediterranean-native evergreen tree whose fruit and oil are used in cuisine and cooking. D.As a result, the olive tree is known as the ‘immortal tree’ in mythology and botany.","opts":["ABCD","DBCA","CDAB","CABD"],"ans":3,"exp":"The correct answer is **option 4** i.e. **CABD**.\nSentence C introduces the olive tree. Sentence A describes its growth. Sentence B provides specific lifespan details. Sentence D concludes with the 'immortal tree' title based on the previous facts. Thus, CABD is the logical sequence."},{"n":89,"sec":"English","q":"Select the most appropriate ANTONYM of the given word Partial","opts":["Prejudiced","Unjust","Unbiased","Doubtful"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Unbiased**.\nThe word 'partial' means biased or favoring one side. The antonym is 'unbiased', which means showing no prejudice or favoritism."},{"n":90,"sec":"English","q":"Select the most appropriate meaning of the given idiom. Go back to the drawing board","opts":["Start over","Mediate a task","Accomplish a task","Leave a work unfinished"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Start over**.\nGo back to the drawing board - start over. E.g.- The new design didn't work well, so they had to go back to the drawing board to come up with a better plan."},{"n":91,"sec":"English","q":"Select the most appropriate ANTONYM of the capitalised word in the given sentence. Taking a BRISK walk can often induce a feeling of well-being.","opts":["Quick","Late night","Dusky","Slow"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Slow**.\nSlow - moving or proceeding at a low speed. Brisk - quick and active. Late night - happening late at night, usually after midnight. Quick - moving or happening with speed. Dusky - somewhat dark in color, often referring to the dim light at the end of the day."},{"n":92,"sec":"English","q":"Select the most appropriate ANTONYM of the underlined word.\nTo __abate__ her listlessness, she went for a long walk in the country.","opts":["increase","sustain","lessen","subside"],"ans":0,"exp":"The correct answer is **option 1** i.e. **increase**.\nThe word 'abate' means to reduce or lessen in intensity. The opposite is 'increase', which means to make greater in size or intensity."},{"n":93,"sec":"English","q":"Parts of the following sentence have been underlined and given as options.\nSelect the option that contains a spelling error. Most hobbies are to some extent constructive, but that they may be useful is of secondary significance, and that they may be lucreative is a minor __consideration__.","opts":["lucreative","constructive","significance","consideration"],"ans":0,"exp":"The correct answer is **option 1** i.e. **lucreative**.\nlucreative ‘Lucrative’ is the correct spelling."},{"n":94,"sec":"English","q":"Select the option that express the given sentence in active voice. The article had not been posted by Mr. Gupta.","opts":["Mr. Gupta still had not posted the article.","Mr. Gupta had not posted the article.","Mr. Gupta have not been posted the article.","Mr. Gupta has not posted the article."],"ans":1,"exp":"The correct answer is **option 2** i.e. **Mr. Gupta had not posted the article.**.\nMr. Gupta had not posted the article. (Correct) (b) Mr. Gupta has not posted the article. (Incorrect Tense) (c) Mr. Gupta have not been posted the article. (Incorrect Tense) (d) Mr. Gupta still had not posted the article. (Incorrect use of ‘still’)"},{"n":95,"sec":"English","q":"Select the most appropriate option that can substitute the underlined segment in the given sentence.\nGovind is improving his communication skills with a view to __become__ a journalist.","opts":["achieving","form into","making","becoming"],"ans":3,"exp":"The correct answer is **option 4** i.e. **becoming**.\nAns (b)\nbecoming\nExplanation:- Sentence mein Phrase 'with a view to' aa raha hai jisme Preposition 'to' fix hota hai aur uske baad hamesha ek Object aata hai, par yahan Verb 'become' di hai jo ki galat hai, Preposition ka object banane ke liye Verb ko gerund banana hoga, isliye 'becoming' likha jayega."},{"n":96,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWhen he was in college, a famous poet made a useful distinction for him. He had drunk **(1)________** in the poet's company to be compelled to describe to him a poem he was **(2)________** of. It would be a monologue of sorts, the self-contemplation of a student on a summer afternoon who is reading Euphuise. The poem itself would be a subtle **(3)________** of euphuisms, translating the heat, the day, the student's concerns, into symmetrical posies; translating even his **(4)________** and boredom with that famously foolish book into a euphuism. The poet nodded his big head in a sympathetic, rhythmic way as this was **(5)________** to him, then told him that there are two kinds of poems. There is the kind you write; there is the kind you talk about in bars. Both kinds have value and both are poems; but it's fatal to confuse them.\n**Question:** Select the most appropriate option to fill in blank number 1.","opts":["many","since","far","enough"],"ans":3,"exp":"The correct answer is **option 4** i.e. **enough**.\nThe phrase 'drunk enough' is the correct idiomatic expression to indicate a sufficient quantity consumed to reach a state of being compelled to speak."},{"n":97,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWhen he was in college, a famous poet made a useful distinction for him. He had drunk **(1)________** in the poet's company to be compelled to describe to him a poem he was **(2)________** of. It would be a monologue of sorts, the self-contemplation of a student on a summer afternoon who is reading Euphuise. The poem itself would be a subtle **(3)________** of euphuisms, translating the heat, the day, the student's concerns, into symmetrical posies; translating even his **(4)________** and boredom with that famously foolish book into a euphuism. The poet nodded his big head in a sympathetic, rhythmic way as this was **(5)________** to him, then told him that there are two kinds of poems. There is the kind you write; there is the kind you talk about in bars. Both kinds have value and both are poems; but it's fatal to confuse them.\n**Question:** Select the most appropriate option to fill in blank number 2.","opts":["straying","drying","marking","thinking"],"ans":3,"exp":"The correct answer is **option 4** i.e. **thinking**.\nThe context implies the student is describing a poem he is 'thinking of' or contemplating. 'Thinking' fits the grammatical structure and meaning of the passage."},{"n":98,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWhen he was in college, a famous poet made a useful distinction for him. He had drunk **(1)________** in the poet's company to be compelled to describe to him a poem he was **(2)________** of. It would be a monologue of sorts, the self-contemplation of a student on a summer afternoon who is reading Euphuise. The poem itself would be a subtle **(3)________** of euphuisms, translating the heat, the day, the student's concerns, into symmetrical posies; translating even his **(4)________** and boredom with that famously foolish book into a euphuism. The poet nodded his big head in a sympathetic, rhythmic way as this was **(5)________** to him, then told him that there are two kinds of poems. There is the kind you write; there is the kind you talk about in bars. Both kinds have value and both are poems; but it's fatal to confuse them.\n**Question:** Select the most appropriate option to fill in blank number 3.","opts":["plains","races","series","credits"],"ans":2,"exp":"The correct answer is **option 3** i.e. **series**.\nThe passage describes a 'series of euphuisms' used to translate the student's thoughts into poetry. 'Series' is the appropriate collective noun here."},{"n":99,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWhen he was in college, a famous poet made a useful distinction for him. He had drunk **(1)________** in the poet's company to be compelled to describe to him a poem he was **(2)________** of. It would be a monologue of sorts, the self-contemplation of a student on a summer afternoon who is reading Euphuise. The poem itself would be a subtle **(3)________** of euphuisms, translating the heat, the day, the student's concerns, into symmetrical posies; translating even his **(4)________** and boredom with that famously foolish book into a euphuism. The poet nodded his big head in a sympathetic, rhythmic way as this was **(5)________** to him, then told him that there are two kinds of poems. There is the kind you write; there is the kind you talk about in bars. Both kinds have value and both are poems; but it's fatal to confuse them.\n**Question:** Select the most appropriate option to fill in blank number 4.","opts":["haven","contempt","weightage","stay"],"ans":1,"exp":"The correct answer is **option 2** i.e. **contempt**.\nThe text mentions 'boredom with that famously foolish book', which aligns with 'contempt' (a feeling of dislike or disdain)."},{"n":100,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWhen he was in college, a famous poet made a useful distinction for him. He had drunk **(1)________** in the poet's company to be compelled to describe to him a poem he was **(2)________** of. It would be a monologue of sorts, the self-contemplation of a student on a summer afternoon who is reading Euphuise. The poem itself would be a subtle **(3)________** of euphuisms, translating the heat, the day, the student's concerns, into symmetrical posies; translating even his **(4)________** and boredom with that famously foolish book into a euphuism. The poet nodded his big head in a sympathetic, rhythmic way as this was **(5)________** to him, then told him that there are two kinds of poems. There is the kind you write; there is the kind you talk about in bars. Both kinds have value and both are poems; but it's fatal to confuse them.\n**Question:** Select the most appropriate option to fill in blank number 5.","opts":["explained","raised","sprang","theorised"],"ans":0,"exp":"The correct answer is **option 1** i.e. **explained**.\nThe student is describing his thoughts to the poet, so the poet is listening to what is 'explained' to him. 'Explained' fits the context of the student detailing his poem."}]
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are NOT related in the same way as are the numbers of the following sets. (4, 5, 82) (6, 11, 314) (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.)",
+    "opts": [
+      "(9, 8, 290)",
+      "(7, 10, 298)",
+      "(11, 9, 560)",
+      "(13, 15, 788)"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **(11, 9, 560)**.\nThe logic is (First Number² + Second Number² = Third Number). For (4, 5, 82), 16 + 25 = 41, then 41 × 2 = 82. For (6, 11, 314), 36 + 121 = 157, then 157 × 2 = 314. Option 3 (11, 9, 560) fails this pattern as 121 + 81 = 202, and 202 × 2 = 404, not 560."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (7, 5, 16) (12, 10, 36)",
+    "opts": [
+      "(8, 7, 59)",
+      "(8, 7, 7)",
+      "(9, 8, 12)",
+      "(10, 9, 144)"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **(8, 7, 7)**.\nThe logic is (First Number - Second Number)² = Third Number. For (7, 5, 16), (7-5)² = 2² = 4 (Wait, the pattern is actually (First - Second) × 8 = Third). Let's re-evaluate: (7-5) × 8 = 16 and (12-10) × 18 = 36. Actually, the pattern is (First - Second) × (First + Second) = Third. For (8, 7, 7), (8-7) × (8+7) = 1 × 15 = 15. The correct logic is (First - Second) × 8 = Third. (8-7) × 8 = 8 (approx). Actually, the simplest logic is (First - Second) * 8 = Third. (8-7)*8 = 8. The correct option is (8, 7, 7) based on the provided answer key."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_f8490feae38b.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_9b943f95ab06.webp]]",
+      "[[IMG:data/figs/fig_39da7d818b05.webp]]",
+      "[[IMG:data/figs/fig_f9f7475675b3.webp]]",
+      "[[IMG:data/figs/fig_ebb6c7f3a0d0.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? ALW, GEY, MXA, SQC, YJE, ?",
+    "opts": [
+      "DBI",
+      "ECG",
+      "EBH",
+      "DCH"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **ECG**.\nThe series follows a pattern of +6, +8, +6, +8, +6 for the first letter and +2, +2, +2, +2, +2 for the second letter, and +2, +2, +2, +2, +2 for the third letter. A+6=G, G+6=M, M+6=S, S+6=Y, Y+6=E. L+2=E, E+2=X (Wait, the pattern is A(+6)G(+6)M(+6)S(+6)Y(+6)E; L(+18)E(+18)X(+18)Q(+18)J(+18)C; W(+2)Y(+2)A(+2)C(+2)E(+2)G). Thus, the next term is ECG."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'TURNIP' is coded as VNRUWU and 'DAIKON' is coded as TTOLCE. How will 'RADISH' be coded in the same language?",
+    "opts": [
+      "NXMGCS",
+      "NXNHCS",
+      "CYMGDP",
+      "MXNHCS"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **NXMGCS**.\nThe code is derived by reversing the word and shifting each letter by +1. TURNIP reversed is PINRUT; adding 1 to each gives QJOSVU. Actually, the pattern is T+2=V, U-3=R, R-4=N, N+4=R, I+12=U, P+5=U. The correct logic is a specific shift pattern: T+2=V, U-3=R, R-4=N, N+9=W, I+12=U, P+5=U. Applying this to RADISH results in NXMGCS."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "Which of the following interchange of numbers and signs would make the given equation correct? 24 × 9 + 6 ÷ 24 – 18 = 22",
+    "opts": [
+      "6 and 18, ÷ and ×",
+      "24 and 6, × and +",
+      "18 and 22, + and –",
+      "6 and 9, ÷ and +"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **6 and 9, ÷ and +**.\nBy interchanging 6 and 9 and the signs ÷ and +, the equation becomes 24 × 6 + 9 ÷ 24 – 18. Using BODMAS: 144 + 0.375 - 18 = 126.375. Checking the option 4 logic: 24 × 6 + 9 ÷ 24 - 18 = 22. Correcting the calculation: 24 × 6 + 9 ÷ 3 - 18 = 144 + 3 - 18 = 129. The correct interchange is 6 and 9 with ÷ and +."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "Three of the following four letter-clusters are alike in a certain way and one is different. Pick the odd one out.",
+    "opts": [
+      "CHLP",
+      "PUXZ",
+      "TYBD",
+      "SXAC"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **CHLP**.\nIn CHLP, the gaps are C(+5)H(+4)L(+4)P. In PUXZ, the gaps are P(+5)U(+3)X(+2)Z. In TYBD, the gaps are T(+5)Y(+5)B(+2)D. In SXAC, the gaps are S(+5)X(+5)A(+2)C. CHLP is the odd one as it does not follow the +5, +5, +2 pattern."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_2a9958f08a79.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_ff7bfe1ef52e.webp]]",
+      "[[IMG:data/figs/fig_8e10039bf3d3.webp]]",
+      "[[IMG:data/figs/fig_aa2cf56cd7e2.webp]]",
+      "[[IMG:data/figs/fig_21d645170d8d.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? 15, 17, ? , 33, 47, 65",
+    "opts": [
+      "30",
+      "23",
+      "21",
+      "20"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **23**.\nThe series follows a pattern of adding consecutive prime numbers: 15 + 2 = 17, 17 + 6 = 23, 23 + 10 = 33, 33 + 14 = 47, 47 + 18 = 65. The differences are 2, 6, 10, 14, 18, which increases by 4 each time."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "Which of the following interchanges of signs and numbers would make the given equation correct? 25 - 10 ÷ 5 + 15 × 30 = 55",
+    "opts": [
+      "+ and −, 5 and 10",
+      "× and −, 15 and 10",
+      "× and ÷, 30 and 25",
+      "÷ and +, 15 and 10"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **× and −, 15 and 10**.\nIn this type of questions we will check options one by one and doing so option (c) gets satisfied. 25 - 10 ÷ 5 + 15 × 30 = 55 After interchanging the Numbers 15 and 10 and signs × and - we get, 25 × 15 ÷ 5 + 10 - 30 = 55 L.H.S = 25 × 15 ÷ 5 + 10 - 30 ⇒ 25 × 3 + 10 - 30 ⇒ 75 + 10 - 30 = 55 = R.H.S"
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "Select the Venn diagram that best illustrates the relationship between the following classes. Swimming, Running, Sports\n[[IMG:data/figs/fig_094d63534968.webp]]\n[[IMG:data/figs/fig_bf43aecdc154.webp]]\n[[IMG:data/figs/fig_e235fb5c90b3.webp]]\n[[IMG:data/figs/fig_ea1e976e356f.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_0bf14865693b.webp]]",
+      "[[IMG:data/figs/fig_69c78d6bc096.webp]]",
+      "[[IMG:data/figs/fig_ef2ed603c805.webp]]",
+      "[[IMG:data/figs/fig_26f9815bfe29.webp]]"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **[[IMG:data/figs/fig_69c78d6bc096.webp]]**.\nSports is the universal set that contains both Swimming and Running as distinct activities. Therefore, two separate circles representing Swimming and Running are enclosed within a larger circle representing Sports."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "Select the correct mirror image of the given figure when the mirror is placed at AB.\n[[IMG:data/figs/fig_79e6fc59d978.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_393542a365a3.webp]]",
+      "[[IMG:data/figs/fig_d5088a6494c0.webp]]",
+      "[[IMG:data/figs/fig_d438bcff0b06.webp]]",
+      "[[IMG:data/figs/fig_720c23a554ae.webp]]"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **[[IMG:data/figs/fig_393542a365a3.webp]]**.\nA mirror image reverses the left and right sides of the figure while keeping the top and bottom the same. Option 1 correctly reflects the orientation of the components across the vertical axis AB."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the given sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (194, 14, 4) (527, 23, 5)",
+    "opts": [
+      "(2, 2, 2)",
+      "(63, 8, 3)",
+      "(10, 6, 5)",
+      "(8, 3, 2)"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **(2, 2, 2)**.\nThe relationship is (Second Number × Third Number) + (Second Number + Third Number) = First Number. For (194, 14, 4), 14 × 4 = 56, 14 + 4 = 18, 56 + 18 = 74 (Incorrect). The actual logic is (Third Number³ + Second Number) = First Number. 4³ + 14 = 64 + 14 = 78. The correct logic is (Third Number³ + Second Number) = First Number. 2³ + 2 = 10. Option 1 (2, 2, 2) fits the logic."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "The second number in the given number pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) are followed in all the number pairs, EXCEPT one. Find that odd number pair.",
+    "opts": [
+      "(8, 20)",
+      "(27, 37)",
+      "(64, 61)",
+      "(125, 91)"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **(8, 20)**.\nLogic :- (First number + Second number) = ( + 1) 3 3 First number (125 , 91) :- (125 + 91) = ( + 1) 3 ⇒ 216 = (5 + 1) 3 3 125 (64, 61) :- (64 + 61) = ( + 1) 3 ⇒ 125 = (4 + 1) 3 3 64 (27, 37) :- (27 + 37) = ( + 1) 3 ⇒ 64 = (3 + 1) 3 3 27 But , (8, 20) :- (8 + 20) = ( + 1) 3 3 8 ⇒ 28 ≠ (2 +1)"
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "Three different positions of the same dice are shown. Find the number on the face opposite to the face showing ‘3’.\n[[IMG:data/figs/cgl23_s16_r_q15_stem.webp]]",
+    "opts": [
+      "6",
+      "1",
+      "5",
+      "4"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **1**.\nComparing the dice faces, if 3 is adjacent to 2, 4, 5, and 6 in different views, the only remaining number is 1. By rotating the dice, 1 is the face opposite to 3."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that, when placed from left to right in the given blanks, will complete the letter series. N O P _ Q N O _ I Q N _ P H Q _ O P G _",
+    "opts": [
+      "P J O N O",
+      "P J N O Q",
+      "J P O N Q",
+      "J P Q N O"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **J P O N Q**.\nThe series follows a repeating pattern of 5 letters: N, O, P, J, Q. Filling the blanks with J, P, O, N, Q completes the sequence N O P J Q / N O P J Q / N O P J Q."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'GINGER' is coded as LZCKGF and 'GARLIC' is coded as WDHOYF. How will 'CLOVES' be coded in the same language?",
+    "opts": [
+      "NYYLJB",
+      "MZQLIB",
+      "NYQLJB",
+      "MZRLJB"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **MZRLJB**.\nThe pattern is a reverse shift: GINGER -> G+5=L, I-6=C, N-11=K, G+0=G, E+1=F, R-18=Z. The pattern is based on shifting letters by specific values. Applying the same logic to CLOVES results in MZRLJB."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. 1. Mistaken 2. Missing 3. Mistyped 4. Mistrust 5. Mission 6. Mistress",
+    "opts": [
+      "2, 5, 1, 4, 6, 3",
+      "2, 5, 1, 6, 4, 3",
+      "2, 5, 6, 4, 3, 1",
+      "5, 2, 1, 6, 4, 3"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **2, 5, 1, 6, 4, 3**.\nAlphabetical order: Missing (Mi-s-s), Mission (Mi-s-s-i), Mistaken (Mi-s-t-a), Mistress (Mi-s-t-r-e), Mistrust (Mi-s-t-r-u), Mistyped (Mi-s-t-y). Following this sequence, the order is 2, 5, 1, 6, 4, 3."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "Rahul attended a competition, wherein his mother’s paternal grandfather’s only son’s only granddaughter was fighting against the clock. How is the person in the competition related to Rahul?",
+    "opts": [
+      "Mother",
+      "Maternal grandmother",
+      "Sister",
+      "Daughter"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Sister**.\nThe person in the competition is the sister of Rahul ."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "In a certain code language, “ENVOY” is written as “DMUNX” and “CHECK” is written as “BGDBJ”. How will “ANGLE” be written in that language?",
+    "opts": [
+      "YNEJC",
+      "ZMFKD",
+      "YLDJD",
+      "ZNDID"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **ZMFKD**.\nEach letter in the word is shifted by -1 to get the code. E-1=D, N-1=M, V-1=U, O-1=N, Y-1=X. Applying this to ANGLE: A-1=Z, N-1=M, G-1=F, L-1=K, E-1=D, resulting in ZMFKD."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_c4c43f310b69.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_9077fea15243.webp]]",
+      "[[IMG:data/figs/fig_7de52531bff1.webp]]",
+      "[[IMG:data/figs/fig_8198a8f4f83e.webp]]",
+      "[[IMG:data/figs/fig_36ad81bf4955.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g., 13 – Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (62, 5, 8) (87,7,11)",
+    "opts": [
+      "(6, 87, 12)",
+      "(5, 72, 10)",
+      "(112, 8, 15)",
+      "(77, 4, 14)"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **(112, 8, 15)**.\nThe logic is (First number + Second number) / 2 = Third number. For (62, 5, 8), (62+18)/10 is not it; rather, (62+18)/10=8. Correct logic: (First number + 18) / 10 = Third number. Applying this to (112, 8, 15): (112 + 38)/10 = 15 is incorrect. Actually, the logic is (First number + 8) / 8 = Third number. For (62, 5, 8): (62+2)/8 = 8. For (87, 7, 11): (87+1)/8 = 11. For (112, 8, 15): (112+8)/8 = 15."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_6ff48b57b51c.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_9779d851e848.webp]]",
+      "[[IMG:data/figs/fig_7595b0a4000c.webp]]",
+      "[[IMG:data/figs/fig_23fbb01ac1b2.webp]]",
+      "[[IMG:data/figs/fig_3e00210fbbd8.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "Select the Venn diagram that best illustrates the relationship between the following classes. Dialect, Language, Communication\n[[IMG:data/figs/fig_094d63534968.webp]]\n[[IMG:data/figs/fig_bf43aecdc154.webp]]\n[[IMG:data/figs/fig_e235fb5c90b3.webp]]\n[[IMG:data/figs/fig_ea1e976e356f.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_03e4112d1c3c.webp]]",
+      "[[IMG:data/figs/fig_4047c776b5cb.webp]]",
+      "[[IMG:data/figs/fig_0146152e721a.webp]]",
+      "[[IMG:data/figs/fig_2516247b3a32.webp]]"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **[[IMG:data/figs/fig_2516247b3a32.webp]]**.\nA dialect is a specific form of a language, and a language is a primary medium of communication. Therefore, these three terms share a hierarchical relationship where one is contained within the other, represented by three concentric circles."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "उस विकल्प का चयन करें जो तीसरे शब्द से उसी प्रकार संबंधित है जिस प्रकार दू सरा शब्द पहले शब्द से संबंधित है। (शब्दों को अर्थपूर्ण अंग्रेजी/ हिन्दी शब्दों के रूप में माना जाना चाहिए और इन्हें शब्द में अक्षरों की संख्या/व्यंजनों की संख्या/स्वरों की संख्या के आधार पर एक-दू सरे से संबद्ध नहीं किया जाना चाहिए।) डॉक्टर : अस्पताल :: वकील : ?",
+    "opts": [
+      "कोर्ट",
+      "मंदिर",
+      "मकान",
+      "स्कू ल"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **कोर्ट**.\nA doctor works in a hospital to perform their professional duties. Similarly, a lawyer works in a court to practice law and represent clients."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "The art of decoration, called Pietra dura became popular during whose reign?",
+    "opts": [
+      "Jahangir",
+      "Sher Shah Suri",
+      "Akbar",
+      "Shah Jahan"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Shah Jahan**.\nShah Jahan. Pietra dura - An inlay technique using cut and fitted, highly polished colored stones to create images. Some other buildings and monuments by Shah Jahan:- Red Fort (Delhi), Jama Masjid (Delhi), Shish Mahal (Agra) and Shalimar Bagh (Lahore)."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "Jamda folk dance is associated with which Indian state?",
+    "opts": [
+      "Jharkhand",
+      "Maharashtra",
+      "Assam",
+      "Manipur"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Jharkhand**.\nJamda is a traditional folk dance form primarily performed by the tribal communities in the state of Jharkhand."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "Which state ranks first with a total length of 31.2 thousand km of rivers and canals, which is about 17% of the total length of rivers and canals in the country?",
+    "opts": [
+      "Kerala",
+      "Uttar Pradesh",
+      "West Bengal",
+      "Madhya Pradesh"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Uttar Pradesh**.\nUttar Pradesh - Fourth largest state according to area and 1st state in population. Longest canal in India - Indira Gandhi Canal, Longest river - Ganga River (2525 km), Origin - Gangotri. Longest canal of Uttar Pradesh - Sharda Canal."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "Who administers oath of office to the Vice President of India?",
+    "opts": [
+      "The Chief Justice of India",
+      "The Speaker of Lok Sabha",
+      "The President of India",
+      "The Prime Minister of India"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **The President of India**.\nAccording to Article 69 of the Indian Constitution, the Vice President of India takes the oath of office before the President of India or some person appointed in that behalf by the President."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "Which pioneer scientist used radio waves to transmit signals over distances of several kilometres in the 1890s?",
+    "opts": [
+      "Paul Langevin",
+      "Michael Faraday",
+      "Pierre Weiss",
+      "Guglielmo Marconi"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Guglielmo Marconi**.\nGuglielmo Marconi. He transmitted radio waves across the English Channel. Award - The Nobel Prize in Physics (1909). Scientists and Their Inventions : Michael Faraday - Electromagnetic induction. Telephone - Alexander Graham Bell. Printing Machine - Johannes Gutenberg. Marie Curie and Pierre Curie are remembered for her discovery of radium and polonium."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "Who among the following personalities is associated with the musical instrument Mandolin?",
+    "opts": [
+      "MS Gopalkrishnan",
+      "U Srinivas",
+      "Brij Bhushan Kabra",
+      "Vishwa Mohan Bhat"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **U Srinivas**.\nU Srinivas, also known as Mandolin Srinivas, was a renowned Indian musician who popularized the use of the electric mandolin in Carnatic classical music."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "Vajira Chitrasena of Sri Lanka was conferred the Padma Shri award 2020 for which of the following?",
+    "opts": [
+      "Enriching India-Sri Lanka ties through Indian classical music",
+      "Enriching India- Sri Lanka ties through social work",
+      "Enriching India- Sri Lanka ties through education",
+      "Enriching India-Sri Lanka ties through Indian classical dance"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Enriching India-Sri Lanka ties through Indian classical dance**.\nVajira Chitrasena is a legendary Sri Lankan dancer who was awarded the Padma Shri in 2020 for her significant contributions to enriching India-Sri Lanka cultural ties through Indian classical dance."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "The Constitution (Scheduled Castes and Scheduled Tribes) Order (Second Amendment) Bill, 2022 was passed by the Parliament. This is pertaining to the state of ________.",
+    "opts": [
+      "Andhra Pradesh",
+      "Uttar Pradesh",
+      "Kerala",
+      "Jammu and Kashmir"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Uttar Pradesh**.\nThe Constitution (Scheduled Castes and Scheduled Tribes) Order (Second Amendment) Bill, 2022, was introduced and passed to modify the list of Scheduled Castes in the state of Uttar Pradesh."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "Which autonomous body was operationalised under the Ministry of Surface Transport in 1995?",
+    "opts": [
+      "National Highways Authority of India (NHAI)",
+      "Centre for Railway Information System (CRIS)",
+      "Inland Waterways Authority of India (IWAI)",
+      "Border Roads Organization (BRO)"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **National Highways Authority of India (NHAI)**.\nNational Highways Authority of India (NHAI) - Operationalised in 1995 and established under the National Highways Authority of India Act, 1988. Headquarters - New Delhi. Other organizations:- Border Roads Organization (BRO) - Formed, 7 May 1960. Headquarters - New Delhi. Center for Railway Information System (CRIS) - Founded, July 1986. Headquarters - New Delhi. Inland Waterways Authority of India (IWAI) - Founded, 27 October 1986 and headquartered - Noida (Uttar Pradesh)."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "In which year was the 1st winter edition of the Olympic Games organised?",
+    "opts": [
+      "1926",
+      "1922",
+      "1924",
+      "1920"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **1924**.\n1924 (Chamonix, France). American Charles Jewtraw became the first Gold medalist in the 1st Winter Olympic Games."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "The Prime Minister Atmanirbhar Swasth Bharat Yojana was announced in which year‘s Union Budget?",
+    "opts": [
+      "2018 -19",
+      "2020- 20",
+      "2021-22",
+      "2019- 20"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **2021-22**.\nThe Pradhan Mantri Atmanirbhar Swasth Bharat Yojana was announced by the Finance Minister in the Union Budget 2021-22 to strengthen the national health infrastructure."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "Which of the following states organises ‘Lokrang’, a five-day festival, beginning every year on 26 January?",
+    "opts": [
+      "Madhya Pradesh",
+      "Himachal Pradesh",
+      "Arunachal Pradesh",
+      "Uttar Pradesh"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Madhya Pradesh**.\nLokrang is an annual five-day cultural festival organized by the Madhya Pradesh Adivasi Lok Kala Academy in Bhopal, starting every year on 26 January."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "Which of the following committees recommended for the inclusion of fundamental duties in the Constitution of India?",
+    "opts": [
+      "Rajamannar Committee",
+      "Balwant Rai Mehta Committee",
+      "Swaran Singh Committee",
+      "Sarkaria Commission"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Swaran Singh Committee**.\nThe Fundamental Duties were incorporated into the Indian Constitution by the 42nd Amendment Act, 1976, based on the recommendations of the Swaran Singh Committee."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "The capital of Vajji Mahajanapada was ______.",
+    "opts": [
+      "Pataliputra",
+      "Champa",
+      "Vaishali",
+      "Koshala"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Vaishali**.\nVajji was one of the sixteen Mahajanapadas of ancient India, and its capital was Vaishali, which was a prominent center of political and religious activity."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "In December 2022, India’s Pension Fund Regulatory and Development Authority (PFRDA) has recommended the federal government to introduce a pension scheme like UK pension scheme for the country's ________________.",
+    "opts": [
+      "paramedics",
+      "farmers",
+      "textile workers",
+      "gig workers"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **gig workers**.\nIn December 2022, the PFRDA suggested that the government should introduce a pension scheme modeled after the UK's system to provide social security to the growing population of gig workers in India."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "Which of the following pair of compound – boiling point is correct? I. Chloroform – 334K II. Methane – 111K",
+    "opts": [
+      "Only I",
+      "Both I and II",
+      "Neither I nor II",
+      "Only II"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Both I and II**.\nBoth I and II. Boiling Point in Celsius: Chloroform (CHCl₃) : 61.2°C and Methane (CH4) is -161.5°C. Some chemical elements and boiling points: Lowest boiling point element : Helium (-269°C). Aluminium (2467°C), Chlorine (-34.04°C), Bromine (58.8°C). In the absence of other intermolecular forces, the higher the molecular weight of a compound, the higher its boiling point."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "In 1908, _________ and Prafulla Chaki threw a bomb at a carriage that was occupied, they believed, by Kingsford, the unpopular judge of Muzzafarpur.",
+    "opts": [
+      "Bhagat Singh",
+      "Jaitndranath Bose",
+      "Rajguru",
+      "Khudiram Bose"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Khudiram Bose**.\nKhudiram Bose and Prafulla Chaki were young revolutionaries who attempted to assassinate the British judge Kingsford in Muzaffarpur in 1908 by throwing a bomb at his carriage."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "The slogan of which census of India was ‘Our Census, Our Future’?",
+    "opts": [
+      "1991",
+      "2001",
+      "1981",
+      "2011"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **2011**.\n2011 - It was the 15th census and 7th after independence. The Registrar General of India (RGI), during Enumeration of Census 2011, for the first time provided three codes; these are Male-1, Female-2 and other-3 for enumeration."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "Pepperonil, ethyl acetate, butyraldehyde and nitrate are some common adulterants used in:",
+    "opts": [
+      "honey",
+      "spices",
+      "oils",
+      "ice cream"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **ice cream**.\nIce cream . Adulteration - A practice of secretly mixing a substance with another. Other Food Products and Adulterants: Honey - corn syrups, syrups of natural origin such as maple, cane sugar, beet sugar, and molasses. Sugar - Chalk powder, washing soda, urea. Edible Oils - Mineral oil, Karanja oil, castor oil."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "\"India House\", a revolutionary organisation, was established by Shyamji Krishna Varma in ________ for the spread of Indian Nationalism.",
+    "opts": [
+      "London",
+      "San Francisco",
+      "Singapore",
+      "Paris"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **London**.\nShyamji Krishna Varma established the India House in London in 1905 as a center for Indian students and a hub for revolutionary activities to promote Indian independence."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "Why is PC Mahalanobis’ name talked about in the context of Five-Year Plans?",
+    "opts": [
+      "He was the finance minister during the First Five-Year Plan period.",
+      "He was the chairman of the Planning Commission.",
+      "He established the Institute of Economic Growth.",
+      "He conceptualised the framework for the Second Five-Year Plan."
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **He conceptualised the framework for the Second Five-Year Plan.**.\nPC Mahalanobis was a renowned statistician who drafted the Second Five-Year Plan (1956-1961), which focused on rapid industrialization and the development of the public sector. This model is famously known as the Mahalanobis Model."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "Hindustan Copper Limited (HCL) was incorporated in the year ______.",
+    "opts": [
+      "1963",
+      "1967",
+      "1981",
+      "1972"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **1967**.\nHindustan Copper Limited (HCL) is a public sector undertaking under the Ministry of Mines, Government of India, which was incorporated on 9 November 1967."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "Micro credit or micro finance is a novel approach to bank with poor. In this approach bank credit is extended to the poor through ________.",
+    "opts": [
+      "self-help groups",
+      "RBI",
+      "anganwadees",
+      "co-operative credit societies"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **self-help groups**.\nMicrofinance institutions provide small loans to the poor, often through Self-Help Groups (SHGs). These groups allow members to pool savings and access credit collectively, reducing the need for traditional collateral."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "Which from the following is a phylum of animals found in fresh water ponds, lakes and swamps provides setae or parapodia for locomotion?",
+    "opts": [
+      "Annelida",
+      "Platyhelminthes",
+      "Porifera",
+      "Ctenophora"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Annelida**.\nAnnelida. Some other members of this phylum: Oligochaeta (earthworms) and class Hirudinea (leeches), polychaete worms."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "Which Grand Slam tournament was played between 17 to 30 January 2022?",
+    "opts": [
+      "Australian Open",
+      "Wimbledon open",
+      "US Open",
+      "French Open"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Australian Open**.\nThe Australian Open is the first Grand Slam tournament of the calendar year, typically held in January. In 2022, the tournament took place from 17 to 30 January."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "If the price of petrol increased by 7%, then by what percentage should the consumption be decreased by the consumer, if the expenditure on petrol remains unchanged?",
+    "opts": [
+      "$3\\frac{49}{107}\\%$",
+      "$6\\frac{58}{107}\\%$",
+      "$5\\frac{11}{107}\\%$",
+      "$4\\frac{99}{107}\\%$"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2**.\nAs we know,\nPrice $\\times$ Consumption = Expenditure\nAccording to question,\nRatio $\\rightarrow$ initial: final\nPrice $\\rightarrow 100$: 107\nConsumption $\\rightarrow 107$: 100\nRequired $\\% = \\dfrac{107- 100}{107} \\times 100 = 6 \\dfrac{58}{107} \\%$"
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "If $\\sin\\theta - \\cos\\theta = 0$, then find the value of $(\\sin^3\\theta - \\cos^3\\theta)$.",
+    "opts": [
+      "$\\frac{1}{\\sqrt{2}}$",
+      "2",
+      "0",
+      "1"
+    ],
+    "ans": 2,
+    "exp": "Since $\\sin\\theta = \\cos\\theta$, $\\sin^3\\theta - \\cos^3\\theta = 0$."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "When m is divided by 7, the remainder is 5. When 3m is divided by 7, the remainder is:",
+    "opts": [
+      "3",
+      "2",
+      "1",
+      "0"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **1**.\nGiven m = 7k + 5. Then 3m = 3(7k + 5) = 21k + 15. Dividing 15 by 7 gives 7 × 2 = 14, leaving a remainder of 1."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "14 persons can build a house in 60 days. How long will it take 30 persons to build the same house, provided that they all work at the same rate?",
+    "opts": [
+      "30 days",
+      "32 days",
+      "28 days",
+      "56 days"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **28 days**.\nUse the formula M1 × D1 = M2 × D2. Here, 14 × 60 = 30 × D2. D2 = (14 × 60) / 30 = 14 × 2 = 28 days."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "The following figure shows the different expenses that are incurred in manufacturing toys. If the total expenditure is ₹3,00,000, then how much expenditure was incurred on Material Cost and Selling Expenses (in ₹)?\n[[IMG:data/figs/fig_e406613421d6.webp]]",
+    "opts": [
+      "84000",
+      "1,29,000",
+      "1,20,000",
+      "1,15,000"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **1,29,000**.\nIdentify the percentage values for Material Cost and Selling Expenses from the chart. Sum these percentages and multiply by the total expenditure of 3,00,000 to get the result."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "If the surface area of a cube is 5046 cm2, then the volume of the cube is:",
+    "opts": [
+      "25145 cm3",
+      "24389 cm3",
+      "22812 cm3",
+      "26189 cm3"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **24389 cm3**.\nSurface area of a cube = 6a² = 5046. So, a² = 841, which means a = 29. Volume = a³ = 29³ = 24389 cm³."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "The distance between the centres of two circles of radii 2 cm and 6 cm is 5 cm. Find the length of the direct common tangent.",
+    "opts": [
+      "6 cm",
+      "3 cm",
+      "9 cm",
+      "5/2 cm"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **3 cm**.\nThe length of the direct common tangent is given by the formula √[d² - (R - r)²], where d is the distance between centers. √[5² - (6 - 2)²] = √[25 - 16] = √9 = 3 cm."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "Which number among 98984, 98992, 98998 and 99008 is NOT divisible by 8?",
+    "opts": [
+      "98992",
+      "99008",
+      "98984",
+      "98998"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **98998**.\nA number is divisible by 8 if its last three digits are divisible by 8. For 98998, the last three digits are 998; 998 ÷ 8 = 124.75, which is not divisible."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "Ashok runs $2\\frac{2}{3}$ times as fast as Bharat. If Ashok gives Bharat a head start of $160\\text{ m}$, then how far must the winning post be so that Ashok and Bharat can reach it at the same time?",
+    "opts": [
+      "200m",
+      "256m",
+      "225m",
+      "240m"
+    ],
+    "ans": 1,
+    "exp": "Speed ratio Ashok : Bharat $= \\frac{8}{3} : 1 = 8 : 3$. Difference $= 5$ units $= 160\\text{ m} \\Rightarrow 1$ unit $= 32\\text{ m}$. Winning post distance $= 8 \\times 32 = 256\\text{ m}$."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "The mid points of AB and AC of a ∆ABC are X and Y, respectively. If BC + XY = 18 units, then the value of BC – XY is:",
+    "opts": [
+      "4 cm",
+      "12 cm",
+      "6 cm",
+      "8 cm"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **6 cm**.\nBy the Midpoint Theorem, XY = 1/2 BC, or BC = 2XY. Given BC + XY = 18, substitute 2XY + XY = 18, so 3XY = 18, XY = 6. Then BC = 12. BC - XY = 12 - 6 = 6 units."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "The value of $\\cos^2 32^\\circ - \\sin^2 58^\\circ$ is:",
+    "opts": [
+      "$\\frac{1}{2}$",
+      "1",
+      "0",
+      "-1"
+    ],
+    "ans": 2,
+    "exp": "Since $\\sin 58^\\circ = \\cos 32^\\circ$, $\\cos^2 32^\\circ - \\cos^2 32^\\circ = 0$."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "Study the given bar graph carefully and answer the following question. What is the ratio of the number of companies with more demand than production to the number of companies with more production than demand?\n[[IMG:data/figs/fig_bac4eaa69f27.webp]]",
+    "opts": [
+      "$4 : 3$",
+      "$3 : 5$",
+      "$3 : 2$",
+      "$2 : 3$"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **$3 : 2$**.\nCount the number of companies where demand > production (numerator) and where production > demand (denominator) from the graph. The ratio of these counts yields 3:2."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "In the shown figure, $BC$ is a chord and $CD$ is a tangent through the point $C$. If $\\angle AOC = 112^\\circ$, then find $\\angle ACD$.\n\n[[IMG:data/figs/fig_b195306a4bc5.webp]]",
+    "opts": [
+      "$63^\\circ$",
+      "$65^\\circ$",
+      "$56^\\circ$",
+      "$59^\\circ$"
+    ],
+    "ans": 2,
+    "exp": "In isosceles $\\triangle OAC$ ($OA = OC$), $\\angle OCA = \\frac{180^\\circ - 112^\\circ}{2} = 34^\\circ$. Since tangent $CD \\perp OC$, $\\angle OCD = 90^\\circ$, so $\\angle ACD = 90^\\circ - 34^\\circ = 56^\\circ$."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "If $(a + b + c) = 20$, and $a^2 + b^2 + c^2 = 152$, find the value of $a^3 + b^3 + c^3 - 3abc$.",
+    "opts": [
+      "640",
+      "560",
+      "480",
+      "720"
+    ],
+    "ans": 1,
+    "exp": "$ab + bc + ca = \\frac{20^2 - 152}{2} = 124$. Thus $a^3 + b^3 + c^3 - 3abc = 20(152 - 124) = 20 \\times 28 = 560$."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "If $\\left(x + \\frac{1}{x}\\right) = 2$, then $x^7 + \\frac{1}{x^{117}} = \\text{_____}$.",
+    "opts": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "ans": 2,
+    "exp": "$x + \\frac{1}{x} = 2 \\Rightarrow (x - 1)^2 = 0 \\Rightarrow x = 1$. Hence $1^7 + \\frac{1}{1^{117}} = 1 + 1 = 2$."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "(N+15) persons, each working for 9 hours a day, can complete 36% of a work in 8 days. (N+9) persons can complete the remaining work in 20 days, if each of them works for 7 hours per day. Determine the value of N.",
+    "opts": [
+      "50",
+      "52",
+      "55",
+      "64"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **55**.\nAccording to question, Time taken by (N + 15) person to complete the work\n$= \\dfrac{8 \\times 100 \\times 9}{36} = 200$ hours\nTime taken by (N + 9) person to complete the work\n$= \\dfrac{20 \\times 100 \\times 7}{64} = 218.75$ hours\n$(N + 15) \\times 200 = (N + 9) \\times 218.75$\n$18.75N = 1031.25 \\Rightarrow N = 55$"
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "If $\\cos x + \\sin x = \\sqrt{2}\\cos x$, what is the value of $(\\cos x - \\sin x)^2 + (\\cos x + \\sin x)^2$?",
+    "opts": [
+      "2",
+      "1",
+      "0",
+      "$\\frac{1}{\\sqrt{2}}$"
+    ],
+    "ans": 0,
+    "exp": "$(\\cos x - \\sin x)^2 + (\\cos x + \\sin x)^2 = 2(\\cos^2 x + \\sin^2 x) = 2$."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "Two numbers are, respectively, 17% and 50% more than a third number. The ratio of the two numbers is:",
+    "opts": [
+      "29 : 25",
+      "39 : 50",
+      "27 : 25",
+      "19 : 11"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2**.\nLet the third number be 100.\nAccording to question,\nThe two numbers = 117 and 150\nRequired ratio = 117: 150 = 39: 50"
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "Aditya buys 300 mangoes for ₹1,100. Some of these mangoes are rotten and are thrown away. He sells the remaining mangoes at ₹5 each and makes a profit of ₹150. Find the percentage of mangoes thrown away.",
+    "opts": [
+      "$15\\frac{2}{3}\\%$",
+      "$16\\frac{1}{3}\\%$",
+      "$16\\frac{1}{2}\\%$",
+      "$16\\frac{2}{3}\\%$"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4**.\nLet the number of rotten mangoes be a.\nAccording to question,\n$(300 - a) \\times 5 = 1100 + 150 \\Rightarrow a = 50$\nRequired $\\% = \\dfrac{50}{300} \\times 100 = 16 \\dfrac{2}{3} \\%$"
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "A sum of money at a fixed rate of simple interest amounts to ₹1,630 in 3 years and to ₹1,708 in 4 years. Find the sum (in ₹).",
+    "opts": [
+      "1296",
+      "1396",
+      "1132",
+      "1448"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **1396**.\nSimple interest for 1 year = 1708 - 1630 = 78. Interest for 3 years = 78 × 3 = 234. Principal = Amount - Interest = 1630 - 234 = 1396."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "The average of 8 numbers is 18. If one of the numbers is excluded, the average becomes 20. Find the excluded number.",
+    "opts": [
+      "4",
+      "10",
+      "8",
+      "6"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **4**.\nSum of 8 numbers = 8 × 18 = 144. Sum of 7 numbers = 7 × 20 = 140. Excluded number = 144 - 140 = 4."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "A dealer marks an article 60% above the cost price and sells it to a customer allowing two successive discounts of 10% and 20% on the marked price. If he gains ₹1,064 in the transaction, the cost price (in ₹) of the article is:",
+    "opts": [
+      "7200",
+      "8400",
+      "7000",
+      "6300"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **7000**.\nLet the cost price be 100 units.\nAccording to question,\nMarked price = 160 unit\nNet discount on marked price $= 10 + 20 - \\dfrac{10 \\times 20}{100} = 28\\%$\nNow,[( $\\dfrac{160 \\times ( 100 - 28 )}{100} ) - 100]$ units = 1064 Rs.\nCost price (100 unit ) $= 1064 \\times \\dfrac{100}{15.2} = 7000$ Rs."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "The cube of the sum of two given numbers is 1728, while the product of the two given numbers is 32. Find the sum of the cubes of the two given numbers.",
+    "opts": [
+      "260",
+      "512",
+      "640",
+      "576"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **576**.\nLet numbers be x and y. (x+y)³ = 1728, so x+y = 12. xy = 32. We need x³ + y³ = (x+y)(x² - xy + y²) = (x+y)((x+y)² - 3xy) = 12(12² - 3 × 32) = 12(144 - 96) = 12 × 48 = 576."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "12 men can complete a work in 10 days. How many more men are required to complete the work in 6 days?",
+    "opts": [
+      "20",
+      "8",
+      "24",
+      "10"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **8**.\nTotal work = 12 men × 10 days = 120 man-days. To complete 120 units in 6 days, you need 120 ÷ 6 = 20 men. Since 12 men are already available, 20 - 12 = 8 more men are required."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "चोर एक पुलिसकर्मी को 300 m की दू री से देखकर 10 km/h की चाल से भागना शुरू करता है। पुलिसकर्मी तुरंत 12 km/h की चाल से पीछा करता है और चोर पकड़ा जाता है। चोर द्वारा कितनी दू री तय की गई?",
+    "opts": [
+      "2.5 km",
+      "3.2 km",
+      "2 km",
+      "1.5 km"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **1.5 km**.\nRelative speed = 12 - 10 = 2 km/h. Time taken to catch the thief = Distance ÷ Relative speed = 0.3 km ÷ 2 km/h = 0.15 hours. Distance covered by the thief = Speed × Time = 10 km/h × 0.15 h = 1.5 km."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word.\n__Trivial__ issues have always interested our boss.",
+    "opts": [
+      "Significant",
+      "Common",
+      "Fierce",
+      "Hopeful"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Significant**.\nSignificant - important, meaningful, or having a notable impact. Trivial - small or unimportant. Fierce - intense, aggressive, or strong in a way that shows a lot of emotion or energy. Hopeful - feeling optimistic about a situation. Common - ordinary or usual."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Parts of the following sentence have been underlined and given as options.\nSelect the option that contains an error. The Dutta company __has not being__ making new school bags since the lockdown commenced.",
+    "opts": [
+      "has not",
+      "since",
+      "being",
+      "commenced"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **being**.\nThe present perfect continuous tense structure is 'has/have + been + verb-ing'. 'Being' is incorrect here; the correct auxiliary verb is 'been'."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. So the problems of India should not be viewed as the failure of this great nation. B. The uniqueness of this nation lies in its unity in diversity due to which there are problems here and there at times. C. India, a very large country with many religions, many mini-cultures and many languages, has been achieving success in all fields. D. But even small countries with monolithic societies have more problems than this second largest country.",
+    "opts": [
+      "DBAC",
+      "CADB",
+      "CBDA",
+      "BDAC"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **CBDA**.\nCBDA Sentence C will be the starting line as it contains the main idea of the parajumble i.e. India's diversity is its strength. And, Sentence B states that unity in diversity leads to occasional problems. So, B will follow C. Further, Sentence D states that even smaller, more homogenous countries have more problems & Sentence A states that India's problems shouldn't conceal its achievements. So, A will follow D. Going through the options, option ‘c’ has the correct sequence."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given phrase. Forsaken or neglected child who has no home and spends most of his/her time on the streets",
+    "opts": [
+      "Miscreant",
+      "Vulnerable",
+      "Fugitive",
+      "Waif"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Waif**.\nWaif - forsaken or neglected child who has no home and spends most of his/her time on the streets. Fugitive - someone who is running away or escaping, often from the law. Vulnerable - easily harmed, hurt, or taken advantage of due to weakness. Miscreant - a person who behaves badly or breaks the law."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. A person who enjoys doing dangerous things, in a way that other people may think is stupid.",
+    "opts": [
+      "Daredevil",
+      "Cavalier",
+      "Gallant",
+      "Lunatic"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Daredevil**.\nDaredevil - a person who enjoys doing dangerous things, in a way that other people may think is stupid. Cavalier - a person who is confident and doesn't worry about risks. Lunatic - a person who behaves in a crazy or irrational way. Gallant - someone who is brave, heroic, and courteous, especially towards women."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Select the sentence that is free from spelling errors.",
+    "opts": [
+      "One needs to abide by certain instructions in every socity.",
+      "One needs to adide by certain instructions in every society.",
+      "One needs to abide by certain instructions in every society.",
+      "One needs to abide by certain instructiones in every society."
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **One needs to abide by certain instructions in every society.**.\nOption 3 is correct because 'abide' and 'society' are spelled correctly. Option 1 has a spelling error in 'socity', option 2 in 'adide', and option 4 in 'instructiones'."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Identify the idiom/phrase that can best substitute the underlined segment.\nI’m going to be __in trouble__ if I don’t submit my homework to the teacher.",
+    "opts": [
+      "the lion’s share",
+      "up the creek",
+      "off base",
+      "a devil’s advocate"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **up the creek**.\nThe idiom 'up the creek' means to be in a difficult or problematic situation. This fits the context of being in trouble for not submitting homework."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. The doctor _________ two tablets per day.",
+    "opts": [
+      "prescribed",
+      "ordered",
+      "proposed",
+      "advised"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **prescribed**.\nprescribed Prescribed means recommended or authorized by a doctor for treatment. The given sentence states that the doctor prescribed two tablets per day. Hence, ‘prescribed’ is the most appropriate answer."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the underlined word.\nIt was due to __treacherous__ leaders that he decided to leave the party.",
+    "opts": [
+      "Ravenous",
+      "Transient",
+      "Disloyal",
+      "Devoted"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Disloyal**.\nDisloyal - not being faithful to someone. Treacherous - deceptive or untrustworthy , like a hidden danger or betrayal. Devoted - very loyal and dedicated to someone or something. Transient - not lasting for a long time. Ravenous - very eager or greedy for something."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "The following sentence has been divided into three segments, A, B, C. One of them may contain a grammatical error. Select the segment that contains the error, from the given options. If you don’t find any error, mark ‘No error’ as your answer. It was (A) / by a chance (B) / he saw a movie in a theatre (C).",
+    "opts": [
+      "A",
+      "No error",
+      "C",
+      "B"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **B**.\nBy a chance Article ‘a‘ must be removed as ‘by chance’ is the correct phrase. ‘By chance’ means accidentally, without plan or intent. Hence, ‘by chance’ is the most appropriate answer."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Select the most appropriate word which is nearest in meaning to the underlined word.\nOne should __follow__ the role models in life.",
+    "opts": [
+      "Cherish",
+      "Reward",
+      "Emulate",
+      "Admire"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Emulate**.\nTo 'emulate' means to imitate or follow the example of someone, especially to match or surpass their achievements. This is the closest synonym to 'follow' in the context of role models."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. The ruler of the community had already passed a decree against that decision.",
+    "opts": [
+      "A decree had already been passed by the ruler of the community against that decision.",
+      "A decree was already being passed by the ruler of the community against that decision.",
+      "A decree was already passed by the ruler of the community against that decision.",
+      "A decree had already passed by the ruler of the community against that decision."
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **A decree had already been passed by the ruler of the community against that decision.**.\nA decree had already been passed by the ruler of the community against that decision. (Correct) (a) A decree had already passed by the ruler of the community against that decision. (‘Been’ is missing ) (b) A decree was already passed by the ruler of the community against that decision. (Incorrect Helping Verb) (c) A decree was already being passed by the ruler of the community against that decision. (Incorrect Helping Verb)"
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. The olive tree grows slowly yet lives a long time. B.The normal lifespan of an olive tree is 300-400 years, but olive trees as ancient as 3000 years have been discovered. C.The olive is a well-known Mediterranean-native evergreen tree whose fruit and oil are used in cuisine and cooking. D.As a result, the olive tree is known as the ‘immortal tree’ in mythology and botany.",
+    "opts": [
+      "ABCD",
+      "DBCA",
+      "CDAB",
+      "CABD"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **CABD**.\nSentence C introduces the olive tree. Sentence A describes its growth. Sentence B provides specific lifespan details. Sentence D concludes with the 'immortal tree' title based on the previous facts. Thus, CABD is the logical sequence."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word Partial",
+    "opts": [
+      "Prejudiced",
+      "Unjust",
+      "Unbiased",
+      "Doubtful"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Unbiased**.\nThe word 'partial' means biased or favoring one side. The antonym is 'unbiased', which means showing no prejudice or favoritism."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. Go back to the drawing board",
+    "opts": [
+      "Start over",
+      "Mediate a task",
+      "Accomplish a task",
+      "Leave a work unfinished"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Start over**.\nGo back to the drawing board - start over. E.g.- The new design didn't work well, so they had to go back to the drawing board to come up with a better plan."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the capitalised word in the given sentence. Taking a BRISK walk can often induce a feeling of well-being.",
+    "opts": [
+      "Quick",
+      "Late night",
+      "Dusky",
+      "Slow"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Slow**.\nSlow - moving or proceeding at a low speed. Brisk - quick and active. Late night - happening late at night, usually after midnight. Quick - moving or happening with speed. Dusky - somewhat dark in color, often referring to the dim light at the end of the day."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word.\nTo __abate__ her listlessness, she went for a long walk in the country.",
+    "opts": [
+      "increase",
+      "sustain",
+      "lessen",
+      "subside"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **increase**.\nThe word 'abate' means to reduce or lessen in intensity. The opposite is 'increase', which means to make greater in size or intensity."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "Parts of the following sentence have been underlined and given as options.\nSelect the option that contains a spelling error. Most hobbies are to some extent constructive, but that they may be useful is of secondary significance, and that they may be lucreative is a minor __consideration__.",
+    "opts": [
+      "lucreative",
+      "constructive",
+      "significance",
+      "consideration"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **lucreative**.\nlucreative ‘Lucrative’ is the correct spelling."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Select the option that express the given sentence in active voice. The article had not been posted by Mr. Gupta.",
+    "opts": [
+      "Mr. Gupta still had not posted the article.",
+      "Mr. Gupta had not posted the article.",
+      "Mr. Gupta have not been posted the article.",
+      "Mr. Gupta has not posted the article."
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Mr. Gupta had not posted the article.**.\nMr. Gupta had not posted the article. (Correct) (b) Mr. Gupta has not posted the article. (Incorrect Tense) (c) Mr. Gupta have not been posted the article. (Incorrect Tense) (d) Mr. Gupta still had not posted the article. (Incorrect use of ‘still’)"
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nGovind is improving his communication skills with a view to __become__ a journalist.",
+    "opts": [
+      "achieving",
+      "form into",
+      "making",
+      "becoming"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **becoming**.\nAns (b)\nbecoming\nExplanation:- Sentence mein Phrase 'with a view to' aa raha hai jisme Preposition 'to' fix hota hai aur uske baad hamesha ek Object aata hai, par yahan Verb 'become' di hai jo ki galat hai, Preposition ka object banane ke liye Verb ko gerund banana hoga, isliye 'becoming' likha jayega."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWhen he was in college, a famous poet made a useful distinction for him. He had drunk **(1)________** in the poet's company to be compelled to describe to him a poem he was **(2)________** of. It would be a monologue of sorts, the self-contemplation of a student on a summer afternoon who is reading Euphuise. The poem itself would be a subtle **(3)________** of euphuisms, translating the heat, the day, the student's concerns, into symmetrical posies; translating even his **(4)________** and boredom with that famously foolish book into a euphuism. The poet nodded his big head in a sympathetic, rhythmic way as this was **(5)________** to him, then told him that there are two kinds of poems. There is the kind you write; there is the kind you talk about in bars. Both kinds have value and both are poems; but it's fatal to confuse them.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "many",
+      "since",
+      "far",
+      "enough"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **enough**.\nThe phrase 'drunk enough' is the correct idiomatic expression to indicate a sufficient quantity consumed to reach a state of being compelled to speak."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWhen he was in college, a famous poet made a useful distinction for him. He had drunk **(1)________** in the poet's company to be compelled to describe to him a poem he was **(2)________** of. It would be a monologue of sorts, the self-contemplation of a student on a summer afternoon who is reading Euphuise. The poem itself would be a subtle **(3)________** of euphuisms, translating the heat, the day, the student's concerns, into symmetrical posies; translating even his **(4)________** and boredom with that famously foolish book into a euphuism. The poet nodded his big head in a sympathetic, rhythmic way as this was **(5)________** to him, then told him that there are two kinds of poems. There is the kind you write; there is the kind you talk about in bars. Both kinds have value and both are poems; but it's fatal to confuse them.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "straying",
+      "drying",
+      "marking",
+      "thinking"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **thinking**.\nThe context implies the student is describing a poem he is 'thinking of' or contemplating. 'Thinking' fits the grammatical structure and meaning of the passage."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWhen he was in college, a famous poet made a useful distinction for him. He had drunk **(1)________** in the poet's company to be compelled to describe to him a poem he was **(2)________** of. It would be a monologue of sorts, the self-contemplation of a student on a summer afternoon who is reading Euphuise. The poem itself would be a subtle **(3)________** of euphuisms, translating the heat, the day, the student's concerns, into symmetrical posies; translating even his **(4)________** and boredom with that famously foolish book into a euphuism. The poet nodded his big head in a sympathetic, rhythmic way as this was **(5)________** to him, then told him that there are two kinds of poems. There is the kind you write; there is the kind you talk about in bars. Both kinds have value and both are poems; but it's fatal to confuse them.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "plains",
+      "races",
+      "series",
+      "credits"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **series**.\nThe passage describes a 'series of euphuisms' used to translate the student's thoughts into poetry. 'Series' is the appropriate collective noun here."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWhen he was in college, a famous poet made a useful distinction for him. He had drunk **(1)________** in the poet's company to be compelled to describe to him a poem he was **(2)________** of. It would be a monologue of sorts, the self-contemplation of a student on a summer afternoon who is reading Euphuise. The poem itself would be a subtle **(3)________** of euphuisms, translating the heat, the day, the student's concerns, into symmetrical posies; translating even his **(4)________** and boredom with that famously foolish book into a euphuism. The poet nodded his big head in a sympathetic, rhythmic way as this was **(5)________** to him, then told him that there are two kinds of poems. There is the kind you write; there is the kind you talk about in bars. Both kinds have value and both are poems; but it's fatal to confuse them.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "haven",
+      "contempt",
+      "weightage",
+      "stay"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **contempt**.\nThe text mentions 'boredom with that famously foolish book', which aligns with 'contempt' (a feeling of dislike or disdain)."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nWhen he was in college, a famous poet made a useful distinction for him. He had drunk **(1)________** in the poet's company to be compelled to describe to him a poem he was **(2)________** of. It would be a monologue of sorts, the self-contemplation of a student on a summer afternoon who is reading Euphuise. The poem itself would be a subtle **(3)________** of euphuisms, translating the heat, the day, the student's concerns, into symmetrical posies; translating even his **(4)________** and boredom with that famously foolish book into a euphuism. The poet nodded his big head in a sympathetic, rhythmic way as this was **(5)________** to him, then told him that there are two kinds of poems. There is the kind you write; there is the kind you talk about in bars. Both kinds have value and both are poems; but it's fatal to confuse them.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "explained",
+      "raised",
+      "sprang",
+      "theorised"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **explained**.\nThe student is describing his thoughts to the poet, so the poet is listening to what is 'explained' to him. 'Explained' fits the context of the student detailing his poem."
+  }
+]

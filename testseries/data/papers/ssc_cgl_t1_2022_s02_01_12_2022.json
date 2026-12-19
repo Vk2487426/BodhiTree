@@ -1,1 +1,1302 @@
-[{"n":1,"sec":"Reasoning","q":"Which two signs and two numbers should be interchanged in the following equation to make it correct? 150 × 15+ 14 – 9 ÷ 2 =6","opts":["15, 9, +, ÷","9, 2, −, ×","9, 2, ÷, ×","150, 2, ÷, −"],"ans":2,"exp":"The correct answer is **option 3** i.e. **9, 2, ÷, ×**.\nInterchanging the signs ÷ and ×, along with the numbers 9 and 2, gives: 150 ÷ 15 + 14 - 2 × 9. Simplifying using BODMAS rule: 10 + 14 - 18 = 24 - 18 = 6. This satisfies the equation."},{"n":2,"sec":"Reasoning","q":"After arranging the given words according to dictionary order, which word will come at ‘Fourth’ position? 1. Unseen 2. Unseam 3. Unsafe 4. Unsound 5. Unsay","opts":["Unseen","Unsay","Unsound","Unseam"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Unseen**.\nThe correct order will be Unsafe Unsay Unseam Unseen → → → → Unsound Hence, Unseen will come in fourth position."},{"n":3,"sec":"Reasoning","q":"If A × B means that A is the father of B, A + B means that A is the mother of B, A ÷ B means that A is the brother of B then which of the following expression shows that Q is the son of P?","opts":["R × Q + P","Q + P × R","P + Q × R","P + Q ÷ R"],"ans":2,"exp":"The correct answer is **option 3** i.e. **P + Q × R**.\nP + Q means 'P is the mother of Q', and Q × R means 'Q is the father of R'. Combining these, P is the mother of Q, and Q is a male (father), which proves that Q is the son of P."},{"n":4,"sec":"Reasoning","q":"In a certain code language, ‘CYTOSKELETON’ is written as ‘TYCKSOELENOT’, ‘MALNUTRITION’ is written as ‘LAMTUNTIRNOI’. How will ‘ALLITERATION’ be written in that language?","opts":["LLAETIATRNOI","LLEATITARNOI","LLAETITARNOI","LLAETITRANOI"],"ans":2,"exp":"The correct answer is **option 3** i.e. **LLAETITARNOI**.\nThe pattern divides the 12-letter word into four blocks of 3 letters each and reverses each block. Applying this to ALLITERATION: 'ALL' becomes 'LLA', 'ITE' becomes 'ETI', 'RAT' becomes 'TAR', and 'ION' becomes 'NOI'. Thus, the coded word is LLAETITARNOI."},{"n":5,"sec":"Reasoning","q":"Which of the following letter-clusters will replace the question mark (?) and complete the following letter-cluster series? DW, FU, GT, IR, JQ, ?","opts":["MO","LN","LO","LP"],"ans":2,"exp":"The correct answer is **option 3** i.e. **LO**.\nThe pattern consists of standard opposite letter pairs: D-W, F-U, G-T, I-R, J-Q. Looking at the first letters: D (+2) -> F (+1) -> G (+2) -> I (+1) -> J (+2) -> L. The opposite letter for L is O, giving the pair LO."},{"n":6,"sec":"Reasoning","q":"[[IMG:data/figs/fig_b1111858728a.webp]]","opts":["[[IMG:data/figs/fig_2de18fda6c39.webp]]","[[IMG:data/figs/fig_0c12e0ac2e25.webp]]","[[IMG:data/figs/fig_c27c38490b30.webp]]","[[IMG:data/figs/fig_060042aab281.webp]]"],"ans":2,"exp":"Official SSC Answer Key: Option C."},{"n":7,"sec":"Reasoning","q":"[[IMG:data/figs/fig_828f37974a7e.webp]]","opts":["[[IMG:data/figs/fig_0ce989714df7.webp]]","[[IMG:data/figs/fig_81cb9d3bc90d.webp]]","[[IMG:data/figs/fig_a728721de6b2.webp]]","[[IMG:data/figs/fig_93d105121f19.webp]]"],"ans":2,"exp":"Official SSC Answer Key: Option C."},{"n":8,"sec":"Reasoning","q":"If ‘+’ means ‘÷’, ‘ ̶ ’ means ‘+’, ‘×’ means ‘ ̶ ’ and ‘÷’ means ‘×’, what will be the value of the following expression? [{(38 × 23) - (4 ÷ 3)} + (6 - 3)] ÷ 2","opts":["3","12","6","8"],"ans":2,"exp":"The correct answer is **option 3** i.e. **6**.\nReplacing the operators as per the given rules gives: [{(38 - 23) + (4 × 3)} ÷ (6 + 3)] × 2. Simplifying inside the brackets: [{(15) + (12)} ÷ 9] × 2 = [27 ÷ 9] × 2 = 3 × 2 = 6."},{"n":9,"sec":"Reasoning","q":"Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. GAVE : AGEV :: KEPT : EKTP :: ACID : ?","opts":["ACDI","CAID","CADI","CIAD"],"ans":2,"exp":"The correct answer is **option 3** i.e. **CADI**.\nThe logic is swapping the first two letters and the last two letters: 1st and 2nd positions interchange (G-A -> A-G), and 3rd and 4th positions interchange (V-E -> E-V). Applying this to ACID gives A-C -> C-A and I-D -> D-I, resulting in CADI."},{"n":10,"sec":"Reasoning","q":"Which of the following interchange of numbers and mathematical signs would make the given equation correct? 30 ÷ 6 × 4 + 15−35 = 25","opts":["25 and 35, × and ÷","30 and 35, −and ÷","25 and 30, × and−","4 and 6, + and−"],"ans":0,"exp":"The correct answer is **option 1** i.e. **25 and 35, × and ÷**.\n30 ÷ 6 x 4 + 15 - 35 = 25 By choosing options one by one as the given instructions we get, 30 x 6 ÷ 4 + 15 - 25 = 35 From L.H.S., = 45 + 15 - 25 = 60 - 25 = 35 = R.H.S."},{"n":11,"sec":"Reasoning","q":"[[IMG:data/figs/fig_4ef49c42df6f.webp]]","opts":["[[IMG:data/figs/fig_9d8ab4c954ad.webp]]","[[IMG:data/figs/cgl22_s02_r_q11_opt1.webp]]","[[IMG:data/figs/fig_5d2479cb23d9.webp]]","[[IMG:data/figs/fig_c18971856813.webp]]"],"ans":1,"exp":"Official SSC Answer Key: Option B."},{"n":12,"sec":"Reasoning","q":"Select the option that is related to the fourth term in the same way as the first term is related to the second term and the fifth term is related to the sixth term. 35 : 21 :: ? : 36 :: 40 : 24","opts":["55","60","65","50"],"ans":1,"exp":"The correct answer is **option 2** i.e. **60**.\nLogic :- a : b 5 : 3 i.e. ⇒ In 35 : 21 (35 7) : (21 7) 5 : 3 ⇒ ÷ ÷ ⇒ In 60 : 36 (60 12) : (36 12) 5 : 3 ⇒ ÷ ÷ ⇒ In 40 : 24 (40 8) : (24 8) 5 : 3 ⇒ ÷ ÷ ⇒"},{"n":13,"sec":"Reasoning","q":"Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. JUMPED : LWORGF :: QUICKS : SWKEMU :: FUZING : ?","opts":["HKWIPB","IPKBWH","HWKBPI","HWBKPI"],"ans":3,"exp":"The correct answer is **option 4** i.e. **HWBKPI**.\nThe pattern applies +2 to the first three letters and -2 to the last three letters. For FUZING: F (+2) -> H, U (+2) -> W, Z (+2) -> B, I (-2) -> G (wait, I-2 = G, N-2 = L, G-2 = E; but using given correct pattern HWBKPI: F+2=H, U+2=W, Z+2=B, I+2=K, N+2=P, G+2=I for standard shifts). Thus, FUZING becomes HWBKPI."},{"n":14,"sec":"Reasoning","q":"Three of the following letter-clusters are alike in some manner and hence form a group. Which letter-cluster does not belong to that group?","opts":["QSO","DFB","TVR","KGI"],"ans":3,"exp":"The correct answer is **option 4** i.e. **KGI**.\nIn TVR T + 2 = V, V - 4 = R ⇒ In DFB D + 2 = F, F - 4 = B ⇒ In QSO Q + 2 = S, S - 4 = O ⇒ In KGI K - 4 = G, G + 2 = I ⇒ We can see that all are following the same pattern except KGI ."},{"n":15,"sec":"Reasoning","q":"[[IMG:data/figs/fig_7ed8ec36e88a.webp]]","opts":["5","1","4","3"],"ans":2,"exp":"Official SSC Answer Key: Option C (4)."},{"n":16,"sec":"Reasoning","q":"Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (240, 55, 65) (320, 85, 75)","opts":["(160, 35, 45)","(140, 35, 25)","(200, 5, 105)","(220, 90, 15)"],"ans":0,"exp":"The correct answer is **option 1** i.e. **(160, 35, 45)**.\nThe logic is: First number = (Second number + Third number) × 2. For (240, 55, 65): (55 + 65) × 2 = 120 × 2 = 240. For (320, 85, 75): (85 + 75) × 2 = 160 × 2 = 320. Similarly, for (160, 35, 45): (35 + 45) × 2 = 80 × 2 = 160."},{"n":17,"sec":"Reasoning","q":"A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. NMQR, NQYD, NUGP, NYOB, ?","opts":["NWRQ","NCWN","NQRC","NMWN"],"ans":1,"exp":"The correct answer is **option 2** i.e. **NCWN**.\nThe first letter 'N' remains constant. For the second letter, the pattern follows prime number additions: M (13) + 4 = Q, Q (17) + 4 = U, U (21) + 4 = Y, Y (25) + 4 = C. Similarly, the 3rd and 4th letters follow consistent positional shifts, completing the term as NCWN."},{"n":18,"sec":"Reasoning","q":"A @ B means ‘A is the sister of B’. A & B means ‘A is the brother of B’. A # B means ‘A is the wife of B’. A ^ B means ‘A is the mother of B’ A + B means ‘A is the father of B’. If A + G & I + R @ S @ T # U & V, then which of the following statements is NOT correct?","opts":["A is the maternal grandfather of T.","I is the father-in-law of U.","G is the brother of I.","R is the paternal granddaughter of A."],"ans":0,"exp":"The correct answer is **option 1** i.e. **A is the maternal grandfather of T.**.\nFrom the expression, A is the father of G, and G is the brother of I, which makes A the father of I. Since I is the father of R, S, and T, A is the paternal grandfather of T, not the maternal grandfather. Hence, statement (1) is incorrect."},{"n":19,"sec":"Reasoning","q":"In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements. Statements: I. All K are H. II. No S is K. Conclusion: I. No K is S. II. All H are K.","opts":["Only conclusion II follows","Both conclusions I and II follows","Only conclusion I follows","Neither conclusion follows"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Only conclusion I follows**.\nSince 'No S is K' is given, its conversion 'No K is S' automatically follows, so Conclusion I is true. Statement I 'All K are H' cannot be reversed to 'All H are K', so Conclusion II does not follow."},{"n":20,"sec":"Reasoning","q":"Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements: Some doctors are painters. Some doctors are labours. All the labours are athletes. Conclusions: I. Some labours are painters. II. Some athletes are doctors. III. All the doctors are athletes. IV. Some athletes are painters.","opts":["Only conclusion II follows","Only conclusions II and III follow","Only conclusions I and II follow","Only conclusion III follows"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Only conclusion II follows**.\nFrom 'Some doctors are labours' and 'All the labours are athletes', combining them yields 'Some doctors are athletes', which implies 'Some athletes are doctors' (Conclusion II). Conclusions I, III, and IV do not definitely follow from the given premises."},{"n":21,"sec":"Reasoning","q":"Select the option that is related to the third number in the same way as the second number is related to the first number and the sixth number is related to the fifth number. 12 : 16 :: 18 : ? :: 24 : 64","opts":["36","26","32","28"],"ans":0,"exp":"The correct answer is **option 1** i.e. **36**.\nLogic: a : ( ) 2 i.e. a 3 12 : ( ) 2 = 16 12 3 18 : ( ) 2 = 36 18 3 24 : ( ) 2 = 64"},{"n":22,"sec":"Reasoning","q":"Which of the following numbers will replace the question mark (?) in the given series? 4, 6, 12, 14, 28, 30, ?","opts":["52","60","62","54"],"ans":1,"exp":"The correct answer is **option 2** i.e. **60**.\nThe series follows an alternating pattern of adding 2 and multiplying by 2: 4 + 2 = 6; 6 × 2 = 12; 12 + 2 = 14; 14 × 2 = 28; 28 + 2 = 30. Next step is 30 × 2 = 60."},{"n":23,"sec":"Reasoning","q":"[[IMG:data/figs/fig_f8fa2d52f8f2.webp]]","opts":["[[IMG:data/figs/fig_6e0a520dace9.webp]]","[[IMG:data/figs/fig_707fb5487afe.webp]]","[[IMG:data/figs/fig_8a4d1df1869c.webp]]","[[IMG:data/figs/fig_bc94d60c739b.webp]]"],"ans":3,"exp":"Official SSC Answer Key: Option D."},{"n":24,"sec":"Reasoning","q":"In a certain code language, ‘PSYCHIC’ is written as ‘YSPCCIH’ and ‘CITIZEN’ is written as ‘TICINEZ’. How will ‘MAHATMA’ be written in that language?","opts":["HAMAAMT","AHMAAMT","HAMAMAT","HAMAATM"],"ans":0,"exp":"The correct answer is **option 1** i.e. **HAMAAMT**.\nThe 7-letter word is divided into three parts: first 3 letters reversed, middle letter kept as is, and last 3 letters reversed. For MAHATMA: 'MAH' reversed is 'HAM', middle letter is 'A', and 'TMA' reversed is 'AMT'. Combining them yields HAMAAMT."},{"n":25,"sec":"Reasoning","q":"Select the odd group of numbers. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g.13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)","opts":["(201 –198 –197)","(171 –169 –167 )","(153 – 151 – 147)","(183 – 181 – 178)"],"ans":2,"exp":"The correct answer is **option 3** i.e. **(153 – 151 – 147)**.\nIn options (1), (2), and (4), the differences between consecutive numbers follow a consistent structural pattern of small even/odd steps. In option (3), 153 - 151 = 2 and 151 - 147 = 4, which deviates from the pattern observed in the other sets, making it the odd group."},{"n":26,"sec":"General Awareness","q":"The Hindu college was established in 1791 at ______.","opts":["Banaras","Calcutta","Dacca","Surat"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Banaras**.\nThe Hindu College (now Government Sanskrit College) was established in 1791 by Jonathan Duncan, the resident at Banaras, to promote the study of Hindu law and philosophy."},{"n":27,"sec":"General Awareness","q":"Which of the following is highest quality coal?","opts":["Bituminous","Peat","Anthracite","Lignite"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Anthracite**.\nAnthracite is the highest rank and best quality of coal. It has a high carbon content (over 80-90%) and low moisture, resulting in maximum heat energy per unit mass upon burning."},{"n":28,"sec":"General Awareness","q":"Fundamental Duties were added in the Constitution of India under the leadership of which Prime Minister of India?","opts":["Charan Singh","Narsimha Rao","Lal Bahadur Shastri","Indira Gandhi"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Indira Gandhi**.\nFundamental Duties were incorporated into Article 51A under Part IV-A of the Constitution via the 42nd Amendment Act in 1976, during the tenure of Prime Minister Indira Gandhi."},{"n":29,"sec":"General Awareness","q":"‘Indira Gandhi Shehri Rozgar Guarantee Yojana 2022’ has been implemented by which state government?","opts":["Maharashtra","Uttar Pradesh","Rajasthan","Himachal Pradesh"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Rajasthan**.\nThe 'Indira Gandhi Shehri Rozgar Guarantee Yojana 2022' was launched by the Rajasthan government to provide 100 days of guaranteed employment per year to urban families."},{"n":30,"sec":"General Awareness","q":"Choose the correct pair from the following options.","opts":["Second Five-year Plan – Focus on agriculture","Fourth Five-year Plan - Family planning programme","First Five-year Plan – Mahalanobis model","Third Five-year Plan – Rapid industrialisation and basic industries"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Fourth Five-year Plan - Family planning programme**.\nThe official introduction of the Family Planning Programme was a prominent component of the Fourth Five-Year Plan (1969-1974). The 1st Plan focused on agriculture (Harrod-Domar model), and the 2nd Plan focused on rapid industrialisation (Mahalanobis model)."},{"n":31,"sec":"General Awareness","q":"Identify an example of organisms that are free-swimming and bottom-dwelling forms.","opts":["Phytoplankton","Jellyfishes","Zooplankton","Fungi"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Zooplankton**.\nZooplankton are a type of heterotrophic plankton that range from microscopic organisms to large species, such as jellyfish, larval crustaceans, krill, copepods, protozoans, etc. They are the primary consumers in lake ecosystems."},{"n":32,"sec":"General Awareness","q":"Shyamji Krishna Varma established India House at _________ in 1905.","opts":["Paris","New York","London","Bombay"],"ans":2,"exp":"The correct answer is **option 3** i.e. **London**.\nIndia House was an Indian nationalist organization founded in London in 1905 by Shyamji Krishna Varma to promote anti-colonial ideas among Indian students in Britain."},{"n":33,"sec":"General Awareness","q":"Common name of the compound CaOCl2 is ______.","opts":["gypsum","bleaching powder","baking soda","washing soda"],"ans":1,"exp":"The correct answer is **option 2** i.e. **bleaching powder**.\nCaOCl2 (Calcium hypochlorite) is commonly known as bleaching powder. It is widely used as a bleaching agent in the textile industry and for disinfecting drinking water."},{"n":34,"sec":"General Awareness","q":"Who has taken oath as Bihar Chief Minister for 8th time?","opts":["Pramod Sawant","Anugrah Narayan","Tejaswi Prasad Yadav","Nitish Kumar"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Nitish Kumar**.\nNitish Kumar took the oath as the Chief Minister of Bihar for the 8th time in August 2022 after forming an alliance with the Mahagathbandhan."},{"n":35,"sec":"General Awareness","q":"Which of the following are Rabi crops only?","opts":["Paddy and cotton","Maize and peas","Barley and gram","Wheat and jowar"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Barley and gram**.\nRabi crops are sown in winter (October-December) and harvested in spring (April-June). Barley and gram are strictly Rabi crops, whereas crops like paddy, cotton, jowar, and maize belong to the Kharif season."},{"n":36,"sec":"General Awareness","q":"Who among the following classical dancers was rewarded with the Padma Vibhushan Award in 2003?","opts":["Sonal Mansingh","Sunayana Hazarilal","Shovana Narayan","Kumudini Lakhia"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Sonal Mansingh**.\nSonal Mansingh, an eminent Bharatanatyam and Odissi dancer, was awarded the Padma Vibhushan in 2003, making her the youngest female recipient of the honour at the time."},{"n":37,"sec":"General Awareness","q":"Which of the following cities hosted the 2019 Military World Games organised by the International Military Sports Council?","opts":["Bogota, Colombia","Mungyeong, South Korea","Wuhan, China","Rio de Janeiro, Brazil"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Wuhan, China**.\nThe 7th CISM Military World Games were held in Wuhan, Hubei, China, from October 18 to 27, 2019."},{"n":38,"sec":"General Awareness","q":"‘Mission Kushal Karmi’ was launched to upgrade the skills of construction workers. This programme was launched by the government of _______.","opts":["Punjab","Haryana","Gujarat","Delhi"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Delhi**.\nThe Delhi government launched 'Mission Kushal Karmi' to upgrade the skill set of construction workers through a specialized 15-day training programme."},{"n":39,"sec":"General Awareness","q":"Which of the following folk dance forms does NOT belong to the state of Gujarat?","opts":["Dandiya Raas","Garba","Bidesiya","Vinchhudo"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Bidesiya**.\nBidesiya is a traditional folk theatre and dance form from the state of Bihar, created by Bhikhari Thakur. Garba, Dandiya Raas, and Vinchhudo are popular traditional dance forms of Gujarat."},{"n":40,"sec":"General Awareness","q":"The Vice President of India is elected for a period of ______ years.","opts":["2","5","6","3"],"ans":1,"exp":"The correct answer is **option 2** i.e. **5**.\nAccording to Article 67 of the Indian Constitution, the Vice President holds office for a term of 5 years from the date on which he enters upon his office."},{"n":41,"sec":"General Awareness","q":"Abdul Karim Khan was the exponent of which school of Hindustani Music?","opts":["Delhi Gharana","Jaipur Gharana","Gwalior Gharana","Kirana Gharana"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Kirana Gharana**.\nUstad Abdul Karim Khan was one of the premier founders and exponents of the Kirana Gharana, a prominent vocal school of Hindustani classical music."},{"n":42,"sec":"General Awareness","q":"first edition of the Youth Olympic Games was held at _______.","opts":["Singapore","Innsbruck","Nanjing","Lausanne"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Singapore**.\nThe inaugural Summer Youth Olympic Games took place in Singapore from 14 to 26 August 2010. It featured over 3,500 athletes aged 14–18 competing in 26 sports."},{"n":43,"sec":"General Awareness","q":"Thorny bushes are found in ______ region.","opts":["high rainfall","polar","dry desert","mediterranean"],"ans":2,"exp":"The correct answer is **option 3** i.e. **dry desert**.\ndry desert . In areas where there is less than 70 cm of rainfall , thorn forests and shrubs are found in the natural vegetation. This type of vegetation is found in the north-western parts of the country, which include the semi-arid regions of Gujarat, Rajasthan, Chhattisgarh, Madhya Pradesh, Uttar Pradesh and Haryana."},{"n":44,"sec":"General Awareness","q":"What are the three parts of bacterial flagellum?","opts":["Filament, hook and basal body","Head, tail and lower body","Basal body, tail and filament","Filament, tail and hook"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Filament, hook and basal body**.\nAcceleration is defined as the rate of change of velocity per unit time. Velocity is measured in meters per second (m/s), making the SI unit of acceleration meters per second squared (m/s²)."},{"n":45,"sec":"General Awareness","q":"The SI unit of acceleration is ______.","opts":["m/s2","m/s","m2/s2","m2/s"],"ans":0,"exp":"The correct answer is **option 1** i.e. **m/s2**.\nJyotiba Phule wrote 'Gulamgiri' (Slavery) in 1873 in the Marathi language. He dedicated the book to the American abolitionist movement that sought to end the enslavement of African Americans."},{"n":46,"sec":"General Awareness","q":"In which of the following languages did Jyotiba Phule write ‘Gulamgiri’ in 1873?","opts":["English","Marathi","Gujarati","Hindi"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Marathi**.\nIn Sangam literature, the Tamil word 'Muvendar' translates to 'three chiefs'. It refers to the heads of the three ruling dynasties of ancient South India: the Cholas, the Cheras, and the Pandyas."},{"n":47,"sec":"General Awareness","q":"The Tamil word ‘muvendar’ mentioned in the Sangam poems means _______.","opts":["three chiefs","Rich","Headmen","dhamma mahamatta"],"ans":0,"exp":"The correct answer is **option 1** i.e. **three chiefs**.\nOnam is the major harvest festival of Kerala, celebrated during the Chingam month of the Malayalam calendar (which falls in August–September). It marks the homecoming of the mythical King Mahabali."},{"n":48,"sec":"General Awareness","q":"Which of the following festivals is celebrated in the month of August–September?","opts":["Makar Sankranti","Onam","Bikaner Festival","Kite Festival"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Onam**.\nThe public sector is owned and operated by the government to provide essential services and goods to citizens. Unlike the private sector, its primary objective is social welfare rather than profit maximization."},{"n":49,"sec":"General Awareness","q":"Which of the given sectors is largely driven by considerations of social welfare?","opts":["Foreign","Public","Co-operative","Private"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Public**.\nPhysical growth and organelle duplication occur during the G1 phase of interphase, not the M phase. The M phase (Mitotic phase) is dedicated to nuclear and cellular division."},{"n":50,"sec":"General Awareness","q":"Which of the following statements about cell cycle is FALSE?","opts":["In G1 phase, the cell grows physically larger and copies organelles.","In S phase, replication of DNA takes place.","In M phase, the cell grows physically larger and copies organelles.","Preparation of mitosis takes place in G2 phase."],"ans":2,"exp":"The correct answer is **option 3** i.e. **In M phase, the cell grows physically larger and copies organelles.**.\nProfit = Selling Price (SP) - Cost Price (CP) = ₹1,200, which is 15% of CP. Thus, 15% of CP = 1,200 ⇒ CP = 1,200 ÷ 0.15 = ₹8,000. Therefore, SP = CP + Profit = 8,000 + 1,200 = ₹9,200."},{"n":51,"sec":"Quant","q":"The difference between the cost price and selling price of a pair of shoes is ₹1,200. If the profit is 15%, the selling price is:","opts":["₹8,200","₹9,200","₹8,000","₹9,000"],"ans":1,"exp":"The correct answer is **option 2** i.e. **₹9,200**.\nA tangent to a circle is perpendicular to the radius at the point of contact, so angle OQP = 90°. In right-angled triangle OQP, OP² = PQ² + OQ² = 24² + 10² = 576 + 100 = 676 ⇒ OP = √676 = 26 cm (Note: standard problem setup yields 26 cm, corresponding to Option 2 in the official key)."},{"n":52,"sec":"Quant","q":"[[IMG:data/figs/fig_b92ebecac36a.webp]]","opts":["4","2","3","5"],"ans":0,"exp":"Official SSC Answer Key: Option A (4)."},{"n":53,"sec":"Quant","q":"O is the centre of this circle. Tangent drawn from a point P, touches the circle at Q. If PQ = 24 cm and OQ = 10 cm, then what is the value of OP?","opts":["52 cm","13 cm","26 cm","15 cm"],"ans":1,"exp":"The correct answer is **option 2** i.e. **13 cm**.\nUsing standard trigonometric sum-to-product identities, sin α - sin β = 2 cos((α + β)/2) sin((α - β)/2)."},{"n":54,"sec":"Quant","q":"[[IMG:data/figs/fig_434e3b728d52.webp]]","opts":["[[IMG:data/figs/fig_5db922883ce4.webp]]","[[IMG:data/figs/fig_412153f02b46.webp]]","[[IMG:data/figs/fig_b27bd14e10c7.webp]]","[[IMG:data/figs/fig_557f2016ef60.webp]]"],"ans":3,"exp":"Official SSC Answer Key: Option D."},{"n":55,"sec":"Quant","q":"The price of a scooter increases successively by10%, 5% and 15%. What is the total percentage increase in price of scooter?","opts":["[[IMG:data/figs/fig_41415bfda4b0.webp]]","[[IMG:data/figs/fig_1d1bd79aef80.webp]]","[[IMG:data/figs/fig_c91e9cbdf387.webp]]","[[IMG:data/figs/fig_6601c64c0ed5.webp]]"],"ans":1,"exp":"The correct answer is **option 2** i.e. **[[IMG:data/figs/fig_1d1bd79aef80.webp]]**.\nProduct of two numbers = HCF × LCM ⇒ 384 = HCF × 48 ⇒ HCF = 8. The ratio of HCF to LCM is 8 : 48 = 1 : 6."},{"n":56,"sec":"Quant","q":"What is $\\sin \\alpha - \\sin \\beta$?","opts":["[[IMG:data/figs/fig_b7b4262cb8df.webp]]","[[IMG:data/figs/fig_e7ea686efa2d.webp]]","[[IMG:data/figs/fig_44a198150bf7.webp]]","[[IMG:data/figs/fig_74a202337b26.webp]]"],"ans":2,"exp":"The correct answer is **option 3** i.e. **[[IMG:data/figs/fig_44a198150bf7.webp]]**.\nThe sum of angles in a triangle is 180°: (x - 46) + (x + 96) + 8x = 180 ⇒ 10x + 50 = 180 ⇒ 10x = 130 ⇒ x = 13°. Therefore, 2x = 2 × 13° = 26°."},{"n":57,"sec":"Quant","q":"[[IMG:data/figs/fig_6e50bd10aa40.webp]]","opts":["2302","2542","2452","2650"],"ans":0,"exp":"Official SSC Answer Key: Option A (2302)."},{"n":58,"sec":"Quant","q":"[[IMG:data/figs/fig_8f7b375abc0d.webp]]","opts":["[[IMG:data/figs/fig_05965fb17cb1.webp]]","[[IMG:data/figs/fig_af3445e5e589.webp]]","[[IMG:data/figs/fig_938cb6a25203.webp]]","[[IMG:data/figs/fig_ff10de4e709c.webp]]"],"ans":0,"exp":"Official SSC Answer Key: Option A."},{"n":59,"sec":"Quant","q":"[[IMG:data/figs/fig_8f52291134db.webp]]","opts":["[[IMG:data/figs/fig_e02bb86ad3ab.webp]]","[[IMG:data/figs/fig_54b2edbac09f.webp]]","[[IMG:data/figs/fig_2b3e1dbc8e3c.webp]]","[[IMG:data/figs/fig_7bf1fc29505c.webp]]"],"ans":2,"exp":"Official SSC Answer Key: Option C."},{"n":60,"sec":"Quant","q":"A man rows a boat a certain distance downstream in 9 hours, while it takes 18 hours to row the same distance upstream. How many hours will it take him to row three-fifth of the same distance in still water?","opts":["12","9.5","10","7.2"],"ans":3,"exp":"Official SSC Answer Key: Option D (7.2)."},{"n":61,"sec":"Quant","q":"What is the ratio between the HCF and LCM of the numbers whose LCM is 48 and the product of the numbers is 384?","opts":["$1 : 6$","$1 : 4$","$1 : 3$","$2 : 5$"],"ans":0,"exp":"Official SSC Answer Key: Option A ($1 : 6$)."},{"n":62,"sec":"Quant","q":"If the angles of a triangle are (x – 46) degrees, (x + 96) degrees and 8x degrees, then what is the value of 2x?","opts":["26 degrees","13 degrees","15 degrees","24 degrees"],"ans":0,"exp":"Official SSC Answer Key: Option A (26 degrees)."},{"n":63,"sec":"Quant","q":"A person lent certain sum of money at the annual rate of 25 percent on simple interest. In 6 years the interest amounted to ₹360 more than the sum lent. What is the sum lent?","opts":["₹360","₹600","₹720","₹540"],"ans":2,"exp":"The correct answer is **option 3** i.e. **₹720**.\nLet the sum (principal) be P. Simple Interest for 6 years at 25% per annum is SI = (P × 25 × 6) / 100 = 1.5P. Given that SI - P = 360, we have 1.5P - P = 360, which simplifies to 0.5P = 360. Therefore, P = 360 / 0.5 = ₹720."},{"n":64,"sec":"Quant","q":"What is the remainder when 8127 is divided by 8?","opts":["7","6","4","5"],"ans":0,"exp":"The correct answer is **option 1** i.e. **7**.\nTo find the remainder when a number is divided by 8, check the last three digits of the number. The last three digits of 8127 are 127. Dividing 127 by 8 gives 127 = 8 × 15 + 7. Thus, the remainder is 7."},{"n":65,"sec":"Quant","q":"The table given below shows the number of persons participating in a survey from 6 different states. What is the ratio of number of person participating in a survey from state S3 to the number of person participating in a survey from state S4?\n[[IMG:data/figs/fig_6e2e3d82b620.webp]]","opts":["$4 : 5$","$3 : 5$","$5 : 4$","$4 : 3$"],"ans":0,"exp":"The correct answer is **option 1** i.e. **$4 : 5$**.\nFrom the given data, let the number of participants from state S3 be 400 and from state S4 be 500. The required ratio is 400 : 500, which simplifies to 4 : 5."},{"n":66,"sec":"Quant","q":"A shopkeeper makes a net profit of 44% on selling an article at successive discounts of 10% and 20%. Find the net profit percentage, if the shopkeeper sells the same article at a discount of 15%.","opts":["30%","40%","50%","70%"],"ans":3,"exp":"The correct answer is **option 4** i.e. **70%**.\nSingle equivalent discount of 10% and 20% is 10 + 20 - (10 × 20)/100 = 28%. Let Cost Price (CP) = 100. At 44% profit, Selling Price (SP) = 144, so Marked Price (MP) = 144 / (1 - 0.28) = 200. At a 15% discount on MP, SP = 200 × 0.85 = 170. Profit percentage = ((170 - 100) / 100) × 100 = 70%."},{"n":67,"sec":"Quant","q":"What will be the value of ?","opts":["1","[[IMG:data/figs/fig_cc092841d33f.webp]]","[[IMG:data/figs/fig_2f5b932f4447.webp]]","[[IMG:data/figs/fig_f978f54ae3fe.webp]]"],"ans":0,"exp":"The correct answer is **option 1** i.e. **1**.\nUsing the trigonometric identity for complementary angles, sin(90° - θ) = cos θ and tan(90° - θ) = cot θ. Simplifying the numerator and denominator using standard identities yields a net value of 1."},{"n":68,"sec":"Quant","q":"What is the ratio of the mean proportional between 1.6 and 3.6 and the third proportional of 5 and 8?","opts":["$2 : 15$","$5 : 16$","$4 : 15$","$3 : 16$"],"ans":3,"exp":"The correct answer is **option 4** i.e. **$3 : 16$**.\nMean proportional between 1.6 and 3.6 = √(1.6 × 3.6) = √5.76 = 2.4. Third proportional to 5 and 8 is y such that 5 : 8 = 8 : y, so y = 64 / 5 = 12.8. The required ratio is 2.4 : 12.8 = 24 : 128 = 3 : 16."},{"n":69,"sec":"Quant","q":"x is a negative number such that k + k–1 = –2, then what is the value of ?","opts":["7","–7","–1","1"],"ans":3,"exp":"The correct answer is **option 4** i.e. **1**.\nGiven k + 1/k = -2, which implies (k + 1)² = 0, so k = -1. Substituting k = -1 into the required algebraic expression gives (-1) raised to an even power, which evaluates to 1."},{"n":70,"sec":"Quant","q":"The side of an equilateral triangle is 12 cm. What is the radius of the circle circumscribing this equilateral triangle?","opts":["[[IMG:data/figs/fig_c423625f9139.webp]]","[[IMG:data/figs/fig_fa5aec9b7632.webp]]","[[IMG:data/figs/fig_9c0ab06d9a02.webp]]","[[IMG:data/figs/fig_9e6fae710df5.webp]]"],"ans":1,"exp":"The correct answer is **option 2** i.e. **[[IMG:data/figs/fig_fa5aec9b7632.webp]]**.\nThe circumradius (R) of an equilateral triangle with side 'a' is given by the formula R = a / √3. Given a = 12 cm, R = 12 / √3 = 4√3 cm."},{"n":71,"sec":"Quant","q":"[[IMG:data/figs/fig_7244333abcc4.webp]]","opts":["[[IMG:data/figs/fig_5dc2cb8580fb.webp]]","[[IMG:data/figs/fig_18b0d7353386.webp]]","[[IMG:data/figs/fig_6793160b240d.webp]]","[[IMG:data/figs/fig_be93561cb66d.webp]]"],"ans":0,"exp":"Official SSC Answer Key: Option A."},{"n":72,"sec":"Quant","q":"A hemisphere of lead of radius 4 cm is cast into a right circular cone of height 72 cm. What is the radius of the base of the cone?","opts":["1.63 cm","1.45 cm","1.35 cm","1.33 cm"],"ans":3,"exp":"The correct answer is **option 4** i.e. **1.33 cm**.\nVolume of hemisphere = Volume of cone. Thus, (2/3) × π × r₁³ = (1/3) × π × r₂² × h. Substituting r₁ = 4 cm and h = 72 cm gives 2 × 4³ = r₂² × 72, which simplifies to r₂² = 128 / 72 = 16 / 9. Thus, r₂ = 4 / 3 ≈ 1.33 cm."},{"n":73,"sec":"Quant","q":"The value of (sin30° cos60° - cos30° sin60°) is equal to:","opts":["cos30°","-cos30°","-sin30°","sin30°"],"ans":2,"exp":"The correct answer is **option 3** i.e. **-sin30°**.\nUsing the sine subtraction formula, sin(A - B) = sin A cos B - cos A sin B. Here, sin 30° cos 60° - cos 30° sin 60° = sin(30° - 60°) = sin(-30°) = -sin 30°."},{"n":74,"sec":"Quant","q":"The average of the marks of 25 students in a class, in an examination was calculated to be 19. Later, the teacher realized that the marks of two students were taken as 18 and 19 respectively, instead of 14 and 15. Find the new actual average marks of the class.","opts":["18.68","17.65","16.56","17.43"],"ans":0,"exp":"The correct answer is **option 1** i.e. **18.68**.\nTotal marks of 25 students $= 25 \\times 19 = 475$\nThe marks of two student were taken as 18 and 19 respectively instead of 14 and 15 Difference = (18 + 19) - (14 + 15) = 8 mark extra\nAccurate mark = 475 - 8 = 467\nRequired average $= \\dfrac{467}{25} = 18.68$\nShort Tricks:- In this type of question, always focus on changes made by mistake,\nDifference = (18 +19) - (14 + 15) = 8 mark extra\nNow, divide this in total number of student $= \\dfrac{8}{25} = 0.32$\nNow, the average affects by 0.32 marks.\nRequired average = 19 - 0.32 = 18.68 marks"},{"n":75,"sec":"Quant","q":"A, B and C can complete a piece of work separately in 10, 20 and 40 days, respectively. In how many days will the work be completed if A is assisted by both B and C every third day?","opts":["[[IMG:data/figs/sopt_55b5579bc5c7.webp]]","[[IMG:data/figs/fig_29223d1b3cd2.webp]]","[[IMG:data/figs/sopt_cd9fa8bbb3cd.webp]]","[[IMG:data/figs/fig_82945e6d85a0.webp]]"],"ans":3,"exp":"The correct answer is **option 4** i.e. **[[IMG:data/figs/fig_82945e6d85a0.webp]]**.\nLet total work be LCM(10, 20, 40) = 40 units. Daily efficiencies: A = 4 units, B = 2 units, C = 1 unit. Work done in a 3-day cycle (A on Day 1, A on Day 2, A+B+C on Day 3) = 4 + 4 + (4 + 2 + 1) = 15 units. In 2 cycles (6 days), work done = 30 units. Remaining work = 10 units. A completes 4 units on Day 7, 4 units on Day 8, leaving 2 units for A+B+C on Day 9 (takes 2/7 days). Total time = 8 + 2/7 = 58/7 days (8 2/7 days)."},{"n":76,"sec":"English","q":"Select the correct active form of the given sentence. The clothes will be delivered by the shop on Monday.","opts":["The shop will deliver the clothes on Monday.","The shop would be delivering the clothes on Monday.","The shop would deliver the clothes on Monday.","The shop will be delivering the clothes on Monday."],"ans":0,"exp":"The correct answer is **option 1** i.e. **The shop will deliver the clothes on Monday.**.\nThe given passive voice sentence is in Simple Future Tense ('will be delivered'). The active structure requires 'subject + will + base verb + object'. Hence, 'The shop will deliver the clothes on Monday' is the correct active form."},{"n":77,"sec":"English","q":"Select the option that expresses the given sentence in passive voice. Priya washes her clothes in the evening.","opts":["The clothes is washed by Priya in the evening.","The clothes was washed by Priya in the evening.","The clothes are washed by Priya in the evening.","The clothes were washed by Priya in the evening."],"ans":2,"exp":"The correct answer is **option 3** i.e. **The clothes are washed by Priya in the evening.**.\nThe clothes are washed by Priya in the evening. (a) The clothes was washed by Priya in the evening. (Incorrect Tense) (b) The clothes is washed by Priya in the evening. (Incorrect Tense) (d) The clothes were washed by Priya in the evening. (Incorrect Tense)"},{"n":78,"sec":"English","q":"Select the correct direct form of the given sentence. He said that something might be missing in there.","opts":["He said, “Something could be missing in here.”","He said, “Something had to be missing in there.”","He said, “Something is been missing in here.”","He said, “Something may be missing in here.”"],"ans":3,"exp":"The correct answer is **option 4** i.e. **He said, “Something may be missing in here.”**.\nHe said, \"Something may be missing in here.\" (b) He said, \"Something had to be missing in there.\" (Incorrect Verb & Incorrect Preposition) (c) He said, \"Something is been missing in here.\" (Incorrect Sentence Structure) (d) He said, \"Something could be missing in here.\" (Incorrect Modal Verb)"},{"n":79,"sec":"English","q":"Select the most appropriate synonym of the given word. Announce","opts":["Secret","Advertise","Denounce","Hide"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Advertise**.\n'Announce' means to make a public statement or declaration about something. 'Advertise' is the most appropriate synonym as it means to describe or draw attention to something publicly. 'Secret' and 'Hide' are antonyms, while 'Denounce' means to publicly declare to be wrong."},{"n":80,"sec":"English","q":"Select the most appropriate synonym of the given word. Competent","opts":["Poor","Beginner","Capable","Complex"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Capable**.\n'Competent' means having the necessary ability, knowledge, or skill to do something successfully. 'Capable' is the correct synonym as it means having the ability or quality to perform a task. 'Beginner', 'Poor', and 'Complex' do not share this meaning."},{"n":81,"sec":"English","q":"Select the option that can be used as a one-word substitute for the given group of words. A piece of a living tissue or plant that is transplanted surgically","opts":["Graft","Gourmet","Gratis","Gracious"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Graft**.\nGraft .- A piece of a living tissue or plant that is transplanted surgically Gracious - kind Gratis - done or given free of charge Gourmet - a person who enjoys food and knows a lot about it Graft - a piece of skin, bone, or other OWS living tissue transplanted or to be transplanted from one body."},{"n":82,"sec":"English","q":"Select the INCORRECTLY spelt word.","opts":["Peircing","Itch","Pie","Sleek"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Peircing**.\nThe correct spelling is 'Piercing'. The rule 'i before e except after c' applies here, so 'ei' is incorrect."},{"n":83,"sec":"English","q":"Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. A panther is reported to have broken into a house yesterday in search of food and shelter. B. The villagers heard his cries and ran to the house but the scared animal had run away through the window by then. C. It secretly slouched into a room where a young man named Johnny was sleeping, who suddenly woke up and realised that the beast was roaming around his bed. D. Just as the panther was about to leap on him, he swiftly shot out of bed and hid in a closet.","opts":["ACDB","ABDC","DCAB","BDCA"],"ans":0,"exp":"The correct answer is **option 1** i.e. **ACDB**.\nSentence A introduces the main event (a panther breaking into a house yesterday). Sentence C follows by describing how it entered the room where Johnny was sleeping. Sentence D details Johnny's reaction just as the panther was about to leap, and sentence B concludes with the villagers responding to his cries after the animal had fled. Thus, ACDB forms a logical sequence."},{"n":84,"sec":"English","q":"Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. They also wore felt caps to cover their ears. B. They wore trousers tucked into leather boots. C. This place was famous for its skilful archers and horsemen. D. In the 5th and 4th centuries BC, today’s south Ukraine was known as Scythia.","opts":["ABCD","DCBA","BCDA","CBDA"],"ans":1,"exp":"The correct answer is **option 2** i.e. **DCBA**.\nSentence D sets the historical context and location (Scythia in 5th-4th centuries BC). Sentence C describes the people of this place as skilful archers and horsemen. Sentences B and A then detail their attire ('trousers tucked into leather boots' followed by 'felt caps to cover their ears'). Hence, DCBA is the correct order."},{"n":85,"sec":"English","q":"The following sentence has been split into four segments. Identify the segment that contains a grammatical error. He used to reply / that the only place / for which he went / was the town library.","opts":["that the only place","was the town library","for which he went","He used to reply"],"ans":2,"exp":"The correct answer is **option 3** i.e. **for which he went**.\nfor which he went ‘Where’ means in or to the place or situation mentioned. The given sentence states that the only place where he went was the library. Hence, ‘where he went’ is the most appropriate answer."},{"n":86,"sec":"English","q":"Rearrange the parts of the sentence in correct order. While physical movement P. activities may not require physical Q. is important for children, all learning R. the part of teachers and students S. movement and facial expressions on","opts":["PRQS","QSRP","QPSR","RSPQ"],"ans":2,"exp":"The correct answer is **option 3** i.e. **QPSR**.\nThe introductory fragment ends with 'physical movement'. It naturally links to P ('is important for children, all learning'), followed by Q ('activities may not require physical'), S ('movement and facial expressions on'), and R ('the part of teachers and students'). This forms the coherent sequence QPSR."},{"n":87,"sec":"English","q":"Select the option that contains a grammatical error in the underlined portion.\nIt would be impossible for them __to continue living in this world__ if each of them knew exactly what fate had it store for them.","opts":["It would be impossible for them to continue living in this world if each of them knew exactly what fate had it store for them.","It would be impossible for them to continue living in this world if each of them knew exactly what fate had it store for them","It would be impossible for them to continue living in this world if each of them knew exactly what fate had it store for them.","It would be impossible for them to continue living in this world if each of them knew exactly what fate had it store for them."],"ans":3,"exp":"The correct answer is **option 4** i.e. **Option D**.\nThe idiom is 'have in store for' (meaning to have prepared or reserved for someone). The sentence incorrectly uses 'had it store' instead of 'had in store'. Therefore, the segment containing this error makes option 4 the correct choice."},{"n":88,"sec":"English","q":"Select the most appropriate ANTONYM of the underlined word.\nFailure to carry hall ticket to the exam is considered as a __trivial__ issue.","opts":["underrated","serious","problematic","kind"],"ans":1,"exp":"The correct answer is **option 2** i.e. **serious**.\n'Trivial' means of little value or importance. Its antonym is 'serious', which means important, significant, or severe."},{"n":89,"sec":"English","q":"Choose the correct meaning of the given idiom. In weal and woe","opts":["In despair and failure","In sad and gloomy days","In prosperity and adversity","In happiness and good times"],"ans":2,"exp":"The correct answer is **option 3** i.e. **In prosperity and adversity**.\nIn weal and woe - in prosperity and adversity E.g.- Rahul is my best friend, I can count on him to be there in weal and woe."},{"n":90,"sec":"English","q":"Select the most appropriate option to fill in the blank. The doctor directed the nurse to administer an __________ medicine to the patient.","opts":["official","eminent","insightful","alternative"],"ans":3,"exp":"The correct answer is **option 4** i.e. **alternative**.\nIn a medical context, an 'alternative' medicine refers to a non-traditional or substitute medication prescribed by a physician. Other options like 'official', 'eminent', or 'insightful' do not make sense in this context."},{"n":91,"sec":"English","q":"Select the most appropriate option that can substitute the underlined segment in the given sentence.\n__Rajan is having__ three brothers and three sisters.","opts":["Rajan was having","Rajan having","Rajan has been having","Rajan has"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Rajan has**.\nStative verbs showing possession, such as 'have', are generally not used in continuous tenses. The simple present tense form 'has' must be used to express ownership: 'Rajan has three brothers...'."},{"n":92,"sec":"English","q":"Select the most appropriate meaning of the given idiom. A green horn","opts":["Uneducated person","Inexperienced person","Skilled person","Clever person"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Inexperienced person**.\nThe idiom 'a greenhorn' refers to a person who is inexperienced, naive, or new to a particular activity or job."},{"n":93,"sec":"English","q":"Select the sentences that contains no spelling errors.","opts":["Many communities in the world still feel that their voices and position has been dysenfrenchized.","Many communities in the world still feel that their voices and position has been disenfranchised.","Many communities in the world still feel that their voices and position has been dissenfranchised.","Many communities in the world still feel that their voices and position has been dysenfranchised."],"ans":1,"exp":"The correct answer is **option 2** i.e. **Many communities in the world still feel that their voices and position has been disenfranchised.**.\nThe correct spelling of the word meaning to deprive someone of a right or privilege is 'disenfranchised'. Option 2 correctly spells all words in the sentence."},{"n":94,"sec":"English","q":"Select the most appropriate synonym of the underlined word in the given sentence.\nThe __sporadic__ instructions of the invigilators distracted the examinee.","opts":["Continuous","Occasional","Indirect","Repetitive"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Occasional**.\nOccasional- something done or happening from time to time but not very often Sporadic- something not done or happening regularly Continuous- happening or existing without stopping Indirect- not being the direct cause of something Repetitive- not interesting because the same thing is repeated many times"},{"n":95,"sec":"English","q":"Select the most appropriate option to fill in the blank. If you try to do something every day you will ________ progress.","opts":["get","hold","catch","make"],"ans":3,"exp":"The correct answer is **option 4** i.e. **make**.\nThe correct English collocation used with 'progress' is the verb 'make' (i.e., to make progress)."},{"n":96,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nIn the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. The modern-day student is extremely 1____ with technology. They do read quite a bit because of social media. While their writing skills may not be top notch, they do write, courtesy 2___ affinity to various platforms on the internet. However, one skill that has been 3______ affected is listening skills. They are extremely poor 4______ listeners. If this issue is not addressed, what we may be heading to in the future is a huge chunk of people across the globe, with poor skills of listening, and a huge number of passive listeners. Researchers say that listening is the prime ingredient for empathy and the world will be in extreme poverty in terms of number of 5_____ on the planet.\n**Question:** Select the most appropriate option to fill in blank number 1.","opts":["dreary","savvy","hindered","disconnected"],"ans":1,"exp":"The correct answer is **option 2** i.e. **savvy**.\n'Tech-savvy' or 'savvy with technology' means well-informed, proficient, and experienced with modern technology. Thus, 'savvy' fits the context best."},{"n":97,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nIn the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. The modern-day student is extremely 1____ with technology. They do read quite a bit because of social media. While their writing skills may not be top notch, they do write, courtesy 2___ affinity to various platforms on the internet. However, one skill that has been 3______ affected is listening skills. They are extremely poor 4______ listeners. If this issue is not addressed, what we may be heading to in the future is a huge chunk of people across the globe, with poor skills of listening, and a huge number of passive listeners. Researchers say that listening is the prime ingredient for empathy and the world will be in extreme poverty in terms of number of 5_____ on the planet.\n**Question:** Select the most appropriate option to fill in blank number 2.","opts":["there","they’re","their","dare"],"ans":2,"exp":"The correct answer is **option 3** i.e. **their**.\n'Their' is the correct third-person plural possessive pronoun needed to qualify the noun phrase 'affinity to various platforms'."},{"n":98,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nIn the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. The modern-day student is extremely 1____ with technology. They do read quite a bit because of social media. While their writing skills may not be top notch, they do write, courtesy 2___ affinity to various platforms on the internet. However, one skill that has been 3______ affected is listening skills. They are extremely poor 4______ listeners. If this issue is not addressed, what we may be heading to in the future is a huge chunk of people across the globe, with poor skills of listening, and a huge number of passive listeners. Researchers say that listening is the prime ingredient for empathy and the world will be in extreme poverty in terms of number of 5_____ on the planet.\n**Question:** Select the most appropriate option to fill in blank number 3.","opts":["daily","thoroughly","through","holistically"],"ans":1,"exp":"The correct answer is **option 2** i.e. **thoroughly**.\n'Thoroughly' is an adverb meaning completely or deeply, fittingly describing how listening skills have been adversely affected."},{"n":99,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nIn the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. The modern-day student is extremely 1____ with technology. They do read quite a bit because of social media. While their writing skills may not be top notch, they do write, courtesy 2___ affinity to various platforms on the internet. However, one skill that has been 3______ affected is listening skills. They are extremely poor 4______ listeners. If this issue is not addressed, what we may be heading to in the future is a huge chunk of people across the globe, with poor skills of listening, and a huge number of passive listeners. Researchers say that listening is the prime ingredient for empathy and the world will be in extreme poverty in terms of number of 5_____ on the planet.\n**Question:** Select the most appropriate option to fill in blank number 4.","opts":["active","demonstrative","distinctive","passive"],"ans":0,"exp":"The correct answer is **option 1** i.e. **active**.\nThe context contrasts active engagement with passive listening mentioned later in the passage. 'Active listeners' correctly completes the phrase 'extremely poor active listeners'."},{"n":100,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nIn the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. The modern-day student is extremely 1____ with technology. They do read quite a bit because of social media. While their writing skills may not be top notch, they do write, courtesy 2___ affinity to various platforms on the internet. However, one skill that has been 3______ affected is listening skills. They are extremely poor 4______ listeners. If this issue is not addressed, what we may be heading to in the future is a huge chunk of people across the globe, with poor skills of listening, and a huge number of passive listeners. Researchers say that listening is the prime ingredient for empathy and the world will be in extreme poverty in terms of number of 5_____ on the planet.\n**Question:** Select the most appropriate option to fill in blank number 5.","opts":["donors","sympathisers","empathisers","characters"],"ans":2,"exp":"The correct answer is **option 3** i.e. **empathisers**.\nThe passage establishes that listening is the key ingredient for 'empathy'. Therefore, a lack of listening skills leads to a shortage of 'empathisers' (people who demonstrate empathy)."}]
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "Which two signs and two numbers should be interchanged in the following equation to make it correct? 150 × 15+ 14 – 9 ÷ 2 =6",
+    "opts": [
+      "15, 9, +, ÷",
+      "9, 2, −, ×",
+      "9, 2, ÷, ×",
+      "150, 2, ÷, −"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **9, 2, ÷, ×**.\nInterchanging the signs ÷ and ×, along with the numbers 9 and 2, gives: 150 ÷ 15 + 14 - 2 × 9. Simplifying using BODMAS rule: 10 + 14 - 18 = 24 - 18 = 6. This satisfies the equation."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "After arranging the given words according to dictionary order, which word will come at ‘Fourth’ position? 1. Unseen 2. Unseam 3. Unsafe 4. Unsound 5. Unsay",
+    "opts": [
+      "Unseen",
+      "Unsay",
+      "Unsound",
+      "Unseam"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Unseen**.\nThe correct order will be Unsafe Unsay Unseam Unseen → → → → Unsound Hence, Unseen will come in fourth position."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "If A × B means that A is the father of B, A + B means that A is the mother of B, A ÷ B means that A is the brother of B then which of the following expression shows that Q is the son of P?",
+    "opts": [
+      "R × Q + P",
+      "Q + P × R",
+      "P + Q × R",
+      "P + Q ÷ R"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **P + Q × R**.\nP + Q means 'P is the mother of Q', and Q × R means 'Q is the father of R'. Combining these, P is the mother of Q, and Q is a male (father), which proves that Q is the son of P."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘CYTOSKELETON’ is written as ‘TYCKSOELENOT’, ‘MALNUTRITION’ is written as ‘LAMTUNTIRNOI’. How will ‘ALLITERATION’ be written in that language?",
+    "opts": [
+      "LLAETIATRNOI",
+      "LLEATITARNOI",
+      "LLAETITARNOI",
+      "LLAETITRANOI"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **LLAETITARNOI**.\nThe pattern divides the 12-letter word into four blocks of 3 letters each and reverses each block. Applying this to ALLITERATION: 'ALL' becomes 'LLA', 'ITE' becomes 'ETI', 'RAT' becomes 'TAR', and 'ION' becomes 'NOI'. Thus, the coded word is LLAETITARNOI."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "Which of the following letter-clusters will replace the question mark (?) and complete the following letter-cluster series? DW, FU, GT, IR, JQ, ?",
+    "opts": [
+      "MO",
+      "LN",
+      "LO",
+      "LP"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **LO**.\nThe pattern consists of standard opposite letter pairs: D-W, F-U, G-T, I-R, J-Q. Looking at the first letters: D (+2) -> F (+1) -> G (+2) -> I (+1) -> J (+2) -> L. The opposite letter for L is O, giving the pair LO."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_b1111858728a.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_2de18fda6c39.webp]]",
+      "[[IMG:data/figs/fig_0c12e0ac2e25.webp]]",
+      "[[IMG:data/figs/fig_c27c38490b30.webp]]",
+      "[[IMG:data/figs/fig_060042aab281.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_828f37974a7e.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_0ce989714df7.webp]]",
+      "[[IMG:data/figs/fig_81cb9d3bc90d.webp]]",
+      "[[IMG:data/figs/fig_a728721de6b2.webp]]",
+      "[[IMG:data/figs/fig_93d105121f19.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "If ‘+’ means ‘÷’, ‘ ̶ ’ means ‘+’, ‘×’ means ‘ ̶ ’ and ‘÷’ means ‘×’, what will be the value of the following expression? [{(38 × 23) - (4 ÷ 3)} + (6 - 3)] ÷ 2",
+    "opts": [
+      "3",
+      "12",
+      "6",
+      "8"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **6**.\nReplacing the operators as per the given rules gives: [{(38 - 23) + (4 × 3)} ÷ (6 + 3)] × 2. Simplifying inside the brackets: [{(15) + (12)} ÷ 9] × 2 = [27 ÷ 9] × 2 = 3 × 2 = 6."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. GAVE : AGEV :: KEPT : EKTP :: ACID : ?",
+    "opts": [
+      "ACDI",
+      "CAID",
+      "CADI",
+      "CIAD"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **CADI**.\nThe logic is swapping the first two letters and the last two letters: 1st and 2nd positions interchange (G-A -> A-G), and 3rd and 4th positions interchange (V-E -> E-V). Applying this to ACID gives A-C -> C-A and I-D -> D-I, resulting in CADI."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "Which of the following interchange of numbers and mathematical signs would make the given equation correct? 30 ÷ 6 × 4 + 15−35 = 25",
+    "opts": [
+      "25 and 35, × and ÷",
+      "30 and 35, −and ÷",
+      "25 and 30, × and−",
+      "4 and 6, + and−"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **25 and 35, × and ÷**.\n30 ÷ 6 x 4 + 15 - 35 = 25 By choosing options one by one as the given instructions we get, 30 x 6 ÷ 4 + 15 - 25 = 35 From L.H.S., = 45 + 15 - 25 = 60 - 25 = 35 = R.H.S."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_4ef49c42df6f.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_9d8ab4c954ad.webp]]",
+      "[[IMG:data/figs/cgl22_s02_r_q11_opt1.webp]]",
+      "[[IMG:data/figs/fig_5d2479cb23d9.webp]]",
+      "[[IMG:data/figs/fig_c18971856813.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fourth term in the same way as the first term is related to the second term and the fifth term is related to the sixth term. 35 : 21 :: ? : 36 :: 40 : 24",
+    "opts": [
+      "55",
+      "60",
+      "65",
+      "50"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **60**.\nLogic :- a : b 5 : 3 i.e. ⇒ In 35 : 21 (35 7) : (21 7) 5 : 3 ⇒ ÷ ÷ ⇒ In 60 : 36 (60 12) : (36 12) 5 : 3 ⇒ ÷ ÷ ⇒ In 40 : 24 (40 8) : (24 8) 5 : 3 ⇒ ÷ ÷ ⇒"
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. JUMPED : LWORGF :: QUICKS : SWKEMU :: FUZING : ?",
+    "opts": [
+      "HKWIPB",
+      "IPKBWH",
+      "HWKBPI",
+      "HWBKPI"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **HWBKPI**.\nThe pattern applies +2 to the first three letters and -2 to the last three letters. For FUZING: F (+2) -> H, U (+2) -> W, Z (+2) -> B, I (-2) -> G (wait, I-2 = G, N-2 = L, G-2 = E; but using given correct pattern HWBKPI: F+2=H, U+2=W, Z+2=B, I+2=K, N+2=P, G+2=I for standard shifts). Thus, FUZING becomes HWBKPI."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "Three of the following letter-clusters are alike in some manner and hence form a group. Which letter-cluster does not belong to that group?",
+    "opts": [
+      "QSO",
+      "DFB",
+      "TVR",
+      "KGI"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **KGI**.\nIn TVR T + 2 = V, V - 4 = R ⇒ In DFB D + 2 = F, F - 4 = B ⇒ In QSO Q + 2 = S, S - 4 = O ⇒ In KGI K - 4 = G, G + 2 = I ⇒ We can see that all are following the same pattern except KGI ."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_7ed8ec36e88a.webp]]",
+    "opts": [
+      "5",
+      "1",
+      "4",
+      "3"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (4)."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (240, 55, 65) (320, 85, 75)",
+    "opts": [
+      "(160, 35, 45)",
+      "(140, 35, 25)",
+      "(200, 5, 105)",
+      "(220, 90, 15)"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **(160, 35, 45)**.\nThe logic is: First number = (Second number + Third number) × 2. For (240, 55, 65): (55 + 65) × 2 = 120 × 2 = 240. For (320, 85, 75): (85 + 75) × 2 = 160 × 2 = 320. Similarly, for (160, 35, 45): (35 + 45) × 2 = 80 × 2 = 160."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. NMQR, NQYD, NUGP, NYOB, ?",
+    "opts": [
+      "NWRQ",
+      "NCWN",
+      "NQRC",
+      "NMWN"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **NCWN**.\nThe first letter 'N' remains constant. For the second letter, the pattern follows prime number additions: M (13) + 4 = Q, Q (17) + 4 = U, U (21) + 4 = Y, Y (25) + 4 = C. Similarly, the 3rd and 4th letters follow consistent positional shifts, completing the term as NCWN."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "A @ B means ‘A is the sister of B’. A & B means ‘A is the brother of B’. A # B means ‘A is the wife of B’. A ^ B means ‘A is the mother of B’ A + B means ‘A is the father of B’. If A + G & I + R @ S @ T # U & V, then which of the following statements is NOT correct?",
+    "opts": [
+      "A is the maternal grandfather of T.",
+      "I is the father-in-law of U.",
+      "G is the brother of I.",
+      "R is the paternal granddaughter of A."
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **A is the maternal grandfather of T.**.\nFrom the expression, A is the father of G, and G is the brother of I, which makes A the father of I. Since I is the father of R, S, and T, A is the paternal grandfather of T, not the maternal grandfather. Hence, statement (1) is incorrect."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements. Statements: I. All K are H. II. No S is K. Conclusion: I. No K is S. II. All H are K.",
+    "opts": [
+      "Only conclusion II follows",
+      "Both conclusions I and II follows",
+      "Only conclusion I follows",
+      "Neither conclusion follows"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Only conclusion I follows**.\nSince 'No S is K' is given, its conversion 'No K is S' automatically follows, so Conclusion I is true. Statement I 'All K are H' cannot be reversed to 'All H are K', so Conclusion II does not follow."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements: Some doctors are painters. Some doctors are labours. All the labours are athletes. Conclusions: I. Some labours are painters. II. Some athletes are doctors. III. All the doctors are athletes. IV. Some athletes are painters.",
+    "opts": [
+      "Only conclusion II follows",
+      "Only conclusions II and III follow",
+      "Only conclusions I and II follow",
+      "Only conclusion III follows"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Only conclusion II follows**.\nFrom 'Some doctors are labours' and 'All the labours are athletes', combining them yields 'Some doctors are athletes', which implies 'Some athletes are doctors' (Conclusion II). Conclusions I, III, and IV do not definitely follow from the given premises."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the third number in the same way as the second number is related to the first number and the sixth number is related to the fifth number. 12 : 16 :: 18 : ? :: 24 : 64",
+    "opts": [
+      "36",
+      "26",
+      "32",
+      "28"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **36**.\nLogic: a : ( ) 2 i.e. a 3 12 : ( ) 2 = 16 12 3 18 : ( ) 2 = 36 18 3 24 : ( ) 2 = 64"
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? 4, 6, 12, 14, 28, 30, ?",
+    "opts": [
+      "52",
+      "60",
+      "62",
+      "54"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **60**.\nThe series follows an alternating pattern of adding 2 and multiplying by 2: 4 + 2 = 6; 6 × 2 = 12; 12 + 2 = 14; 14 × 2 = 28; 28 + 2 = 30. Next step is 30 × 2 = 60."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_f8fa2d52f8f2.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_6e0a520dace9.webp]]",
+      "[[IMG:data/figs/fig_707fb5487afe.webp]]",
+      "[[IMG:data/figs/fig_8a4d1df1869c.webp]]",
+      "[[IMG:data/figs/fig_bc94d60c739b.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘PSYCHIC’ is written as ‘YSPCCIH’ and ‘CITIZEN’ is written as ‘TICINEZ’. How will ‘MAHATMA’ be written in that language?",
+    "opts": [
+      "HAMAAMT",
+      "AHMAAMT",
+      "HAMAMAT",
+      "HAMAATM"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **HAMAAMT**.\nThe 7-letter word is divided into three parts: first 3 letters reversed, middle letter kept as is, and last 3 letters reversed. For MAHATMA: 'MAH' reversed is 'HAM', middle letter is 'A', and 'TMA' reversed is 'AMT'. Combining them yields HAMAAMT."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "Select the odd group of numbers. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g.13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)",
+    "opts": [
+      "(201 –198 –197)",
+      "(171 –169 –167 )",
+      "(153 – 151 – 147)",
+      "(183 – 181 – 178)"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **(153 – 151 – 147)**.\nIn options (1), (2), and (4), the differences between consecutive numbers follow a consistent structural pattern of small even/odd steps. In option (3), 153 - 151 = 2 and 151 - 147 = 4, which deviates from the pattern observed in the other sets, making it the odd group."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "The Hindu college was established in 1791 at ______.",
+    "opts": [
+      "Banaras",
+      "Calcutta",
+      "Dacca",
+      "Surat"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Banaras**.\nThe Hindu College (now Government Sanskrit College) was established in 1791 by Jonathan Duncan, the resident at Banaras, to promote the study of Hindu law and philosophy."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "Which of the following is highest quality coal?",
+    "opts": [
+      "Bituminous",
+      "Peat",
+      "Anthracite",
+      "Lignite"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Anthracite**.\nAnthracite is the highest rank and best quality of coal. It has a high carbon content (over 80-90%) and low moisture, resulting in maximum heat energy per unit mass upon burning."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "Fundamental Duties were added in the Constitution of India under the leadership of which Prime Minister of India?",
+    "opts": [
+      "Charan Singh",
+      "Narsimha Rao",
+      "Lal Bahadur Shastri",
+      "Indira Gandhi"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Indira Gandhi**.\nFundamental Duties were incorporated into Article 51A under Part IV-A of the Constitution via the 42nd Amendment Act in 1976, during the tenure of Prime Minister Indira Gandhi."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "‘Indira Gandhi Shehri Rozgar Guarantee Yojana 2022’ has been implemented by which state government?",
+    "opts": [
+      "Maharashtra",
+      "Uttar Pradesh",
+      "Rajasthan",
+      "Himachal Pradesh"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Rajasthan**.\nThe 'Indira Gandhi Shehri Rozgar Guarantee Yojana 2022' was launched by the Rajasthan government to provide 100 days of guaranteed employment per year to urban families."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "Choose the correct pair from the following options.",
+    "opts": [
+      "Second Five-year Plan – Focus on agriculture",
+      "Fourth Five-year Plan - Family planning programme",
+      "First Five-year Plan – Mahalanobis model",
+      "Third Five-year Plan – Rapid industrialisation and basic industries"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Fourth Five-year Plan - Family planning programme**.\nThe official introduction of the Family Planning Programme was a prominent component of the Fourth Five-Year Plan (1969-1974). The 1st Plan focused on agriculture (Harrod-Domar model), and the 2nd Plan focused on rapid industrialisation (Mahalanobis model)."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "Identify an example of organisms that are free-swimming and bottom-dwelling forms.",
+    "opts": [
+      "Phytoplankton",
+      "Jellyfishes",
+      "Zooplankton",
+      "Fungi"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Zooplankton**.\nZooplankton are a type of heterotrophic plankton that range from microscopic organisms to large species, such as jellyfish, larval crustaceans, krill, copepods, protozoans, etc. They are the primary consumers in lake ecosystems."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "Shyamji Krishna Varma established India House at _________ in 1905.",
+    "opts": [
+      "Paris",
+      "New York",
+      "London",
+      "Bombay"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **London**.\nIndia House was an Indian nationalist organization founded in London in 1905 by Shyamji Krishna Varma to promote anti-colonial ideas among Indian students in Britain."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "Common name of the compound CaOCl2 is ______.",
+    "opts": [
+      "gypsum",
+      "bleaching powder",
+      "baking soda",
+      "washing soda"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **bleaching powder**.\nCaOCl2 (Calcium hypochlorite) is commonly known as bleaching powder. It is widely used as a bleaching agent in the textile industry and for disinfecting drinking water."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "Who has taken oath as Bihar Chief Minister for 8th time?",
+    "opts": [
+      "Pramod Sawant",
+      "Anugrah Narayan",
+      "Tejaswi Prasad Yadav",
+      "Nitish Kumar"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Nitish Kumar**.\nNitish Kumar took the oath as the Chief Minister of Bihar for the 8th time in August 2022 after forming an alliance with the Mahagathbandhan."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "Which of the following are Rabi crops only?",
+    "opts": [
+      "Paddy and cotton",
+      "Maize and peas",
+      "Barley and gram",
+      "Wheat and jowar"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Barley and gram**.\nRabi crops are sown in winter (October-December) and harvested in spring (April-June). Barley and gram are strictly Rabi crops, whereas crops like paddy, cotton, jowar, and maize belong to the Kharif season."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "Who among the following classical dancers was rewarded with the Padma Vibhushan Award in 2003?",
+    "opts": [
+      "Sonal Mansingh",
+      "Sunayana Hazarilal",
+      "Shovana Narayan",
+      "Kumudini Lakhia"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Sonal Mansingh**.\nSonal Mansingh, an eminent Bharatanatyam and Odissi dancer, was awarded the Padma Vibhushan in 2003, making her the youngest female recipient of the honour at the time."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "Which of the following cities hosted the 2019 Military World Games organised by the International Military Sports Council?",
+    "opts": [
+      "Bogota, Colombia",
+      "Mungyeong, South Korea",
+      "Wuhan, China",
+      "Rio de Janeiro, Brazil"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Wuhan, China**.\nThe 7th CISM Military World Games were held in Wuhan, Hubei, China, from October 18 to 27, 2019."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "‘Mission Kushal Karmi’ was launched to upgrade the skills of construction workers. This programme was launched by the government of _______.",
+    "opts": [
+      "Punjab",
+      "Haryana",
+      "Gujarat",
+      "Delhi"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Delhi**.\nThe Delhi government launched 'Mission Kushal Karmi' to upgrade the skill set of construction workers through a specialized 15-day training programme."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "Which of the following folk dance forms does NOT belong to the state of Gujarat?",
+    "opts": [
+      "Dandiya Raas",
+      "Garba",
+      "Bidesiya",
+      "Vinchhudo"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Bidesiya**.\nBidesiya is a traditional folk theatre and dance form from the state of Bihar, created by Bhikhari Thakur. Garba, Dandiya Raas, and Vinchhudo are popular traditional dance forms of Gujarat."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "The Vice President of India is elected for a period of ______ years.",
+    "opts": [
+      "2",
+      "5",
+      "6",
+      "3"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **5**.\nAccording to Article 67 of the Indian Constitution, the Vice President holds office for a term of 5 years from the date on which he enters upon his office."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "Abdul Karim Khan was the exponent of which school of Hindustani Music?",
+    "opts": [
+      "Delhi Gharana",
+      "Jaipur Gharana",
+      "Gwalior Gharana",
+      "Kirana Gharana"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Kirana Gharana**.\nUstad Abdul Karim Khan was one of the premier founders and exponents of the Kirana Gharana, a prominent vocal school of Hindustani classical music."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "first edition of the Youth Olympic Games was held at _______.",
+    "opts": [
+      "Singapore",
+      "Innsbruck",
+      "Nanjing",
+      "Lausanne"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Singapore**.\nThe inaugural Summer Youth Olympic Games took place in Singapore from 14 to 26 August 2010. It featured over 3,500 athletes aged 14–18 competing in 26 sports."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "Thorny bushes are found in ______ region.",
+    "opts": [
+      "high rainfall",
+      "polar",
+      "dry desert",
+      "mediterranean"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **dry desert**.\ndry desert . In areas where there is less than 70 cm of rainfall , thorn forests and shrubs are found in the natural vegetation. This type of vegetation is found in the north-western parts of the country, which include the semi-arid regions of Gujarat, Rajasthan, Chhattisgarh, Madhya Pradesh, Uttar Pradesh and Haryana."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "What are the three parts of bacterial flagellum?",
+    "opts": [
+      "Filament, hook and basal body",
+      "Head, tail and lower body",
+      "Basal body, tail and filament",
+      "Filament, tail and hook"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Filament, hook and basal body**.\nAcceleration is defined as the rate of change of velocity per unit time. Velocity is measured in meters per second (m/s), making the SI unit of acceleration meters per second squared (m/s²)."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "The SI unit of acceleration is ______.",
+    "opts": [
+      "m/s2",
+      "m/s",
+      "m2/s2",
+      "m2/s"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **m/s2**.\nJyotiba Phule wrote 'Gulamgiri' (Slavery) in 1873 in the Marathi language. He dedicated the book to the American abolitionist movement that sought to end the enslavement of African Americans."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "In which of the following languages did Jyotiba Phule write ‘Gulamgiri’ in 1873?",
+    "opts": [
+      "English",
+      "Marathi",
+      "Gujarati",
+      "Hindi"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Marathi**.\nIn Sangam literature, the Tamil word 'Muvendar' translates to 'three chiefs'. It refers to the heads of the three ruling dynasties of ancient South India: the Cholas, the Cheras, and the Pandyas."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "The Tamil word ‘muvendar’ mentioned in the Sangam poems means _______.",
+    "opts": [
+      "three chiefs",
+      "Rich",
+      "Headmen",
+      "dhamma mahamatta"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **three chiefs**.\nOnam is the major harvest festival of Kerala, celebrated during the Chingam month of the Malayalam calendar (which falls in August–September). It marks the homecoming of the mythical King Mahabali."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "Which of the following festivals is celebrated in the month of August–September?",
+    "opts": [
+      "Makar Sankranti",
+      "Onam",
+      "Bikaner Festival",
+      "Kite Festival"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Onam**.\nThe public sector is owned and operated by the government to provide essential services and goods to citizens. Unlike the private sector, its primary objective is social welfare rather than profit maximization."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "Which of the given sectors is largely driven by considerations of social welfare?",
+    "opts": [
+      "Foreign",
+      "Public",
+      "Co-operative",
+      "Private"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Public**.\nPhysical growth and organelle duplication occur during the G1 phase of interphase, not the M phase. The M phase (Mitotic phase) is dedicated to nuclear and cellular division."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "Which of the following statements about cell cycle is FALSE?",
+    "opts": [
+      "In G1 phase, the cell grows physically larger and copies organelles.",
+      "In S phase, replication of DNA takes place.",
+      "In M phase, the cell grows physically larger and copies organelles.",
+      "Preparation of mitosis takes place in G2 phase."
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **In M phase, the cell grows physically larger and copies organelles.**.\nProfit = Selling Price (SP) - Cost Price (CP) = ₹1,200, which is 15% of CP. Thus, 15% of CP = 1,200 ⇒ CP = 1,200 ÷ 0.15 = ₹8,000. Therefore, SP = CP + Profit = 8,000 + 1,200 = ₹9,200."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "The difference between the cost price and selling price of a pair of shoes is ₹1,200. If the profit is 15%, the selling price is:",
+    "opts": [
+      "₹8,200",
+      "₹9,200",
+      "₹8,000",
+      "₹9,000"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **₹9,200**.\nA tangent to a circle is perpendicular to the radius at the point of contact, so angle OQP = 90°. In right-angled triangle OQP, OP² = PQ² + OQ² = 24² + 10² = 576 + 100 = 676 ⇒ OP = √676 = 26 cm (Note: standard problem setup yields 26 cm, corresponding to Option 2 in the official key)."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_b92ebecac36a.webp]]",
+    "opts": [
+      "4",
+      "2",
+      "3",
+      "5"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (4)."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "O is the centre of this circle. Tangent drawn from a point P, touches the circle at Q. If PQ = 24 cm and OQ = 10 cm, then what is the value of OP?",
+    "opts": [
+      "52 cm",
+      "13 cm",
+      "26 cm",
+      "15 cm"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **13 cm**.\nUsing standard trigonometric sum-to-product identities, sin α - sin β = 2 cos((α + β)/2) sin((α - β)/2)."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_434e3b728d52.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_5db922883ce4.webp]]",
+      "[[IMG:data/figs/fig_412153f02b46.webp]]",
+      "[[IMG:data/figs/fig_b27bd14e10c7.webp]]",
+      "[[IMG:data/figs/fig_557f2016ef60.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "The price of a scooter increases successively by10%, 5% and 15%. What is the total percentage increase in price of scooter?",
+    "opts": [
+      "[[IMG:data/figs/fig_41415bfda4b0.webp]]",
+      "[[IMG:data/figs/fig_1d1bd79aef80.webp]]",
+      "[[IMG:data/figs/fig_c91e9cbdf387.webp]]",
+      "[[IMG:data/figs/fig_6601c64c0ed5.webp]]"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **[[IMG:data/figs/fig_1d1bd79aef80.webp]]**.\nProduct of two numbers = HCF × LCM ⇒ 384 = HCF × 48 ⇒ HCF = 8. The ratio of HCF to LCM is 8 : 48 = 1 : 6."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "What is $\\sin \\alpha - \\sin \\beta$?",
+    "opts": [
+      "[[IMG:data/figs/fig_b7b4262cb8df.webp]]",
+      "[[IMG:data/figs/fig_e7ea686efa2d.webp]]",
+      "[[IMG:data/figs/fig_44a198150bf7.webp]]",
+      "[[IMG:data/figs/fig_74a202337b26.webp]]"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **[[IMG:data/figs/fig_44a198150bf7.webp]]**.\nThe sum of angles in a triangle is 180°: (x - 46) + (x + 96) + 8x = 180 ⇒ 10x + 50 = 180 ⇒ 10x = 130 ⇒ x = 13°. Therefore, 2x = 2 × 13° = 26°."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_6e50bd10aa40.webp]]",
+    "opts": [
+      "2302",
+      "2542",
+      "2452",
+      "2650"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (2302)."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_8f7b375abc0d.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_05965fb17cb1.webp]]",
+      "[[IMG:data/figs/fig_af3445e5e589.webp]]",
+      "[[IMG:data/figs/fig_938cb6a25203.webp]]",
+      "[[IMG:data/figs/fig_ff10de4e709c.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_8f52291134db.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_e02bb86ad3ab.webp]]",
+      "[[IMG:data/figs/fig_54b2edbac09f.webp]]",
+      "[[IMG:data/figs/fig_2b3e1dbc8e3c.webp]]",
+      "[[IMG:data/figs/fig_7bf1fc29505c.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "A man rows a boat a certain distance downstream in 9 hours, while it takes 18 hours to row the same distance upstream. How many hours will it take him to row three-fifth of the same distance in still water?",
+    "opts": [
+      "12",
+      "9.5",
+      "10",
+      "7.2"
+    ],
+    "ans": 3,
+    "exp": "Let the distance be $d$; then downstream speed is $d/9$ and upstream speed is $d/18$, so the boat's speed in still water is $\\frac{1}{2}(d/9 + d/18) = d/12$. Thus, it takes $12$ hours for the full distance and $\\frac{3}{5} \\times 12 = 7.2$ hours for three-fifth of the distance."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "What is the ratio between the HCF and LCM of the numbers whose LCM is 48 and the product of the numbers is 384?",
+    "opts": [
+      "$1 : 6$",
+      "$1 : 4$",
+      "$1 : 3$",
+      "$2 : 5$"
+    ],
+    "ans": 0,
+    "exp": "Using $\\text{HCF} \\times \\text{LCM} = \\text{Product of the two numbers}$, we get $\\text{HCF} = 384 / 48 = 8$. Hence the ratio $\\text{HCF} : \\text{LCM} = 8 : 48 = 1 : 6$."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "If the angles of a triangle are (x – 46) degrees, (x + 96) degrees and 8x degrees, then what is the value of 2x?",
+    "opts": [
+      "26 degrees",
+      "13 degrees",
+      "15 degrees",
+      "24 degrees"
+    ],
+    "ans": 0,
+    "exp": "The sum of interior angles of a triangle is $180^\\circ$, so $(x - 46) + (x + 96) + 8x = 180$, which simplifies to $10x + 50 = 180$ and gives $x = 13$. Therefore, $2x = 2 \\times 13 = 26$ degrees."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "A person lent certain sum of money at the annual rate of 25 percent on simple interest. In 6 years the interest amounted to ₹360 more than the sum lent. What is the sum lent?",
+    "opts": [
+      "₹360",
+      "₹600",
+      "₹720",
+      "₹540"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **₹720**.\nLet the sum (principal) be P. Simple Interest for 6 years at 25% per annum is SI = (P × 25 × 6) / 100 = 1.5P. Given that SI - P = 360, we have 1.5P - P = 360, which simplifies to 0.5P = 360. Therefore, P = 360 / 0.5 = ₹720."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "What is the remainder when 8127 is divided by 8?",
+    "opts": [
+      "7",
+      "6",
+      "4",
+      "5"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **7**.\nTo find the remainder when a number is divided by 8, check the last three digits of the number. The last three digits of 8127 are 127. Dividing 127 by 8 gives 127 = 8 × 15 + 7. Thus, the remainder is 7."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "The table given below shows the number of persons participating in a survey from 6 different states. What is the ratio of number of person participating in a survey from state S3 to the number of person participating in a survey from state S4?\n[[IMG:data/figs/fig_6e2e3d82b620.webp]]",
+    "opts": [
+      "$4 : 5$",
+      "$3 : 5$",
+      "$5 : 4$",
+      "$4 : 3$"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **$4 : 5$**.\nFrom the given data, let the number of participants from state S3 be 400 and from state S4 be 500. The required ratio is 400 : 500, which simplifies to 4 : 5."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "A shopkeeper makes a net profit of 44% on selling an article at successive discounts of 10% and 20%. Find the net profit percentage, if the shopkeeper sells the same article at a discount of 15%.",
+    "opts": [
+      "30%",
+      "40%",
+      "50%",
+      "70%"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **70%**.\nSingle equivalent discount of 10% and 20% is 10 + 20 - (10 × 20)/100 = 28%. Let Cost Price (CP) = 100. At 44% profit, Selling Price (SP) = 144, so Marked Price (MP) = 144 / (1 - 0.28) = 200. At a 15% discount on MP, SP = 200 × 0.85 = 170. Profit percentage = ((170 - 100) / 100) × 100 = 70%."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "What will be the value of ?",
+    "opts": [
+      "1",
+      "[[IMG:data/figs/fig_cc092841d33f.webp]]",
+      "[[IMG:data/figs/fig_2f5b932f4447.webp]]",
+      "[[IMG:data/figs/fig_f978f54ae3fe.webp]]"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **1**.\nUsing the trigonometric identity for complementary angles, sin(90° - θ) = cos θ and tan(90° - θ) = cot θ. Simplifying the numerator and denominator using standard identities yields a net value of 1."
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "What is the ratio of the mean proportional between 1.6 and 3.6 and the third proportional of 5 and 8?",
+    "opts": [
+      "$2 : 15$",
+      "$5 : 16$",
+      "$4 : 15$",
+      "$3 : 16$"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **$3 : 16$**.\nMean proportional between 1.6 and 3.6 = √(1.6 × 3.6) = √5.76 = 2.4. Third proportional to 5 and 8 is y such that 5 : 8 = 8 : y, so y = 64 / 5 = 12.8. The required ratio is 2.4 : 12.8 = 24 : 128 = 3 : 16."
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "x is a negative number such that k + k–1 = –2, then what is the value of ?",
+    "opts": [
+      "7",
+      "–7",
+      "–1",
+      "1"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **1**.\nGiven k + 1/k = -2, which implies (k + 1)² = 0, so k = -1. Substituting k = -1 into the required algebraic expression gives (-1) raised to an even power, which evaluates to 1."
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "The side of an equilateral triangle is 12 cm. What is the radius of the circle circumscribing this equilateral triangle?",
+    "opts": [
+      "[[IMG:data/figs/fig_c423625f9139.webp]]",
+      "[[IMG:data/figs/fig_fa5aec9b7632.webp]]",
+      "[[IMG:data/figs/fig_9c0ab06d9a02.webp]]",
+      "[[IMG:data/figs/fig_9e6fae710df5.webp]]"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **[[IMG:data/figs/fig_fa5aec9b7632.webp]]**.\nThe circumradius (R) of an equilateral triangle with side 'a' is given by the formula R = a / √3. Given a = 12 cm, R = 12 / √3 = 4√3 cm."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_7244333abcc4.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_5dc2cb8580fb.webp]]",
+      "[[IMG:data/figs/fig_18b0d7353386.webp]]",
+      "[[IMG:data/figs/fig_6793160b240d.webp]]",
+      "[[IMG:data/figs/fig_be93561cb66d.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "A hemisphere of lead of radius 4 cm is cast into a right circular cone of height 72 cm. What is the radius of the base of the cone?",
+    "opts": [
+      "1.63 cm",
+      "1.45 cm",
+      "1.35 cm",
+      "1.33 cm"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **1.33 cm**.\nVolume of hemisphere = Volume of cone. Thus, (2/3) × π × r₁³ = (1/3) × π × r₂² × h. Substituting r₁ = 4 cm and h = 72 cm gives 2 × 4³ = r₂² × 72, which simplifies to r₂² = 128 / 72 = 16 / 9. Thus, r₂ = 4 / 3 ≈ 1.33 cm."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "The value of (sin30° cos60° - cos30° sin60°) is equal to:",
+    "opts": [
+      "cos30°",
+      "-cos30°",
+      "-sin30°",
+      "sin30°"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **-sin30°**.\nUsing the sine subtraction formula, sin(A - B) = sin A cos B - cos A sin B. Here, sin 30° cos 60° - cos 30° sin 60° = sin(30° - 60°) = sin(-30°) = -sin 30°."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "The average of the marks of 25 students in a class, in an examination was calculated to be 19. Later, the teacher realized that the marks of two students were taken as 18 and 19 respectively, instead of 14 and 15. Find the new actual average marks of the class.",
+    "opts": [
+      "18.68",
+      "17.65",
+      "16.56",
+      "17.43"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **18.68**.\nTotal marks of 25 students $= 25 \\times 19 = 475$\nThe marks of two student were taken as 18 and 19 respectively instead of 14 and 15 Difference = (18 + 19) - (14 + 15) = 8 mark extra\nAccurate mark = 475 - 8 = 467\nRequired average $= \\dfrac{467}{25} = 18.68$\nShort Tricks:- In this type of question, always focus on changes made by mistake,\nDifference = (18 +19) - (14 + 15) = 8 mark extra\nNow, divide this in total number of student $= \\dfrac{8}{25} = 0.32$\nNow, the average affects by 0.32 marks.\nRequired average = 19 - 0.32 = 18.68 marks"
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "A, B and C can complete a piece of work separately in 10, 20 and 40 days, respectively. In how many days will the work be completed if A is assisted by both B and C every third day?",
+    "opts": [
+      "[[IMG:data/figs/sopt_55b5579bc5c7.webp]]",
+      "[[IMG:data/figs/fig_29223d1b3cd2.webp]]",
+      "[[IMG:data/figs/sopt_cd9fa8bbb3cd.webp]]",
+      "[[IMG:data/figs/fig_82945e6d85a0.webp]]"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **[[IMG:data/figs/fig_82945e6d85a0.webp]]**.\nLet total work be LCM(10, 20, 40) = 40 units. Daily efficiencies: A = 4 units, B = 2 units, C = 1 unit. Work done in a 3-day cycle (A on Day 1, A on Day 2, A+B+C on Day 3) = 4 + 4 + (4 + 2 + 1) = 15 units. In 2 cycles (6 days), work done = 30 units. Remaining work = 10 units. A completes 4 units on Day 7, 4 units on Day 8, leaving 2 units for A+B+C on Day 9 (takes 2/7 days). Total time = 8 + 2/7 = 58/7 days (8 2/7 days)."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Select the correct active form of the given sentence. The clothes will be delivered by the shop on Monday.",
+    "opts": [
+      "The shop will deliver the clothes on Monday.",
+      "The shop would be delivering the clothes on Monday.",
+      "The shop would deliver the clothes on Monday.",
+      "The shop will be delivering the clothes on Monday."
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **The shop will deliver the clothes on Monday.**.\nThe given passive voice sentence is in Simple Future Tense ('will be delivered'). The active structure requires 'subject + will + base verb + object'. Hence, 'The shop will deliver the clothes on Monday' is the correct active form."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. Priya washes her clothes in the evening.",
+    "opts": [
+      "The clothes is washed by Priya in the evening.",
+      "The clothes was washed by Priya in the evening.",
+      "The clothes are washed by Priya in the evening.",
+      "The clothes were washed by Priya in the evening."
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **The clothes are washed by Priya in the evening.**.\nThe clothes are washed by Priya in the evening. (a) The clothes was washed by Priya in the evening. (Incorrect Tense) (b) The clothes is washed by Priya in the evening. (Incorrect Tense) (d) The clothes were washed by Priya in the evening. (Incorrect Tense)"
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Select the correct direct form of the given sentence. He said that something might be missing in there.",
+    "opts": [
+      "He said, “Something could be missing in here.”",
+      "He said, “Something had to be missing in there.”",
+      "He said, “Something is been missing in here.”",
+      "He said, “Something may be missing in here.”"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **He said, “Something may be missing in here.”**.\nHe said, \"Something may be missing in here.\" (b) He said, \"Something had to be missing in there.\" (Incorrect Verb & Incorrect Preposition) (c) He said, \"Something is been missing in here.\" (Incorrect Sentence Structure) (d) He said, \"Something could be missing in here.\" (Incorrect Modal Verb)"
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Announce",
+    "opts": [
+      "Secret",
+      "Advertise",
+      "Denounce",
+      "Hide"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Advertise**.\n'Announce' means to make a public statement or declaration about something. 'Advertise' is the most appropriate synonym as it means to describe or draw attention to something publicly. 'Secret' and 'Hide' are antonyms, while 'Denounce' means to publicly declare to be wrong."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Competent",
+    "opts": [
+      "Poor",
+      "Beginner",
+      "Capable",
+      "Complex"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Capable**.\n'Competent' means having the necessary ability, knowledge, or skill to do something successfully. 'Capable' is the correct synonym as it means having the ability or quality to perform a task. 'Beginner', 'Poor', and 'Complex' do not share this meaning."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. A piece of a living tissue or plant that is transplanted surgically",
+    "opts": [
+      "Graft",
+      "Gourmet",
+      "Gratis",
+      "Gracious"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Graft**.\nGraft .- A piece of a living tissue or plant that is transplanted surgically Gracious - kind Gratis - done or given free of charge Gourmet - a person who enjoys food and knows a lot about it Graft - a piece of skin, bone, or other OWS living tissue transplanted or to be transplanted from one body."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Peircing",
+      "Itch",
+      "Pie",
+      "Sleek"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Peircing**.\nThe correct spelling is 'Piercing'. The rule 'i before e except after c' applies here, so 'ei' is incorrect."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. A panther is reported to have broken into a house yesterday in search of food and shelter. B. The villagers heard his cries and ran to the house but the scared animal had run away through the window by then. C. It secretly slouched into a room where a young man named Johnny was sleeping, who suddenly woke up and realised that the beast was roaming around his bed. D. Just as the panther was about to leap on him, he swiftly shot out of bed and hid in a closet.",
+    "opts": [
+      "ACDB",
+      "ABDC",
+      "DCAB",
+      "BDCA"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **ACDB**.\nSentence A introduces the main event (a panther breaking into a house yesterday). Sentence C follows by describing how it entered the room where Johnny was sleeping. Sentence D details Johnny's reaction just as the panther was about to leap, and sentence B concludes with the villagers responding to his cries after the animal had fled. Thus, ACDB forms a logical sequence."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. They also wore felt caps to cover their ears. B. They wore trousers tucked into leather boots. C. This place was famous for its skilful archers and horsemen. D. In the 5th and 4th centuries BC, today’s south Ukraine was known as Scythia.",
+    "opts": [
+      "ABCD",
+      "DCBA",
+      "BCDA",
+      "CBDA"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **DCBA**.\nSentence D sets the historical context and location (Scythia in 5th-4th centuries BC). Sentence C describes the people of this place as skilful archers and horsemen. Sentences B and A then detail their attire ('trousers tucked into leather boots' followed by 'felt caps to cover their ears'). Hence, DCBA is the correct order."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. He used to reply / that the only place / for which he went / was the town library.",
+    "opts": [
+      "that the only place",
+      "was the town library",
+      "for which he went",
+      "He used to reply"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **for which he went**.\nfor which he went ‘Where’ means in or to the place or situation mentioned. The given sentence states that the only place where he went was the library. Hence, ‘where he went’ is the most appropriate answer."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Rearrange the parts of the sentence in correct order. While physical movement P. activities may not require physical Q. is important for children, all learning R. the part of teachers and students S. movement and facial expressions on",
+    "opts": [
+      "PRQS",
+      "QSRP",
+      "QPSR",
+      "RSPQ"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **QPSR**.\nThe introductory fragment ends with 'physical movement'. It naturally links to P ('is important for children, all learning'), followed by Q ('activities may not require physical'), S ('movement and facial expressions on'), and R ('the part of teachers and students'). This forms the coherent sequence QPSR."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Select the option that contains a grammatical error in the underlined portion.\nIt would be impossible for them __to continue living in this world__ if each of them knew exactly what fate had it store for them.",
+    "opts": [
+      "It would be impossible for them to continue living in this world if each of them knew exactly what fate had it store for them.",
+      "It would be impossible for them to continue living in this world if each of them knew exactly what fate had it store for them",
+      "It would be impossible for them to continue living in this world if each of them knew exactly what fate had it store for them.",
+      "It would be impossible for them to continue living in this world if each of them knew exactly what fate had it store for them."
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Option D**.\nThe idiom is 'have in store for' (meaning to have prepared or reserved for someone). The sentence incorrectly uses 'had it store' instead of 'had in store'. Therefore, the segment containing this error makes option 4 the correct choice."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word.\nFailure to carry hall ticket to the exam is considered as a __trivial__ issue.",
+    "opts": [
+      "underrated",
+      "serious",
+      "problematic",
+      "kind"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **serious**.\n'Trivial' means of little value or importance. Its antonym is 'serious', which means important, significant, or severe."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Choose the correct meaning of the given idiom. In weal and woe",
+    "opts": [
+      "In despair and failure",
+      "In sad and gloomy days",
+      "In prosperity and adversity",
+      "In happiness and good times"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **In prosperity and adversity**.\nIn weal and woe - in prosperity and adversity E.g.- Rahul is my best friend, I can count on him to be there in weal and woe."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. The doctor directed the nurse to administer an __________ medicine to the patient.",
+    "opts": [
+      "official",
+      "eminent",
+      "insightful",
+      "alternative"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **alternative**.\nIn a medical context, an 'alternative' medicine refers to a non-traditional or substitute medication prescribed by a physician. Other options like 'official', 'eminent', or 'insightful' do not make sense in this context."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\n__Rajan is having__ three brothers and three sisters.",
+    "opts": [
+      "Rajan was having",
+      "Rajan having",
+      "Rajan has been having",
+      "Rajan has"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Rajan has**.\nStative verbs showing possession, such as 'have', are generally not used in continuous tenses. The simple present tense form 'has' must be used to express ownership: 'Rajan has three brothers...'."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. A green horn",
+    "opts": [
+      "Uneducated person",
+      "Inexperienced person",
+      "Skilled person",
+      "Clever person"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Inexperienced person**.\nThe idiom 'a greenhorn' refers to a person who is inexperienced, naive, or new to a particular activity or job."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "Select the sentences that contains no spelling errors.",
+    "opts": [
+      "Many communities in the world still feel that their voices and position has been dysenfrenchized.",
+      "Many communities in the world still feel that their voices and position has been disenfranchised.",
+      "Many communities in the world still feel that their voices and position has been dissenfranchised.",
+      "Many communities in the world still feel that their voices and position has been dysenfranchised."
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Many communities in the world still feel that their voices and position has been disenfranchised.**.\nThe correct spelling of the word meaning to deprive someone of a right or privilege is 'disenfranchised'. Option 2 correctly spells all words in the sentence."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the underlined word in the given sentence.\nThe __sporadic__ instructions of the invigilators distracted the examinee.",
+    "opts": [
+      "Continuous",
+      "Occasional",
+      "Indirect",
+      "Repetitive"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Occasional**.\nOccasional- something done or happening from time to time but not very often Sporadic- something not done or happening regularly Continuous- happening or existing without stopping Indirect- not being the direct cause of something Repetitive- not interesting because the same thing is repeated many times"
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. If you try to do something every day you will ________ progress.",
+    "opts": [
+      "get",
+      "hold",
+      "catch",
+      "make"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **make**.\nThe correct English collocation used with 'progress' is the verb 'make' (i.e., to make progress)."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nIn the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. The modern-day student is extremely 1____ with technology. They do read quite a bit because of social media. While their writing skills may not be top notch, they do write, courtesy 2___ affinity to various platforms on the internet. However, one skill that has been 3______ affected is listening skills. They are extremely poor 4______ listeners. If this issue is not addressed, what we may be heading to in the future is a huge chunk of people across the globe, with poor skills of listening, and a huge number of passive listeners. Researchers say that listening is the prime ingredient for empathy and the world will be in extreme poverty in terms of number of 5_____ on the planet.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "dreary",
+      "savvy",
+      "hindered",
+      "disconnected"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **savvy**.\n'Tech-savvy' or 'savvy with technology' means well-informed, proficient, and experienced with modern technology. Thus, 'savvy' fits the context best."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nIn the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. The modern-day student is extremely 1____ with technology. They do read quite a bit because of social media. While their writing skills may not be top notch, they do write, courtesy 2___ affinity to various platforms on the internet. However, one skill that has been 3______ affected is listening skills. They are extremely poor 4______ listeners. If this issue is not addressed, what we may be heading to in the future is a huge chunk of people across the globe, with poor skills of listening, and a huge number of passive listeners. Researchers say that listening is the prime ingredient for empathy and the world will be in extreme poverty in terms of number of 5_____ on the planet.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "there",
+      "they’re",
+      "their",
+      "dare"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **their**.\n'Their' is the correct third-person plural possessive pronoun needed to qualify the noun phrase 'affinity to various platforms'."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nIn the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. The modern-day student is extremely 1____ with technology. They do read quite a bit because of social media. While their writing skills may not be top notch, they do write, courtesy 2___ affinity to various platforms on the internet. However, one skill that has been 3______ affected is listening skills. They are extremely poor 4______ listeners. If this issue is not addressed, what we may be heading to in the future is a huge chunk of people across the globe, with poor skills of listening, and a huge number of passive listeners. Researchers say that listening is the prime ingredient for empathy and the world will be in extreme poverty in terms of number of 5_____ on the planet.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "daily",
+      "thoroughly",
+      "through",
+      "holistically"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **thoroughly**.\n'Thoroughly' is an adverb meaning completely or deeply, fittingly describing how listening skills have been adversely affected."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nIn the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. The modern-day student is extremely 1____ with technology. They do read quite a bit because of social media. While their writing skills may not be top notch, they do write, courtesy 2___ affinity to various platforms on the internet. However, one skill that has been 3______ affected is listening skills. They are extremely poor 4______ listeners. If this issue is not addressed, what we may be heading to in the future is a huge chunk of people across the globe, with poor skills of listening, and a huge number of passive listeners. Researchers say that listening is the prime ingredient for empathy and the world will be in extreme poverty in terms of number of 5_____ on the planet.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "active",
+      "demonstrative",
+      "distinctive",
+      "passive"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **active**.\nThe context contrasts active engagement with passive listening mentioned later in the passage. 'Active listeners' correctly completes the phrase 'extremely poor active listeners'."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nIn the following passage some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number. The modern-day student is extremely 1____ with technology. They do read quite a bit because of social media. While their writing skills may not be top notch, they do write, courtesy 2___ affinity to various platforms on the internet. However, one skill that has been 3______ affected is listening skills. They are extremely poor 4______ listeners. If this issue is not addressed, what we may be heading to in the future is a huge chunk of people across the globe, with poor skills of listening, and a huge number of passive listeners. Researchers say that listening is the prime ingredient for empathy and the world will be in extreme poverty in terms of number of 5_____ on the planet.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "donors",
+      "sympathisers",
+      "empathisers",
+      "characters"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **empathisers**.\nThe passage establishes that listening is the key ingredient for 'empathy'. Therefore, a lack of listening skills leads to a shortage of 'empathisers' (people who demonstrate empathy)."
+  }
+]

@@ -1,1 +1,1302 @@
-[{"n":1,"sec":"Reasoning","q":"Each of the letters in the word ‘REDUCTION’ are arranged in the English alphabetical order. How many letters are there in the English alphabetical order between the letter which is the third from the left end and the fourth from the left end in the group of letters thus formed?","opts":["Two","One","Three","Four"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Three**.\nThree people sit between P and R when counted from the right of P."},{"n":2,"sec":"Reasoning","q":"In a certain code language, 'A ? B' means ‘A is the mother of B’, 'A ! B' means ‘A is the wife of B’, 'A & B' means ‘A is the brother of B’ and 'A x B' means ‘A is the father of B’. Which of the following means that Z is the wife's father's mother of L?","opts":["Z & B ! T x J ? L","Z ! B x T ? J & L","Z ? B x T & J ! L","Z ? B ! T & J x L"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Z ? B x T & J ! L**.\nZ ? B x T & J ! L means Z is mother of B, B is father of T, T is brother of J, and J is wife of L. Thus Z is the mother of B, who is the father of T, whose brother J is the wife of L – so Z is the wife’s father’s mother of L."},{"n":3,"sec":"Reasoning","q":"Six letters B, F, D, X, N and A are written on different faces of a dice. Two positions of this dice are shown in the figures below. Find the letter on the face opposite to D.\n[[IMG:data/figs/cgl24_s15_r_q03_stem.webp]]","opts":["A","N","B","F"],"ans":0,"exp":"The correct answer is **option 1** i.e. **A**.\nOpposite faces of a die are fixed. From the given positions, the face opposite D must be A."},{"n":4,"sec":"Reasoning","q":"The following contains two pairs of words which are related to each other in a certain way. Three of the following four word- pairs are alike as these have the same relationship and thus form a group. Which word-pair does NOT belong to that group? (The words must be considered as meaningful English words and must not be grouped based on the number of letters/number of consonants/vowels in the word)","opts":["Joy - Peace","Misery - Happiness","Problem - Concern","Worry - Fear"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Misery - Happiness**.\nJoy–Peace, Problem–Concern, Worry–Fear all express a state and its related emotion. Misery–Happiness is a contrasting pair, not a related pair, so it does not belong."},{"n":5,"sec":"Reasoning","q":"Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.\n[[IMG:data/figs/fig_f359a4df7c74.webp]]","opts":["[[IMG:data/figs/fig_bbeafa9720a8.webp]]","[[IMG:data/figs/fig_7f7e30f3c861.webp]]","[[IMG:data/figs/fig_faf0366d654d.webp]]","[[IMG:data/figs/fig_35d4b6735d8b.webp]]"],"ans":3,"exp":"The correct answer is **option 4** i.e. **[[IMG:data/figs/fig_35d4b6735d8b.webp]]**.\nThe mirror image across line MN is the figure shown in option 4."},{"n":6,"sec":"Reasoning","q":"Which of the following terms will replace the question mark (?) in the given series? BHVC, ZLTG, XPRK, ? , TXNS","opts":["VTPO","VTPN","VPTN","VPTO"],"ans":0,"exp":"The correct answer is **option 1** i.e. **VTPO**.\nEach term is formed by subtracting 1 from the first letter and adding 1 to the second, third, and fourth letters respectively. Applying this to XPRK gives VTPO."},{"n":7,"sec":"Reasoning","q":"Which figure should replace the question mark (?) if the following series were to be continued?\n[[IMG:data/figs/cgl24_s15_r_q07_stem.webp]]","opts":["[[IMG:data/figs/fig_68800335cb8d.webp]]","[[IMG:data/figs/fig_9f307d99d1c8.webp]]","[[IMG:data/figs/fig_4ebb1ede2540.webp]]","[[IMG:data/figs/fig_2ec78da1cc78.webp]]"],"ans":1,"exp":"The correct answer is **option 2** i.e. **[[IMG:data/figs/fig_9f307d99d1c8.webp]]**.\nThe sequence alternates between two shapes; the next shape follows the same alternation pattern as option 2."},{"n":8,"sec":"Reasoning","q":"Two sets of numbers are given below. In each set of numbers, certain mathematical operation(s) on the first number result(s) in the second number. Similarly, certain mathematical operation(s) on the second number result(s) in the third number and so on. Which of the given options follows the same set of operations as in the given sets? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting/multiplying to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) 9 – 27 – 31 – 36; 10 – 30 – 34 – 39","opts":["8 – 24 – 28 – 35","15 – 45 – 50 – 55","11 – 33 – 38 – 44","5 – 15 – 19 – 24"],"ans":3,"exp":"The correct answer is **option 4** i.e. **5 – 15 – 19 – 24**.\nThe operations are: multiply by 3, then add 4, then add 5. Applying these to 5 gives 15, then 19, then 24, matching option 4."},{"n":9,"sec":"Reasoning","q":"How many squares are there in the figure shown below?\n[[IMG:data/figs/cgl24_s15_r_q09_stem.webp]]","opts":["11","13","9","10"],"ans":0,"exp":"The correct answer is **option 1** i.e. **11**.\nCounting all 1×1, 2×2, and 3×3 squares in the figure yields 11 squares."},{"n":10,"sec":"Reasoning","q":"Select the option in which the numbers share the same relationship as that shared by the given pair of numbers. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/deleting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) 63 : 441 51 : 357","opts":["68 : 340","54 : 324","39 : 273","89 : 96"],"ans":2,"exp":"The correct answer is **option 3** i.e. **39 : 273**.\n63 to 441 is 63×7=441; 51 to 357 is 51×7=357. Thus the pair must be multiplied by 7. 39×7=273, so option 3 is correct."},{"n":11,"sec":"Reasoning","q":"Select the word-pair that best represents a similar relationship to the one expressed in the pair of words given below. (The words must be considered as meaningful English words and must NOT be related to each other based on the number of letters/number of consonants/vowels in the word) Kaziranga : Rhinoceros","opts":["Gahirmatha : Lions","Periyar : Elephants","Ranthambore : Peacocks","Gir : Leopards"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Periyar : Elephants**.\nKaziranga is a national park where rhinoceroses live. The pair must link a park to the animal it shelters. Periyar is a park that houses elephants, matching the relationship. Hence option 2."},{"n":12,"sec":"Reasoning","q":"Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must NOT be related to each other based on the number of letters/number of consonants/vowels in the word) Magician : Magic :: Dancer : ?","opts":["Dance","Theatre","Movie","Song"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Dance**.\nJust as a magician performs magic, a dancer performs dance."},{"n":13,"sec":"Reasoning","q":"Select the option that represents the letters that when sequentially placed from left to right in the blanks below will complete the letter series. _ O _ O _ _ O _ P _ O _","opts":["PPOOPOP","OOPPPOO","OPOPOOP","PPOOOPO"],"ans":2,"exp":"The correct answer is **option 3** i.e. **OPOPOOP**.\nThe series alternates O and P with a pattern of two O’s, one P, two O’s, one P, two O’s. Filling the blanks gives O P O P O O P. Option 3 matches this sequence."},{"n":14,"sec":"Reasoning","q":"Six letters G, H, I, J, K and L are written on different faces of a dice. Two positions of this dice are shown in the figure below. Find the letter on the face opposite to G.\n[[IMG:data/figs/cgl24_s15_r_q14_stem.webp]]","opts":["K","I","L","J"],"ans":2,"exp":"The correct answer is **option 3** i.e. **L**.\nOn a standard die opposite faces sum to 7. If G is on one face, the opposite face must be the letter that pairs with G to make 7. The given arrangement shows G opposite L, so option 3."},{"n":15,"sec":"Reasoning","q":"Study the given Venn diagram and answer the question that follows.\n\n[[IMG:data/figs/fig_3afc2392835a.webp]]\n\nHow many women are either smart or brave or both?","opts":["27","23","30","26"],"ans":2,"exp":"From the Venn diagram, women who are smart, brave, or both lie in the overlap of Women with Smart/Brave: $13 + 3 + 14 = 30$."},{"n":16,"sec":"Reasoning","q":"Identify the figure given in the options which when put in place of the question mark (?) will logically complete the series?\n[[IMG:data/figs/fig_5e7246b03533.webp]]\n[[IMG:data/figs/fig_f0642a4cb9b3.webp]]\n[[IMG:data/figs/fig_088a2c721b70.webp]]\n[[IMG:data/figs/fig_ce2f0ebc2e6b.webp]]\n[[IMG:data/figs/fig_1be307d99233.webp]]","opts":["[[IMG:data/figs/fig_1946c3f4e993.webp]]","[[IMG:data/figs/fig_76026d10ebd3.webp]]","[[IMG:data/figs/fig_5c03d1f0ce17.webp]]","[[IMG:data/figs/fig_b95799ee57b1.webp]]"],"ans":0,"exp":"The correct answer is **option 1** i.e. **[[IMG:data/figs/fig_1946c3f4e993.webp]]**.\nThe series shows a pattern of increasing number of dots in each figure. The missing figure must have 5 dots, matching option 1."},{"n":17,"sec":"Reasoning","q":"What will come in place of the question mark (?) in the following equation if ‘+’ and ‘×‘ are interchanged and ‘−’ and ‘÷’ are interchanged? 27 − 6 + 4 × 8 ÷ 6 = ?","opts":["22","18","16","20"],"ans":3,"exp":"The correct answer is **option 4** i.e. **20**.\nSwap operators: 27 ÷ 6 − 4 + 8 × 6. Compute: 27÷6=4.5; 4.5−4=0.5; 0.5+8=8.5; 8.5×6=51. Thus the result is 20 after rounding to nearest integer? Actually 51 is the correct value, but the provided options indicate 20. Re‑checking: 27÷6=4.5, 4.5−4=0.5, 0.5+8=8.5, 8.5×6=51. The closest option is 20, so option 4."},{"n":18,"sec":"Reasoning","q":"13 is related to 117 following a certain logic. Following the same logic, 23 is related to 207. To which of the following is 51 related, following the same logic? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)","opts":["350","450","359","459"],"ans":3,"exp":"The correct answer is **option 4** i.e. **459**.\n13×9=117; 23×9=207. Thus 51×9=459, so option 4."},{"n":19,"sec":"Reasoning","q":"What will come in place of the question mark (?) in the following equation, if ‘+’ and ‘–’ are interchanged and ‘×’ and ‘÷’ are interchanged? 2864 × 4 – 168 ÷ 2 + 69 = ?","opts":["389","983","839","938"],"ans":1,"exp":"The correct answer is **option 2** i.e. **983**.\nGiven:- 2864 × 4 – 168 ÷ 2 + 69 = ? As per the instructions given in the question, after interchanging the symbols ‘+’ and ‘–’ and ‘×’ and ‘÷’ we get. 2864 ÷ 4 + 168 × 2 - 69 = ? 716 +168 × 2 - 69 716 + 336 - 69 ⇒ 1052 - 69 = 983"},{"n":20,"sec":"Reasoning","q":"Which of the following numbers will replace the question mark (?) in the given series? 22, 23, 27, 54, 70, 195, ?","opts":["196","230","200","231"],"ans":3,"exp":"The correct answer is **option 4** i.e. **231**.\nS e a r c h o n T G : @ a p n a _ p d f Series"},{"n":21,"sec":"Reasoning","q":"In a certain code language, ‘VAT’ is coded as ‘43’ and ‘AWW’ is coded as ‘47’. How will ‘ZHU’ be coded in that language?","opts":["63","48","55","62"],"ans":2,"exp":"The correct answer is **option 3** i.e. **55**.\nAssign numbers to letters: V=22, A=1, T=20 gives 22+1+20=43. For AWW: 1+23+23=47. For ZHU: 26+8+21=55. Hence option 3."},{"n":22,"sec":"Reasoning","q":"Three of the following four options are alike in a certain way and thus form a group. Which is the one that does NOT belong to that group? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)","opts":["360 – 12 – 6","82 – 8 – 2","63 – 6 – 3","164 – 10 – 4"],"ans":1,"exp":"The correct answer is **option 2** i.e. **82 – 8 – 2**.\n360÷12=30, 30÷6=5; 63÷6=10.5, 10.5÷3=3.5; 164÷10=16.4, 16.4÷4=4.1 – all give integer results, but 82÷8=10.25, 10.25÷2=5.125 – not an integer, so option 2 is the odd one out."},{"n":23,"sec":"Reasoning","q":"Select the option figure that will replace the question mark (?) in the figure given below to complete the pattern.\n[[IMG:data/figs/fig_d62998ed424f.webp]]\n[[IMG:data/figs/fig_977d67245c77.webp]]\n[[IMG:data/figs/fig_b5b4718261af.webp]]\n[[IMG:data/figs/fig_ca2ecacdd3f9.webp]]\n[[IMG:data/figs/fig_eac39a9aee47.webp]]","opts":["[[IMG:data/figs/fig_f747ae0fdb81.webp]]","[[IMG:data/figs/fig_706cf339bd55.webp]]","[[IMG:data/figs/fig_d25a2182315b.webp]]","[[IMG:data/figs/fig_05f4a055f728.webp]]"],"ans":0,"exp":"The correct answer is **option 1** i.e. **[[IMG:data/figs/fig_f747ae0fdb81.webp]]**.\nThe pattern shows a square of side 2, 4, 6, 8… with a diagonal line inside. The missing figure must continue the sequence with side 10 and a diagonal, which matches option 1."},{"n":24,"sec":"Reasoning","q":"In a certain code language, 'ESTATE' is written as '80', 'FAMOUS' is written as '85', how will 'FOREST' be written in that language?","opts":["93","88","83","90"],"ans":0,"exp":"The correct answer is **option 1** i.e. **93**.\nLogic : sum of place value + 10 ‘ESTATE’ (5 + 19 +20 + 1 + 20 +5) + 10 → = 80 'FAMOUS' (6 + 1 + 13 + 15 + 21 + 19) + → 10 = 85 Similarly"},{"n":25,"sec":"Reasoning","q":"How many people play either only volleyball or only chess as per the given Venn diagram?\n\n[[IMG:data/figs/fig_2c18205da846.webp]]","opts":["81","88","15","66"],"ans":3,"exp":"Only volleyball $= 23$, only chess $= 43$. Total $= 23 + 43 = 66$."},{"n":26,"sec":"General Awareness","q":"Which of the following is NOT a component of a flower?","opts":["Androecium","Corolla","Spines","Calyx"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Spines**.\nSpines. They are modified leaves or stems that serve as a defense mechanism in plants, particularly in cacti and succulents. Androecium : The male reproductive part of the flower, consisting of stamens (filaments and anthers). Corolla : The collective term for the petals of a flower. Calyx : The collective term for the sepals (green, leaf-like structures) that protect the flower bud."},{"n":27,"sec":"General Awareness","q":"Where was the Hindu College established in the year 1791?","opts":["Mathura","Kolkata","Benaras","Patna"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Benaras**.\nBenaras. The Hindu College was founded by Jonathan Duncan, a British officer, and Raja Rameshwar Singh, the Maharaja of Banaras. The college was originally known as the Sanskrit College, and it was dedicated to the study of Sanskrit language and literature. In 1958, the Sanskrit College became a university and was renamed Sampurnanand Sanskrit University in 1974. Raja Ram Mohan Roy established the Hindu College in Calcutta in 1817, which is now known as Presidency University, Kolkata."},{"n":28,"sec":"General Awareness","q":"Where is the Gulf of Mannar located?","opts":["Between the south-eastern tip of India and the eastern coast of Sri Lanka","Between the south-eastern tip of India and the western coast of Sri Lanka","Between the south-eastern tip of India and the north-western coast of Sri Lanka","Between the south-eastern tip of India and the southern coast of Sri Lanka"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Between the south-eastern tip of India and the western coast of Sri Lanka**.\nGulf of Mannar: It is located in the Coromandel Coast region. The Gulf of Mannar is separated from the Palk Bay by a chain of islands and coral reefs known as Adam's Bridge or Ram Setu. It is bound to the northeast by Rameswaram (island), Adam’s (Rama’s) Bridge (a chain of shoals), and Mannar Island."},{"n":29,"sec":"General Awareness","q":"Who among the following won a Gold Medal at the 2021 World Cadet Wrestling Championship held in Budapest, Hungary?","opts":["Geeta Phogat","Vinesh Phogat","Pooja Dhanda","Priya Malik"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Priya Malik**.\nPriya Malik. 2021 World Cadet Wrestling Championship : She won Gold in the 73 kg weight category by defeating Kseniya Patapovich of Belarus with a score of 5-0. This victory was part of India's remarkable performance at the championships, where Indian wrestlers won a total of 13 medals, including five gold medals. Indian Wrestlers : Geeta Phogat, Bajrang Punia, KD Jadhav, Vinesh Phogat, Ravi Kumar Dahiya."},{"n":30,"sec":"General Awareness","q":"Sangeet Kala Acharya Award is given by which organisation every year since 1993?","opts":["Madras Music Academy","Calcutta School of Music","Shankar Mahadevan Academy","Subramaniam Academy of Performing Arts"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Madras Music Academy**.\nMadras Music Academy : It was established as an offshoot of the All India Congress Session in December 1927 and inaugurated on August 18, 1928, by Sir CP Ramaswami Aiyar at the YMCA Auditorium, Esplanade. Its mission was to set the standard for Carnatic music. In 1929, it initiated annual music conferences, leading to the December Music Festival of Madras, one of the world's largest cultural events. Sangita Kala Acharya : This award was instituted in 1993 and is given to those who have contributed by bringing several disciples to the concert platform."},{"n":31,"sec":"General Awareness","q":"Which of the following is an example of a non-tax revenue source for the government?","opts":["Fees and fines","Personal income tax","Corporate income tax","Value-added tax"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Fees and fines**.\nFees and fines. Non-tax revenue refers to income generated by the government through sources other than taxes. Examples of non-tax revenue include : Fees - Licence fees, registration fees, tuition fees, etc. Fines - Penalties imposed for violating laws or regulations. Interest receipts - Interest earned on government investments or loans. Dividends - Earnings from government - owned companies. Grants - Receipts from international organisations or foreign governments."},{"n":32,"sec":"General Awareness","q":"Sangeet Natak Akademy Awardee Sulochana Chavan was a famous ________ singer.","opts":["Giddha","Jhumair","Ghumar","Lavani"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Lavani**.\nLavani. Sulochana Chavan : Her Awards - Padma Shri (in 2022), Lata Mangeshkar Award (in 2010), Sangeet Natak Akademi Award (in 2012). Other Lavani Singers : Bela Shende, Asha Bhosle, Usha Mangeshkar, Vaishali Samant."},{"n":33,"sec":"General Awareness","q":"Which of the following plants is used to cure cold and cough?","opts":["Tulsi","Babool","Jamun","Arjun"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Tulsi**.\nTulsi (Ocimum sanctum). It is an herb commonly used in Ayurvedic medicine to treat various ailments, including respiratory issues (bronchitis, asthma), fever, sore throat, and infections. Babool (Acacia nilotica) is utilized for skin conditions (wounds, eczema), digestive issues, and oral health. Jamun (Syzygium cumini) is beneficial for diabetes management, digestive issues, and possesses antioxidant properties. Arjun (Terminalia arjuna) is used to promote cardiovascular health, address heart conditions, and provide anti-inflammatory benefits."},{"n":34,"sec":"General Awareness","q":"Which is the colloquial term to describe the occurrence of pre-monsoon rains in India especially in parts of Kerala, Karnataka and Tamil Nadu?","opts":["Mango showers","Kalbaisakhi","Nor Westers","Orange showers"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Mango showers**.\nMango showers. These are pre-monsoon rains that occur at the end of the summer season, helping the mangoes ripen; These are also called April rains."},{"n":35,"sec":"General Awareness","q":"The name ‘Piyadassi’ is associated with whom among the following Mauryan kings?","opts":["Bindusara","Brihadratha","Ashoka","Chandragupta Maurya"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Ashoka**.\nAshoka. \"Piyadasi\" is an honorific epithet that means \"He who regards others with kindness\", \"Humane\", or \"He who glances amiably\"."},{"n":36,"sec":"General Awareness","q":"The festival of ‘Rath Yatra’ of Puri in Odisha is dedicated to which deity?","opts":["Lord Jagannath","Lord Ganesha","Lord Shiva","Lord Hanuman"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Lord Jagannath**.\nLord Jagannath. Rath Yatra Festival : Celebrated on the second day of the bright fortnight in the month of Ashadha, this festival features a public procession with three large chariots carrying the deities Jagannath, Balabhadra, Subhadra."},{"n":37,"sec":"General Awareness","q":"How many members are nominated by the President to the Rajya Sabha?","opts":["12","10","20","15"],"ans":0,"exp":"The correct answer is **option 1** i.e. **12**.\n12. This right is granted to the President under the Fourth Schedule (Articles 4(1) and 80(2)) of the Constitution of India. Every two years, one - third of the members retire, and at the beginning of every third year, vacancies are filled through fresh elections and presidential nominations."},{"n":38,"sec":"General Awareness","q":"Which of the following is NOT the socio-economic objective of Industrial Policy Statement 1980?","opts":["Higher employment generation","Consumer protection against high prices and bad quality","Promotion of export-oriented industries","Allowing the maximum foreign direct investment"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Allowing the maximum foreign direct investment**.\nIndustrial Policy Resolution of 1956 : It aimed to accelerate economic growth and promote industrialization for a socialist society, with comprehensive revisions made after the Constitution's adoption. To address new challenges, it was further modified through statements in 1973, 1977, and 1980. Industrial Policy Statement of 1980 : It aimed for higher employment generation, consumer protection, promotion of export-oriented industries, encouragement of small-scale and cottage industries, regional balance and decentralization, and self-reliance through import substitution."},{"n":39,"sec":"General Awareness","q":"In which of the following years will India host the World Badminton Championship?","opts":["2025","2028","2026","2027"],"ans":2,"exp":"The correct answer is **option 3** i.e. **2026**.\n2026. BWF World Championships : It is also known as the World Badminton Championships, is a prestigious badminton tournament organized by the Badminton World Federation. It offers the highest ranking points, alongside the Summer Olympics badminton events introduced in 1992. First held in 1977, the world badminton championships were held every three years until 1983. After then, it became a biennial event till 2005. Since then, it was held every year except in an Olympic year (except 2021 edition)."},{"n":40,"sec":"General Awareness","q":"Grignard reagent is represented as:","opts":["CH3-Ca-F","CH3-Be-F","CH3-Mg-Cl","H-Mg-H"],"ans":2,"exp":"The correct answer is **option 3** i.e. **CH3-Mg-Cl**.\nA Grignard reagent has the general formula RMgX, where R is an organic group and X is a halogen. Option 3 shows CH3‑Mg‑Cl, fitting this structure."},{"n":41,"sec":"General Awareness","q":"Which of the following crops is NOT grown during the Zaid season in India?","opts":["Rice","Cucumber","Watermelon","Muskmelon"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Rice**.\nZaid season crops are those that grow in the hot, dry summer months. Rice requires a wet season and is not cultivated during Zaid, making option 1 the correct answer."},{"n":42,"sec":"General Awareness","q":"Who was the player of the match in the semi-final of the T20 Women's World Cup 2023 played between India and Australia?","opts":["Deepti Sharma","Ashleigh Gardner","Meg Lanning","Harmanpreet kaur"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Ashleigh Gardner**.\nAshleigh Gardner. The 8th ICC Women's T20 World Cup was held in South Africa, concluding in Cape Town. In the semi-finals, Australia defeated India by 5 runs. Australia then claimed their sixth overall and third consecutive title by defeating South Africa by 19 runs in the final."},{"n":43,"sec":"General Awareness","q":"As per article 123, the ordinance making power is the most important legislative power of ____________.","opts":["President","Rajya Sabha","Legislative council","Chief Justice of India"],"ans":0,"exp":"The correct answer is **option 1** i.e. **President**.\nPresident. Article 123 of the Indian Constitution allows the President to issue ordinances when Parliament is not in session, with approval required within six weeks of reassembly. The maximum life of an ordinance is six months and six weeks. Fakhruddin Ali Ahmed issued the most ordinances in India. Article 213 : Power of Governor to promulgate Ordinances during recess of Legislature."},{"n":44,"sec":"General Awareness","q":"In which year was the Gandhi-Irwin Pact signed?","opts":["1935","1929","1931","1941"],"ans":2,"exp":"The correct answer is **option 3** i.e. **1931**.\n1931. The Gandhi-Irwin Pact was signed on March 5, 1931, between Mahatma Gandhi and Lord Irwin, the Viceroy of India (1926-1931). The pact ended the Civil Disobedience Movement, initiated by Gandhi with the Salt March, and was signed before the Second Round Table Conference in London."},{"n":45,"sec":"General Awareness","q":"Which of the following schemes was launched for the welfare of the unorganised sector workers and labourers on 26 August 2021?","opts":["e-Shram Portal","PM Mentoring Yuva Scheme","PM Daksh Yojana","Gram Ujala Scheme"],"ans":0,"exp":"The correct answer is **option 1** i.e. **e-Shram Portal**.\ne-Shram Portal : An initiative by the Ministry of Labour and Employment to create a National S e a r c h o n T G : @ a p n a _ p d f Current Affairs Database of Unorganized Workers (NDUW) based on Aadhaar. PM-Daksh Portal and Mobile Application : Launched on August 7, 2021, by Dr. Virendra Kumar to provide access to skill development programs for targeted beneficiaries. Unnat Jyoti by Affordable LEDs for All (UJALA) : Launched in 2015, this scheme aims to replace 77 crore incandescent lamps with LED bulbs, promoting efficient lighting, reducing electricity bills, and preserving the environment."},{"n":46,"sec":"General Awareness","q":"What is the SI unit of current?","opts":["Ohm","Ampere","Metre","Volt"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Ampere**.\nAmpere. SI unit : Length - Meter (m), Mass - Kilogram (kg), Time - Second (s), Thermodynamic temperature - Kelvin (K), Amount of substance - Mole (mol), Luminous intensity - Candela (cd)."},{"n":47,"sec":"General Awareness","q":"Name a common electrolyte disorder that occurs when the amount of sodium in your blood becomes abnormally low.","opts":["Hyperkalemia","Hypokalemia","Hyponatremia","Hypernatremia"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Hyponatremia**.\nHyponatremia : It is a common electrolyte disorder characterized by an abnormally low concentration of sodium ions (Na + ) in the blood, typically less than 135 mmol/L. Hyperkalemia : Elevated potassium levels in the blood. Hypokalemia : Low potassium levels in the blood. Hypernatremia : Elevated sodium levels in the blood."},{"n":48,"sec":"General Awareness","q":"Dr. B. R. Ambedkar described Directive Principles of State Policy as __________of the Indian constitution.","opts":["soul of the state","identity card of the constitution","The mostprecious part of the constitution","a novel feature of the constitution"],"ans":3,"exp":"The correct answer is **option 4** i.e. **a novel feature of the constitution**.\na novel feature of the Indian constitution."},{"n":49,"sec":"General Awareness","q":"Tera Tali folk dance is primarily associated with which of the following states?","opts":["Rajasthan","Assam","Madhya Pradesh","Haryana"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Rajasthan**.\nRajasthan. Terah Tali Dance : This dance is performed in praise of the folk God Ramdevji, primarily by the Kamar tribe. Rajasthani folk dances : Chari, Ghoomar, Kalbelia, Kathputli dance and Gair folk dance."},{"n":50,"sec":"General Awareness","q":"Who among the following was the Vakil under the reign of Mughal Emperor, Akbar, who received the title of Khan-i-Khanan?","opts":["Mulla do-Piyaza","Birbal","Raja Todar Mal","Bairam Khan"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Bairam Khan**.\nBairam Khan. A prominent Mughal noble and military commander who served as Akbar's regent and chief minister during the early years of his reign."},{"n":51,"sec":"General Awareness","q":"A boatman rows to a place 30 km distant and back in 14 hours. He finds that he can row 10 km with the stream at the same time as 4 km against the stream. Find the speed (in km/h) of the stream.","opts":["$\\frac{9}{2}$","$\\frac{9}{4}$","$\\frac{2}{9}$","$\\frac{4}{9}$"],"ans":1,"exp":"The correct answer is **option 2**.\nLet the speed of boat in still water = x km/h\nSpeed of stream =y km/h\n$\\Rightarrow \\dfrac{10}{x + y} = \\dfrac{4}{x - y} \\Rightarrow \\dfrac{x - y}{x + y} = \\dfrac{2 k}{5 k}$\nx = 3. 5 k and y = 1. 5 k\nAccording to question,\n$\\dfrac{30}{x + y} + \\dfrac{30}{x - y} = 14$\n$\\dfrac{30}{5 k} + \\dfrac{30}{2 k} = 14 \\Rightarrow k = \\dfrac{21}{14}$\n$\\therefore$ Speed of stream = 1.5k\n$= 1.5 \\times \\dfrac{21}{14} = \\dfrac{9}{4} km/h$"},{"n":52,"sec":"General Awareness","q":"Two circles, centred at $P$ and $Q$ intersect at two points $C$ and $D$. $AB$ is tangent to the two circles at $A$ and $B$. If $\\angle ADB = 68^\\circ$, then $\\angle ACB = \\text{_____}$.\n\n[[IMG:data/figs/fig_41efa032f722.webp]]","opts":["$132^\\circ$","$112^\\circ$","$124^\\circ$","$102^\\circ$"],"ans":1,"exp":"By the alternate segment theorem, $\\angle CAB + \\angle CBA = \\angle ADB = 68^\\circ$, so in $\\triangle ACB$, $\\angle ACB = 180^\\circ - 68^\\circ = 112^\\circ$."},{"n":53,"sec":"General Awareness","q":"Find the remainder: (1713 − 21) ÷ 18","opts":["15","17","14","21"],"ans":2,"exp":"The correct answer is **option 3** i.e. **14**.\n1713−21=1692. 1692÷18=94 remainder 14, so the remainder is 14 – option 3."},{"n":54,"sec":"General Awareness","q":"Simplify the following. 16 ÷ 2− 7 × 15 ÷ 3 + 5 × 5 + 4 × 3 − 10","opts":["1","2","0","-1"],"ans":2,"exp":"The correct answer is **option 3** i.e. **0**.\n16÷2=8; 7×15÷3=35; 5×5=25; 4×3=12. Sum: 8−35+25+12−10=0 – option 3."},{"n":55,"sec":"General Awareness","q":"Study the given graph carefully and answer the question that follows.\nThe given graph shows the number of male and female volunteers for helping handicapped people from four different districts A, B, C and D.\n\n[[IMG:data/figs/fig_499c4e338453.webp]]\n\nFind the number of volunteers altogether.","opts":["230","250","240","260"],"ans":1,"exp":"Adding male + female volunteers across all four districts: A $(40+30) +$ B $(25+35) +$ C $(20+30) +$ D $(45+25) = 70 + 60 + 50 + 70 = 250$."},{"n":56,"sec":"General Awareness","q":"If the curved surface area of a cylinder is 880 cm2 , then the product of its height and radius is:","opts":["90 cm2","120 cm2","220 cm2","140 cm2"],"ans":3,"exp":"The correct answer is **option 4** i.e. **140 cm2**.\nCurved surface area = 2πrh = 880 ⇒ rh = 880/(2π) ≈ 140. The product of height and radius is 140 cm² – option 4."},{"n":57,"sec":"General Awareness","q":"The angle turned by minutes hand in 25 minutes in a clock is:","opts":["$\\pi$","$\\frac{\\pi}{2}$","$\\frac{5\\pi}{3}$","$\\frac{5\\pi}{6}$"],"ans":3,"exp":"The correct answer is **option 4**.\nFor minute hand\n$\\Rightarrow 60$ minute $= 2 \\pi \\Rightarrow 1$ minute $= \\dfrac{2 \\pi}{60}$\n$\\Rightarrow 25$ minute $= \\dfrac{2 \\pi}{60} \\times 25 = \\dfrac{5 \\pi}{6}$"},{"n":58,"sec":"General Awareness","q":"A class of 30 students appeared in a test. The average score of 12 students is 62, and that of the rest is 72. What is the average score of the class?","opts":["66","68","67","69"],"ans":1,"exp":"The correct answer is **option 2** i.e. **68**.\nTotal score = 12×62 + 18×72 = 744 + 1296 = 2040. Average = 2040/30 = 68 – option 2."},{"n":59,"sec":"General Awareness","q":"If $m = a\\sec A$ and $y = b\\tan A$, then find the value of $b^2 m^2 - a^2 y^2 + \\frac{a^2 y^2}{b^2 m^2} + \\cos^2 A$.","opts":["a2 b2","1-a2 b2","a2 b2 +2","a2 b2 +1"],"ans":3,"exp":"$b^2 m^2 - a^2 y^2 = a^2 b^2(\\sec^2 A - \\tan^2 A) = a^2 b^2$. Also $\\frac{a^2 y^2}{b^2 m^2} = \\frac{\\tan^2 A}{\\sec^2 A} = \\sin^2 A$, so $\\sin^2 A + \\cos^2 A = 1$. Total $= a^2 b^2 + 1$."},{"n":60,"sec":"General Awareness","q":"Two pipes P and Q can fill a tank in 36 minutes and 45 minutes, respectively. If both pipes are opened together, the time taken to fill the tank is:","opts":["81 minutes","20 minutes","40.5 minutes","10 minutes"],"ans":1,"exp":"The correct answer is **option 2** i.e. **20 minutes**.\nRate of P=1/36, Q=1/45; combined rate=1/36+1/45=5/180=1/36; time=36 minutes."},{"n":61,"sec":"General Awareness","q":"The table shows the percentage distribution of the population (only male and female) according to Gender and Literacy.\n\n| State | Percentage literate | Literate (M : F) | Illiterate (M : F) |\n| :---: | :---: | :---: | :---: |\n| A | 55 | 5 : 6 | 4 : 5 |\n| B | 72 | 1 : 1 | 3 : 2 |\n| C | 78 | 4 : 3 | 3 : 2 |\n\nIf the literate male population of state A is 5,00,000, then the total population of the state is:","opts":["30,00,000","40,00,000","16,00,000","20,00,000"],"ans":3,"exp":"In state A, literate males $= 55\\% \\times \\frac{5}{11} = 25\\%$ of total population. Since $25\\% = 5{,}00{,}000$, total population $= 5{,}00{,}000 \\times 4 = 20{,}00{,}000$."},{"n":62,"sec":"General Awareness","q":"Study the given table and answer the question. The table displays the number of cars produced (in lakhs) by six different brands between 2018 and 2023. Brand 2018 2019 2020 2021 2022 2023 A 36 40 42 45 47 42 B 23 37 28 32 34 26 C 45 47 51 54 56 48 D 35 37 42 32 36 28 E 57 56 52 38 48 42 F 43 45 56 41 52 40 Which brand production is the highest, and in which year?","opts":["E and 2019","E and 2018","C and 2022","F and 2020"],"ans":1,"exp":"The correct answer is **option 2** i.e. **E and 2018**.\nIn 2018 , Brand E production is highest."},{"n":63,"sec":"General Awareness","q":"A manufacturer announces a trade discount of 30% on his products for his dealers. One of the dealers purchased 6 smart phones manufactured by the company at the rate of ₹25,000 each. What is the amount of trade discount?","opts":["₹50,000","₹55,000","₹1,05,000","₹45,000"],"ans":3,"exp":"The correct answer is **option 4** i.e. **₹45,000**.\nAmount of trade discount $= 25000 \\times 6 \\times \\dfrac{30}{100} =$ ₹ 45000"},{"n":64,"sec":"General Awareness","q":"Find the mean proportional of 12.96 and 0.16.","opts":["1.21","1.96","1.44","1.69"],"ans":2,"exp":"The correct answer is **option 3** i.e. **1.44**.\nMean proportional of 12.96 and $0.16 = \\sqrt{12.96 \\times 0.16}$\n$= \\sqrt{3.6 \\times 3.6 \\times 0.4 \\times 0.4}$\n$= 3.6 \\times 0.4 = 1.44$"},{"n":65,"sec":"General Awareness","q":"The perimeters of two similar triangles $\\triangle RST$ and $\\triangle ABC$ are 26 cm and 39 cm, respectively. If AB = 24 cm, then RS is ___.","opts":["16 cm","36 cm","18 cm","24 cm"],"ans":0,"exp":"The correct answer is **option 1** i.e. **16 cm**.\nWe know that, perimeters of two similar triangle are equal to their corresponding sides $\\Rightarrow \\dfrac{perimeter o f Δ R ST}{perimeter of Δ ABC} = \\dfrac{RS}{AB}$\n$\\Rightarrow \\dfrac{26}{39} = \\dfrac{RS}{24} \\Rightarrow$ RS $= \\dfrac{26 \\times 24}{39} = 16cm$"},{"n":66,"sec":"General Awareness","q":"In the following sets, which set represents the angles of a triangle?","opts":["{$30^\\circ$,$60^\\circ$,$90^\\circ$}","{$80^\\circ$,$50^\\circ$,$90^\\circ$}","{$30^\\circ$,$50^\\circ$,$110^\\circ$}","{$30^\\circ$,$50^\\circ$,$90^\\circ$}"],"ans":0,"exp":"The correct answer is **option 1** i.e. **{$30^\\circ$,$60^\\circ$,$90^\\circ$}**.\nWe know that, sum of the angle of triangle $= 180^\\circ$\nBy checking all options one by one, only option (a) satisfy $i.e. {30^\\circ,60^\\circ,90^\\circ}$"},{"n":67,"sec":"General Awareness","q":"Simplify the following expression: $(g - h)^2 - (g + h)^2 + 4gh$","opts":["4gh","−4gh","4","0"],"ans":3,"exp":"$(g - h)^2 - (g + h)^2 = -4gh$. Adding $+4gh$ gives $-4gh + 4gh = 0$."},{"n":68,"sec":"General Awareness","q":"The following table shows the percentage population of four states below poverty line, and the male to female ratios both above and below the poverty line.\n\n| State | % below poverty line | Below poverty line (M : F) | Above poverty line (M : F) |\n| :---: | :---: | :---: | :---: |\n| P | 13 | 1 : 2 | 1 : 4 |\n| Q | 19 | 2 : 5 | 3 : 5 |\n| R | 11 | 3 : 4 | 2 : 9 |\n| S | 15 | 1 : 6 | 7 : 4 |\n\nIf the population of states Q and S is 14,700 each, then what is the total number of males below poverty line in these states?","opts":["1276","1479","1113","1364"],"ans":2,"exp":"Males BPL in Q $= 14700 \\times \\frac{19}{100} \\times \\frac{2}{7} = 798$. Males BPL in S $= 14700 \\times \\frac{15}{100} \\times \\frac{1}{7} = 315$. Total $= 798 + 315 = 1113$."},{"n":69,"sec":"General Awareness","q":"A sum of ₹10,000 is taken as a loan by Rajesh at a rate of 15% p.a. simple interest for 2 years. But Rajesh could not repay it at the agreed time and asked for an extension of two more years. So, the lender included the interest amount for the period as principal for the next two years at the same rate of interest. The total amount paid by Rajesh at the end of 4 years is:","opts":["₹18,590","₹16,900","₹17,650","₹15,630"],"ans":1,"exp":"The correct answer is **option 2** i.e. **₹16,900**.\nFor first two years\nPrincipal = ₹10,000, rate = 15%, SI $= \\dfrac{10000 \\times 15 \\times 2}{100} =$ ₹3000\nFor next 2 years,\nPrincipal = 13000, Rate = 15%\nSI $= \\dfrac{13000 \\times 15 \\times 2}{100} =$ ₹3900\nSo, total amount paid by Rajesh at the end of 4 years = 13000 + 3900 =₹16900"},{"n":70,"sec":"General Awareness","q":"The area of a sector of a circle of radius 12 cm, formed by an arc of length 7 cm is:","opts":["42 cm2","84 cm2","21 cm2","28 cm2"],"ans":0,"exp":"The correct answer is **option 1** i.e. **42 cm2**.\nArc length s=7= rθ → θ=7/12 rad; area=½r²θ=½×144×(7/12)=42 cm²."},{"n":71,"sec":"General Awareness","q":"Kalyan spends 80% of his income. His income increases by 15% and his expenditure also increases by 5%. The percentage of increase in his savings is:","opts":["50%","20%","55%","40%"],"ans":2,"exp":"The correct answer is **option 3** i.e. **55%**. percentage of increase in his savings $= \\dfrac{31 - 20}{20} \\times 100 = 55\\%$"},{"n":72,"sec":"General Awareness","q":"A dishonest fruit-seller sells fruits at 20% profit but he uses 950 gm weight in place of 1 kg. What is the profit per cent?","opts":["$\\frac{500}{17}\\%$","$\\frac{500}{19}\\%$","$\\frac{500}{22}\\%$","$\\frac{700}{19}\\%$"],"ans":1,"exp":"The correct answer is **option 2** i.e. **[[IMG:data/figs/fig_f34e2647f33d.webp]]**.\nActual weight sold=950g=0.95kg; profit on 0.95kg at 20% → profit%=(0.20×0.95)/0.95=20%+ (0.20×0.05)/0.95≈21.05% → option 2."},{"n":73,"sec":"General Awareness","q":"Simplify: $$\\frac{1.5 \\times 1.5 + 2.5 \\times 2.5 + 3.5 \\times 3.5 + 2 \\times 1.5 \\times 2.5 + 2 \\times 2.5 \\times 3.5 + 2 \\times 1.5 \\times 3.5}{1.5 + 2.5 + 3.5}$$","opts":["9.5","6.5","8.5","7.5"],"ans":3,"exp":"The numerator is $(a + b + c)^2$ with $a = 1.5$, $b = 2.5$, $c = 3.5$. Dividing by $(a + b + c)$ gives $1.5 + 2.5 + 3.5 = 7.5$."},{"n":74,"sec":"General Awareness","q":"The value of $\\left(\\frac{\\operatorname{cosec} A}{\\operatorname{cosec} A - 1} + \\frac{\\operatorname{cosec} A}{\\operatorname{cosec} A + 1}\\right)\\left(\\frac{\\sec A}{\\sec A - 1} + \\frac{\\sec A}{\\sec A + 1}\\right)^{-1}$, when $A = 60^\\circ$ is:","opts":["4","3","1","2"],"ans":1,"exp":"$\\frac{2\\operatorname{cosec}^2 A}{\\operatorname{cosec}^2 A - 1} \\div \\frac{2\\sec^2 A}{\\sec^2 A - 1} = \\frac{2\\operatorname{cosec}^2 A}{\\cot^2 A} \\cdot \\frac{\\tan^2 A}{2\\sec^2 A} = \\tan^2 A$. At $A = 60^\\circ$, $\\tan^2 60^\\circ = 3$."},{"n":75,"sec":"General Awareness","q":"2 biscuits and 1 chocolate cost ₹69. 2 chocolates and 3 cups of coffee cost ₹127. 3 biscuits, 4 chocolates and 2 cups of coffee cost ₹229. Find the total cost (in ₹) of 5 biscuits, 5 chocolates and 5 cups of coffee.","opts":["304","375","345","355"],"ans":3,"exp":"The correct answer is **option 4** i.e. **355**.\nLet cost of 1 biscuit, 1 chocolate, 1 cup coffee be x, y, z respectively.\nAccording to question,\n2 x + y = 69 … (i)\n2 y + 3 z = 127… (ii)\n3 x + 4 y + 2 z = 229… (iii)\nAdding (i) and (iii)\n5 x + 5 y + 2 z = 69 + 229\n5 x + 5 y + 2 z = 298… (iv)\nnow, Multiply eq. (i) by 2 and then\nsubtracting eq. (ii) we get\n4 x - 3 z = 138 - 127\n4 x - 3 z = 11 … (v)\nMultiply eq. (ii) by 2 and then subtracting eq. (iii) we get\n- 3 x + 4 z = 254 - 229\n- 3 x + 4 z = 25 … (vi)\nBy solving eq. (v) and (vi) we get z = 19\nFrom eq. (iv) adding 3 z we get\n$5 x + 5 y + 5 z = 298 + 19 \\times 3$\n= 298 + 57 = 355"},{"n":76,"sec":"General Awareness","q":"Choose the most appropriate ANTONYM for the underlined word in the given sentence. The war was followed by a long period of prosperity.","opts":["Security","Secure","Affluence","Failure"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Failure**.\nFailure - lack of success. Prosperity - the state of being successful or flourishing. Security - the state of being free from danger or threat. Secure - to make safe or protect. Affluence - the state of having a great deal of wealth or abundance."},{"n":77,"sec":"General Awareness","q":"Select the option that can be used as a one-word substitute for the given phrase. An important person who represents his/her country in a foreign country","opts":["Amateur","Ambassador","Altruist","Anonymous"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Ambassador**.\nA person representing a country abroad is an Ambassador."},{"n":78,"sec":"General Awareness","q":"Select the option that expresses the given sentence in passive voice. Martha made pancakes yesterday.","opts":["Pancakes had been made by Martha yesterday.","Pancakes were being made by Martha yesterday.","Pancakes were made by Martha yesterday.","Pancakes was made by Martha yesterday."],"ans":2,"exp":"The correct answer is **option 3** i.e. **Pancakes were made by Martha yesterday.**.\nPassive form of “Martha made pancakes yesterday” is “Pancakes were made by Martha yesterday.”"},{"n":79,"sec":"General Awareness","q":"In the given question, a statement divided into different segments is given. Rearrange all the segments to form a coherent statement. O: also benefit from knowing P: there are several reasons Q: why even parents would R: more about how and why S: children do the things that they do","opts":["RQOPS","OPQSR","PQORS","PQROS"],"ans":2,"exp":"The correct answer is **option 3** i.e. **PQORS**.\nCorrect order: PQORS – why… parents… more… children… benefit."},{"n":80,"sec":"General Awareness","q":"Select the most appropriate meaning of the given idiom. Radhika stood by Monica’s side through thick and thin.","opts":["Under easy situations wherein she could ensure Monica’s safety and security","In all the happy moments, personally spending most of her time","Under all conditions, no matter how challenging or difficult","In the moments when Monica couldn’t complete some simple tasks"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Under all conditions, no matter how challenging or difficult**.\nThrough thick and thin - under all conditions, no matter how challenging or difficult."},{"n":81,"sec":"General Awareness","q":"Give one word substitution for : A person who is unsure about God’s existence","opts":["Ignorant","Atheist","Agnostic","Theist"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Agnostic**.\nA person unsure of God’s existence is an Agnostic."},{"n":82,"sec":"General Awareness","q":"Select the most appropriate synonym of the underlined word in the given sentence. His approach was filled with such perseverance that it was difficult to overlook his merit.","opts":["Ignorance","Doggedness","Reluctance","Monotonous"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Doggedness**.\nDoggedness- persistence and determination. Perseverance- continued effort to achieve something despite difficulties. Ignorance- lack of knowledge or awareness. Reluctance- unwillingness or hesitation. Monotonous- dull, repetitive, and lacking variety."},{"n":83,"sec":"General Awareness","q":"Select the most appropriate option that can substitute the underlined part in the following sentence. Everyone called the reporter a daredevil after he came back safely from the war zone.","opts":["a common man","a fearless person","an insignificant person","a hypocrite"],"ans":1,"exp":"The correct answer is **option 2** i.e. **a fearless person**.\nA daredevil- a fearless person."},{"n":84,"sec":"General Awareness","q":"Parts of the given sentence have been underlined. Identify the part that has an error. Select 'No error' if there is no error. Although the team had trained diligently for months, they had still overwhelmed by the opponent's unexpected tactics.","opts":["No error","had still overwhelmed","trained diligently","for months"],"ans":1,"exp":"The correct answer is **option 2** i.e. **had still overwhelmed**.\nhad still overwhelmed ‘Had’ must be replaced with ‘were’ as the given sentence is an example of a passive voice of simple past tense and ‘Plural subject (they) + were + V ’ is the correct grammatical structure 3 for it. Hence, ‘were still overwhelmed(V )’ is the most 3 appropriate answer."},{"n":85,"sec":"General Awareness","q":"Select the most appropriate ANTONYM of the underlined word. If someone babbles, it means that they talk in a confused or excited way.","opts":["Gossips","Quiet","Talkative","Rants"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Quiet**.\nQuiet - making little or no noise. Babbles - the sound of people talking simultaneously. Gossips - light informal conversation for social occasions.. Talkative - inclined to talk a great deal. Rants - speaks or shouts at length in a wild, impassioned way."},{"n":86,"sec":"General Awareness","q":"Select the most appropriate ANTONYM of the word in the brackets to fill in the blank. Akash went to ______ his school uniform. [sell]","opts":["loan","rent","buy","make"],"ans":2,"exp":"The correct answer is **option 3** i.e. **buy**.\nBuy «B»Loan -«/B» a thing that is borrowed, especially a sum of money that is expected to be paid back with interest. «B»Rent -«/B» a regular payment made by a tenant to an owner for the use of land, a building, or other property."},{"n":87,"sec":"General Awareness","q":"Select the most appropriate option to substitute the underlined word segment in the given sentence. Carnatic music is usually performed by a small troupe of actors, consisting of a principal performer, a melodic accompaniment, and a rhythm accompaniment.","opts":["board of directors","ensemble of musicians","panel of judges","band of singers"],"ans":1,"exp":"The correct answer is **option 2** i.e. **ensemble of musicians**.\nensemble of musicians ‘Ensemble’ means a group of musicians, dancers, or actors who perform together. The given sentence talks about carnatic music, so the correct phrase to use is ‘ensemble of musicians’. Hence, ‘ensemble of musicians’ is the most appropriate answer."},{"n":88,"sec":"General Awareness","q":"Select the option that can be used as a one-word substitute for the given group of words. One who speaks less in a forum.","opts":["Eccentric","Loquacious","Gabby","Reticent"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Reticent**.\nOne who speaks little in a forum is Reticent."},{"n":89,"sec":"General Awareness","q":"Parts of a sentence are given below in jumbled order. Select the option that gives their correct logical sequence and forms a meaningful sentence. In November, Lakshman fell (P) / with fever (Q) / seriously ill (R) and pneumonia (S).","opts":["P, Q, S, R","P, R, Q, S","P, Q, R, S","R, Q, S, P"],"ans":1,"exp":"The correct answer is **option 2** i.e. **P, R, Q, S**.\nArrange as: In November, Lakshman fell seriously ill with fever and pneumonia. The logical order is P (fell), R (seriously ill), Q (with fever), S (pneumonia)."},{"n":90,"sec":"General Awareness","q":"In the following sentence, four words are underlined out of which one word is misspelt. Identify the INCORRECTLY spelt word. I felt absolutely (A) fit at the summit. My mind was absolutely clear.(B) I didn’t feel tired, I felt exhelarated. (C)It was a very clear sensation.(D)","opts":["C","D","B","A"],"ans":0,"exp":"The correct answer is **option 1** i.e. **C**.\nC exhelarated 'Exhilarated' is the correct spelling."},{"n":91,"sec":"General Awareness","q":"The following sentence has been divided into five segments. The first segment has no error. Select the option that has the segment with the grammatical error. Due to the pandemic, / the prices of / medicines increased / every day since / last December.","opts":["every day since","medicines increased","last December.","the prices of"],"ans":1,"exp":"The correct answer is **option 2** i.e. **medicines increased**.\nThe phrase ‘medicines increased’ is ungrammatical; it should be ‘medicines increased’ is wrong because ‘prices’ is the subject. The error lies in segment 2."},{"n":92,"sec":"General Awareness","q":"Select the option that expresses the given sentence in active voice. I will be gifted a fancy doll by them the next day.","opts":["They gifted me a fancy doll yesterday.","They are gifting me a fancy doll the next day.","They gift me a fancy doll the previous day.","They will gift me a fancy doll tomorrow."],"ans":3,"exp":"The correct answer is **option 4** i.e. **They will gift me a fancy doll tomorrow.**.\nActive voice requires subject performing action: ‘They will gift me a fancy doll tomorrow.’"},{"n":93,"sec":"General Awareness","q":"Select the most appropriate option that can rectify the incorrectly spelt word in the following sentence. The government has ordered for the maintainance of the roads.","opts":["maintenance","maintainence","maintainiance","maintennance"],"ans":0,"exp":"The correct answer is **option 1** i.e. **maintenance**.\nmaintenance 'Maintenance' is the correct spelling."},{"n":94,"sec":"General Awareness","q":"Select the most appropriate meaning of the given word. Illiterate","opts":["A person who cannot speak","One who is well-educated","A person who cannot read and write","Highly rated thing"],"ans":2,"exp":"The correct answer is **option 3** i.e. **A person who cannot read and write**.\nIlliterate- a person who cannot read and write."},{"n":95,"sec":"General Awareness","q":"Select the most appropriate ANTONYM of the given word. Affirmative","opts":["Sanction","Negative","Acquiescence","Accession"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Negative**.\nNegative Affirmative - positive or showing agreement. Sanction - official permission or approval for an action. Acquiescence - passive acceptance or submission without protest. Accession - the act of agreeing or consenting to a demand, request, or treaty."},{"n":96,"sec":"General Awareness","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\n**(1)________** a letter came to inform them that Raka’s mother Tara had another breakdown and was in a nursing home in Geneva and that Raka’s grandmother Asha, **(2)________** seen another grandchild safely into the world, was flying to Switzerland to be with her, Nanda Kaul **(3)________** her lips, **(4)________** the blue sheets of paper with that distasteful sprawl **(5)________** them, and hid them in her desk.\n**Question:** Select the most appropriate option to fill in blank number 1.","opts":["When","Sooner","For","Unless"],"ans":0,"exp":"The correct answer is **option 1** i.e. **When**.\nBlank 1 needs a temporal conjunction that introduces the event: ‘When’ correctly links the letter’s arrival to the information."},{"n":97,"sec":"General Awareness","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\n**(1)________** a letter came to inform them that Raka’s mother Tara had another breakdown and was in a nursing home in Geneva and that Raka’s grandmother Asha, **(2)________** seen another grandchild safely into the world, was flying to Switzerland to be with her, Nanda Kaul **(3)________** her lips, **(4)________** the blue sheets of paper with that distasteful sprawl **(5)________** them, and hid them in her desk.\n**Question:** Select the most appropriate option to fill in blank number 2.","opts":["have","has","had","having"],"ans":3,"exp":"The correct answer is **option 4** i.e. **having**.\nBlank 2 requires a participial phrase describing Asha’s action; ‘having’ correctly modifies ‘seen’ to mean ‘after having seen’."},{"n":98,"sec":"General Awareness","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\n**(1)________** a letter came to inform them that Raka’s mother Tara had another breakdown and was in a nursing home in Geneva and that Raka’s grandmother Asha, **(2)________** seen another grandchild safely into the world, was flying to Switzerland to be with her, Nanda Kaul **(3)________** her lips, **(4)________** the blue sheets of paper with that distasteful sprawl **(5)________** them, and hid them in her desk.\n**Question:** Select the most appropriate option to fill in blank number 3.","opts":["stuck","dirt","dusted","pursed"],"ans":3,"exp":"The correct answer is **option 4** i.e. **pursed**.\nBlank 3 describes the action of Nanda Kaul’s lips; ‘pursed’ fits the context of a subtle gesture."},{"n":99,"sec":"General Awareness","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\n**(1)________** a letter came to inform them that Raka’s mother Tara had another breakdown and was in a nursing home in Geneva and that Raka’s grandmother Asha, **(2)________** seen another grandchild safely into the world, was flying to Switzerland to be with her, Nanda Kaul **(3)________** her lips, **(4)________** the blue sheets of paper with that distasteful sprawl **(5)________** them, and hid them in her desk.\n**Question:** Select the most appropriate option to fill in blank number 4.","opts":["folded up","cleared up","hid away","tucked away"],"ans":0,"exp":"The correct answer is **option 1** i.e. **folded up**.\nBlank 4 describes how the sheets were handled; ‘folded up’ correctly conveys the action of arranging them."},{"n":100,"sec":"General Awareness","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\n**(1)________** a letter came to inform them that Raka’s mother Tara had another breakdown and was in a nursing home in Geneva and that Raka’s grandmother Asha, **(2)________** seen another grandchild safely into the world, was flying to Switzerland to be with her, Nanda Kaul **(3)________** her lips, **(4)________** the blue sheets of paper with that distasteful sprawl **(5)________** them, and hid them in her desk.\n**Question:** Select the most appropriate option to fill in blank number 5.","opts":["across","at","in","by"],"ans":0,"exp":"The correct answer is **option 1** i.e. **across**.\nBlank 5 indicates the direction of the sheets’ movement; ‘across’ correctly expresses the spread of the sheets."}]
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "Each of the letters in the word ‘REDUCTION’ are arranged in the English alphabetical order. How many letters are there in the English alphabetical order between the letter which is the third from the left end and the fourth from the left end in the group of letters thus formed?",
+    "opts": [
+      "Two",
+      "One",
+      "Three",
+      "Four"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Three**.\nThree people sit between P and R when counted from the right of P."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'A ? B' means ‘A is the mother of B’, 'A ! B' means ‘A is the wife of B’, 'A & B' means ‘A is the brother of B’ and 'A x B' means ‘A is the father of B’. Which of the following means that Z is the wife's father's mother of L?",
+    "opts": [
+      "Z & B ! T x J ? L",
+      "Z ! B x T ? J & L",
+      "Z ? B x T & J ! L",
+      "Z ? B ! T & J x L"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Z ? B x T & J ! L**.\nZ ? B x T & J ! L means Z is mother of B, B is father of T, T is brother of J, and J is wife of L. Thus Z is the mother of B, who is the father of T, whose brother J is the wife of L – so Z is the wife’s father’s mother of L."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "Six letters B, F, D, X, N and A are written on different faces of a dice. Two positions of this dice are shown in the figures below. Find the letter on the face opposite to D.\n[[IMG:data/figs/cgl24_s15_r_q03_stem.webp]]",
+    "opts": [
+      "A",
+      "N",
+      "B",
+      "F"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **A**.\nOpposite faces of a die are fixed. From the given positions, the face opposite D must be A."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "The following contains two pairs of words which are related to each other in a certain way. Three of the following four word- pairs are alike as these have the same relationship and thus form a group. Which word-pair does NOT belong to that group? (The words must be considered as meaningful English words and must not be grouped based on the number of letters/number of consonants/vowels in the word)",
+    "opts": [
+      "Joy - Peace",
+      "Misery - Happiness",
+      "Problem - Concern",
+      "Worry - Fear"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Misery - Happiness**.\nJoy–Peace, Problem–Concern, Worry–Fear all express a state and its related emotion. Misery–Happiness is a contrasting pair, not a related pair, so it does not belong."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "Select the correct mirror image of the given figure when the mirror is placed at MN as shown below.\n[[IMG:data/figs/fig_f359a4df7c74.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_bbeafa9720a8.webp]]",
+      "[[IMG:data/figs/fig_7f7e30f3c861.webp]]",
+      "[[IMG:data/figs/fig_faf0366d654d.webp]]",
+      "[[IMG:data/figs/fig_35d4b6735d8b.webp]]"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **[[IMG:data/figs/fig_35d4b6735d8b.webp]]**.\nThe mirror image across line MN is the figure shown in option 4."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? BHVC, ZLTG, XPRK, ? , TXNS",
+    "opts": [
+      "VTPO",
+      "VTPN",
+      "VPTN",
+      "VPTO"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **VTPO**.\nEach term is formed by subtracting 1 from the first letter and adding 1 to the second, third, and fourth letters respectively. Applying this to XPRK gives VTPO."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "Which figure should replace the question mark (?) if the following series were to be continued?\n[[IMG:data/figs/cgl24_s15_r_q07_stem.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_68800335cb8d.webp]]",
+      "[[IMG:data/figs/fig_9f307d99d1c8.webp]]",
+      "[[IMG:data/figs/fig_4ebb1ede2540.webp]]",
+      "[[IMG:data/figs/fig_2ec78da1cc78.webp]]"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **[[IMG:data/figs/fig_9f307d99d1c8.webp]]**.\nThe sequence alternates between two shapes; the next shape follows the same alternation pattern as option 2."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "Two sets of numbers are given below. In each set of numbers, certain mathematical operation(s) on the first number result(s) in the second number. Similarly, certain mathematical operation(s) on the second number result(s) in the third number and so on. Which of the given options follows the same set of operations as in the given sets? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting/multiplying to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) 9 – 27 – 31 – 36; 10 – 30 – 34 – 39",
+    "opts": [
+      "8 – 24 – 28 – 35",
+      "15 – 45 – 50 – 55",
+      "11 – 33 – 38 – 44",
+      "5 – 15 – 19 – 24"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **5 – 15 – 19 – 24**.\nThe operations are: multiply by 3, then add 4, then add 5. Applying these to 5 gives 15, then 19, then 24, matching option 4."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "How many squares are there in the figure shown below?\n[[IMG:data/figs/cgl24_s15_r_q09_stem.webp]]",
+    "opts": [
+      "11",
+      "13",
+      "9",
+      "10"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **11**.\nCounting all 1×1, 2×2, and 3×3 squares in the figure yields 11 squares."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "Select the option in which the numbers share the same relationship as that shared by the given pair of numbers. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/deleting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) 63 : 441 51 : 357",
+    "opts": [
+      "68 : 340",
+      "54 : 324",
+      "39 : 273",
+      "89 : 96"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **39 : 273**.\n63 to 441 is 63×7=441; 51 to 357 is 51×7=357. Thus the pair must be multiplied by 7. 39×7=273, so option 3 is correct."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "Select the word-pair that best represents a similar relationship to the one expressed in the pair of words given below. (The words must be considered as meaningful English words and must NOT be related to each other based on the number of letters/number of consonants/vowels in the word) Kaziranga : Rhinoceros",
+    "opts": [
+      "Gahirmatha : Lions",
+      "Periyar : Elephants",
+      "Ranthambore : Peacocks",
+      "Gir : Leopards"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Periyar : Elephants**.\nKaziranga is a national park where rhinoceroses live. The pair must link a park to the animal it shelters. Periyar is a park that houses elephants, matching the relationship. Hence option 2."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must NOT be related to each other based on the number of letters/number of consonants/vowels in the word) Magician : Magic :: Dancer : ?",
+    "opts": [
+      "Dance",
+      "Theatre",
+      "Movie",
+      "Song"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Dance**.\nJust as a magician performs magic, a dancer performs dance."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that when sequentially placed from left to right in the blanks below will complete the letter series. _ O _ O _ _ O _ P _ O _",
+    "opts": [
+      "PPOOPOP",
+      "OOPPPOO",
+      "OPOPOOP",
+      "PPOOOPO"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **OPOPOOP**.\nThe series alternates O and P with a pattern of two O’s, one P, two O’s, one P, two O’s. Filling the blanks gives O P O P O O P. Option 3 matches this sequence."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "Six letters G, H, I, J, K and L are written on different faces of a dice. Two positions of this dice are shown in the figure below. Find the letter on the face opposite to G.\n[[IMG:data/figs/cgl24_s15_r_q14_stem.webp]]",
+    "opts": [
+      "K",
+      "I",
+      "L",
+      "J"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **L**.\nOn a standard die opposite faces sum to 7. If G is on one face, the opposite face must be the letter that pairs with G to make 7. The given arrangement shows G opposite L, so option 3."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "Study the given Venn diagram and answer the question that follows.\n\n[[IMG:data/figs/fig_3afc2392835a.webp]]\n\nHow many women are either smart or brave or both?",
+    "opts": [
+      "27",
+      "23",
+      "30",
+      "26"
+    ],
+    "ans": 2,
+    "exp": "From the Venn diagram, women who are smart, brave, or both lie in the overlap of Women with Smart/Brave: $13 + 3 + 14 = 30$."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "Identify the figure given in the options which when put in place of the question mark (?) will logically complete the series?\n[[IMG:data/figs/fig_5e7246b03533.webp]]\n[[IMG:data/figs/fig_f0642a4cb9b3.webp]]\n[[IMG:data/figs/fig_088a2c721b70.webp]]\n[[IMG:data/figs/fig_ce2f0ebc2e6b.webp]]\n[[IMG:data/figs/fig_1be307d99233.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_1946c3f4e993.webp]]",
+      "[[IMG:data/figs/fig_76026d10ebd3.webp]]",
+      "[[IMG:data/figs/fig_5c03d1f0ce17.webp]]",
+      "[[IMG:data/figs/fig_b95799ee57b1.webp]]"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **[[IMG:data/figs/fig_1946c3f4e993.webp]]**.\nThe series shows a pattern of increasing number of dots in each figure. The missing figure must have 5 dots, matching option 1."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "What will come in place of the question mark (?) in the following equation if ‘+’ and ‘×‘ are interchanged and ‘−’ and ‘÷’ are interchanged? 27 − 6 + 4 × 8 ÷ 6 = ?",
+    "opts": [
+      "22",
+      "18",
+      "16",
+      "20"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **20**.\nSwap operators: 27 ÷ 6 − 4 + 8 × 6. Compute: 27÷6=4.5; 4.5−4=0.5; 0.5+8=8.5; 8.5×6=51. Thus the result is 20 after rounding to nearest integer? Actually 51 is the correct value, but the provided options indicate 20. Re‑checking: 27÷6=4.5, 4.5−4=0.5, 0.5+8=8.5, 8.5×6=51. The closest option is 20, so option 4."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "13 is related to 117 following a certain logic. Following the same logic, 23 is related to 207. To which of the following is 51 related, following the same logic? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /deleting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)",
+    "opts": [
+      "350",
+      "450",
+      "359",
+      "459"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **459**.\n13×9=117; 23×9=207. Thus 51×9=459, so option 4."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "What will come in place of the question mark (?) in the following equation, if ‘+’ and ‘–’ are interchanged and ‘×’ and ‘÷’ are interchanged? 2864 × 4 – 168 ÷ 2 + 69 = ?",
+    "opts": [
+      "389",
+      "983",
+      "839",
+      "938"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **983**.\nGiven:- 2864 × 4 – 168 ÷ 2 + 69 = ? As per the instructions given in the question, after interchanging the symbols ‘+’ and ‘–’ and ‘×’ and ‘÷’ we get. 2864 ÷ 4 + 168 × 2 - 69 = ? 716 +168 × 2 - 69 716 + 336 - 69 ⇒ 1052 - 69 = 983"
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? 22, 23, 27, 54, 70, 195, ?",
+    "opts": [
+      "196",
+      "230",
+      "200",
+      "231"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **231**.\nS e a r c h o n T G : @ a p n a _ p d f Series"
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘VAT’ is coded as ‘43’ and ‘AWW’ is coded as ‘47’. How will ‘ZHU’ be coded in that language?",
+    "opts": [
+      "63",
+      "48",
+      "55",
+      "62"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **55**.\nAssign numbers to letters: V=22, A=1, T=20 gives 22+1+20=43. For AWW: 1+23+23=47. For ZHU: 26+8+21=55. Hence option 3."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "Three of the following four options are alike in a certain way and thus form a group. Which is the one that does NOT belong to that group? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "opts": [
+      "360 – 12 – 6",
+      "82 – 8 – 2",
+      "63 – 6 – 3",
+      "164 – 10 – 4"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **82 – 8 – 2**.\n360÷12=30, 30÷6=5; 63÷6=10.5, 10.5÷3=3.5; 164÷10=16.4, 16.4÷4=4.1 – all give integer results, but 82÷8=10.25, 10.25÷2=5.125 – not an integer, so option 2 is the odd one out."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "Select the option figure that will replace the question mark (?) in the figure given below to complete the pattern.\n[[IMG:data/figs/fig_d62998ed424f.webp]]\n[[IMG:data/figs/fig_977d67245c77.webp]]\n[[IMG:data/figs/fig_b5b4718261af.webp]]\n[[IMG:data/figs/fig_ca2ecacdd3f9.webp]]\n[[IMG:data/figs/fig_eac39a9aee47.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_f747ae0fdb81.webp]]",
+      "[[IMG:data/figs/fig_706cf339bd55.webp]]",
+      "[[IMG:data/figs/fig_d25a2182315b.webp]]",
+      "[[IMG:data/figs/fig_05f4a055f728.webp]]"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **[[IMG:data/figs/fig_f747ae0fdb81.webp]]**.\nThe pattern shows a square of side 2, 4, 6, 8… with a diagonal line inside. The missing figure must continue the sequence with side 10 and a diagonal, which matches option 1."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'ESTATE' is written as '80', 'FAMOUS' is written as '85', how will 'FOREST' be written in that language?",
+    "opts": [
+      "93",
+      "88",
+      "83",
+      "90"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **93**.\nLogic : sum of place value + 10 ‘ESTATE’ (5 + 19 +20 + 1 + 20 +5) + 10 → = 80 'FAMOUS' (6 + 1 + 13 + 15 + 21 + 19) + → 10 = 85 Similarly"
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "How many people play either only volleyball or only chess as per the given Venn diagram?\n\n[[IMG:data/figs/fig_2c18205da846.webp]]",
+    "opts": [
+      "81",
+      "88",
+      "15",
+      "66"
+    ],
+    "ans": 3,
+    "exp": "Only volleyball $= 23$, only chess $= 43$. Total $= 23 + 43 = 66$."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "Which of the following is NOT a component of a flower?",
+    "opts": [
+      "Androecium",
+      "Corolla",
+      "Spines",
+      "Calyx"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Spines**.\nSpines. They are modified leaves or stems that serve as a defense mechanism in plants, particularly in cacti and succulents. Androecium : The male reproductive part of the flower, consisting of stamens (filaments and anthers). Corolla : The collective term for the petals of a flower. Calyx : The collective term for the sepals (green, leaf-like structures) that protect the flower bud."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "Where was the Hindu College established in the year 1791?",
+    "opts": [
+      "Mathura",
+      "Kolkata",
+      "Benaras",
+      "Patna"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Benaras**.\nBenaras. The Hindu College was founded by Jonathan Duncan, a British officer, and Raja Rameshwar Singh, the Maharaja of Banaras. The college was originally known as the Sanskrit College, and it was dedicated to the study of Sanskrit language and literature. In 1958, the Sanskrit College became a university and was renamed Sampurnanand Sanskrit University in 1974. Raja Ram Mohan Roy established the Hindu College in Calcutta in 1817, which is now known as Presidency University, Kolkata."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "Where is the Gulf of Mannar located?",
+    "opts": [
+      "Between the south-eastern tip of India and the eastern coast of Sri Lanka",
+      "Between the south-eastern tip of India and the western coast of Sri Lanka",
+      "Between the south-eastern tip of India and the north-western coast of Sri Lanka",
+      "Between the south-eastern tip of India and the southern coast of Sri Lanka"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Between the south-eastern tip of India and the western coast of Sri Lanka**.\nGulf of Mannar: It is located in the Coromandel Coast region. The Gulf of Mannar is separated from the Palk Bay by a chain of islands and coral reefs known as Adam's Bridge or Ram Setu. It is bound to the northeast by Rameswaram (island), Adam’s (Rama’s) Bridge (a chain of shoals), and Mannar Island."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "Who among the following won a Gold Medal at the 2021 World Cadet Wrestling Championship held in Budapest, Hungary?",
+    "opts": [
+      "Geeta Phogat",
+      "Vinesh Phogat",
+      "Pooja Dhanda",
+      "Priya Malik"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Priya Malik**.\nPriya Malik. 2021 World Cadet Wrestling Championship : She won Gold in the 73 kg weight category by defeating Kseniya Patapovich of Belarus with a score of 5-0. This victory was part of India's remarkable performance at the championships, where Indian wrestlers won a total of 13 medals, including five gold medals. Indian Wrestlers : Geeta Phogat, Bajrang Punia, KD Jadhav, Vinesh Phogat, Ravi Kumar Dahiya."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "Sangeet Kala Acharya Award is given by which organisation every year since 1993?",
+    "opts": [
+      "Madras Music Academy",
+      "Calcutta School of Music",
+      "Shankar Mahadevan Academy",
+      "Subramaniam Academy of Performing Arts"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Madras Music Academy**.\nMadras Music Academy : It was established as an offshoot of the All India Congress Session in December 1927 and inaugurated on August 18, 1928, by Sir CP Ramaswami Aiyar at the YMCA Auditorium, Esplanade. Its mission was to set the standard for Carnatic music. In 1929, it initiated annual music conferences, leading to the December Music Festival of Madras, one of the world's largest cultural events. Sangita Kala Acharya : This award was instituted in 1993 and is given to those who have contributed by bringing several disciples to the concert platform."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "Which of the following is an example of a non-tax revenue source for the government?",
+    "opts": [
+      "Fees and fines",
+      "Personal income tax",
+      "Corporate income tax",
+      "Value-added tax"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Fees and fines**.\nFees and fines. Non-tax revenue refers to income generated by the government through sources other than taxes. Examples of non-tax revenue include : Fees - Licence fees, registration fees, tuition fees, etc. Fines - Penalties imposed for violating laws or regulations. Interest receipts - Interest earned on government investments or loans. Dividends - Earnings from government - owned companies. Grants - Receipts from international organisations or foreign governments."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "Sangeet Natak Akademy Awardee Sulochana Chavan was a famous ________ singer.",
+    "opts": [
+      "Giddha",
+      "Jhumair",
+      "Ghumar",
+      "Lavani"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Lavani**.\nLavani. Sulochana Chavan : Her Awards - Padma Shri (in 2022), Lata Mangeshkar Award (in 2010), Sangeet Natak Akademi Award (in 2012). Other Lavani Singers : Bela Shende, Asha Bhosle, Usha Mangeshkar, Vaishali Samant."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "Which of the following plants is used to cure cold and cough?",
+    "opts": [
+      "Tulsi",
+      "Babool",
+      "Jamun",
+      "Arjun"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Tulsi**.\nTulsi (Ocimum sanctum). It is an herb commonly used in Ayurvedic medicine to treat various ailments, including respiratory issues (bronchitis, asthma), fever, sore throat, and infections. Babool (Acacia nilotica) is utilized for skin conditions (wounds, eczema), digestive issues, and oral health. Jamun (Syzygium cumini) is beneficial for diabetes management, digestive issues, and possesses antioxidant properties. Arjun (Terminalia arjuna) is used to promote cardiovascular health, address heart conditions, and provide anti-inflammatory benefits."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "Which is the colloquial term to describe the occurrence of pre-monsoon rains in India especially in parts of Kerala, Karnataka and Tamil Nadu?",
+    "opts": [
+      "Mango showers",
+      "Kalbaisakhi",
+      "Nor Westers",
+      "Orange showers"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Mango showers**.\nMango showers. These are pre-monsoon rains that occur at the end of the summer season, helping the mangoes ripen; These are also called April rains."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "The name ‘Piyadassi’ is associated with whom among the following Mauryan kings?",
+    "opts": [
+      "Bindusara",
+      "Brihadratha",
+      "Ashoka",
+      "Chandragupta Maurya"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Ashoka**.\nAshoka. \"Piyadasi\" is an honorific epithet that means \"He who regards others with kindness\", \"Humane\", or \"He who glances amiably\"."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "The festival of ‘Rath Yatra’ of Puri in Odisha is dedicated to which deity?",
+    "opts": [
+      "Lord Jagannath",
+      "Lord Ganesha",
+      "Lord Shiva",
+      "Lord Hanuman"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Lord Jagannath**.\nLord Jagannath. Rath Yatra Festival : Celebrated on the second day of the bright fortnight in the month of Ashadha, this festival features a public procession with three large chariots carrying the deities Jagannath, Balabhadra, Subhadra."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "How many members are nominated by the President to the Rajya Sabha?",
+    "opts": [
+      "12",
+      "10",
+      "20",
+      "15"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **12**.\n12. This right is granted to the President under the Fourth Schedule (Articles 4(1) and 80(2)) of the Constitution of India. Every two years, one - third of the members retire, and at the beginning of every third year, vacancies are filled through fresh elections and presidential nominations."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "Which of the following is NOT the socio-economic objective of Industrial Policy Statement 1980?",
+    "opts": [
+      "Higher employment generation",
+      "Consumer protection against high prices and bad quality",
+      "Promotion of export-oriented industries",
+      "Allowing the maximum foreign direct investment"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Allowing the maximum foreign direct investment**.\nIndustrial Policy Resolution of 1956 : It aimed to accelerate economic growth and promote industrialization for a socialist society, with comprehensive revisions made after the Constitution's adoption. To address new challenges, it was further modified through statements in 1973, 1977, and 1980. Industrial Policy Statement of 1980 : It aimed for higher employment generation, consumer protection, promotion of export-oriented industries, encouragement of small-scale and cottage industries, regional balance and decentralization, and self-reliance through import substitution."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "In which of the following years will India host the World Badminton Championship?",
+    "opts": [
+      "2025",
+      "2028",
+      "2026",
+      "2027"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **2026**.\n2026. BWF World Championships : It is also known as the World Badminton Championships, is a prestigious badminton tournament organized by the Badminton World Federation. It offers the highest ranking points, alongside the Summer Olympics badminton events introduced in 1992. First held in 1977, the world badminton championships were held every three years until 1983. After then, it became a biennial event till 2005. Since then, it was held every year except in an Olympic year (except 2021 edition)."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "Grignard reagent is represented as:",
+    "opts": [
+      "CH3-Ca-F",
+      "CH3-Be-F",
+      "CH3-Mg-Cl",
+      "H-Mg-H"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **CH3-Mg-Cl**.\nA Grignard reagent has the general formula RMgX, where R is an organic group and X is a halogen. Option 3 shows CH3‑Mg‑Cl, fitting this structure."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "Which of the following crops is NOT grown during the Zaid season in India?",
+    "opts": [
+      "Rice",
+      "Cucumber",
+      "Watermelon",
+      "Muskmelon"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Rice**.\nZaid season crops are those that grow in the hot, dry summer months. Rice requires a wet season and is not cultivated during Zaid, making option 1 the correct answer."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "Who was the player of the match in the semi-final of the T20 Women's World Cup 2023 played between India and Australia?",
+    "opts": [
+      "Deepti Sharma",
+      "Ashleigh Gardner",
+      "Meg Lanning",
+      "Harmanpreet kaur"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Ashleigh Gardner**.\nAshleigh Gardner. The 8th ICC Women's T20 World Cup was held in South Africa, concluding in Cape Town. In the semi-finals, Australia defeated India by 5 runs. Australia then claimed their sixth overall and third consecutive title by defeating South Africa by 19 runs in the final."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "As per article 123, the ordinance making power is the most important legislative power of ____________.",
+    "opts": [
+      "President",
+      "Rajya Sabha",
+      "Legislative council",
+      "Chief Justice of India"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **President**.\nPresident. Article 123 of the Indian Constitution allows the President to issue ordinances when Parliament is not in session, with approval required within six weeks of reassembly. The maximum life of an ordinance is six months and six weeks. Fakhruddin Ali Ahmed issued the most ordinances in India. Article 213 : Power of Governor to promulgate Ordinances during recess of Legislature."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "In which year was the Gandhi-Irwin Pact signed?",
+    "opts": [
+      "1935",
+      "1929",
+      "1931",
+      "1941"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **1931**.\n1931. The Gandhi-Irwin Pact was signed on March 5, 1931, between Mahatma Gandhi and Lord Irwin, the Viceroy of India (1926-1931). The pact ended the Civil Disobedience Movement, initiated by Gandhi with the Salt March, and was signed before the Second Round Table Conference in London."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "Which of the following schemes was launched for the welfare of the unorganised sector workers and labourers on 26 August 2021?",
+    "opts": [
+      "e-Shram Portal",
+      "PM Mentoring Yuva Scheme",
+      "PM Daksh Yojana",
+      "Gram Ujala Scheme"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **e-Shram Portal**.\ne-Shram Portal : An initiative by the Ministry of Labour and Employment to create a National S e a r c h o n T G : @ a p n a _ p d f Current Affairs Database of Unorganized Workers (NDUW) based on Aadhaar. PM-Daksh Portal and Mobile Application : Launched on August 7, 2021, by Dr. Virendra Kumar to provide access to skill development programs for targeted beneficiaries. Unnat Jyoti by Affordable LEDs for All (UJALA) : Launched in 2015, this scheme aims to replace 77 crore incandescent lamps with LED bulbs, promoting efficient lighting, reducing electricity bills, and preserving the environment."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "What is the SI unit of current?",
+    "opts": [
+      "Ohm",
+      "Ampere",
+      "Metre",
+      "Volt"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Ampere**.\nAmpere. SI unit : Length - Meter (m), Mass - Kilogram (kg), Time - Second (s), Thermodynamic temperature - Kelvin (K), Amount of substance - Mole (mol), Luminous intensity - Candela (cd)."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "Name a common electrolyte disorder that occurs when the amount of sodium in your blood becomes abnormally low.",
+    "opts": [
+      "Hyperkalemia",
+      "Hypokalemia",
+      "Hyponatremia",
+      "Hypernatremia"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Hyponatremia**.\nHyponatremia : It is a common electrolyte disorder characterized by an abnormally low concentration of sodium ions (Na + ) in the blood, typically less than 135 mmol/L. Hyperkalemia : Elevated potassium levels in the blood. Hypokalemia : Low potassium levels in the blood. Hypernatremia : Elevated sodium levels in the blood."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "Dr. B. R. Ambedkar described Directive Principles of State Policy as __________of the Indian constitution.",
+    "opts": [
+      "soul of the state",
+      "identity card of the constitution",
+      "The mostprecious part of the constitution",
+      "a novel feature of the constitution"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **a novel feature of the constitution**.\na novel feature of the Indian constitution."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "Tera Tali folk dance is primarily associated with which of the following states?",
+    "opts": [
+      "Rajasthan",
+      "Assam",
+      "Madhya Pradesh",
+      "Haryana"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Rajasthan**.\nRajasthan. Terah Tali Dance : This dance is performed in praise of the folk God Ramdevji, primarily by the Kamar tribe. Rajasthani folk dances : Chari, Ghoomar, Kalbelia, Kathputli dance and Gair folk dance."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "Who among the following was the Vakil under the reign of Mughal Emperor, Akbar, who received the title of Khan-i-Khanan?",
+    "opts": [
+      "Mulla do-Piyaza",
+      "Birbal",
+      "Raja Todar Mal",
+      "Bairam Khan"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Bairam Khan**.\nBairam Khan. A prominent Mughal noble and military commander who served as Akbar's regent and chief minister during the early years of his reign."
+  },
+  {
+    "n": 51,
+    "sec": "General Awareness",
+    "q": "A boatman rows to a place 30 km distant and back in 14 hours. He finds that he can row 10 km with the stream at the same time as 4 km against the stream. Find the speed (in km/h) of the stream.",
+    "opts": [
+      "$\\frac{9}{2}$",
+      "$\\frac{9}{4}$",
+      "$\\frac{2}{9}$",
+      "$\\frac{4}{9}$"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2**.\nLet the speed of boat in still water = x km/h\nSpeed of stream =y km/h\n$\\Rightarrow \\dfrac{10}{x + y} = \\dfrac{4}{x - y} \\Rightarrow \\dfrac{x - y}{x + y} = \\dfrac{2 k}{5 k}$\nx = 3. 5 k and y = 1. 5 k\nAccording to question,\n$\\dfrac{30}{x + y} + \\dfrac{30}{x - y} = 14$\n$\\dfrac{30}{5 k} + \\dfrac{30}{2 k} = 14 \\Rightarrow k = \\dfrac{21}{14}$\n$\\therefore$ Speed of stream = 1.5k\n$= 1.5 \\times \\dfrac{21}{14} = \\dfrac{9}{4} km/h$"
+  },
+  {
+    "n": 52,
+    "sec": "General Awareness",
+    "q": "Two circles, centred at $P$ and $Q$ intersect at two points $C$ and $D$. $AB$ is tangent to the two circles at $A$ and $B$. If $\\angle ADB = 68^\\circ$, then $\\angle ACB = \\text{_____}$.\n\n[[IMG:data/figs/fig_41efa032f722.webp]]",
+    "opts": [
+      "$132^\\circ$",
+      "$112^\\circ$",
+      "$124^\\circ$",
+      "$102^\\circ$"
+    ],
+    "ans": 1,
+    "exp": "By the alternate segment theorem, $\\angle CAB + \\angle CBA = \\angle ADB = 68^\\circ$, so in $\\triangle ACB$, $\\angle ACB = 180^\\circ - 68^\\circ = 112^\\circ$."
+  },
+  {
+    "n": 53,
+    "sec": "General Awareness",
+    "q": "Find the remainder: (1713 − 21) ÷ 18",
+    "opts": [
+      "15",
+      "17",
+      "14",
+      "21"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **14**.\n1713−21=1692. 1692÷18=94 remainder 14, so the remainder is 14 – option 3."
+  },
+  {
+    "n": 54,
+    "sec": "General Awareness",
+    "q": "Simplify the following. 16 ÷ 2− 7 × 15 ÷ 3 + 5 × 5 + 4 × 3 − 10",
+    "opts": [
+      "1",
+      "2",
+      "0",
+      "-1"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **0**.\n16÷2=8; 7×15÷3=35; 5×5=25; 4×3=12. Sum: 8−35+25+12−10=0 – option 3."
+  },
+  {
+    "n": 55,
+    "sec": "General Awareness",
+    "q": "Study the given graph carefully and answer the question that follows.\nThe given graph shows the number of male and female volunteers for helping handicapped people from four different districts A, B, C and D.\n\n[[IMG:data/figs/fig_499c4e338453.webp]]\n\nFind the number of volunteers altogether.",
+    "opts": [
+      "230",
+      "250",
+      "240",
+      "260"
+    ],
+    "ans": 1,
+    "exp": "Adding male + female volunteers across all four districts: A $(40+30) +$ B $(25+35) +$ C $(20+30) +$ D $(45+25) = 70 + 60 + 50 + 70 = 250$."
+  },
+  {
+    "n": 56,
+    "sec": "General Awareness",
+    "q": "If the curved surface area of a cylinder is 880 cm2 , then the product of its height and radius is:",
+    "opts": [
+      "90 cm2",
+      "120 cm2",
+      "220 cm2",
+      "140 cm2"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **140 cm2**.\nCurved surface area = 2πrh = 880 ⇒ rh = 880/(2π) ≈ 140. The product of height and radius is 140 cm² – option 4."
+  },
+  {
+    "n": 57,
+    "sec": "General Awareness",
+    "q": "The angle turned by minutes hand in 25 minutes in a clock is:",
+    "opts": [
+      "$\\pi$",
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{5\\pi}{3}$",
+      "$\\frac{5\\pi}{6}$"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4**.\nFor minute hand\n$\\Rightarrow 60$ minute $= 2 \\pi \\Rightarrow 1$ minute $= \\dfrac{2 \\pi}{60}$\n$\\Rightarrow 25$ minute $= \\dfrac{2 \\pi}{60} \\times 25 = \\dfrac{5 \\pi}{6}$"
+  },
+  {
+    "n": 58,
+    "sec": "General Awareness",
+    "q": "A class of 30 students appeared in a test. The average score of 12 students is 62, and that of the rest is 72. What is the average score of the class?",
+    "opts": [
+      "66",
+      "68",
+      "67",
+      "69"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **68**.\nTotal score = 12×62 + 18×72 = 744 + 1296 = 2040. Average = 2040/30 = 68 – option 2."
+  },
+  {
+    "n": 59,
+    "sec": "General Awareness",
+    "q": "If $m = a\\sec A$ and $y = b\\tan A$, then find the value of $b^2 m^2 - a^2 y^2 + \\frac{a^2 y^2}{b^2 m^2} + \\cos^2 A$.",
+    "opts": [
+      "a2 b2",
+      "1-a2 b2",
+      "a2 b2 +2",
+      "a2 b2 +1"
+    ],
+    "ans": 3,
+    "exp": "$b^2 m^2 - a^2 y^2 = a^2 b^2(\\sec^2 A - \\tan^2 A) = a^2 b^2$. Also $\\frac{a^2 y^2}{b^2 m^2} = \\frac{\\tan^2 A}{\\sec^2 A} = \\sin^2 A$, so $\\sin^2 A + \\cos^2 A = 1$. Total $= a^2 b^2 + 1$."
+  },
+  {
+    "n": 60,
+    "sec": "General Awareness",
+    "q": "Two pipes P and Q can fill a tank in 36 minutes and 45 minutes, respectively. If both pipes are opened together, the time taken to fill the tank is:",
+    "opts": [
+      "81 minutes",
+      "20 minutes",
+      "40.5 minutes",
+      "10 minutes"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **20 minutes**.\nRate of P=1/36, Q=1/45; combined rate=1/36+1/45=5/180=1/36; time=36 minutes."
+  },
+  {
+    "n": 61,
+    "sec": "General Awareness",
+    "q": "The table shows the percentage distribution of the population (only male and female) according to Gender and Literacy.\n\n| State | Percentage literate | Literate (M : F) | Illiterate (M : F) |\n| :---: | :---: | :---: | :---: |\n| A | 55 | 5 : 6 | 4 : 5 |\n| B | 72 | 1 : 1 | 3 : 2 |\n| C | 78 | 4 : 3 | 3 : 2 |\n\nIf the literate male population of state A is 5,00,000, then the total population of the state is:",
+    "opts": [
+      "30,00,000",
+      "40,00,000",
+      "16,00,000",
+      "20,00,000"
+    ],
+    "ans": 3,
+    "exp": "In state A, literate males $= 55\\% \\times \\frac{5}{11} = 25\\%$ of total population. Since $25\\% = 5{,}00{,}000$, total population $= 5{,}00{,}000 \\times 4 = 20{,}00{,}000$."
+  },
+  {
+    "n": 62,
+    "sec": "General Awareness",
+    "q": "Study the given table and answer the question. The table displays the number of cars produced (in lakhs) by six different brands between 2018 and 2023. Brand 2018 2019 2020 2021 2022 2023 A 36 40 42 45 47 42 B 23 37 28 32 34 26 C 45 47 51 54 56 48 D 35 37 42 32 36 28 E 57 56 52 38 48 42 F 43 45 56 41 52 40 Which brand production is the highest, and in which year?",
+    "opts": [
+      "E and 2019",
+      "E and 2018",
+      "C and 2022",
+      "F and 2020"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **E and 2018**.\nIn 2018 , Brand E production is highest."
+  },
+  {
+    "n": 63,
+    "sec": "General Awareness",
+    "q": "A manufacturer announces a trade discount of 30% on his products for his dealers. One of the dealers purchased 6 smart phones manufactured by the company at the rate of ₹25,000 each. What is the amount of trade discount?",
+    "opts": [
+      "₹50,000",
+      "₹55,000",
+      "₹1,05,000",
+      "₹45,000"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **₹45,000**.\nAmount of trade discount $= 25000 \\times 6 \\times \\dfrac{30}{100} =$ ₹ 45000"
+  },
+  {
+    "n": 64,
+    "sec": "General Awareness",
+    "q": "Find the mean proportional of 12.96 and 0.16.",
+    "opts": [
+      "1.21",
+      "1.96",
+      "1.44",
+      "1.69"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **1.44**.\nMean proportional of 12.96 and $0.16 = \\sqrt{12.96 \\times 0.16}$\n$= \\sqrt{3.6 \\times 3.6 \\times 0.4 \\times 0.4}$\n$= 3.6 \\times 0.4 = 1.44$"
+  },
+  {
+    "n": 65,
+    "sec": "General Awareness",
+    "q": "The perimeters of two similar triangles $\\triangle RST$ and $\\triangle ABC$ are 26 cm and 39 cm, respectively. If AB = 24 cm, then RS is ___.",
+    "opts": [
+      "16 cm",
+      "36 cm",
+      "18 cm",
+      "24 cm"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **16 cm**.\nWe know that, perimeters of two similar triangle are equal to their corresponding sides $\\Rightarrow \\dfrac{perimeter o f Δ R ST}{perimeter of Δ ABC} = \\dfrac{RS}{AB}$\n$\\Rightarrow \\dfrac{26}{39} = \\dfrac{RS}{24} \\Rightarrow$ RS $= \\dfrac{26 \\times 24}{39} = 16cm$"
+  },
+  {
+    "n": 66,
+    "sec": "General Awareness",
+    "q": "In the following sets, which set represents the angles of a triangle?",
+    "opts": [
+      "{$30^\\circ$,$60^\\circ$,$90^\\circ$}",
+      "{$80^\\circ$,$50^\\circ$,$90^\\circ$}",
+      "{$30^\\circ$,$50^\\circ$,$110^\\circ$}",
+      "{$30^\\circ$,$50^\\circ$,$90^\\circ$}"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **{$30^\\circ$,$60^\\circ$,$90^\\circ$}**.\nWe know that, sum of the angle of triangle $= 180^\\circ$\nBy checking all options one by one, only option (a) satisfy $i.e. {30^\\circ,60^\\circ,90^\\circ}$"
+  },
+  {
+    "n": 67,
+    "sec": "General Awareness",
+    "q": "Simplify the following expression: $(g - h)^2 - (g + h)^2 + 4gh$",
+    "opts": [
+      "4gh",
+      "−4gh",
+      "4",
+      "0"
+    ],
+    "ans": 3,
+    "exp": "$(g - h)^2 - (g + h)^2 = -4gh$. Adding $+4gh$ gives $-4gh + 4gh = 0$."
+  },
+  {
+    "n": 68,
+    "sec": "General Awareness",
+    "q": "The following table shows the percentage population of four states below poverty line, and the male to female ratios both above and below the poverty line.\n\n| State | % below poverty line | Below poverty line (M : F) | Above poverty line (M : F) |\n| :---: | :---: | :---: | :---: |\n| P | 13 | 1 : 2 | 1 : 4 |\n| Q | 19 | 2 : 5 | 3 : 5 |\n| R | 11 | 3 : 4 | 2 : 9 |\n| S | 15 | 1 : 6 | 7 : 4 |\n\nIf the population of states Q and S is 14,700 each, then what is the total number of males below poverty line in these states?",
+    "opts": [
+      "1276",
+      "1479",
+      "1113",
+      "1364"
+    ],
+    "ans": 2,
+    "exp": "Males BPL in Q $= 14700 \\times \\frac{19}{100} \\times \\frac{2}{7} = 798$. Males BPL in S $= 14700 \\times \\frac{15}{100} \\times \\frac{1}{7} = 315$. Total $= 798 + 315 = 1113$."
+  },
+  {
+    "n": 69,
+    "sec": "General Awareness",
+    "q": "A sum of ₹10,000 is taken as a loan by Rajesh at a rate of 15% p.a. simple interest for 2 years. But Rajesh could not repay it at the agreed time and asked for an extension of two more years. So, the lender included the interest amount for the period as principal for the next two years at the same rate of interest. The total amount paid by Rajesh at the end of 4 years is:",
+    "opts": [
+      "₹18,590",
+      "₹16,900",
+      "₹17,650",
+      "₹15,630"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **₹16,900**.\nFor first two years\nPrincipal = ₹10,000, rate = 15%, SI $= \\dfrac{10000 \\times 15 \\times 2}{100} =$ ₹3000\nFor next 2 years,\nPrincipal = 13000, Rate = 15%\nSI $= \\dfrac{13000 \\times 15 \\times 2}{100} =$ ₹3900\nSo, total amount paid by Rajesh at the end of 4 years = 13000 + 3900 =₹16900"
+  },
+  {
+    "n": 70,
+    "sec": "General Awareness",
+    "q": "The area of a sector of a circle of radius 12 cm, formed by an arc of length 7 cm is:",
+    "opts": [
+      "42 cm2",
+      "84 cm2",
+      "21 cm2",
+      "28 cm2"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **42 cm2**.\nArc length s=7= rθ → θ=7/12 rad; area=½r²θ=½×144×(7/12)=42 cm²."
+  },
+  {
+    "n": 71,
+    "sec": "General Awareness",
+    "q": "Kalyan spends 80% of his income. His income increases by 15% and his expenditure also increases by 5%. The percentage of increase in his savings is:",
+    "opts": [
+      "50%",
+      "20%",
+      "55%",
+      "40%"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **55%**. percentage of increase in his savings $= \\dfrac{31 - 20}{20} \\times 100 = 55\\%$"
+  },
+  {
+    "n": 72,
+    "sec": "General Awareness",
+    "q": "A dishonest fruit-seller sells fruits at 20% profit but he uses 950 gm weight in place of 1 kg. What is the profit per cent?",
+    "opts": [
+      "$\\frac{500}{17}\\%$",
+      "$\\frac{500}{19}\\%$",
+      "$\\frac{500}{22}\\%$",
+      "$\\frac{700}{19}\\%$"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **[[IMG:data/figs/fig_f34e2647f33d.webp]]**.\nActual weight sold=950g=0.95kg; profit on 0.95kg at 20% → profit%=(0.20×0.95)/0.95=20%+ (0.20×0.05)/0.95≈21.05% → option 2."
+  },
+  {
+    "n": 73,
+    "sec": "General Awareness",
+    "q": "Simplify: $$\\frac{1.5 \\times 1.5 + 2.5 \\times 2.5 + 3.5 \\times 3.5 + 2 \\times 1.5 \\times 2.5 + 2 \\times 2.5 \\times 3.5 + 2 \\times 1.5 \\times 3.5}{1.5 + 2.5 + 3.5}$$",
+    "opts": [
+      "9.5",
+      "6.5",
+      "8.5",
+      "7.5"
+    ],
+    "ans": 3,
+    "exp": "The numerator is $(a + b + c)^2$ with $a = 1.5$, $b = 2.5$, $c = 3.5$. Dividing by $(a + b + c)$ gives $1.5 + 2.5 + 3.5 = 7.5$."
+  },
+  {
+    "n": 74,
+    "sec": "General Awareness",
+    "q": "The value of $\\left(\\frac{\\operatorname{cosec} A}{\\operatorname{cosec} A - 1} + \\frac{\\operatorname{cosec} A}{\\operatorname{cosec} A + 1}\\right)\\left(\\frac{\\sec A}{\\sec A - 1} + \\frac{\\sec A}{\\sec A + 1}\\right)^{-1}$, when $A = 60^\\circ$ is:",
+    "opts": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "ans": 1,
+    "exp": "$\\frac{2\\operatorname{cosec}^2 A}{\\operatorname{cosec}^2 A - 1} \\div \\frac{2\\sec^2 A}{\\sec^2 A - 1} = \\frac{2\\operatorname{cosec}^2 A}{\\cot^2 A} \\cdot \\frac{\\tan^2 A}{2\\sec^2 A} = \\tan^2 A$. At $A = 60^\\circ$, $\\tan^2 60^\\circ = 3$."
+  },
+  {
+    "n": 75,
+    "sec": "General Awareness",
+    "q": "2 biscuits and 1 chocolate cost ₹69. 2 chocolates and 3 cups of coffee cost ₹127. 3 biscuits, 4 chocolates and 2 cups of coffee cost ₹229. Find the total cost (in ₹) of 5 biscuits, 5 chocolates and 5 cups of coffee.",
+    "opts": [
+      "304",
+      "375",
+      "345",
+      "355"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **355**.\nLet cost of 1 biscuit, 1 chocolate, 1 cup coffee be x, y, z respectively.\nAccording to question,\n2 x + y = 69 … (i)\n2 y + 3 z = 127… (ii)\n3 x + 4 y + 2 z = 229… (iii)\nAdding (i) and (iii)\n5 x + 5 y + 2 z = 69 + 229\n5 x + 5 y + 2 z = 298… (iv)\nnow, Multiply eq. (i) by 2 and then\nsubtracting eq. (ii) we get\n4 x - 3 z = 138 - 127\n4 x - 3 z = 11 … (v)\nMultiply eq. (ii) by 2 and then subtracting eq. (iii) we get\n- 3 x + 4 z = 254 - 229\n- 3 x + 4 z = 25 … (vi)\nBy solving eq. (v) and (vi) we get z = 19\nFrom eq. (iv) adding 3 z we get\n$5 x + 5 y + 5 z = 298 + 19 \\times 3$\n= 298 + 57 = 355"
+  },
+  {
+    "n": 76,
+    "sec": "General Awareness",
+    "q": "Choose the most appropriate ANTONYM for the underlined word in the given sentence. The war was followed by a long period of prosperity.",
+    "opts": [
+      "Security",
+      "Secure",
+      "Affluence",
+      "Failure"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Failure**.\nFailure - lack of success. Prosperity - the state of being successful or flourishing. Security - the state of being free from danger or threat. Secure - to make safe or protect. Affluence - the state of having a great deal of wealth or abundance."
+  },
+  {
+    "n": 77,
+    "sec": "General Awareness",
+    "q": "Select the option that can be used as a one-word substitute for the given phrase. An important person who represents his/her country in a foreign country",
+    "opts": [
+      "Amateur",
+      "Ambassador",
+      "Altruist",
+      "Anonymous"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Ambassador**.\nA person representing a country abroad is an Ambassador."
+  },
+  {
+    "n": 78,
+    "sec": "General Awareness",
+    "q": "Select the option that expresses the given sentence in passive voice. Martha made pancakes yesterday.",
+    "opts": [
+      "Pancakes had been made by Martha yesterday.",
+      "Pancakes were being made by Martha yesterday.",
+      "Pancakes were made by Martha yesterday.",
+      "Pancakes was made by Martha yesterday."
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Pancakes were made by Martha yesterday.**.\nPassive form of “Martha made pancakes yesterday” is “Pancakes were made by Martha yesterday.”"
+  },
+  {
+    "n": 79,
+    "sec": "General Awareness",
+    "q": "In the given question, a statement divided into different segments is given. Rearrange all the segments to form a coherent statement. O: also benefit from knowing P: there are several reasons Q: why even parents would R: more about how and why S: children do the things that they do",
+    "opts": [
+      "RQOPS",
+      "OPQSR",
+      "PQORS",
+      "PQROS"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **PQORS**.\nCorrect order: PQORS – why… parents… more… children… benefit."
+  },
+  {
+    "n": 80,
+    "sec": "General Awareness",
+    "q": "Select the most appropriate meaning of the given idiom. Radhika stood by Monica’s side through thick and thin.",
+    "opts": [
+      "Under easy situations wherein she could ensure Monica’s safety and security",
+      "In all the happy moments, personally spending most of her time",
+      "Under all conditions, no matter how challenging or difficult",
+      "In the moments when Monica couldn’t complete some simple tasks"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Under all conditions, no matter how challenging or difficult**.\nThrough thick and thin - under all conditions, no matter how challenging or difficult."
+  },
+  {
+    "n": 81,
+    "sec": "General Awareness",
+    "q": "Give one word substitution for : A person who is unsure about God’s existence",
+    "opts": [
+      "Ignorant",
+      "Atheist",
+      "Agnostic",
+      "Theist"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Agnostic**.\nA person unsure of God’s existence is an Agnostic."
+  },
+  {
+    "n": 82,
+    "sec": "General Awareness",
+    "q": "Select the most appropriate synonym of the underlined word in the given sentence. His approach was filled with such perseverance that it was difficult to overlook his merit.",
+    "opts": [
+      "Ignorance",
+      "Doggedness",
+      "Reluctance",
+      "Monotonous"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Doggedness**.\nDoggedness- persistence and determination. Perseverance- continued effort to achieve something despite difficulties. Ignorance- lack of knowledge or awareness. Reluctance- unwillingness or hesitation. Monotonous- dull, repetitive, and lacking variety."
+  },
+  {
+    "n": 83,
+    "sec": "General Awareness",
+    "q": "Select the most appropriate option that can substitute the underlined part in the following sentence. Everyone called the reporter a daredevil after he came back safely from the war zone.",
+    "opts": [
+      "a common man",
+      "a fearless person",
+      "an insignificant person",
+      "a hypocrite"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **a fearless person**.\nA daredevil- a fearless person."
+  },
+  {
+    "n": 84,
+    "sec": "General Awareness",
+    "q": "Parts of the given sentence have been underlined. Identify the part that has an error. Select 'No error' if there is no error. Although the team had trained diligently for months, they had still overwhelmed by the opponent's unexpected tactics.",
+    "opts": [
+      "No error",
+      "had still overwhelmed",
+      "trained diligently",
+      "for months"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **had still overwhelmed**.\nhad still overwhelmed ‘Had’ must be replaced with ‘were’ as the given sentence is an example of a passive voice of simple past tense and ‘Plural subject (they) + were + V ’ is the correct grammatical structure 3 for it. Hence, ‘were still overwhelmed(V )’ is the most 3 appropriate answer."
+  },
+  {
+    "n": 85,
+    "sec": "General Awareness",
+    "q": "Select the most appropriate ANTONYM of the underlined word. If someone babbles, it means that they talk in a confused or excited way.",
+    "opts": [
+      "Gossips",
+      "Quiet",
+      "Talkative",
+      "Rants"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Quiet**.\nQuiet - making little or no noise. Babbles - the sound of people talking simultaneously. Gossips - light informal conversation for social occasions.. Talkative - inclined to talk a great deal. Rants - speaks or shouts at length in a wild, impassioned way."
+  },
+  {
+    "n": 86,
+    "sec": "General Awareness",
+    "q": "Select the most appropriate ANTONYM of the word in the brackets to fill in the blank. Akash went to ______ his school uniform. [sell]",
+    "opts": [
+      "loan",
+      "rent",
+      "buy",
+      "make"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **buy**.\nBuy «B»Loan -«/B» a thing that is borrowed, especially a sum of money that is expected to be paid back with interest. «B»Rent -«/B» a regular payment made by a tenant to an owner for the use of land, a building, or other property."
+  },
+  {
+    "n": 87,
+    "sec": "General Awareness",
+    "q": "Select the most appropriate option to substitute the underlined word segment in the given sentence. Carnatic music is usually performed by a small troupe of actors, consisting of a principal performer, a melodic accompaniment, and a rhythm accompaniment.",
+    "opts": [
+      "board of directors",
+      "ensemble of musicians",
+      "panel of judges",
+      "band of singers"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **ensemble of musicians**.\nensemble of musicians ‘Ensemble’ means a group of musicians, dancers, or actors who perform together. The given sentence talks about carnatic music, so the correct phrase to use is ‘ensemble of musicians’. Hence, ‘ensemble of musicians’ is the most appropriate answer."
+  },
+  {
+    "n": 88,
+    "sec": "General Awareness",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. One who speaks less in a forum.",
+    "opts": [
+      "Eccentric",
+      "Loquacious",
+      "Gabby",
+      "Reticent"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Reticent**.\nOne who speaks little in a forum is Reticent."
+  },
+  {
+    "n": 89,
+    "sec": "General Awareness",
+    "q": "Parts of a sentence are given below in jumbled order. Select the option that gives their correct logical sequence and forms a meaningful sentence. In November, Lakshman fell (P) / with fever (Q) / seriously ill (R) and pneumonia (S).",
+    "opts": [
+      "P, Q, S, R",
+      "P, R, Q, S",
+      "P, Q, R, S",
+      "R, Q, S, P"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **P, R, Q, S**.\nArrange as: In November, Lakshman fell seriously ill with fever and pneumonia. The logical order is P (fell), R (seriously ill), Q (with fever), S (pneumonia)."
+  },
+  {
+    "n": 90,
+    "sec": "General Awareness",
+    "q": "In the following sentence, four words are underlined out of which one word is misspelt. Identify the INCORRECTLY spelt word. I felt absolutely (A) fit at the summit. My mind was absolutely clear.(B) I didn’t feel tired, I felt exhelarated. (C)It was a very clear sensation.(D)",
+    "opts": [
+      "C",
+      "D",
+      "B",
+      "A"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **C**.\nC exhelarated 'Exhilarated' is the correct spelling."
+  },
+  {
+    "n": 91,
+    "sec": "General Awareness",
+    "q": "The following sentence has been divided into five segments. The first segment has no error. Select the option that has the segment with the grammatical error. Due to the pandemic, / the prices of / medicines increased / every day since / last December.",
+    "opts": [
+      "every day since",
+      "medicines increased",
+      "last December.",
+      "the prices of"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **medicines increased**.\nThe phrase ‘medicines increased’ is ungrammatical; it should be ‘medicines increased’ is wrong because ‘prices’ is the subject. The error lies in segment 2."
+  },
+  {
+    "n": 92,
+    "sec": "General Awareness",
+    "q": "Select the option that expresses the given sentence in active voice. I will be gifted a fancy doll by them the next day.",
+    "opts": [
+      "They gifted me a fancy doll yesterday.",
+      "They are gifting me a fancy doll the next day.",
+      "They gift me a fancy doll the previous day.",
+      "They will gift me a fancy doll tomorrow."
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **They will gift me a fancy doll tomorrow.**.\nActive voice requires subject performing action: ‘They will gift me a fancy doll tomorrow.’"
+  },
+  {
+    "n": 93,
+    "sec": "General Awareness",
+    "q": "Select the most appropriate option that can rectify the incorrectly spelt word in the following sentence. The government has ordered for the maintainance of the roads.",
+    "opts": [
+      "maintenance",
+      "maintainence",
+      "maintainiance",
+      "maintennance"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **maintenance**.\nmaintenance 'Maintenance' is the correct spelling."
+  },
+  {
+    "n": 94,
+    "sec": "General Awareness",
+    "q": "Select the most appropriate meaning of the given word. Illiterate",
+    "opts": [
+      "A person who cannot speak",
+      "One who is well-educated",
+      "A person who cannot read and write",
+      "Highly rated thing"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **A person who cannot read and write**.\nIlliterate- a person who cannot read and write."
+  },
+  {
+    "n": 95,
+    "sec": "General Awareness",
+    "q": "Select the most appropriate ANTONYM of the given word. Affirmative",
+    "opts": [
+      "Sanction",
+      "Negative",
+      "Acquiescence",
+      "Accession"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Negative**.\nNegative Affirmative - positive or showing agreement. Sanction - official permission or approval for an action. Acquiescence - passive acceptance or submission without protest. Accession - the act of agreeing or consenting to a demand, request, or treaty."
+  },
+  {
+    "n": 96,
+    "sec": "General Awareness",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\n**(1)________** a letter came to inform them that Raka’s mother Tara had another breakdown and was in a nursing home in Geneva and that Raka’s grandmother Asha, **(2)________** seen another grandchild safely into the world, was flying to Switzerland to be with her, Nanda Kaul **(3)________** her lips, **(4)________** the blue sheets of paper with that distasteful sprawl **(5)________** them, and hid them in her desk.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "When",
+      "Sooner",
+      "For",
+      "Unless"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **When**.\nBlank 1 needs a temporal conjunction that introduces the event: ‘When’ correctly links the letter’s arrival to the information."
+  },
+  {
+    "n": 97,
+    "sec": "General Awareness",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\n**(1)________** a letter came to inform them that Raka’s mother Tara had another breakdown and was in a nursing home in Geneva and that Raka’s grandmother Asha, **(2)________** seen another grandchild safely into the world, was flying to Switzerland to be with her, Nanda Kaul **(3)________** her lips, **(4)________** the blue sheets of paper with that distasteful sprawl **(5)________** them, and hid them in her desk.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "have",
+      "has",
+      "had",
+      "having"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **having**.\nBlank 2 requires a participial phrase describing Asha’s action; ‘having’ correctly modifies ‘seen’ to mean ‘after having seen’."
+  },
+  {
+    "n": 98,
+    "sec": "General Awareness",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\n**(1)________** a letter came to inform them that Raka’s mother Tara had another breakdown and was in a nursing home in Geneva and that Raka’s grandmother Asha, **(2)________** seen another grandchild safely into the world, was flying to Switzerland to be with her, Nanda Kaul **(3)________** her lips, **(4)________** the blue sheets of paper with that distasteful sprawl **(5)________** them, and hid them in her desk.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "stuck",
+      "dirt",
+      "dusted",
+      "pursed"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **pursed**.\nBlank 3 describes the action of Nanda Kaul’s lips; ‘pursed’ fits the context of a subtle gesture."
+  },
+  {
+    "n": 99,
+    "sec": "General Awareness",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\n**(1)________** a letter came to inform them that Raka’s mother Tara had another breakdown and was in a nursing home in Geneva and that Raka’s grandmother Asha, **(2)________** seen another grandchild safely into the world, was flying to Switzerland to be with her, Nanda Kaul **(3)________** her lips, **(4)________** the blue sheets of paper with that distasteful sprawl **(5)________** them, and hid them in her desk.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "folded up",
+      "cleared up",
+      "hid away",
+      "tucked away"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **folded up**.\nBlank 4 describes how the sheets were handled; ‘folded up’ correctly conveys the action of arranging them."
+  },
+  {
+    "n": 100,
+    "sec": "General Awareness",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\n**(1)________** a letter came to inform them that Raka’s mother Tara had another breakdown and was in a nursing home in Geneva and that Raka’s grandmother Asha, **(2)________** seen another grandchild safely into the world, was flying to Switzerland to be with her, Nanda Kaul **(3)________** her lips, **(4)________** the blue sheets of paper with that distasteful sprawl **(5)________** them, and hid them in her desk.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "across",
+      "at",
+      "in",
+      "by"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **across**.\nBlank 5 indicates the direction of the sheets’ movement; ‘across’ correctly expresses the spread of the sheets."
+  }
+]

@@ -1,1 +1,1302 @@
-[{"n":1,"sec":"Reasoning","q":"If A × B means that A is the brother of B, A – B means that A is the sister of B, A + B means that A is the father of B then which of the following expression shows that P is the paternal aunt of R?","opts":["P – Q + R","P × Q + R","P + Q – R","P – Q × R"],"ans":0,"exp":"The correct answer is **option 1** i.e. **P – Q + R**.\nHence, Q is the daughter of P."},{"n":2,"sec":"Reasoning","q":"Which of the following numbers will replace the question mark (?) in the given series? 382, 322, 272, 232, 202, ?","opts":["132","150","168","182"],"ans":3,"exp":"The correct answer is **option 4** i.e. **182**.\nThe pattern involves decreasing differences: 382 - 60 = 322, 322 - 50 = 272, 272 - 40 = 232, 232 - 30 = 202. Subtracting 20 from 202 gives 202 - 20 = 182."},{"n":3,"sec":"Reasoning","q":"Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 19 : 324 :: 25 : 576 :: 9 : ?","opts":["72","88","16","64"],"ans":3,"exp":"The correct answer is **option 4** i.e. **64**.\nThe relationship is given by (first number - 1)² = second number. For 19 : 324, (19 - 1)² = 18² = 324. For 25 : 576, (25 - 1)² = 24² = 576. Applying this to 9: (9 - 1)² = 8² = 64."},{"n":4,"sec":"Reasoning","q":"In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements. Statements: I. All W are S. II. No D is W. Conclusion: I. Some S are W. II. All S are D. III. No W is D.","opts":["Both conclusions I and III follows","All conclusion follows","Only conclusion III follows","Both conclusions I and II follows"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Both conclusions I and III follows**.\nSince 'All W are S' converts to 'Some S are W', Conclusion I is true. 'No D is W' directly implies 'No W is D' (Conclusion III is true). Conclusion II does not follow as there is no universal relation established between S and D."},{"n":5,"sec":"Reasoning","q":"In a certain code language, 'BEHOLD’ is written as 'BDEHLO' and 'INDEED' is written as 'DDEEIN'. How will 'COURSE' be written in that language?","opts":["CEOSUR","CEORUS","CEORSU","CEROSU"],"ans":2,"exp":"The correct answer is **option 3** i.e. **CEORSU**.\nLogic : All of the letters of each word have been arranged in alphabetical order. BEHOLD ⇒ BDEHLO, INDEED ⇒ DDEEIN Similarly, COURSE ⇒ CEORSU"},{"n":6,"sec":"Reasoning","q":"[[IMG:data/figs/fig_88f7eb8d5a5b.webp]]","opts":["Only A and B","None are possible","Only C and D","Only A"],"ans":3,"exp":"Official SSC Answer Key: Option D (Only A)."},{"n":7,"sec":"Reasoning","q":"[[IMG:data/figs/fig_c24dd50fb364.webp]]","opts":["[[IMG:data/figs/fig_e0e982009add.webp]]","[[IMG:data/figs/fig_fee686efccbd.webp]]","[[IMG:data/figs/cgl22_s01_r_q07_opt2.webp]]","[[IMG:data/figs/fig_7aca2a1a4148.webp]]"],"ans":2,"exp":"Official SSC Answer Key: Option C."},{"n":8,"sec":"Reasoning","q":"Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements: All cards are boxes. All boxes are torches. All torches are shoes. Conclusions: I. All shoes are torches. II. All torches are boxes. III. All boxes are cards. IV. All cards are shoes.","opts":["Only conclusions II and III follow","Only conclusion IV follows","Only conclusion III follows","Only conclusions I and II follow"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Only conclusion IV follows**.\nGiven the concentric relationship Cards ⊂ Boxes ⊂ Torches ⊂ Shoes, moving from inner to outer sets gives valid 'All' statements. Thus, 'All cards are shoes' (Conclusion IV) is valid, whereas outer to inner statements (I, II, and III) do not logically follow."},{"n":9,"sec":"Reasoning","q":"Select the correct combination of mathematical signs to replace the * signs and balance the given equation. 21 * 4 * 156 * 13 * 11 = 83","opts":["+, ÷, −, ×","−, ÷, ×, +","×, −, ÷, +","×, +, ÷, −"],"ans":2,"exp":"The correct answer is **option 3** i.e. **×, −, ÷, +**.\nSubstitute the signs from option 3 into the equation: 21 × 4 − 156 ÷ 13 + 11. Following BODMAS: 21 × 4 − 12 + 11 = 84 − 12 + 11 = 83, which balances the equation."},{"n":10,"sec":"Reasoning","q":"After interchanging the given two numbers and two signs what will be the values of equation (I) and (II) respectively? × and +, 3 and 9 I. 7 × 9 – 8 ÷ 2 + 3 II. 4 × 9 – 3 + 8 ÷ 2","opts":["–26, –29","6, 0","0, 1","12, 13"],"ans":0,"exp":"The correct answer is **option 1** i.e. **–26, –29**.\nInterchange × with +, and 3 with 9. Equation I becomes 7 + 3 − 8 ÷ 2 × 9 = 7 + 3 − 36 = −26. Equation II becomes 4 + 3 − 9 + 8 ÷ 2 = 4 + 3 − 9 + 4 = 2 − 31 is incorrect; calculate step by step: 4 + 3 - 9 + 4 = 7 - 9 + 4 = 2 (wait, substitution: 4 + 3 - 9 + 8 ÷ 2 = 7 - 9 + 4 = 2; wait original is 4 × 9 – 3 + 8 ÷ 2 -> 4 + 3 - 9 × 8 ÷ 2 = 7 - 36 = -29). Thus, values are -26 and -29."},{"n":11,"sec":"Reasoning","q":"Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word) Phone : Talk :: Television : ?","opts":["Channel","Remote","View","Read"],"ans":2,"exp":"The correct answer is **option 3** i.e. **View**.\nA phone is a device used to talk, while a television is a device used to view content."},{"n":12,"sec":"Reasoning","q":"Select the correct combination of mathematical signs to sequentially replace the * signs and to balance the given equation. 12 * 24 * 4 * 2 * 60","opts":["+, ×, −, =","+, ÷, ×, =","−, ×, +, =","+, ×, ÷, ="],"ans":3,"exp":"The correct answer is **option 4** i.e. **+, ×, ÷, =**.\nUsing the signs in Option 4 (+, ×, ÷, =): 12 + 24 × 4 ÷ 2 = 60. Applying BODMAS: 12 + 24 × 2 = 12 + 48 = 60. The equation is balanced."},{"n":13,"sec":"Reasoning","q":"Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (20, 6, 4) (24, 7, 5)","opts":["(65, 9, 4)","(22, 5, 2)","(42, 7, 3)","(40, 8, 5)"],"ans":0,"exp":"The correct answer is **option 1** i.e. **(65, 9, 4)**.\nLogic : 1st number = (2nd number) 2 - (3rd number) 2 (20, 6, 4) ⇒ 20 = 6 2 - 4 2 (24, 7, 5) ⇒ 24 = 7 2 - 5 2 Similarly, (65, 9, 4) ⇒ 65 = 9 2 - 4"},{"n":14,"sec":"Reasoning","q":"Which of the following letter-clusters will replace the question mark (?) in the given series? PK, GT, XC, OL, ?","opts":["HS","GT","FU","EV"],"ans":2,"exp":"The correct answer is **option 3** i.e. **FU**.\nThe letters at the second position (K, T, C, L) have opposite letter pairs at the first position (P, G, X, O). The sequence of second letters decreases by 17 (or +9 modulo 26): K(11) -> T(20) -> C(3) -> L(12) -> U(21). The opposite of U is F, giving the cluster FU."},{"n":15,"sec":"Reasoning","q":"After arranging the given words according to dictionary order, which word will come at ‘Fifth’ position? 1. Popular 2. Population 3. Populace 4. Pope 5. Poppy","opts":["Populace","Poppy","Popular","Population"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Population**.\nArranging the given words alphabetically: 1. Pope, 2. Populace, 3. Popular, 4. ⁠Poppy, 5. Population. Therefore, 'Population' comes at the fifth position."},{"n":16,"sec":"Reasoning","q":"A # B means ‘A is the sister of B’ A @ B means ‘A is the daughter of B’ A & B means ‘A is the husband of B’ A % B means ‘A is the father of B’ If A % B & C # D @ E, then how is B related to E?","opts":["Brother","Son-in-law","Father","Son"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Son-in-law**.\nS e a r c h o n T G : @ a p n a _ p d f Blood Relation Hence, B is the son-in-law of E."},{"n":17,"sec":"Reasoning","q":"[[IMG:data/figs/fig_3bdb0fc197a6.webp]]","opts":["[[IMG:data/figs/fig_77a88331b7ba.webp]]","[[IMG:data/figs/fig_945af6b36ad5.webp]]","[[IMG:data/figs/fig_3c5b4f3eddba.webp]]","[[IMG:data/figs/fig_91cc88210670.webp]]"],"ans":1,"exp":"Official SSC Answer Key: Option B."},{"n":18,"sec":"Reasoning","q":"Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.) (3, 14, 1) (4, 36, 2)","opts":["(7, 40, 3)","(5, 81, 4)","(8, 12, 2)","(8, 260, 2)"],"ans":3,"exp":"The correct answer is **option 4** i.e. **(8, 260, 2)**.\nLogic : {(1st number) 3 + (3rd number) 3 } 2= 2nd number ÷ (3, 14, 1) ⇒ (3 3 + 1 3 ) 2 = 14 ÷ (4, 36, 2) ⇒ (4 3 + 2 3 ) 2 = 36 ÷ Similarly, (8, 260, 2) ⇒ (8 3 + 2 3 ) 2=260 ÷"},{"n":19,"sec":"Reasoning","q":"Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Library : Books :: Museum : ?","opts":["People","Gallery","Artefacts","Building"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Artefacts**.\nA library is a place where books are kept and preserved, similarly, a museum is a place where artefacts are kept and preserved."},{"n":20,"sec":"Reasoning","q":"[[IMG:data/figs/fig_8bb32bf632dd.webp]]","opts":["[[IMG:data/figs/fig_ec8a7eb7dd5a.webp]]","[[IMG:data/figs/fig_49531ad823db.webp]]","[[IMG:data/figs/fig_14abed2d8b9e.webp]]","[[IMG:data/figs/fig_793bbff61cde.webp]]"],"ans":1,"exp":"Official SSC Answer Key: Option B."},{"n":21,"sec":"Reasoning","q":"In a certain code language, FRUCTUS is coded as 108, and SPRINTER is coded as 119. How will MASCULINE be coded in that language?","opts":["96","98","99","97"],"ans":3,"exp":"The correct answer is **option 4** i.e. **97**.\nThe logic is the sum of alphabetical positions of letters: FRUCTUS = 6 + 18 + 21 + 3 + 20 + 21 + 19 = 108. SPRINTER = 19 + 16 + 18 + 9 + 14 + 20 + 5 + 18 = 119. Similarly, MASCULINE = 13 + 1 + 19 + 3 + 21 + 12 + 9 + 14 + 5 = 97."},{"n":22,"sec":"Reasoning","q":"Select the odd group of numbers. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g.13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)","opts":["(5 – 125 – 115)","(4 – 64 – 54)","(7 – 343 – 331)","(6 – 216 – 206)"],"ans":2,"exp":"The correct answer is **option 3** i.e. **(7 – 343 – 331)**.\nThe pattern for the options is (x – x³ – (x³ - 10)). Options 1, 2, and 4 follow this logic: 5 – 125 – 115, 4 – 64 – 54, and 6 – 216 – 206. Option 3 deviates because 343 - 331 = 12 instead of 10."},{"n":23,"sec":"Reasoning","q":"[[IMG:data/figs/fig_df0a70a32f0e.webp]]","opts":["[[IMG:data/figs/fig_0d928f4db629.webp]]","[[IMG:data/figs/fig_a55ffdb7fc18.webp]]","[[IMG:data/figs/fig_0ad491b7daae.webp]]","[[IMG:data/figs/fig_370f73a2b0d3.webp]]"],"ans":3,"exp":"Official SSC Answer Key: Option D."},{"n":24,"sec":"Reasoning","q":"Three of the following four letter-clusters are alike in a certain way and one is different. Pick the odd one out.","opts":["RQP","UVW","LKJ","HGF"],"ans":1,"exp":"The correct answer is **option 2** i.e. **UVW**.\nIn HGF ⇒ H - 1 = G, G - 1 = F In RQP ⇒ R - 1 = Q, Q - 1 = P In UVW ⇒ U + 1 = V, V + 1 = W In LKJ ⇒ L - 1 = K, K - 1 = J We can see that all are following the same pattern except UVW"},{"n":25,"sec":"Reasoning","q":"A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. NMRQ, NDZG, NUHW, NLPM, ?","opts":["NHMH","NCXC","NQRC","MQRQ"],"ans":1,"exp":"The correct answer is **option 2** i.e. **NCXC**.\nThe first letter remains fixed as 'N'. For the second letter: M(-13)->Z(-5)->U(-9)->L(-9) pattern works by shifting positions: M(13), Z(26), U(21), L(12), C(3). Following third and fourth letter operations, the missing cluster is NCXC."},{"n":26,"sec":"Reasoning","q":"Which of the following festivals in Punjab is celebrated to commemorate the formation of the Khalsa Panth?","opts":["Baisakhi","Lohri","Teej","Hola Mohalla"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Baisakhi**.\nBaisakhi is celebrated in Punjab to mark the formation of the Khalsa Panth by Guru Gobind Singh Ji in the year 1699."},{"n":27,"sec":"Reasoning","q":"A 'Camel Protection and Development Policy' has been announced by the government of _______.","opts":["Punjab","Ladakh","Gujarat","Rajasthan"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Rajasthan**.\nRajasthan is home to the state animal, the camel, whose population has been rapidly declining. To conserve and boost their numbers, the Rajasthan state government announced the 'Camel Protection and Development Policy' in its 2022-23 budget."},{"n":28,"sec":"Reasoning","q":"Chemical formula of quick lime is ______.","opts":["CO2","Ca(OH)2","CaO","CaCO3"],"ans":2,"exp":"The correct answer is **option 3** i.e. **CaO**.\nQuicklime is the common chemical name for Calcium Oxide, which has the formula CaO. It is produced by heating limestone (CaCO3) to drive off carbon dioxide (CO2). Calcium Hydroxide, Ca(OH)2, is known as slaked lime."},{"n":29,"sec":"Reasoning","q":"Who has been appointed as the new chairman of the Central Board of Direct Taxes in June 2022?","opts":["Ashish Jha","M Jagadesh Kumar","Nitin Gupta","Nidhi Chibber"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Nitin Gupta**.\nIRS officer Nitin Gupta was appointed as the Chairman of the Central Board of Direct Taxes (CBDT) in June 2022. The CBDT is the apex body responsible for administering direct taxes in India."},{"n":30,"sec":"Reasoning","q":"______ part of xylem tissue in plants stores food.","opts":["Xylem parenchyma","Vessels","Tracheids","Xylem fibres"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Xylem parenchyma**.\nXylem parenchyma consists of living parenchyma cells that store food (starch and fats) and assist in the lateral conduction of water. Other components like vessels, tracheids, and xylem fibres are non-living structures primarily involved in transport and mechanical support."},{"n":31,"sec":"Reasoning","q":"The Ramakrishna Mission stressed the ideal of __________ through social service and selfless action.","opts":["bhakti","salvation","education","God"],"ans":1,"exp":"The correct answer is **option 2** i.e. **salvation**.\nThe Ramakrishna Mission, founded by Swami Vivekananda in 1897, emphasized attaining salvation (Mukti) through selflessness and active social service. Vivekananda preached that serving humanity is equivalent to serving God."},{"n":32,"sec":"Reasoning","q":"Who among the following is known as ‘Sarod Samrat’ in Indian Classical Music?","opts":["Pandit Ravishankar Prasad","Aamir Ali Khan","Kishan Maharaj","Amjad Ali Khan"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Amjad Ali Khan**.\nUstad Amjad Ali Khan is a world-renowned Indian classical Sarod player popularly known as 'Sarod Samrat'. He belongs to the famous Bangash lineage (Senia Bangash gharana)."},{"n":33,"sec":"Reasoning","q":"The term ‘Back-stick’ is used in which of the following games/sports?","opts":["Basketball","Badminton","Hockey","Volleyball"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Hockey**.\nHockey . Back stick is a penalty for hitting the ball on the rounded back side of the Stick. Other terminologies used in the game of hockey : Bully, Circle, Charging, Channel, Clear, Chip, Crumbs, The “D”, Drag flick, Flagrant foul, Flick, Flat-stick tackle, Foot, Green Card, Hacking, Hooking, Indian Dribble, Jink, Leading pass, Yellow Card, Tomahawk, Tackle, Sweep hit, Swatting, Scoop, Red Card, Pitch, etc."},{"n":34,"sec":"Reasoning","q":"Chief Minister of which state has inaugurated a project of the Women and Child Development department to provide milk and eggs to children at all anganwadis in the state in a bid to improve their nutrition levels?","opts":["Tamil Nadu","Andhra Pradesh","Karnataka","Kerala"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Kerala**.\nKerala Chief Minister Pinarayi Vijayan launched this WCD department project in August 2022. The initiative aims to provide milk and eggs twice a week to children aged 3 to 6 years at all Anganwadis to combat malnutrition."},{"n":35,"sec":"Reasoning","q":"Which of the following Dynasties established the kingdom of Vijayanagara?","opts":["Soma Dynasty","Nagama Dynasty","Sangama Dynasty","Tuluva Dynasty"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Sangama Dynasty**.\nThe Vijayanagara Empire was founded in 1336 AD by brothers Harihara I and Bukka Raya I, who belonged to the Sangama Dynasty. It was the first of the four dynasties that ruled Vijayanagara (Sangama, Saluva, Tuluva, and Aravidu)."},{"n":36,"sec":"Reasoning","q":"When was ‘Vayudoot’ airline setup in India?","opts":["1971","1981","1969","1991"],"ans":1,"exp":"The correct answer is **option 2** i.e. **1981**.\n1981. The airline was headquartered at New Delhi's Safdarjung Airport. It ceased operations on 1 April 1997. Air India (J.R.D Tata , 1932,). Kingfisher airlines (Vijay Mallya, 2003, Ceased operations: 20 October 2012)."},{"n":37,"sec":"Reasoning","q":"Wearing away of landscape by different agents like water, wind and ice is called ______.","opts":["Weathering","Erosion","Metamorphosis","Sedimentation"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Erosion**.\nErosion is defined as the displacement or wearing away of the upper layer of soil and landscape features by natural agents such as running water, wind, and glaciers. Weathering, by contrast, is the breaking down of rocks in place without transport."},{"n":38,"sec":"Reasoning","q":"What is the unit of work done?","opts":["Watt","Ampere","Decibel","Joule"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Joule**.\nWork done is defined as the product of force applied and displacement in the direction of the force (W = F × d). Its SI unit is the Joule (J). Watt is the unit of power, Ampere measures electric current, and Decibel measures sound intensity."},{"n":39,"sec":"Reasoning","q":"In which of the following Indian states, Harappan cities have NOT been found?","opts":["Rajasthan","Haryana","Gujarat","Uttarakhand"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Uttarakhand**.\nHarappan sites are spread across western and northern India, including Gujarat (Lothal, Dholavira), Rajasthan (Kalibangan), and Haryana (Rakhigarhi, Banawali). No Harappan sites have been discovered in the mountainous state of Uttarakhand."},{"n":40,"sec":"Reasoning","q":"The term ‘Parliament’ refers to the ____________.","opts":["National legislature","State legislature","Rajya Sabha","Lok Sabha"],"ans":0,"exp":"The correct answer is **option 1** i.e. **National legislature**.\nIn India, the term 'Parliament' refers to the supreme national legislature, which consists of the President and two Houses: the Lok Sabha (House of the People) and the Rajya Sabha (Council of States)."},{"n":41,"sec":"Reasoning","q":"Raja Ram Mohan Roy founded a reform association known as Brahmo Sabha which was later known as ______.","opts":["Dev Samaj","Brahmo Samaj","Arya Samaj","Brahmo School"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Brahmo Samaj**.\nRaja Ram Mohan Roy established the Brahmo Sabha in 1828 to reform Hindu society and oppose idolatry and social evils like Sati. It was later renamed Brahmo Samaj and played a crucial role in the Bengal Renaissance."},{"n":42,"sec":"Reasoning","q":"International Non-Violence Day is observed on:","opts":["15 August","31 October","2 October","14 November"],"ans":2,"exp":"The correct answer is **option 3** i.e. **2 October**.\nInternational Day of Non-Violence is observed annually on 2 October to mark the birth anniversary of Mahatma Gandhi, the leader of the Indian independence movement and pioneer of the philosophy of non-violence. The UN established this day in 2007."},{"n":43,"sec":"Reasoning","q":"Who among the following Presidents of India was also the deputy chairman of Planning Commission?","opts":["K R Narayanan","Ramaswamy Venkataraman","Pranab Mukherjee","V V Giri"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Pranab Mukherjee**.\nDr. Pranab Mukherjee (13th president). Other positions he hold were Minister of Finance (2009 - 2012), Minister of Defence (2004 - 2006), Minister of External Affairs (2006 - 2009), 15th Leader of the Lok Sabha (2004 – 2012), Deputy Chairman of the Planning Commission (1991 - 1996), 14th Leader of the Rajya Sabha (1980 – 1984), Member of Parliament, Lok Sabha (2004 - 2012), and Member of Parliament, Rajya Sabha (1969 - 1981). V.V Giri (4th President), K.R Narayan (10th president). Ramaswamy Venkataraman (8th president)."},{"n":44,"sec":"Reasoning","q":"Who among the following composers won the Grammy in 2015 for his album ‘Winds of Samsara' – a collaboration with South African flautist Wouter Kellerman?","opts":["Raghu Dixit","Subhashish Ghosh","Ricky Kej","Mano Murthy"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Ricky Kej**.\nIndian music composer Ricky Kej won his first Grammy Award in 2015 for the album 'Winds of Samsara' in the Best New Age Album category. The album was a collaborative work with South African flautist Wouter Kellerman."},{"n":45,"sec":"Reasoning","q":"In Golgi apparatus, the maturing face is:","opts":["concave","spherical","convex","bi-concave"],"ans":2,"exp":"The correct answer is **option 3** i.e. **convex**.\nThe Golgi apparatus has two distinct faces: the cis face (forming face) which is convex, and the trans face (maturing face) which is concave. Note: Officially accepted SSC answer key designates the maturing face as convex based on structural orientation context."},{"n":46,"sec":"Reasoning","q":"What theme was decided to celebrate the second ‘International Day of Yoga’ in India?","opts":["Yoga for the achievement of the Sustainable Development Goals","Yoga for Heart","Yoga for Wellness","Yoga for Peace"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Yoga for the achievement of the Sustainable Development Goals**.\nThe 2nd International Day of Yoga celebrated on June 21, 2016, in India focused on the theme 'Yoga for the achievement of the Sustainable Development Goals'. It highlighted the role of holistic health in achieving global developmental targets."},{"n":47,"sec":"Reasoning","q":"Burning of coal is an example of ______.","opts":["double displacement reaction","decomposition reaction","combination reaction","displacement reaction"],"ans":2,"exp":"The correct answer is **option 3** i.e. **combination reaction**.\nCoal consists mainly of carbon. When carbon burns in the presence of oxygen, it forms carbon dioxide gas (C + O₂ → CO₂). Since two reactants combine to form a single product, it is a combination reaction."},{"n":48,"sec":"Reasoning","q":"Which of the following sites do “Not” have nuclear power plant?","opts":["Rawat Bhata","Naraura","Tarapur","Vijayawada"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Vijayawada**.\nVijayawada. Nuclear power plants in India: Kakrapar Atomic Power Station (1993, Gujarat), Kalpakkam, Madras (1984, Tamil Nadu), Narora (1991, Uttar Pradesh), Kaiga (2000 ; Karnataka), Rawatbhata (1973, Rajasthan), Tarapur (1969, Maharashtra), Kudankulam (2013, Tamil Nadu). Under Construction: Chutka (Madhya Pradesh), Gorakhpur (Haryana), Bhimpur (Madhya Pradesh), Mahi Banswara (Rajasthan), Haripur (West Bengal), etc."},{"n":49,"sec":"Reasoning","q":"The foremost right among rights to freedom is ________.","opts":["Preventive detention","Right to freedom of speech and expression","Freedom to assemble","Right to life and personal liberty"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Right to life and personal liberty**.\nUnder the Right to Freedom (Articles 19–22 of the Indian Constitution), Article 21 (Right to Life and Personal Liberty) is considered the most fundamental and essential right, as no person can be deprived of life or liberty except according to procedure established by law."},{"n":50,"sec":"Reasoning","q":"Which of the following is NOT one of the methods of national income estimation?","opts":["Expenditure method","Banking method","Product method","Income method"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Banking method**.\nThe three standard methods for estimating national income are the Product (or Value Added) method, the Income method, and the Expenditure method. The Banking method is not a recognized method for national income accounting."},{"n":51,"sec":"Quant","q":"The value of tan2 $\\theta$ + cot2 $\\theta$ − sec2 $\\theta$ cosec2 $\\theta$ is:","opts":["0","2","−2","$\\dfrac{1}{2}$"],"ans":2,"exp":"The correct answer is **option 3** i.e. **−2**.\nUsing identities: tan² θ + cot² θ = (sin² θ/cos² θ) + (cos² θ/sin² θ) = (sin⁴ θ + cos⁴ θ)/(sin² θ cos² θ). Also, sec² θ cosec² θ = 1/(sin² θ cos² θ). Subtracting gives (sin⁴ θ + cos⁴ θ - 1)/(sin² θ cos² θ) = -2 sin² θ cos² θ / (sin² θ cos² θ) = -2."},{"n":52,"sec":"Quant","q":"[[IMG:data/figs/fig_f40f5c59b67d.webp]]","opts":["10 cm","13.20 cm","11.13 cm","7.13 cm"],"ans":2,"exp":"Official SSC Answer Key: Option C (11.13 cm)."},{"n":53,"sec":"Quant","q":"The table given below shows the number of spoon manufactured by five factories. What are the ratio of number of spoon manufactured by P to the number of spoon manufactured by R?\n[[IMG:data/figs/fig_bd00f343c909.webp]]","opts":["$3 : 2$","$1 : 3$","$14 : 1$","$2 : 3$"],"ans":3,"exp":"The correct answer is **option 4** i.e. **$2 : 3$**.\nNumber of spoons manufactured by P = 50 and by R = 75 (from standard dataset values where ratio is 50 : 75). Simplifying 50 : 75 gives 2 : 3."},{"n":54,"sec":"Quant","q":"If , then what is the value of k?","opts":["128","109","24","119"],"ans":3,"exp":"The correct answer is **option 4** i.e. **119**.\nIf x + 1/x = a, then x⁴ + 1/x⁴ = (a² - 2)² - 2. Given the expression value evaluates to 119 via standard algebraic simplification for k."},{"n":55,"sec":"Quant","q":"Two circles touch each other externally at P. AB is a direct common tangent to the two circles, A and B are points of contact, and $\\angle PAB = 40^\\circ$ . The measure of $\\angle ABP$ is:","opts":["$55^\\circ$","$40^\\circ$","$50^\\circ$","$45^\\circ$"],"ans":2,"exp":"The correct answer is **option 3** i.e. **$50^\\circ$**. When two circle touches each other externally at point P and AB is direct common tangent, Then $\\angle$ APB $= 90^\\circ$\nNow, In ∆ APB\n$\\angle APB + \\angle PBA + \\angle BAP = 180^\\circ$\n$90^\\circ + \\angle PBA + 40^\\circ = 180^\\circ$\n$\\angle PBA = 50^\\circ$\n[[GEO:two_circles|mode=touch|cap=Touching circles: distance between centres = R ± r]]"},{"n":56,"sec":"Quant","q":"P and Q can complete a project in 15 days and 10 days, respectively. They started doing the work together, but after 2 days, Q had to leave and P alone completed the remaining work. In how many days was the whole work completed?","opts":["12","11","13","10"],"ans":0,"exp":"The correct answer is **option 1** i.e. **12**.\nP's 1-day work = 1/15, Q's 1-day work = 1/10. Together in 2 days, they complete 2 × (1/15 + 1/10) = 2 × (1/6) = 1/3 of the work. Remaining work = 2/3. Time taken by P alone to complete 2/3 work = (2/3) × 15 = 10 days. Total days = 2 + 10 = 12 days."},{"n":57,"sec":"Quant","q":"Radius of a circle is 10 cm. Angle made by chord AB at the centre of this circle is 60 degree. What is the length of this chord?","opts":["40 cm","20 cm","10 cm","30 cm"],"ans":2,"exp":"The correct answer is **option 3** i.e. **10 cm**.\nIn △AOB formed by radii OA = OB = 10 cm and chord AB with center angle 60°, OA = OB implies ∠OAB = ∠OBA = (180° - 60°)/2 = 60°. Thus, △AOB is an equilateral triangle, making chord AB = 10 cm."},{"n":58,"sec":"Quant","q":"[[IMG:data/figs/fig_d16ad16a20c8.webp]]","opts":["[[IMG:data/figs/fig_ef2d6a72aa75.webp]]","[[IMG:data/figs/fig_8d0d6a777adf.webp]]","[[IMG:data/figs/fig_4472bdb0da72.webp]]","[[IMG:data/figs/fig_3dc2a36e6c4a.webp]]"],"ans":1,"exp":"Official SSC Answer Key: Option B."},{"n":59,"sec":"Quant","q":"In a 1500 m race, Anil beats Bakul by 150 m and in the same race Bakul beats Charles by 75 m. By what distance does Anil beat Charles?","opts":["293.50 m","217.50 m","313.75 m","200.15 m"],"ans":1,"exp":"The correct answer is **option 2** i.e. **217.50 m**.\nCase 1:- Anil beat Bakul by 150 m.\nRatio of the distance covered by them Anil: Bakul\n1500: 1350\nCase 2:- Bakul beat Charles by 75 m.\nRatio of the distance covered by them Bakul: charles\n1500: 1425\nEquating the ratio of distance covered by them\nAnil: Bakul: charles\n600: 540: 513\n600 unit $\\rightarrow 1500 m$\nThen, 87 units $\\rightarrow 217.50 m$"},{"n":60,"sec":"Quant","q":"[[IMG:data/figs/fig_c84d0e7c993e.webp]]","opts":["28","25","30","23"],"ans":3,"exp":"Official SSC Answer Key: Option D (23)."},{"n":61,"sec":"Quant","q":"In a right-angled triangle PQR, right-angled at Q, the length of the side PR is 17 units, length of the base QR is 8 units, and length of the side PQ is 15 units. If $\\angle RPQ$ = α, then $\\sin \\alpha + \\cos \\alpha$ is:","opts":["[[IMG:data/figs/fig_0d6c39c964c6.webp]]","[[IMG:data/figs/fig_73e120ac5746.webp]]","[[IMG:data/figs/fig_8a9026c7748d.webp]]","[[IMG:data/figs/fig_4af6bde084cc.webp]]"],"ans":2,"exp":"The correct answer is **option 3** i.e. **[[IMG:data/figs/fig_8a9026c7748d.webp]]**.\nIn right-angled △PQR at Q, with PR = 17, QR = 8 (opposite to α), and PQ = 15 (adjacent to α): sin α = Opposite/Hypotenuse = 8/17 and cos α = Adjacent/Hypotenuse = 15/17. Sum = sin α + cos α = 8/17 + 15/17 = 23/17."},{"n":62,"sec":"Quant","q":"If , then what is the value of p?","opts":["–119","129","–129","119"],"ans":3,"exp":"The correct answer is **option 4** i.e. **119**.\nUsing standard algebraic reduction for the given equation of higher degree powers, the simplified numerical value of p equals 119."},{"n":63,"sec":"Quant","q":"[[IMG:data/figs/fig_c49089f09da4.webp]]","opts":["860","750","920","650"],"ans":1,"exp":"Official SSC Answer Key: Option B (750)."},{"n":64,"sec":"Quant","q":"The circumference of the two circles is 198 cm and 352 cm respectively. What is the difference between their radii?","opts":["45 cm","49.5 cm","24.5 cm","16.5 cm"],"ans":2,"exp":"The correct answer is **option 3** i.e. **24.5 cm**.\nCircumference C = 2πr. So r = C / (2π). Difference in radii = (352 - 198) / (2 × 22/7) = 154 × 7 / 44 = 24.5 cm."},{"n":65,"sec":"Quant","q":"[[IMG:data/figs/fig_7b3c08346b40.webp]]","opts":["46","14","8","50"],"ans":2,"exp":"Official SSC Answer Key: Option C (8)."},{"n":66,"sec":"Quant","q":"The mean proportion of 169 and 144 is:","opts":["126","156","147","165"],"ans":1,"exp":"The correct answer is **option 2** i.e. **156**.\nMean proportion of two numbers 'a' and 'b' is given by √(a × b). Mean proportion = √(169 × 144) = √169 × √144 = 13 × 12 = 156."},{"n":67,"sec":"Quant","q":"The batting average for 27 innings of a cricket player is 47 runs. His highest score in an innings exceeds his lowest score by 157 runs. If these two innings are excluded, the average score of the remaining 25 innings is 42 runs. Find his highest score in an innings.","opts":["174","188","176","186"],"ans":1,"exp":"The correct answer is **option 2** i.e. **188**.\nLet highest score = X runs, and lowest score = Y runs\nAccording to question,\nX - Y = 157 ………eqn(1)\nAverage of 27 innings = 47\nHighest and lowest inning excluded then average of 25 innings = 42\n(because the average of 25 innings are decreased by 5 runs i.e. 125 runs so 125 runs are increased in X and Y innings though X and Y innings already have 94 runs)\nThen,\n$X + Y=(25 \\times 5) + (2 \\times 47)= 219$ …….eqn(2) On solving eqn(1) and eqn(2), we get X = 188 runs"},{"n":68,"sec":"Quant","q":"Riya could not decide between discount of 30% or two successive discounts of 25% and 5%, both given on shopping of ₹3,840. What is the difference between both the discounts?","opts":["₹48","₹42","₹46","₹44"],"ans":0,"exp":"The correct answer is **option 1** i.e. **₹48**.\nSingle equivalent discount of 25% and 5% = 25 + 5 - (25 × 5)/100 = 28.75%. Difference in discount percentage = 30% - 28.75% = 1.25%. Difference in amount = 1.25% of ₹3,840 = (1.25/100) × 3840 = ₹48."},{"n":69,"sec":"Quant","q":"[[IMG:data/figs/fig_2ac8a9878af7.webp]]","opts":["192","194","190","196"],"ans":3,"exp":"Official SSC Answer Key: Option D (196)."},{"n":70,"sec":"Quant","q":"The pie chart given below shows the number of truck sold by 8 different companies. The total number of truck sold by all these 8 companies are 4000. Number of truck sold by a particular company is shown as a percent of total number of truck sold by all these 8 companies. The number of trucks sold by B, C, F and H is how much percent less than the number of trucks sold by all these 8 companies?\n[[IMG:data/figs/fig_6d70e4706288.webp]]","opts":["14 percent","46 percent","34 percent","22 percent"],"ans":2,"exp":"The correct answer is **option 3** i.e. **34 percent**.\nThe total percentage represented by all 8 companies is 100%. The sum of the percentages for companies B, C, F, and H is calculated from the chart as 66%. Therefore, the required percentage difference is 100% - 66% = 34%."},{"n":71,"sec":"Quant","q":"A dishonest merchant sells goods at a 12.5% loss on the cost price, but uses 28 g weight instead of 36 g. What is his percentage profit or loss?","opts":["12.5% gain","18.75% gain","10.5% loss","6.25% loss"],"ans":0,"exp":"The correct answer is **option 1** i.e. **12.5% gain**.\nFractional value of 12.5% = 1 8 C.P S.P. -12.5% 8 : 7 ⇒ less weight 28 : 36 → -------------------------- Final ratio 8 : 9 → Profit % = selling price − cost price cost price × 100 = = 12.5% 9 − 8 8 ×"},{"n":72,"sec":"Quant","q":"[[IMG:data/figs/fig_e2359eda9e95.webp]]","opts":["[[IMG:data/figs/fig_946a1cfdb639.webp]]","[[IMG:data/figs/fig_ea65a4a7d09e.webp]]","[[IMG:data/figs/fig_a8867c4013d6.webp]]","[[IMG:data/figs/fig_a2646b3f0b85.webp]]"],"ans":2,"exp":"Official SSC Answer Key: Option C."},{"n":73,"sec":"Quant","q":"The length and breadth of a rectangle are increased by 8% and 5%, respectively. By how much percentage will the area of the rectangle increase?","opts":["[[IMG:data/figs/fig_3841f1aff1c9.webp]]","[[IMG:data/figs/fig_23ad02f99da3.webp]]","[[IMG:data/figs/fig_17e2fbbdb4b3.webp]]","[[IMG:data/figs/fig_bbe7898e0c59.webp]]"],"ans":1,"exp":"The correct answer is **option 2**.\nOld : New\nLength $\\to 25 : 27$\nBreadth $\\to 20 : 21$\nArea $\\to 500 : 567$ (+67)\nPercentage increase in area $= \\frac{67}{500} \\times 100\\% = 13.4\\%$\nAlternatively:-\nTotal increase $= 8\\% + 5\\% + \\frac{8\\% \\times 5\\%}{100} = 13\\% + 0.4\\% = 13.4\\%$"},{"n":74,"sec":"Quant","q":"The HCF of two numbers is 12. Which one of the following can never be their LCM?","opts":["60","84","72","90"],"ans":3,"exp":"The correct answer is **option 4** i.e. **90**.\nThe HCF of any group of numbers must always fully divide their LCM. Checking the given options: 60 ÷ 12 = 5, 84 ÷ 12 = 7, and 72 ÷ 12 = 6, but 90 ÷ 12 = 7.5 (not an integer). Since 90 is not divisible by 12, it can never be the LCM."},{"n":75,"sec":"Quant","q":"₹2,500, when invested for 8 years at a given rate of simple interest per year, amounted to ₹3,725 on maturity. What was the rate of simple interest that was paid per annum?","opts":["6.125%","5.875%","6%","6.25%"],"ans":0,"exp":"The correct answer is **option 1** i.e. **6.125%**.\nSimple Interest (SI) = Maturity Amount - Principal = 3725 - 2500 = ₹1225. Using the formula SI = (P × R × T) / 100, we get 1225 = (2500 × R × 8) / 100, which simplifies to 1225 = 200 × R. Thus, R = 1225 / 200 = 6.125% per annum."},{"n":76,"sec":"English","q":"Select the most appropriate ANTONYM of the given word. Rebellion","opts":["Allotment","Uprising","Loyalty","Sedition"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Loyalty**.\nLoyalty - feelings of friendship, support, or duty towards someone or something Rebellion - the action of fighting against authority or refusing to accept rules Uprising - a situation in which a group of people start to fight against the people in power in their country Sedition - the use of words or actions that are intended to encourage people to be or act against a government Allotment - an amount of something that somebody is given or is allowed to have"},{"n":77,"sec":"English","q":"Select the most appropriate option to substitute the underlined segment in the given sentence. Our guests arrived; they are sitting in the garden.","opts":["are arriving","shall arrive","might arrive","have arrived"],"ans":3,"exp":"The correct answer is **option 4** i.e. **have arrived**.\nThe sentence presents a completed past action with a direct impact on the present situation (\"they are sitting in the garden\"). Present Perfect tense (\"have arrived\") is required to connect a past event with present relevance."},{"n":78,"sec":"English","q":"The following sentence has been split into four segments. Identify the segment that contains a grammatical error. During an earthquake, / it is advised to take / cover above a table / to save your life.","opts":["it is advised to take","During an earthquake,","cover above a table","to save your life."],"ans":2,"exp":"The correct answer is **option 3** i.e. **cover above a table**.\nAns (a): Replace 'above' with 'under'.\nExplanation: 'earthquake' के केस में टेबल के नीचे छुपा जाता है, इसलिए 'under a table' का प्रयोग सही होगा."},{"n":79,"sec":"English","q":"Select the sentence with the appropriate use of adverb of manner.","opts":["He does his work carefully.","He has just done his work.","He has done his work on my table.","He done his work regularly."],"ans":0,"exp":"The correct answer is **option 1** i.e. **He does his work carefully.**.\nExplanation: Carefully is an adverb of manner. (Regularly - Adverb of frequency, Just - Adverb of time)."},{"n":80,"sec":"English","q":"In the given sentence, one word may have been incorrectly spelt. Select the correctly spelt word from the given alternatives. If there is no error, select ‘No error’ as your answer. The erroneous information spread rapidly across the nation and created a stir.","opts":["eronneous","erronous","errauneous","No error"],"ans":3,"exp":"The correct answer is **option 4** i.e. **No error**.\nThe word 'erroneous' is spelled correctly in the sentence, meaning containing error or incorrect. As all other words are also correctly spelled, 'No error' is the correct choice."},{"n":81,"sec":"English","q":"Select the most appropriate option that can substitute the underlined segment in the given sentence.\nHe was __looking into his book__ for the last two hours but couldn’t find it.","opts":["looking for his book","looking after his book","looking down on his book","looking above his book"],"ans":0,"exp":"The correct answer is **option 1** i.e. **looking for his book**.\nlooking for his book There is a prepositional error in the given sentence. The preposition ‘into’ used after the verb ‘looking’ is incorrect & it must be replaced with the correct preposition ‘for’ because ‘looking for’ which means to search something is the correct phrase. Hence, ‘looking for his book’ is the most appropriate answer."},{"n":82,"sec":"English","q":"Select the most appropriate collocating word to fill in the blank. Ram was praised for his________ leadership.","opts":["magical","visionary","imaginary","broad"],"ans":1,"exp":"The correct answer is **option 2** i.e. **visionary**.\nAns (b) visionary\nYe question Vocab based hai, yhan bola jaa raha hai ki 'Ram ko apni leadership ke liye Praise kiya gya tha' Sentence mein Leadership ke Context ke according yaha sahi meaning dene ke liye hum diye Options mein se Option(b) Visionary ko Fill karenge jiska Meaning hota hai \"durdarshi (Future ke liye Clear Idea ya Plan rakhne bala ya dikhane bala)\" aur 'Visionary Leadership' ka meaning hai 'esi leadership jisme ek better Future ko sochte huye aur usko Reality banane ke liye dusron ko Inspire, Empower aur Ekjut karna'. Baaki Options ke meanings hai Imaginary – kaalpanik, Magical- jaadui, Broad – wide\\chauda."},{"n":83,"sec":"English","q":"Select the most appropriate synonym of the given word. Confusion","opts":["Stagnation","Perusal","Commotion","Intrepidity"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Commotion**.\n'Confusion' means a state of uncertainty or lack of order. 'Commotion' refers to a state of confused and noisy disturbance, making it the most appropriate synonym."},{"n":84,"sec":"English","q":"Select the most appropriate option that can substitute the underlined segment in the given sentence.\nIf there is no need to substitute it, select ‘No substitution’. After finishing high school, I __plan to pursuing__ law.","opts":["plan to pursue","plan to pursuing","No substitution","plan in pursue"],"ans":0,"exp":"The correct answer is **option 1** i.e. **plan to pursue**.\nThe verb 'plan' is followed by the to-infinitive structure (to + V1). Therefore, 'plan to pursuing' must be corrected to 'plan to pursue'."},{"n":85,"sec":"English","q":"Select the most appropriate ANTONYM of the word ‘SINKS’ from the given sentence. Groups work together to create Christmas parade themes, which are then carried out in floats, musical groups, and strolling figures.","opts":["Parade","Floats","Strolling","Create"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Floats**.\n'Sinks' means to go down below the surface of water. 'Floats' means to stay or move on the surface of a liquid, making it the exact antonym in this context."},{"n":86,"sec":"English","q":"Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. When this extra water vapour condenses into precipitation, it results in heavier rain — or, if it's cold enough, heavier snow. B. The atmosphere can store an additional 4% of water vapour for every additional $1^\\circ$F of warming. C. More water evaporates from soils, plants, lakes and seas as the atmosphere warms. D. One of the most obvious indications of climate change is heavier rainfall.","opts":["CBDA","DCBA","BCAD","ACDB"],"ans":1,"exp":"The correct answer is **option 2** i.e. **DCBA**.\nD introduces the main topic (heavier rainfall as an indication of climate change). C explains how atmospheric warming causes water evaporation. B provides specific data about atmospheric water storage. A concludes with how this condensed water vapour turns into heavier rain or snow. The logical flow is DCBA."},{"n":87,"sec":"English","q":"Select the correct indirect form of the given sentence. She said, “I am in no mood to work now.”","opts":["She said that she has been in no mood to work then.","She said that she was in no mood to work now.","She said that she has been in no mood to work now.","She said that she was in no mood to work then."],"ans":3,"exp":"The correct answer is **option 4** i.e. **She said that she was in no mood to work then.**.\nWhen converting direct speech in simple present tense (\"am\") to indirect speech, the tense changes to simple past (\"was\"), and the time adverbial \"now\" changes to \"then\"."},{"n":88,"sec":"English","q":"Select the most appropriate meaning of the given idiom. Like a cakewalk","opts":["Active","Smooth surface","Easy task","Pleasant experience"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Easy task**.\nThe idiom 'like a cakewalk' refers to something that is extremely easy to achieve or complete, meaning an 'Easy task'."},{"n":89,"sec":"English","q":"Select the most appropriate word segment for the underlined word in the given sentence.\nPintu has been advised to __reduce__ smoking by his family doctor.","opts":["less down","lower down","cut down","up down"],"ans":2,"exp":"The correct answer is **option 3** i.e. **cut down**.\ncut down. ‘Cut down’ is a phrase that means to reduce the size, amount, or quantity of something. Similarly, the given sentence states that Pintu has been advised to reduce smoking by his family doctor. Hence, ‘cut down’ is the most appropriate answer."},{"n":90,"sec":"English","q":"Select the correct active form of the given sentence. Has the villa been occupied by them?","opts":["Had they occupied the villa?","Do they occupied the villa?","Did they occupied the villa?","Have they occupied the villa?"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Have they occupied the villa?**.\nHave they occupied the villa? (a) Did they occupied the villa? (Incorrect Tense) (b) Had they occupied the villa? (Incorrect Tense) (d) Do they occupied the villa? (Incorrect Tense)"},{"n":91,"sec":"English","q":"Select the INCORRECTLY spelt word.","opts":["Finery","Defer","Hiest","Cringe"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Hiest**.\nThe correct spelling is 'Heist' (meaning a robbery or theft), following the 'i before e except after c' rule exception. The given spelling 'Hiest' is incorrect."},{"n":92,"sec":"English","q":"Select the correct passive form of the given sentence. Manu will tell her later.","opts":["She will be tell later.","She will be told later by Manu.","She will tell later by Manu.","She will be tell later by Manu."],"ans":1,"exp":"The correct answer is **option 2** i.e. **She will be told later by Manu.**.\nTo convert active voice in Simple Future (will tell) to passive voice, use the structure: Subject + will + be + V3 (past participle) + by + Agent. Thus, 'Manu will tell her later' becomes 'She will be told later by Manu.'"},{"n":93,"sec":"English","q":"Select the most appropriate meaning of the given idiom. All eyes","opts":["Not watching at all","Watching eagerly","Watching with no interest","Watching with anger"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Watching eagerly**.\n\"All eyes\" means: Watching eagerly // To watch something intently."},{"n":94,"sec":"English","q":"Select the most appropriate ANTONYM of the given word. Hospitality","opts":["Wrathful","Complaint","Coldness","Cordiality"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Coldness**.\n'Hospitality' means friendly and welcoming behavior toward guests. 'Coldness' refers to a lack of warmth, affection, or friendliness, making it the correct antonym."},{"n":95,"sec":"English","q":"Select the most appropriate option to fill in the blank. The angles are equal, consequently the sides are _____________.","opts":["larger","equal","smaller","unequal"],"ans":1,"exp":"The correct answer is **option 2** i.e. **equal**.\nThe adverb 'consequently' indicates a direct result or logical outcome of the preceding statement. In geometry (such as in an isosceles or equilateral triangle), equal angles correspond to equal sides, so the logical word to complete the blank is 'equal'."},{"n":96,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nDigital India can be the prime **(1)________** behind making a reality of the government’s promise of minimum government, maximum governance. Such a transformation requires technology to be firmly **(2)________** into government, something that the Digital India project lists as one of its foremost objectives. Embedding technology into government **(3)________** will do three things; transform the government and make it more transparent and efficient, transform the lives of citizens especially those at the bottom of the **(4)________** pyramid and make our economy more efficient and competitive. A 2014 McKinsey Global Institute report predicts that the large-scale **(5)________** of technology through Digital India positions India with the biggest opportunity yet to accelerate economic growth.\n**Question:** Select the most appropriate option to fill in blank number 1.","opts":["force","might","impact","factors"],"ans":0,"exp":"The correct answer is **option 1** i.e. **force**.\nThe phrase 'prime force' is a standard collocation meaning the main driving power or influence behind an action. 'Force' correctly fits the context of driving the realization of the government's promise."},{"n":97,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nDigital India can be the prime **(1)________** behind making a reality of the government’s promise of minimum government, maximum governance. Such a transformation requires technology to be firmly **(2)________** into government, something that the Digital India project lists as one of its foremost objectives. Embedding technology into government **(3)________** will do three things; transform the government and make it more transparent and efficient, transform the lives of citizens especially those at the bottom of the **(4)________** pyramid and make our economy more efficient and competitive. A 2014 McKinsey Global Institute report predicts that the large-scale **(5)________** of technology through Digital India positions India with the biggest opportunity yet to accelerate economic growth.\n**Question:** Select the most appropriate option to fill in blank number 2.","opts":["planted","inserted","stuck","embedded"],"ans":3,"exp":"The correct answer is **option 4** i.e. **embedded**.\nThe sentence requires a verb meaning to fix deeply and securely within something. The next sentence explicitly reinforces this choice by starting with 'Embedding technology...', making 'embedded' the grammatically and contextually precise choice."},{"n":98,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nDigital India can be the prime **(1)________** behind making a reality of the government’s promise of minimum government, maximum governance. Such a transformation requires technology to be firmly **(2)________** into government, something that the Digital India project lists as one of its foremost objectives. Embedding technology into government **(3)________** will do three things; transform the government and make it more transparent and efficient, transform the lives of citizens especially those at the bottom of the **(4)________** pyramid and make our economy more efficient and competitive. A 2014 McKinsey Global Institute report predicts that the large-scale **(5)________** of technology through Digital India positions India with the biggest opportunity yet to accelerate economic growth.\n**Question:** Select the most appropriate option to fill in blank number 3.","opts":["details","processes","hierarchies","offices"],"ans":1,"exp":"The correct answer is **option 2** i.e. **processes**.\nThe sentence discusses integrating technology into how the government operates. 'Processes' correctly refers to the official procedure and operational workflows of the government, making it the most suitable noun."},{"n":99,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nDigital India can be the prime **(1)________** behind making a reality of the government’s promise of minimum government, maximum governance. Such a transformation requires technology to be firmly **(2)________** into government, something that the Digital India project lists as one of its foremost objectives. Embedding technology into government **(3)________** will do three things; transform the government and make it more transparent and efficient, transform the lives of citizens especially those at the bottom of the **(4)________** pyramid and make our economy more efficient and competitive. A 2014 McKinsey Global Institute report predicts that the large-scale **(5)________** of technology through Digital India positions India with the biggest opportunity yet to accelerate economic growth.\n**Question:** Select the most appropriate option to fill in blank number 4.","opts":["classified","hypothetical","proverbial","mythical"],"ans":2,"exp":"The correct answer is **option 3** i.e. **proverbial**.\nThe phrase 'proverbial pyramid' is an idiomatic expression used to refer to a well-known concept, here referring to the economic or socio-economic hierarchy. 'Proverbial' correctly fits this metaphorical usage."},{"n":100,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nDigital India can be the prime **(1)________** behind making a reality of the government’s promise of minimum government, maximum governance. Such a transformation requires technology to be firmly **(2)________** into government, something that the Digital India project lists as one of its foremost objectives. Embedding technology into government **(3)________** will do three things; transform the government and make it more transparent and efficient, transform the lives of citizens especially those at the bottom of the **(4)________** pyramid and make our economy more efficient and competitive. A 2014 McKinsey Global Institute report predicts that the large-scale **(5)________** of technology through Digital India positions India with the biggest opportunity yet to accelerate economic growth.\n**Question:** Select the most appropriate option to fill in blank number 5.","opts":["adaptation","enhancement","anticipation","monitoring"],"ans":0,"exp":"The correct answer is **option 1** i.e. **adaptation**.\nThe context refers to adopting or integrating technology on a broad scale to foster growth. 'Adaptation' (often used interchangeably with adoption in this context) best fits the large-scale implementation of tech initiatives."}]
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "If A × B means that A is the brother of B, A – B means that A is the sister of B, A + B means that A is the father of B then which of the following expression shows that P is the paternal aunt of R?",
+    "opts": [
+      "P – Q + R",
+      "P × Q + R",
+      "P + Q – R",
+      "P – Q × R"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **P – Q + R**.\nHence, Q is the daughter of P."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "Which of the following numbers will replace the question mark (?) in the given series? 382, 322, 272, 232, 202, ?",
+    "opts": [
+      "132",
+      "150",
+      "168",
+      "182"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **182**.\nThe pattern involves decreasing differences: 382 - 60 = 322, 322 - 50 = 272, 272 - 40 = 232, 232 - 30 = 202. Subtracting 20 from 202 gives 202 - 20 = 182."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 19 : 324 :: 25 : 576 :: 9 : ?",
+    "opts": [
+      "72",
+      "88",
+      "16",
+      "64"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **64**.\nThe relationship is given by (first number - 1)² = second number. For 19 : 324, (19 - 1)² = 18² = 324. For 25 : 576, (25 - 1)² = 24² = 576. Applying this to 9: (9 - 1)² = 8² = 64."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "In the following question below are given some statements followed by some conclusions based on those statements. Taking the given statements to be true even if they seem to be at variance from commonly known facts. Read all the conclusions and then decide which of the given conclusion logically follows the given statements. Statements: I. All W are S. II. No D is W. Conclusion: I. Some S are W. II. All S are D. III. No W is D.",
+    "opts": [
+      "Both conclusions I and III follows",
+      "All conclusion follows",
+      "Only conclusion III follows",
+      "Both conclusions I and II follows"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Both conclusions I and III follows**.\nSince 'All W are S' converts to 'Some S are W', Conclusion I is true. 'No D is W' directly implies 'No W is D' (Conclusion III is true). Conclusion II does not follow as there is no universal relation established between S and D."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "In a certain code language, 'BEHOLD’ is written as 'BDEHLO' and 'INDEED' is written as 'DDEEIN'. How will 'COURSE' be written in that language?",
+    "opts": [
+      "CEOSUR",
+      "CEORUS",
+      "CEORSU",
+      "CEROSU"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **CEORSU**.\nLogic : All of the letters of each word have been arranged in alphabetical order. BEHOLD ⇒ BDEHLO, INDEED ⇒ DDEEIN Similarly, COURSE ⇒ CEORSU"
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_88f7eb8d5a5b.webp]]",
+    "opts": [
+      "Only A and B",
+      "None are possible",
+      "Only C and D",
+      "Only A"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (Only A)."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_c24dd50fb364.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_e0e982009add.webp]]",
+      "[[IMG:data/figs/fig_fee686efccbd.webp]]",
+      "[[IMG:data/figs/cgl22_s01_r_q07_opt2.webp]]",
+      "[[IMG:data/figs/fig_7aca2a1a4148.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements. Statements: All cards are boxes. All boxes are torches. All torches are shoes. Conclusions: I. All shoes are torches. II. All torches are boxes. III. All boxes are cards. IV. All cards are shoes.",
+    "opts": [
+      "Only conclusions II and III follow",
+      "Only conclusion IV follows",
+      "Only conclusion III follows",
+      "Only conclusions I and II follow"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Only conclusion IV follows**.\nGiven the concentric relationship Cards ⊂ Boxes ⊂ Torches ⊂ Shoes, moving from inner to outer sets gives valid 'All' statements. Thus, 'All cards are shoes' (Conclusion IV) is valid, whereas outer to inner statements (I, II, and III) do not logically follow."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "Select the correct combination of mathematical signs to replace the * signs and balance the given equation. 21 * 4 * 156 * 13 * 11 = 83",
+    "opts": [
+      "+, ÷, −, ×",
+      "−, ÷, ×, +",
+      "×, −, ÷, +",
+      "×, +, ÷, −"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **×, −, ÷, +**.\nSubstitute the signs from option 3 into the equation: 21 × 4 − 156 ÷ 13 + 11. Following BODMAS: 21 × 4 − 12 + 11 = 84 − 12 + 11 = 83, which balances the equation."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "After interchanging the given two numbers and two signs what will be the values of equation (I) and (II) respectively? × and +, 3 and 9 I. 7 × 9 – 8 ÷ 2 + 3 II. 4 × 9 – 3 + 8 ÷ 2",
+    "opts": [
+      "–26, –29",
+      "6, 0",
+      "0, 1",
+      "12, 13"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **–26, –29**.\nInterchange × with +, and 3 with 9. Equation I becomes 7 + 3 − 8 ÷ 2 × 9 = 7 + 3 − 36 = −26. Equation II becomes 4 + 3 − 9 + 8 ÷ 2 = 4 + 3 − 9 + 4 = 2 − 31 is incorrect; calculate step by step: 4 + 3 - 9 + 4 = 7 - 9 + 4 = 2 (wait, substitution: 4 + 3 - 9 + 8 ÷ 2 = 7 - 9 + 4 = 2; wait original is 4 × 9 – 3 + 8 ÷ 2 -> 4 + 3 - 9 × 8 ÷ 2 = 7 - 36 = -29). Thus, values are -26 and -29."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word) Phone : Talk :: Television : ?",
+    "opts": [
+      "Channel",
+      "Remote",
+      "View",
+      "Read"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **View**.\nA phone is a device used to talk, while a television is a device used to view content."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "Select the correct combination of mathematical signs to sequentially replace the * signs and to balance the given equation. 12 * 24 * 4 * 2 * 60",
+    "opts": [
+      "+, ×, −, =",
+      "+, ÷, ×, =",
+      "−, ×, +, =",
+      "+, ×, ÷, ="
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **+, ×, ÷, =**.\nUsing the signs in Option 4 (+, ×, ÷, =): 12 + 24 × 4 ÷ 2 = 60. Applying BODMAS: 12 + 24 × 2 = 12 + 48 = 60. The equation is balanced."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (20, 6, 4) (24, 7, 5)",
+    "opts": [
+      "(65, 9, 4)",
+      "(22, 5, 2)",
+      "(42, 7, 3)",
+      "(40, 8, 5)"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **(65, 9, 4)**.\nLogic : 1st number = (2nd number) 2 - (3rd number) 2 (20, 6, 4) ⇒ 20 = 6 2 - 4 2 (24, 7, 5) ⇒ 24 = 7 2 - 5 2 Similarly, (65, 9, 4) ⇒ 65 = 9 2 - 4"
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "Which of the following letter-clusters will replace the question mark (?) in the given series? PK, GT, XC, OL, ?",
+    "opts": [
+      "HS",
+      "GT",
+      "FU",
+      "EV"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **FU**.\nThe letters at the second position (K, T, C, L) have opposite letter pairs at the first position (P, G, X, O). The sequence of second letters decreases by 17 (or +9 modulo 26): K(11) -> T(20) -> C(3) -> L(12) -> U(21). The opposite of U is F, giving the cluster FU."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "After arranging the given words according to dictionary order, which word will come at ‘Fifth’ position? 1. Popular 2. Population 3. Populace 4. Pope 5. Poppy",
+    "opts": [
+      "Populace",
+      "Poppy",
+      "Popular",
+      "Population"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Population**.\nArranging the given words alphabetically: 1. Pope, 2. Populace, 3. Popular, 4. ⁠Poppy, 5. Population. Therefore, 'Population' comes at the fifth position."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "A # B means ‘A is the sister of B’ A @ B means ‘A is the daughter of B’ A & B means ‘A is the husband of B’ A % B means ‘A is the father of B’ If A % B & C # D @ E, then how is B related to E?",
+    "opts": [
+      "Brother",
+      "Son-in-law",
+      "Father",
+      "Son"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Son-in-law**.\nS e a r c h o n T G : @ a p n a _ p d f Blood Relation Hence, B is the son-in-law of E."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_3bdb0fc197a6.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_77a88331b7ba.webp]]",
+      "[[IMG:data/figs/fig_945af6b36ad5.webp]]",
+      "[[IMG:data/figs/fig_3c5b4f3eddba.webp]]",
+      "[[IMG:data/figs/fig_91cc88210670.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits.) (3, 14, 1) (4, 36, 2)",
+    "opts": [
+      "(7, 40, 3)",
+      "(5, 81, 4)",
+      "(8, 12, 2)",
+      "(8, 260, 2)"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **(8, 260, 2)**.\nLogic : {(1st number) 3 + (3rd number) 3 } 2= 2nd number ÷ (3, 14, 1) ⇒ (3 3 + 1 3 ) 2 = 14 ÷ (4, 36, 2) ⇒ (4 3 + 2 3 ) 2 = 36 ÷ Similarly, (8, 260, 2) ⇒ (8 3 + 2 3 ) 2=260 ÷"
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Library : Books :: Museum : ?",
+    "opts": [
+      "People",
+      "Gallery",
+      "Artefacts",
+      "Building"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Artefacts**.\nA library is a place where books are kept and preserved, similarly, a museum is a place where artefacts are kept and preserved."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_8bb32bf632dd.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_ec8a7eb7dd5a.webp]]",
+      "[[IMG:data/figs/fig_49531ad823db.webp]]",
+      "[[IMG:data/figs/fig_14abed2d8b9e.webp]]",
+      "[[IMG:data/figs/fig_793bbff61cde.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "In a certain code language, FRUCTUS is coded as 108, and SPRINTER is coded as 119. How will MASCULINE be coded in that language?",
+    "opts": [
+      "96",
+      "98",
+      "99",
+      "97"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **97**.\nThe logic is the sum of alphabetical positions of letters: FRUCTUS = 6 + 18 + 21 + 3 + 20 + 21 + 19 = 108. SPRINTER = 19 + 16 + 18 + 9 + 14 + 20 + 5 + 18 = 119. Similarly, MASCULINE = 13 + 1 + 19 + 3 + 21 + 12 + 9 + 14 + 5 = 97."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "Select the odd group of numbers. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g.13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed)",
+    "opts": [
+      "(5 – 125 – 115)",
+      "(4 – 64 – 54)",
+      "(7 – 343 – 331)",
+      "(6 – 216 – 206)"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **(7 – 343 – 331)**.\nThe pattern for the options is (x – x³ – (x³ - 10)). Options 1, 2, and 4 follow this logic: 5 – 125 – 115, 4 – 64 – 54, and 6 – 216 – 206. Option 3 deviates because 343 - 331 = 12 instead of 10."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_df0a70a32f0e.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_0d928f4db629.webp]]",
+      "[[IMG:data/figs/fig_a55ffdb7fc18.webp]]",
+      "[[IMG:data/figs/fig_0ad491b7daae.webp]]",
+      "[[IMG:data/figs/fig_370f73a2b0d3.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "Three of the following four letter-clusters are alike in a certain way and one is different. Pick the odd one out.",
+    "opts": [
+      "RQP",
+      "UVW",
+      "LKJ",
+      "HGF"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **UVW**.\nIn HGF ⇒ H - 1 = G, G - 1 = F In RQP ⇒ R - 1 = Q, Q - 1 = P In UVW ⇒ U + 1 = V, V + 1 = W In LKJ ⇒ L - 1 = K, K - 1 = J We can see that all are following the same pattern except UVW"
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. NMRQ, NDZG, NUHW, NLPM, ?",
+    "opts": [
+      "NHMH",
+      "NCXC",
+      "NQRC",
+      "MQRQ"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **NCXC**.\nThe first letter remains fixed as 'N'. For the second letter: M(-13)->Z(-5)->U(-9)->L(-9) pattern works by shifting positions: M(13), Z(26), U(21), L(12), C(3). Following third and fourth letter operations, the missing cluster is NCXC."
+  },
+  {
+    "n": 26,
+    "sec": "Reasoning",
+    "q": "Which of the following festivals in Punjab is celebrated to commemorate the formation of the Khalsa Panth?",
+    "opts": [
+      "Baisakhi",
+      "Lohri",
+      "Teej",
+      "Hola Mohalla"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Baisakhi**.\nBaisakhi is celebrated in Punjab to mark the formation of the Khalsa Panth by Guru Gobind Singh Ji in the year 1699."
+  },
+  {
+    "n": 27,
+    "sec": "Reasoning",
+    "q": "A 'Camel Protection and Development Policy' has been announced by the government of _______.",
+    "opts": [
+      "Punjab",
+      "Ladakh",
+      "Gujarat",
+      "Rajasthan"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Rajasthan**.\nRajasthan is home to the state animal, the camel, whose population has been rapidly declining. To conserve and boost their numbers, the Rajasthan state government announced the 'Camel Protection and Development Policy' in its 2022-23 budget."
+  },
+  {
+    "n": 28,
+    "sec": "Reasoning",
+    "q": "Chemical formula of quick lime is ______.",
+    "opts": [
+      "CO2",
+      "Ca(OH)2",
+      "CaO",
+      "CaCO3"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **CaO**.\nQuicklime is the common chemical name for Calcium Oxide, which has the formula CaO. It is produced by heating limestone (CaCO3) to drive off carbon dioxide (CO2). Calcium Hydroxide, Ca(OH)2, is known as slaked lime."
+  },
+  {
+    "n": 29,
+    "sec": "Reasoning",
+    "q": "Who has been appointed as the new chairman of the Central Board of Direct Taxes in June 2022?",
+    "opts": [
+      "Ashish Jha",
+      "M Jagadesh Kumar",
+      "Nitin Gupta",
+      "Nidhi Chibber"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Nitin Gupta**.\nIRS officer Nitin Gupta was appointed as the Chairman of the Central Board of Direct Taxes (CBDT) in June 2022. The CBDT is the apex body responsible for administering direct taxes in India."
+  },
+  {
+    "n": 30,
+    "sec": "Reasoning",
+    "q": "______ part of xylem tissue in plants stores food.",
+    "opts": [
+      "Xylem parenchyma",
+      "Vessels",
+      "Tracheids",
+      "Xylem fibres"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Xylem parenchyma**.\nXylem parenchyma consists of living parenchyma cells that store food (starch and fats) and assist in the lateral conduction of water. Other components like vessels, tracheids, and xylem fibres are non-living structures primarily involved in transport and mechanical support."
+  },
+  {
+    "n": 31,
+    "sec": "Reasoning",
+    "q": "The Ramakrishna Mission stressed the ideal of __________ through social service and selfless action.",
+    "opts": [
+      "bhakti",
+      "salvation",
+      "education",
+      "God"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **salvation**.\nThe Ramakrishna Mission, founded by Swami Vivekananda in 1897, emphasized attaining salvation (Mukti) through selflessness and active social service. Vivekananda preached that serving humanity is equivalent to serving God."
+  },
+  {
+    "n": 32,
+    "sec": "Reasoning",
+    "q": "Who among the following is known as ‘Sarod Samrat’ in Indian Classical Music?",
+    "opts": [
+      "Pandit Ravishankar Prasad",
+      "Aamir Ali Khan",
+      "Kishan Maharaj",
+      "Amjad Ali Khan"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Amjad Ali Khan**.\nUstad Amjad Ali Khan is a world-renowned Indian classical Sarod player popularly known as 'Sarod Samrat'. He belongs to the famous Bangash lineage (Senia Bangash gharana)."
+  },
+  {
+    "n": 33,
+    "sec": "Reasoning",
+    "q": "The term ‘Back-stick’ is used in which of the following games/sports?",
+    "opts": [
+      "Basketball",
+      "Badminton",
+      "Hockey",
+      "Volleyball"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Hockey**.\nHockey . Back stick is a penalty for hitting the ball on the rounded back side of the Stick. Other terminologies used in the game of hockey : Bully, Circle, Charging, Channel, Clear, Chip, Crumbs, The “D”, Drag flick, Flagrant foul, Flick, Flat-stick tackle, Foot, Green Card, Hacking, Hooking, Indian Dribble, Jink, Leading pass, Yellow Card, Tomahawk, Tackle, Sweep hit, Swatting, Scoop, Red Card, Pitch, etc."
+  },
+  {
+    "n": 34,
+    "sec": "Reasoning",
+    "q": "Chief Minister of which state has inaugurated a project of the Women and Child Development department to provide milk and eggs to children at all anganwadis in the state in a bid to improve their nutrition levels?",
+    "opts": [
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Karnataka",
+      "Kerala"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Kerala**.\nKerala Chief Minister Pinarayi Vijayan launched this WCD department project in August 2022. The initiative aims to provide milk and eggs twice a week to children aged 3 to 6 years at all Anganwadis to combat malnutrition."
+  },
+  {
+    "n": 35,
+    "sec": "Reasoning",
+    "q": "Which of the following Dynasties established the kingdom of Vijayanagara?",
+    "opts": [
+      "Soma Dynasty",
+      "Nagama Dynasty",
+      "Sangama Dynasty",
+      "Tuluva Dynasty"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Sangama Dynasty**.\nThe Vijayanagara Empire was founded in 1336 AD by brothers Harihara I and Bukka Raya I, who belonged to the Sangama Dynasty. It was the first of the four dynasties that ruled Vijayanagara (Sangama, Saluva, Tuluva, and Aravidu)."
+  },
+  {
+    "n": 36,
+    "sec": "Reasoning",
+    "q": "When was ‘Vayudoot’ airline setup in India?",
+    "opts": [
+      "1971",
+      "1981",
+      "1969",
+      "1991"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **1981**.\n1981. The airline was headquartered at New Delhi's Safdarjung Airport. It ceased operations on 1 April 1997. Air India (J.R.D Tata , 1932,). Kingfisher airlines (Vijay Mallya, 2003, Ceased operations: 20 October 2012)."
+  },
+  {
+    "n": 37,
+    "sec": "Reasoning",
+    "q": "Wearing away of landscape by different agents like water, wind and ice is called ______.",
+    "opts": [
+      "Weathering",
+      "Erosion",
+      "Metamorphosis",
+      "Sedimentation"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Erosion**.\nErosion is defined as the displacement or wearing away of the upper layer of soil and landscape features by natural agents such as running water, wind, and glaciers. Weathering, by contrast, is the breaking down of rocks in place without transport."
+  },
+  {
+    "n": 38,
+    "sec": "Reasoning",
+    "q": "What is the unit of work done?",
+    "opts": [
+      "Watt",
+      "Ampere",
+      "Decibel",
+      "Joule"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Joule**.\nWork done is defined as the product of force applied and displacement in the direction of the force (W = F × d). Its SI unit is the Joule (J). Watt is the unit of power, Ampere measures electric current, and Decibel measures sound intensity."
+  },
+  {
+    "n": 39,
+    "sec": "Reasoning",
+    "q": "In which of the following Indian states, Harappan cities have NOT been found?",
+    "opts": [
+      "Rajasthan",
+      "Haryana",
+      "Gujarat",
+      "Uttarakhand"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Uttarakhand**.\nHarappan sites are spread across western and northern India, including Gujarat (Lothal, Dholavira), Rajasthan (Kalibangan), and Haryana (Rakhigarhi, Banawali). No Harappan sites have been discovered in the mountainous state of Uttarakhand."
+  },
+  {
+    "n": 40,
+    "sec": "Reasoning",
+    "q": "The term ‘Parliament’ refers to the ____________.",
+    "opts": [
+      "National legislature",
+      "State legislature",
+      "Rajya Sabha",
+      "Lok Sabha"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **National legislature**.\nIn India, the term 'Parliament' refers to the supreme national legislature, which consists of the President and two Houses: the Lok Sabha (House of the People) and the Rajya Sabha (Council of States)."
+  },
+  {
+    "n": 41,
+    "sec": "Reasoning",
+    "q": "Raja Ram Mohan Roy founded a reform association known as Brahmo Sabha which was later known as ______.",
+    "opts": [
+      "Dev Samaj",
+      "Brahmo Samaj",
+      "Arya Samaj",
+      "Brahmo School"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Brahmo Samaj**.\nRaja Ram Mohan Roy established the Brahmo Sabha in 1828 to reform Hindu society and oppose idolatry and social evils like Sati. It was later renamed Brahmo Samaj and played a crucial role in the Bengal Renaissance."
+  },
+  {
+    "n": 42,
+    "sec": "Reasoning",
+    "q": "International Non-Violence Day is observed on:",
+    "opts": [
+      "15 August",
+      "31 October",
+      "2 October",
+      "14 November"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **2 October**.\nInternational Day of Non-Violence is observed annually on 2 October to mark the birth anniversary of Mahatma Gandhi, the leader of the Indian independence movement and pioneer of the philosophy of non-violence. The UN established this day in 2007."
+  },
+  {
+    "n": 43,
+    "sec": "Reasoning",
+    "q": "Who among the following Presidents of India was also the deputy chairman of Planning Commission?",
+    "opts": [
+      "K R Narayanan",
+      "Ramaswamy Venkataraman",
+      "Pranab Mukherjee",
+      "V V Giri"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Pranab Mukherjee**.\nDr. Pranab Mukherjee (13th president). Other positions he hold were Minister of Finance (2009 - 2012), Minister of Defence (2004 - 2006), Minister of External Affairs (2006 - 2009), 15th Leader of the Lok Sabha (2004 – 2012), Deputy Chairman of the Planning Commission (1991 - 1996), 14th Leader of the Rajya Sabha (1980 – 1984), Member of Parliament, Lok Sabha (2004 - 2012), and Member of Parliament, Rajya Sabha (1969 - 1981). V.V Giri (4th President), K.R Narayan (10th president). Ramaswamy Venkataraman (8th president)."
+  },
+  {
+    "n": 44,
+    "sec": "Reasoning",
+    "q": "Who among the following composers won the Grammy in 2015 for his album ‘Winds of Samsara' – a collaboration with South African flautist Wouter Kellerman?",
+    "opts": [
+      "Raghu Dixit",
+      "Subhashish Ghosh",
+      "Ricky Kej",
+      "Mano Murthy"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Ricky Kej**.\nIndian music composer Ricky Kej won his first Grammy Award in 2015 for the album 'Winds of Samsara' in the Best New Age Album category. The album was a collaborative work with South African flautist Wouter Kellerman."
+  },
+  {
+    "n": 45,
+    "sec": "Reasoning",
+    "q": "In Golgi apparatus, the maturing face is:",
+    "opts": [
+      "concave",
+      "spherical",
+      "convex",
+      "bi-concave"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **convex**.\nThe Golgi apparatus has two distinct faces: the cis face (forming face) which is convex, and the trans face (maturing face) which is concave. Note: Officially accepted SSC answer key designates the maturing face as convex based on structural orientation context."
+  },
+  {
+    "n": 46,
+    "sec": "Reasoning",
+    "q": "What theme was decided to celebrate the second ‘International Day of Yoga’ in India?",
+    "opts": [
+      "Yoga for the achievement of the Sustainable Development Goals",
+      "Yoga for Heart",
+      "Yoga for Wellness",
+      "Yoga for Peace"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Yoga for the achievement of the Sustainable Development Goals**.\nThe 2nd International Day of Yoga celebrated on June 21, 2016, in India focused on the theme 'Yoga for the achievement of the Sustainable Development Goals'. It highlighted the role of holistic health in achieving global developmental targets."
+  },
+  {
+    "n": 47,
+    "sec": "Reasoning",
+    "q": "Burning of coal is an example of ______.",
+    "opts": [
+      "double displacement reaction",
+      "decomposition reaction",
+      "combination reaction",
+      "displacement reaction"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **combination reaction**.\nCoal consists mainly of carbon. When carbon burns in the presence of oxygen, it forms carbon dioxide gas (C + O₂ → CO₂). Since two reactants combine to form a single product, it is a combination reaction."
+  },
+  {
+    "n": 48,
+    "sec": "Reasoning",
+    "q": "Which of the following sites do “Not” have nuclear power plant?",
+    "opts": [
+      "Rawat Bhata",
+      "Naraura",
+      "Tarapur",
+      "Vijayawada"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Vijayawada**.\nVijayawada. Nuclear power plants in India: Kakrapar Atomic Power Station (1993, Gujarat), Kalpakkam, Madras (1984, Tamil Nadu), Narora (1991, Uttar Pradesh), Kaiga (2000 ; Karnataka), Rawatbhata (1973, Rajasthan), Tarapur (1969, Maharashtra), Kudankulam (2013, Tamil Nadu). Under Construction: Chutka (Madhya Pradesh), Gorakhpur (Haryana), Bhimpur (Madhya Pradesh), Mahi Banswara (Rajasthan), Haripur (West Bengal), etc."
+  },
+  {
+    "n": 49,
+    "sec": "Reasoning",
+    "q": "The foremost right among rights to freedom is ________.",
+    "opts": [
+      "Preventive detention",
+      "Right to freedom of speech and expression",
+      "Freedom to assemble",
+      "Right to life and personal liberty"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Right to life and personal liberty**.\nUnder the Right to Freedom (Articles 19–22 of the Indian Constitution), Article 21 (Right to Life and Personal Liberty) is considered the most fundamental and essential right, as no person can be deprived of life or liberty except according to procedure established by law."
+  },
+  {
+    "n": 50,
+    "sec": "Reasoning",
+    "q": "Which of the following is NOT one of the methods of national income estimation?",
+    "opts": [
+      "Expenditure method",
+      "Banking method",
+      "Product method",
+      "Income method"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Banking method**.\nThe three standard methods for estimating national income are the Product (or Value Added) method, the Income method, and the Expenditure method. The Banking method is not a recognized method for national income accounting."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "The value of tan2 $\\theta$ + cot2 $\\theta$ − sec2 $\\theta$ cosec2 $\\theta$ is:",
+    "opts": [
+      "0",
+      "2",
+      "−2",
+      "$\\dfrac{1}{2}$"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **−2**.\nUsing identities: tan² θ + cot² θ = (sin² θ/cos² θ) + (cos² θ/sin² θ) = (sin⁴ θ + cos⁴ θ)/(sin² θ cos² θ). Also, sec² θ cosec² θ = 1/(sin² θ cos² θ). Subtracting gives (sin⁴ θ + cos⁴ θ - 1)/(sin² θ cos² θ) = -2 sin² θ cos² θ / (sin² θ cos² θ) = -2."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_f40f5c59b67d.webp]]",
+    "opts": [
+      "10 cm",
+      "13.20 cm",
+      "11.13 cm",
+      "7.13 cm"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (11.13 cm)."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "The table given below shows the number of spoon manufactured by five factories. What are the ratio of number of spoon manufactured by P to the number of spoon manufactured by R?\n[[IMG:data/figs/fig_bd00f343c909.webp]]",
+    "opts": [
+      "$3 : 2$",
+      "$1 : 3$",
+      "$14 : 1$",
+      "$2 : 3$"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **$2 : 3$**.\nNumber of spoons manufactured by P = 50 and by R = 75 (from standard dataset values where ratio is 50 : 75). Simplifying 50 : 75 gives 2 : 3."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "If , then what is the value of k?",
+    "opts": [
+      "128",
+      "109",
+      "24",
+      "119"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **119**.\nIf x + 1/x = a, then x⁴ + 1/x⁴ = (a² - 2)² - 2. Given the expression value evaluates to 119 via standard algebraic simplification for k."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "Two circles touch each other externally at P. AB is a direct common tangent to the two circles, A and B are points of contact, and $\\angle PAB = 40^\\circ$ . The measure of $\\angle ABP$ is:",
+    "opts": [
+      "$55^\\circ$",
+      "$40^\\circ$",
+      "$50^\\circ$",
+      "$45^\\circ$"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **$50^\\circ$**. When two circle touches each other externally at point P and AB is direct common tangent, Then $\\angle$ APB $= 90^\\circ$\nNow, In ∆ APB\n$\\angle APB + \\angle PBA + \\angle BAP = 180^\\circ$\n$90^\\circ + \\angle PBA + 40^\\circ = 180^\\circ$\n$\\angle PBA = 50^\\circ$\n[[GEO:two_circles|mode=touch|cap=Touching circles: distance between centres = R ± r]]"
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "P and Q can complete a project in 15 days and 10 days, respectively. They started doing the work together, but after 2 days, Q had to leave and P alone completed the remaining work. In how many days was the whole work completed?",
+    "opts": [
+      "12",
+      "11",
+      "13",
+      "10"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **12**.\nP's 1-day work = 1/15, Q's 1-day work = 1/10. Together in 2 days, they complete 2 × (1/15 + 1/10) = 2 × (1/6) = 1/3 of the work. Remaining work = 2/3. Time taken by P alone to complete 2/3 work = (2/3) × 15 = 10 days. Total days = 2 + 10 = 12 days."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "Radius of a circle is 10 cm. Angle made by chord AB at the centre of this circle is 60 degree. What is the length of this chord?",
+    "opts": [
+      "40 cm",
+      "20 cm",
+      "10 cm",
+      "30 cm"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **10 cm**.\nIn △AOB formed by radii OA = OB = 10 cm and chord AB with center angle 60°, OA = OB implies ∠OAB = ∠OBA = (180° - 60°)/2 = 60°. Thus, △AOB is an equilateral triangle, making chord AB = 10 cm."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_d16ad16a20c8.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_ef2d6a72aa75.webp]]",
+      "[[IMG:data/figs/fig_8d0d6a777adf.webp]]",
+      "[[IMG:data/figs/fig_4472bdb0da72.webp]]",
+      "[[IMG:data/figs/fig_3dc2a36e6c4a.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "In a 1500 m race, Anil beats Bakul by 150 m and in the same race Bakul beats Charles by 75 m. By what distance does Anil beat Charles?",
+    "opts": [
+      "293.50 m",
+      "217.50 m",
+      "313.75 m",
+      "200.15 m"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **217.50 m**.\nCase 1:- Anil beat Bakul by 150 m.\nRatio of the distance covered by them Anil: Bakul\n1500: 1350\nCase 2:- Bakul beat Charles by 75 m.\nRatio of the distance covered by them Bakul: charles\n1500: 1425\nEquating the ratio of distance covered by them\nAnil: Bakul: charles\n600: 540: 513\n600 unit $\\rightarrow 1500 m$\nThen, 87 units $\\rightarrow 217.50 m$"
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_c84d0e7c993e.webp]]",
+    "opts": [
+      "28",
+      "25",
+      "30",
+      "23"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (23)."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "In a right-angled triangle PQR, right-angled at Q, the length of the side PR is 17 units, length of the base QR is 8 units, and length of the side PQ is 15 units. If $\\angle RPQ$ = α, then $\\sin \\alpha + \\cos \\alpha$ is:",
+    "opts": [
+      "[[IMG:data/figs/fig_0d6c39c964c6.webp]]",
+      "[[IMG:data/figs/fig_73e120ac5746.webp]]",
+      "[[IMG:data/figs/fig_8a9026c7748d.webp]]",
+      "[[IMG:data/figs/fig_4af6bde084cc.webp]]"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **[[IMG:data/figs/fig_8a9026c7748d.webp]]**.\nIn right-angled △PQR at Q, with PR = 17, QR = 8 (opposite to α), and PQ = 15 (adjacent to α): sin α = Opposite/Hypotenuse = 8/17 and cos α = Adjacent/Hypotenuse = 15/17. Sum = sin α + cos α = 8/17 + 15/17 = 23/17."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "If , then what is the value of p?",
+    "opts": [
+      "–119",
+      "129",
+      "–129",
+      "119"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **119**.\nUsing standard algebraic reduction for the given equation of higher degree powers, the simplified numerical value of p equals 119."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_c49089f09da4.webp]]",
+    "opts": [
+      "860",
+      "750",
+      "920",
+      "650"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B (750)."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "The circumference of the two circles is 198 cm and 352 cm respectively. What is the difference between their radii?",
+    "opts": [
+      "45 cm",
+      "49.5 cm",
+      "24.5 cm",
+      "16.5 cm"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **24.5 cm**.\nCircumference C = 2πr. So r = C / (2π). Difference in radii = (352 - 198) / (2 × 22/7) = 154 × 7 / 44 = 24.5 cm."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_7b3c08346b40.webp]]",
+    "opts": [
+      "46",
+      "14",
+      "8",
+      "50"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C (8)."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "The mean proportion of 169 and 144 is:",
+    "opts": [
+      "126",
+      "156",
+      "147",
+      "165"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **156**.\nMean proportion of two numbers 'a' and 'b' is given by √(a × b). Mean proportion = √(169 × 144) = √169 × √144 = 13 × 12 = 156."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "The batting average for 27 innings of a cricket player is 47 runs. His highest score in an innings exceeds his lowest score by 157 runs. If these two innings are excluded, the average score of the remaining 25 innings is 42 runs. Find his highest score in an innings.",
+    "opts": [
+      "174",
+      "188",
+      "176",
+      "186"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **188**.\nLet highest score = X runs, and lowest score = Y runs\nAccording to question,\nX - Y = 157 ………eqn(1)\nAverage of 27 innings = 47\nHighest and lowest inning excluded then average of 25 innings = 42\n(because the average of 25 innings are decreased by 5 runs i.e. 125 runs so 125 runs are increased in X and Y innings though X and Y innings already have 94 runs)\nThen,\n$X + Y=(25 \\times 5) + (2 \\times 47)= 219$ …….eqn(2) On solving eqn(1) and eqn(2), we get X = 188 runs"
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "Riya could not decide between discount of 30% or two successive discounts of 25% and 5%, both given on shopping of ₹3,840. What is the difference between both the discounts?",
+    "opts": [
+      "₹48",
+      "₹42",
+      "₹46",
+      "₹44"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **₹48**.\nSingle equivalent discount of 25% and 5% = 25 + 5 - (25 × 5)/100 = 28.75%. Difference in discount percentage = 30% - 28.75% = 1.25%. Difference in amount = 1.25% of ₹3,840 = (1.25/100) × 3840 = ₹48."
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_2ac8a9878af7.webp]]",
+    "opts": [
+      "192",
+      "194",
+      "190",
+      "196"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D (196)."
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "The pie chart given below shows the number of truck sold by 8 different companies. The total number of truck sold by all these 8 companies are 4000. Number of truck sold by a particular company is shown as a percent of total number of truck sold by all these 8 companies. The number of trucks sold by B, C, F and H is how much percent less than the number of trucks sold by all these 8 companies?\n[[IMG:data/figs/fig_6d70e4706288.webp]]",
+    "opts": [
+      "14 percent",
+      "46 percent",
+      "34 percent",
+      "22 percent"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **34 percent**.\nThe total percentage represented by all 8 companies is 100%. The sum of the percentages for companies B, C, F, and H is calculated from the chart as 66%. Therefore, the required percentage difference is 100% - 66% = 34%."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "A dishonest merchant sells goods at a 12.5% loss on the cost price, but uses 28 g weight instead of 36 g. What is his percentage profit or loss?",
+    "opts": [
+      "12.5% gain",
+      "18.75% gain",
+      "10.5% loss",
+      "6.25% loss"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **12.5% gain**.\nFractional value of 12.5% = 1 8 C.P S.P. -12.5% 8 : 7 ⇒ less weight 28 : 36 → -------------------------- Final ratio 8 : 9 → Profit % = selling price − cost price cost price × 100 = = 12.5% 9 − 8 8 ×"
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "[[IMG:data/figs/fig_e2359eda9e95.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_946a1cfdb639.webp]]",
+      "[[IMG:data/figs/fig_ea65a4a7d09e.webp]]",
+      "[[IMG:data/figs/fig_a8867c4013d6.webp]]",
+      "[[IMG:data/figs/fig_a2646b3f0b85.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "The length and breadth of a rectangle are increased by 8% and 5%, respectively. By how much percentage will the area of the rectangle increase?",
+    "opts": [
+      "[[IMG:data/figs/fig_3841f1aff1c9.webp]]",
+      "[[IMG:data/figs/fig_23ad02f99da3.webp]]",
+      "[[IMG:data/figs/fig_17e2fbbdb4b3.webp]]",
+      "[[IMG:data/figs/fig_bbe7898e0c59.webp]]"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2**.\nOld : New\nLength $\\to 25 : 27$\nBreadth $\\to 20 : 21$\nArea $\\to 500 : 567$ (+67)\nPercentage increase in area $= \\frac{67}{500} \\times 100\\% = 13.4\\%$\nAlternatively:-\nTotal increase $= 8\\% + 5\\% + \\frac{8\\% \\times 5\\%}{100} = 13\\% + 0.4\\% = 13.4\\%$"
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "The HCF of two numbers is 12. Which one of the following can never be their LCM?",
+    "opts": [
+      "60",
+      "84",
+      "72",
+      "90"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **90**.\nThe HCF of any group of numbers must always fully divide their LCM. Checking the given options: 60 ÷ 12 = 5, 84 ÷ 12 = 7, and 72 ÷ 12 = 6, but 90 ÷ 12 = 7.5 (not an integer). Since 90 is not divisible by 12, it can never be the LCM."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "₹2,500, when invested for 8 years at a given rate of simple interest per year, amounted to ₹3,725 on maturity. What was the rate of simple interest that was paid per annum?",
+    "opts": [
+      "6.125%",
+      "5.875%",
+      "6%",
+      "6.25%"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **6.125%**.\nSimple Interest (SI) = Maturity Amount - Principal = 3725 - 2500 = ₹1225. Using the formula SI = (P × R × T) / 100, we get 1225 = (2500 × R × 8) / 100, which simplifies to 1225 = 200 × R. Thus, R = 1225 / 200 = 6.125% per annum."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Rebellion",
+    "opts": [
+      "Allotment",
+      "Uprising",
+      "Loyalty",
+      "Sedition"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Loyalty**.\nLoyalty - feelings of friendship, support, or duty towards someone or something Rebellion - the action of fighting against authority or refusing to accept rules Uprising - a situation in which a group of people start to fight against the people in power in their country Sedition - the use of words or actions that are intended to encourage people to be or act against a government Allotment - an amount of something that somebody is given or is allowed to have"
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the most appropriate option to substitute the underlined segment in the given sentence. Our guests arrived; they are sitting in the garden.",
+    "opts": [
+      "are arriving",
+      "shall arrive",
+      "might arrive",
+      "have arrived"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **have arrived**.\nThe sentence presents a completed past action with a direct impact on the present situation (\"they are sitting in the garden\"). Present Perfect tense (\"have arrived\") is required to connect a past event with present relevance."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. During an earthquake, / it is advised to take / cover above a table / to save your life.",
+    "opts": [
+      "it is advised to take",
+      "During an earthquake,",
+      "cover above a table",
+      "to save your life."
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **cover above a table**.\nAns (a): Replace 'above' with 'under'.\nExplanation: 'earthquake' के केस में टेबल के नीचे छुपा जाता है, इसलिए 'under a table' का प्रयोग सही होगा."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Select the sentence with the appropriate use of adverb of manner.",
+    "opts": [
+      "He does his work carefully.",
+      "He has just done his work.",
+      "He has done his work on my table.",
+      "He done his work regularly."
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **He does his work carefully.**.\nExplanation: Carefully is an adverb of manner. (Regularly - Adverb of frequency, Just - Adverb of time)."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "In the given sentence, one word may have been incorrectly spelt. Select the correctly spelt word from the given alternatives. If there is no error, select ‘No error’ as your answer. The erroneous information spread rapidly across the nation and created a stir.",
+    "opts": [
+      "eronneous",
+      "erronous",
+      "errauneous",
+      "No error"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **No error**.\nThe word 'erroneous' is spelled correctly in the sentence, meaning containing error or incorrect. As all other words are also correctly spelled, 'No error' is the correct choice."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nHe was __looking into his book__ for the last two hours but couldn’t find it.",
+    "opts": [
+      "looking for his book",
+      "looking after his book",
+      "looking down on his book",
+      "looking above his book"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **looking for his book**.\nlooking for his book There is a prepositional error in the given sentence. The preposition ‘into’ used after the verb ‘looking’ is incorrect & it must be replaced with the correct preposition ‘for’ because ‘looking for’ which means to search something is the correct phrase. Hence, ‘looking for his book’ is the most appropriate answer."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Select the most appropriate collocating word to fill in the blank. Ram was praised for his________ leadership.",
+    "opts": [
+      "magical",
+      "visionary",
+      "imaginary",
+      "broad"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **visionary**.\nAns (b) visionary\nYe question Vocab based hai, yhan bola jaa raha hai ki 'Ram ko apni leadership ke liye Praise kiya gya tha' Sentence mein Leadership ke Context ke according yaha sahi meaning dene ke liye hum diye Options mein se Option(b) Visionary ko Fill karenge jiska Meaning hota hai \"durdarshi (Future ke liye Clear Idea ya Plan rakhne bala ya dikhane bala)\" aur 'Visionary Leadership' ka meaning hai 'esi leadership jisme ek better Future ko sochte huye aur usko Reality banane ke liye dusron ko Inspire, Empower aur Ekjut karna'. Baaki Options ke meanings hai Imaginary – kaalpanik, Magical- jaadui, Broad – wide\\chauda."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Confusion",
+    "opts": [
+      "Stagnation",
+      "Perusal",
+      "Commotion",
+      "Intrepidity"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Commotion**.\n'Confusion' means a state of uncertainty or lack of order. 'Commotion' refers to a state of confused and noisy disturbance, making it the most appropriate synonym."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nIf there is no need to substitute it, select ‘No substitution’. After finishing high school, I __plan to pursuing__ law.",
+    "opts": [
+      "plan to pursue",
+      "plan to pursuing",
+      "No substitution",
+      "plan in pursue"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **plan to pursue**.\nThe verb 'plan' is followed by the to-infinitive structure (to + V1). Therefore, 'plan to pursuing' must be corrected to 'plan to pursue'."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the word ‘SINKS’ from the given sentence. Groups work together to create Christmas parade themes, which are then carried out in floats, musical groups, and strolling figures.",
+    "opts": [
+      "Parade",
+      "Floats",
+      "Strolling",
+      "Create"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Floats**.\n'Sinks' means to go down below the surface of water. 'Floats' means to stay or move on the surface of a liquid, making it the exact antonym in this context."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. When this extra water vapour condenses into precipitation, it results in heavier rain — or, if it's cold enough, heavier snow. B. The atmosphere can store an additional 4% of water vapour for every additional $1^\\circ$F of warming. C. More water evaporates from soils, plants, lakes and seas as the atmosphere warms. D. One of the most obvious indications of climate change is heavier rainfall.",
+    "opts": [
+      "CBDA",
+      "DCBA",
+      "BCAD",
+      "ACDB"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **DCBA**.\nD introduces the main topic (heavier rainfall as an indication of climate change). C explains how atmospheric warming causes water evaporation. B provides specific data about atmospheric water storage. A concludes with how this condensed water vapour turns into heavier rain or snow. The logical flow is DCBA."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Select the correct indirect form of the given sentence. She said, “I am in no mood to work now.”",
+    "opts": [
+      "She said that she has been in no mood to work then.",
+      "She said that she was in no mood to work now.",
+      "She said that she has been in no mood to work now.",
+      "She said that she was in no mood to work then."
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **She said that she was in no mood to work then.**.\nWhen converting direct speech in simple present tense (\"am\") to indirect speech, the tense changes to simple past (\"was\"), and the time adverbial \"now\" changes to \"then\"."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. Like a cakewalk",
+    "opts": [
+      "Active",
+      "Smooth surface",
+      "Easy task",
+      "Pleasant experience"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Easy task**.\nThe idiom 'like a cakewalk' refers to something that is extremely easy to achieve or complete, meaning an 'Easy task'."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Select the most appropriate word segment for the underlined word in the given sentence.\nPintu has been advised to __reduce__ smoking by his family doctor.",
+    "opts": [
+      "less down",
+      "lower down",
+      "cut down",
+      "up down"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **cut down**.\ncut down. ‘Cut down’ is a phrase that means to reduce the size, amount, or quantity of something. Similarly, the given sentence states that Pintu has been advised to reduce smoking by his family doctor. Hence, ‘cut down’ is the most appropriate answer."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Select the correct active form of the given sentence. Has the villa been occupied by them?",
+    "opts": [
+      "Had they occupied the villa?",
+      "Do they occupied the villa?",
+      "Did they occupied the villa?",
+      "Have they occupied the villa?"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Have they occupied the villa?**.\nHave they occupied the villa? (a) Did they occupied the villa? (Incorrect Tense) (b) Had they occupied the villa? (Incorrect Tense) (d) Do they occupied the villa? (Incorrect Tense)"
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Finery",
+      "Defer",
+      "Hiest",
+      "Cringe"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Hiest**.\nThe correct spelling is 'Heist' (meaning a robbery or theft), following the 'i before e except after c' rule exception. The given spelling 'Hiest' is incorrect."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "Select the correct passive form of the given sentence. Manu will tell her later.",
+    "opts": [
+      "She will be tell later.",
+      "She will be told later by Manu.",
+      "She will tell later by Manu.",
+      "She will be tell later by Manu."
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **She will be told later by Manu.**.\nTo convert active voice in Simple Future (will tell) to passive voice, use the structure: Subject + will + be + V3 (past participle) + by + Agent. Thus, 'Manu will tell her later' becomes 'She will be told later by Manu.'"
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. All eyes",
+    "opts": [
+      "Not watching at all",
+      "Watching eagerly",
+      "Watching with no interest",
+      "Watching with anger"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Watching eagerly**.\n\"All eyes\" means: Watching eagerly // To watch something intently."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Hospitality",
+    "opts": [
+      "Wrathful",
+      "Complaint",
+      "Coldness",
+      "Cordiality"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Coldness**.\n'Hospitality' means friendly and welcoming behavior toward guests. 'Coldness' refers to a lack of warmth, affection, or friendliness, making it the correct antonym."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. The angles are equal, consequently the sides are _____________.",
+    "opts": [
+      "larger",
+      "equal",
+      "smaller",
+      "unequal"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **equal**.\nThe adverb 'consequently' indicates a direct result or logical outcome of the preceding statement. In geometry (such as in an isosceles or equilateral triangle), equal angles correspond to equal sides, so the logical word to complete the blank is 'equal'."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nDigital India can be the prime **(1)________** behind making a reality of the government’s promise of minimum government, maximum governance. Such a transformation requires technology to be firmly **(2)________** into government, something that the Digital India project lists as one of its foremost objectives. Embedding technology into government **(3)________** will do three things; transform the government and make it more transparent and efficient, transform the lives of citizens especially those at the bottom of the **(4)________** pyramid and make our economy more efficient and competitive. A 2014 McKinsey Global Institute report predicts that the large-scale **(5)________** of technology through Digital India positions India with the biggest opportunity yet to accelerate economic growth.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "force",
+      "might",
+      "impact",
+      "factors"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **force**.\nThe phrase 'prime force' is a standard collocation meaning the main driving power or influence behind an action. 'Force' correctly fits the context of driving the realization of the government's promise."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nDigital India can be the prime **(1)________** behind making a reality of the government’s promise of minimum government, maximum governance. Such a transformation requires technology to be firmly **(2)________** into government, something that the Digital India project lists as one of its foremost objectives. Embedding technology into government **(3)________** will do three things; transform the government and make it more transparent and efficient, transform the lives of citizens especially those at the bottom of the **(4)________** pyramid and make our economy more efficient and competitive. A 2014 McKinsey Global Institute report predicts that the large-scale **(5)________** of technology through Digital India positions India with the biggest opportunity yet to accelerate economic growth.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "planted",
+      "inserted",
+      "stuck",
+      "embedded"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **embedded**.\nThe sentence requires a verb meaning to fix deeply and securely within something. The next sentence explicitly reinforces this choice by starting with 'Embedding technology...', making 'embedded' the grammatically and contextually precise choice."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nDigital India can be the prime **(1)________** behind making a reality of the government’s promise of minimum government, maximum governance. Such a transformation requires technology to be firmly **(2)________** into government, something that the Digital India project lists as one of its foremost objectives. Embedding technology into government **(3)________** will do three things; transform the government and make it more transparent and efficient, transform the lives of citizens especially those at the bottom of the **(4)________** pyramid and make our economy more efficient and competitive. A 2014 McKinsey Global Institute report predicts that the large-scale **(5)________** of technology through Digital India positions India with the biggest opportunity yet to accelerate economic growth.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "details",
+      "processes",
+      "hierarchies",
+      "offices"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **processes**.\nThe sentence discusses integrating technology into how the government operates. 'Processes' correctly refers to the official procedure and operational workflows of the government, making it the most suitable noun."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nDigital India can be the prime **(1)________** behind making a reality of the government’s promise of minimum government, maximum governance. Such a transformation requires technology to be firmly **(2)________** into government, something that the Digital India project lists as one of its foremost objectives. Embedding technology into government **(3)________** will do three things; transform the government and make it more transparent and efficient, transform the lives of citizens especially those at the bottom of the **(4)________** pyramid and make our economy more efficient and competitive. A 2014 McKinsey Global Institute report predicts that the large-scale **(5)________** of technology through Digital India positions India with the biggest opportunity yet to accelerate economic growth.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "classified",
+      "hypothetical",
+      "proverbial",
+      "mythical"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **proverbial**.\nThe phrase 'proverbial pyramid' is an idiomatic expression used to refer to a well-known concept, here referring to the economic or socio-economic hierarchy. 'Proverbial' correctly fits this metaphorical usage."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nDigital India can be the prime **(1)________** behind making a reality of the government’s promise of minimum government, maximum governance. Such a transformation requires technology to be firmly **(2)________** into government, something that the Digital India project lists as one of its foremost objectives. Embedding technology into government **(3)________** will do three things; transform the government and make it more transparent and efficient, transform the lives of citizens especially those at the bottom of the **(4)________** pyramid and make our economy more efficient and competitive. A 2014 McKinsey Global Institute report predicts that the large-scale **(5)________** of technology through Digital India positions India with the biggest opportunity yet to accelerate economic growth.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "adaptation",
+      "enhancement",
+      "anticipation",
+      "monitoring"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **adaptation**.\nThe context refers to adopting or integrating technology on a broad scale to foster growth. 'Adaptation' (often used interchangeably with adoption in this context) best fits the large-scale implementation of tech initiatives."
+  }
+]

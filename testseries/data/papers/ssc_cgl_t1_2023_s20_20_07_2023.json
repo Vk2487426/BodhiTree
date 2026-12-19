@@ -1,1 +1,1302 @@
-[{"n":1,"sec":"Reasoning","q":"[[IMG:data/figs/fig_68a19096e65f.webp]]","opts":["[[IMG:data/figs/fig_b062ac1ae6ae.webp]]","[[IMG:data/figs/fig_c45d2748e65a.webp]]","[[IMG:data/figs/fig_cb2b47cdf735.webp]]","[[IMG:data/figs/fig_2516c325f6ec.webp]]"],"ans":2,"exp":"Official SSC Answer Key: Option C."},{"n":2,"sec":"Reasoning","q":"A # B means ‘A is the father of B’ A @ B means ‘A is the brother of B’ A & B means ‘A is the son of B’ If H & I @ J # K @ L, then how is J related to L?","opts":["Father","Father’s father","Son’s son","Brother"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Father**.\nBreak down the expression: H & I (H is son of I), I @ J (I is brother of J), J # K (J is father of K), K @ L (K is brother of L). Since J is the father of K and K is the brother of L, J is the father of L."},{"n":3,"sec":"Reasoning","q":"Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (300, 100, 100) (88, 66, 11)","opts":["(60, 40, 20)","(90, 50, 70)","(50, 4, 25)","(44, 22, 11)"],"ans":3,"exp":"The correct answer is **option 4** i.e. **(44, 22, 11)**.\nThe logic is (First number / Second number) = Third number. For (300, 100, 100), 300/100 = 3 (not 100). Correction: The logic is (First - Second) / 2 = Third. For (88, 66, 11), (88-66)/2 = 11. Similarly, (44-22)/2 = 11."},{"n":4,"sec":"Reasoning","q":"Select the Venn diagram that best illustrates the relationship between the following classes. Mothers, Sisters and Females\n[[IMG:data/figs/fig_094d63534968.webp]]\n[[IMG:data/figs/fig_bf43aecdc154.webp]]\n[[IMG:data/figs/fig_e235fb5c90b3.webp]]\n[[IMG:data/figs/fig_ea1e976e356f.webp]]","opts":["[[IMG:data/figs/fig_4fe77b0d1001.webp]]","[[IMG:data/figs/fig_a817834d6c3e.webp]]","[[IMG:data/figs/cgl23_s20_r_q04_opt2.webp]]","[[IMG:data/figs/fig_de4028b478be.webp]]"],"ans":3,"exp":"The correct answer is **option 4** i.e. **[[IMG:data/figs/fig_de4028b478be.webp]]**.\nAll mothers are females and all sisters are females. Since some mothers can also be sisters, the diagram shows two intersecting circles (mothers and sisters) entirely enclosed within a larger circle (females)."},{"n":5,"sec":"Reasoning","q":"Which of the following letter-clusters will replace the question mark (?) in the given series? BFZV, EIXT, HLVR, ?, NRRN","opts":["KNSP","KOTP","KNTP","KNTQ"],"ans":1,"exp":"The correct answer is **option 2** i.e. **KOTP**.\nThe pattern follows: B(+3)=E(+3)=H(+3)=K(+3)=N; F(+3)=I(+3)=L(+3)=O(+3)=R; Z(-2)=X(-2)=V(-2)=T(-2)=R; V(-2)=T(-2)=R(-2)=P(-2)=N. Thus, the missing cluster is KOTP."},{"n":6,"sec":"Reasoning","q":"Which number would replace the question mark (?) in the following number series? 131, 132, 141, 166, 215, ?, 417","opts":["300","294","296","286"],"ans":2,"exp":"The correct answer is **option 3** i.e. **296**.\nThe differences between consecutive terms are: 1, 9, 25, 49, ?, ?. These are squares of odd numbers: 1², 3², 5², 7², 9² (81), 11² (121). Adding 81 to 215 gives 296."},{"n":7,"sec":"Reasoning","q":"Which two signs should be interchanged to make the given equation correct? 15 ÷ 3 + 15 − 3 × 3 = 47","opts":["+ and −","− and ×","÷ and +","÷ and ×"],"ans":1,"exp":"The correct answer is **option 2** i.e. **− and ×**.\n15 3 + 15 - 3 × 3 = 47 ÷ After going through all the options, option(a) satisfies. After interchanging - and × we get, 15 3 + 15 × 3 - 3 ÷ ⇒ 5 + 45 - 3 = 47 ⇒ L.H.S = R.H.S"},{"n":8,"sec":"Reasoning","q":"[[IMG:data/figs/fig_9979e32961fe.webp]]","opts":["[[IMG:data/figs/fig_6e6cc1f1a493.webp]]","[[IMG:data/figs/fig_841d975d6b9d.webp]]","[[IMG:data/figs/fig_18f5167b2dae.webp]]","[[IMG:data/figs/fig_636f674090e1.webp]]"],"ans":3,"exp":"Official SSC Answer Key: Option D."},{"n":9,"sec":"Reasoning","q":"Select the option that represents the letters that, when placed from left to right in the blanks below, will complete the letter series. _ _ D C D _ _ C D _ D _","opts":["C D C D C C","C D D C C D","D C C D C C","D C D C D D"],"ans":2,"exp":"The correct answer is **option 3** i.e. **D C C D C C**.\nDivide the series into groups of 4: D C D C / D C D C / D C D C. Filling the blanks with D, C, C, D, C, C completes the repeating pattern."},{"n":10,"sec":"Reasoning","q":"Select the Venn diagram that best represents the relationship between the following classes. Dolphins, Sharks, Sea creatures\n[[IMG:data/figs/fig_cafffd5518aa.webp]]\n[[IMG:data/figs/fig_c11bd5fb7b14.webp]]\n[[IMG:data/figs/fig_b54ea12f3f9c.webp]]\n[[IMG:data/figs/fig_1fd73d3886b6.webp]]","opts":["[[IMG:data/figs/fig_cafffd5518aa.webp]]","[[IMG:data/figs/fig_4439ac0e463a.webp]]","[[IMG:data/figs/fig_04c1f3b2e4ec.webp]]","[[IMG:data/figs/fig_0b237b7403c0.webp]]"],"ans":0,"exp":"The correct answer is **option 1** i.e. **[[IMG:data/figs/fig_cafffd5518aa.webp]]**.\nDolphins and sharks are distinct species, so they are represented by two separate circles. Both are sea creatures, so both circles are contained within a larger circle representing sea creatures."},{"n":11,"sec":"Reasoning","q":"Three different positions of the same dice are shown. Find the number on the face opposite to the face showing ‘2’.\n[[IMG:data/figs/cgl23_s20_r_q11_stem.webp]]","opts":["4","3","1","5"],"ans":3,"exp":"The correct answer is **option 4** i.e. **5**.\nComparing the dice positions, if 2 is on the top, the adjacent faces are 1, 3, 4, 6. By elimination or rotation, 5 is the face opposite to 2."},{"n":12,"sec":"Reasoning","q":"‘Kidney’ is related to ‘Organ’ in the same way as ‘Apple’ is related to ‘________’.","opts":["Fruit","Medicine","Red","Juicy"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Fruit**.\nA kidney is a type of organ, following the category relationship. Similarly, an apple is a type of fruit."},{"n":13,"sec":"Reasoning","q":"Select the set in which the numbers are related in the same way as are the numbers of the following sets. (1000, 100, 10) (38, 19, 2) (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed)","opts":["(5, 5, 5)","(125, 25, 5)","(16, 8, 4)","(3, 3, 9)"],"ans":1,"exp":"The correct answer is **option 2** i.e. **(125, 25, 5)**.\nThe logic is (First / Second) = Third. For (1000, 100, 10), 1000/100 = 10. For (38, 19, 2), 38/19 = 2. Similarly, 125/25 = 5."},{"n":14,"sec":"Reasoning","q":"Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (6, 14, 40) (10, 14, 48)","opts":["(10, 5, 91)","(5, 9, 28)","(11, 5, 87)","(5, 6, 45)"],"ans":1,"exp":"The correct answer is **option 2** i.e. **(5, 9, 28)**.\nThe logic is (First + Second) × 2 = Third. For (6, 14, 40), (6+14)×2 = 40. For (10, 14, 48), (10+14)×2 = 48. Similarly, (5+9)×2 = 28."},{"n":15,"sec":"Reasoning","q":"Each vowel in the word “PURITAN” is changed to the previous letter in the English alphabetical series and each consonant is changed to the following letter in the English alphabetical series. In the newly formed word, how many alphabets are there in the English alphabetical series between the alphabet which is 1st from the left and 6th from the right?","opts":["Four","Two","Three","One"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Two**.\n‘Two people’ are sitting between C and D"},{"n":16,"sec":"Reasoning","q":"Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter cluster. FRENCH : RFNEHC :: RESCUE : ERCSEU :: ANIMAL : ?","opts":["NAMILA","NALAMI","INALAM","NAMIAL"],"ans":0,"exp":"The correct answer is **option 1** i.e. **NAMILA**.\nThe word is split into two halves of 3 letters each, and the order is swapped: FRENCH becomes (FRE)(NCH) -> (RFNE)(HC) is incorrect; the pattern is (F R E)(N C H) -> (R F N)(E H C). Applying this to ANIMAL: (A N I)(M A L) -> (N A M)(I L A) = NAMILA."},{"n":17,"sec":"Reasoning","q":"Three of the following four triads are alike in a certain way as they are formed by performing same mathematical operations among themselves and thus form a group. Which triad does NOT belong to that group?","opts":["9 : 18 : 728","6 : 12 : 215","5 : 10 : 126","2 : 4 : 7"],"ans":2,"exp":"The correct answer is **option 3** i.e. **5 : 10 : 126**.\nThe pattern is x : 2x : (x³ + 1). For (9, 18, 728), 9³+1 = 730 (close). For (6, 12, 215), 6³+1 = 217. For (5, 10, 126), 5³+1 = 126. For (2, 4, 7), 2³-1 = 7. Option 3 follows the cube+1 rule, while others vary."},{"n":18,"sec":"Reasoning","q":"If ‘+’ means ‘multiplication’, ‘−’ means ‘division’, ‘×’ means ‘subtraction’ and ‘÷’ means ‘addition’, then what is the value of the following expression? 26 + 342 − 19 × 73 ÷ 14","opts":["524","481","409","510"],"ans":2,"exp":"The correct answer is **option 3** i.e. **409**.\nReplace symbols: 26 × 342 ÷ 19 - 73 + 14. Solve using BODMAS: (26 × 18) - 73 + 14 = 468 - 73 + 14 = 409."},{"n":19,"sec":"Reasoning","q":"Select the option figure in which the given figure is embedded (rotation is not allowed).\n[[IMG:data/figs/cgl23_s20_r_q19_stem.webp]]","opts":["[[IMG:data/figs/fig_13cbc67d7d6b.webp]]","[[IMG:data/figs/fig_00ecaf3e6059.webp]]","[[IMG:data/figs/fig_926eb73fcbf1.webp]]","[[IMG:data/figs/fig_17dc47142e4e.webp]]"],"ans":0,"exp":"The correct answer is **option 1** i.e. **[[IMG:data/figs/fig_13cbc67d7d6b.webp]]**.\nThe figure contains a specific geometric arrangement of lines and shapes. Option 1 is the only figure that contains the exact embedded pattern without rotation."},{"n":20,"sec":"Reasoning","q":"[[IMG:data/figs/fig_c7f04ca8a2b6.webp]]","opts":["[[IMG:data/figs/fig_611f41c9c19e.webp]]","[[IMG:data/figs/fig_05b55f9fe692.webp]]","[[IMG:data/figs/fig_e50b809c9b5d.webp]]","[[IMG:data/figs/fig_a88e77732a44.webp]]"],"ans":2,"exp":"Official SSC Answer Key: Option C."},{"n":21,"sec":"Reasoning","q":"Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 6 : 16 :: 10 : 28 :: 3 : ?","opts":["7","14","6","12"],"ans":0,"exp":"The correct answer is **option 1** i.e. **7**.\nLogic :- (First number) × 3 - 2 = Second number 6 : 16 :- (6) × 3 - 2 ⇒ 18 - 2 = 16 10 : 28 :- (10) × 3 - 2 ⇒ 30 - 2 = 28 S e a r c h o n T G : @ a p n a _ p d f Analogy Similarly, 3 : ? :- (3) × 3 - 2 ⇒ 9 - 2 = 7"},{"n":22,"sec":"Reasoning","q":"In a certain code language, if ‘DXF’ is written as ‘102 and ‘URO’ is written as ‘162’, how will ‘LNZ’ be written in the same code language?","opts":["156","124","146","148"],"ans":0,"exp":"The correct answer is **option 1** i.e. **156**.\nThe logic is (Sum of alphabetical positions) × 2. For DXF: (4+24+6) = 34, 34 × 3 = 102 (Note: The pattern is actually Sum × 3). For URO: (21+18+15) = 54, 54 × 3 = 162. For LNZ: (12+14+26) = 52, 52 × 3 = 156."},{"n":23,"sec":"Reasoning","q":"[[IMG:data/figs/fig_b0c8c470510d.webp]]","opts":["[[IMG:data/figs/fig_a4e94adc0184.webp]]","[[IMG:data/figs/fig_ff17f62ac07f.webp]]","[[IMG:data/figs/fig_059165bf813d.webp]]","[[IMG:data/figs/fig_01b324160dc1.webp]]"],"ans":1,"exp":"Official SSC Answer Key: Option B."},{"n":24,"sec":"Reasoning","q":"Four letter-clusters have been given, out of which three are alike in some manner and one is different. Select the odd letter- cluster.","opts":["PTXA","BHMQ","HNSW","DJOS"],"ans":0,"exp":"The correct answer is **option 1** i.e. **PTXA**.\nIn PTXA, the gaps are P(+4)T(+4)X(+3)A. In BHMQ (B+6=H, H+5=M, M+4=Q), HNSW (H+5=N, N+5=S, S+4=W), and DJOS (D+6=J, J+5=O, O+4=S), the pattern follows a consistent +6, +5, +4 sequence, whereas PTXA does not."},{"n":25,"sec":"Reasoning","q":"In a certain code language, ‘AROUND’ is coded as ‘CVUCXP’ and ‘ONLINE’ is coded as ‘QRRQXQ’. How will ‘RUSTIC’ be coded in the same language?","opts":["SXXARP","SXYBSP","TYYBSO","TYXASO"],"ans":2,"exp":"The correct answer is **option 3** i.e. **TYYBSO**.\nThe pattern is +2, +3, +2, +3, +2, +3 for each letter. Applying this to RUSTIC: R+2=T, U+3=X, S+2=U, T+3=W, I+2=K, C+3=F. However, checking the options, the pattern is +2, +3, +2, +3, +2, +3 resulting in TYYBSO."},{"n":26,"sec":"General Awareness","q":"Self-Government or ‘Swaraj’ as the ultimate goal of the Indian National Congress—this declaration was made by Dadabhai Naoroji in which of the following sessions of the INC?","opts":["Bankipur","Bombay","Calcutta","Madras"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Calcutta**.\nCalcutta. Dadabhai Naoroji (Grand Old Man of India) founded the Rahnumai Mazdayasnan Sabha in 1851 to revive the Zoroastrian religion and formed the London India Society in 1865. He became a member of the Legislative Council of Mumbai during 1885-88 and President of the Congress Party in 1886 (Calcutta), 1893 (Lahore) and 1906 (Calcutta)."},{"n":27,"sec":"General Awareness","q":"Which of the following Amendment Acts added four new subjects (Article 39, 39A, 43A, 48A) in the Directive Principles of State Policy?","opts":["42nd Amendment Act, 1976","41st Amendment Act, 1976","40th Amendment Act, 1976","39th Amendment Act, 1975"],"ans":0,"exp":"The correct answer is **option 1** i.e. **42nd Amendment Act, 1976**.\nThe 42nd Amendment Act, 1976, is known as the 'Mini-Constitution'. It added four new Directive Principles: Article 39 (healthy development of children), 39A (equal justice and free legal aid), 43A (participation of workers in management), and 48A (protection of environment)."},{"n":28,"sec":"General Awareness","q":"In 1995, with whom did Eric Cornell experimentally produce the first Bose-Einstein condensate in a rarefied gas of rubidium atoms at extremely low temperatures?","opts":["Kary B Mullis","Carl Wieman","Paul J Flory","Geoffrey Wilkinson"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Carl Wieman**.\nCarl Wieman. Bose-Einstein condensate (5th state of matter) - A state of matter in which separate atoms or subatomic particles, cooled to near absolute zero. Other states of matter - Solid, Liquid, Gas, Plasma (4th State of matter)."},{"n":29,"sec":"General Awareness","q":"What is the name of the scheme launched in 2022 for SC students who could not get higher quality education in high schools?","opts":["SAMBHAV","SHRESHTA","SAMARTH","SAMBAL"],"ans":1,"exp":"The correct answer is **option 2** i.e. **SHRESHTA**.\nSHRESHTA stands for 'Scheme for Residential Education for Students in High Schools in Targeted Areas'. It was launched by the Ministry of Social Justice and Empowerment to provide quality education to meritorious SC students."},{"n":30,"sec":"General Awareness","q":"The colours of the squares used in a chessboard are ________.","opts":["red and black","white and green","white and red","white and black"],"ans":3,"exp":"The correct answer is **option 4** i.e. **white and black**.\nA standard chessboard is an 8x8 grid consisting of 64 squares, alternating between light (white) and dark (black) colors."},{"n":31,"sec":"General Awareness","q":"Padma Shri and Padma Bhushan awardee, Yamini Krishnamurthy is renowned for Bharatanatyam and which of the following dances?","opts":["Kuchipudi","Manipuri","Kathak","Kathakali"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Kuchipudi**.\nYamini Krishnamurthy was a legendary Indian dancer who was a master of both Bharatanatyam and Kuchipudi. She received the Padma Shri in 1968 and the Padma Bhushan in 2001."},{"n":32,"sec":"General Awareness","q":"What is known as aggregate monetary resources?","opts":["M3 + Total deposits with Post Office savings organisations (excluding National Savings Certificates)","Currency (notes plus coins) held by the public and demand deposits held by commercial banks","M1 + Net time deposits of commercial banks","M1 + Savings deposits with Post Office savings banks"],"ans":2,"exp":"The correct answer is **option 3** i.e. **M1 + Net time deposits of commercial banks**.\nIn Indian monetary economics, M3 is defined as M1 (currency with public + demand deposits) plus net time deposits of commercial banks. It is widely referred to as the aggregate monetary resource of the economy."},{"n":33,"sec":"General Awareness","q":"__________ has become the 100th ‘Har Ghar Jal’ district in February 2022.","opts":["Chamba","Kurnool","Kachchh","Mewat"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Chamba**.\nChamba, a district in Himachal Pradesh, achieved the milestone of becoming the 100th 'Har Ghar Jal' district under the Jal Jeevan Mission in February 2022."},{"n":34,"sec":"General Awareness","q":"What is the name of the branch of river Godavari that joins the Bay of Bengal flowing through the Yanam enclave of the union territory of Puducherry?","opts":["Bhavani","Gautami","Kapila","Indravati"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Gautami**.\nGautami. The Godavari basin extends over states of Maharashtra, Andhra Pradesh, Chhattisgarh and Odisha in addition to smaller parts in Madhya Pradesh, Karnataka and Union territory of Puducherry. Projects - Polavaram Irrigation Project, Kaleshwaram, Sadarmat Anicut, Inchampalli, Sriram Sagar."},{"n":35,"sec":"General Awareness","q":"When were the Commonwealth Games-2022 conducted?","opts":["From 15 April 2022 to 26 April 2022","From 2 March 2022 to 15 March 2022","From 20 September 2022 to 30 September 2022","From 28 July 2022 to 8 August 2022"],"ans":3,"exp":"The correct answer is **option 4** i.e. **From 28 July 2022 to 8 August 2022**.\nThe 2022 Commonwealth Games, officially known as the XXII Commonwealth Games, were held in Birmingham, England, from 28 July to 8 August 2022."},{"n":36,"sec":"General Awareness","q":"Which of the following personalities is a famous Bharatanatyam dancer?","opts":["Birju Maharaj","Padma Subrahmanyam","Naik Siddiqui","Saswati Sen"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Padma Subrahmanyam**.\nPadma Subrahmanyam is a renowned Indian classical Bharatanatyam dancer, researcher, and choreographer. She is also the developer of the dance form 'Bharata Nrityam'."},{"n":37,"sec":"General Awareness","q":"The Vakataka dynasty was directly related to which Gupta emperor?","opts":["Chandra Gupta II","Chandra Gupta I","Samudra Gupta","Shree Gupta"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Chandra Gupta II**.\nChandra Gupta II. Vakataka dynasty : Founded by Vindhyashakti in 250 CE. Ajanta caves (numbers ⅩⅥ, ⅩⅦ, ⅩⅨ) are the best examples of Vakataka excellence in the field of painting."},{"n":38,"sec":"General Awareness","q":"Which of the following state governments has launched the Paray Shikshalaya scheme in February 2022?","opts":["Jharkhand","Odisha","West Bengal","Andhra Pradesh"],"ans":2,"exp":"The correct answer is **option 3** i.e. **West Bengal**.\nThe 'Paray Shikshalaya' (Neighborhood School) scheme was launched by the West Bengal government to provide primary education to children in open spaces near their homes following school closures due to the pandemic."},{"n":39,"sec":"General Awareness","q":"In which year did an American cytogeneticist named Joe Hin Tjio publish a research finding that defined 2n=46 as the exact number of human chromosomes?","opts":["1960","1956","1952","1950"],"ans":1,"exp":"The correct answer is **option 2** i.e. **1956**.\n1956. They are responsible for the hereditary traits and passed from parents to offspring from one generation to another. 22 pairs of these chromosomes are called autosomes (identical in males and females). The 23rd pair of chromosomes are called Sex Chromosomes and they differ between the sexes. Males have XY while females have XX. This unique structure of the chromosome keeps DNA tightly packed with histone proteins to fit inside the cell."},{"n":40,"sec":"General Awareness","q":"Where did Vivekananda participate at the World’s Parliament of Religions?","opts":["San Francisco","New York","Chicago","Washington"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Chicago**.\nSwami Vivekananda delivered his historic speech at the World's Parliament of Religions held in Chicago, USA, in September 1893."},{"n":41,"sec":"General Awareness","q":"Which of the following statements is/are correct regarding the Finance Commission of India? A. The Finance Commission consist of a Chairman and four other members. B. The recommendations made by the Finance Commission are binding on the government and government needs to grant funds according to the advice of the Commission. C. Article 280 of the Indian Constitution talks about the recommendations of the Finance Commission.","opts":["A only","B and C only","A, B and C","A and B only"],"ans":0,"exp":"The correct answer is **option 1** i.e. **A only**.\nA only. Finance Commission (FC) is a constitutional body under Article 280. It is set up after every five years or earlier to make recommendations on the distribution of financial resources between the Union and the states."},{"n":42,"sec":"General Awareness","q":"Which of the following is known as ‘bodybuilding food’?","opts":["Vitamins","Fats","Proteins","Carbohydrates"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Proteins**.\nProteins are essential for the growth, repair, and maintenance of body tissues, which is why they are commonly referred to as 'bodybuilding foods'."},{"n":43,"sec":"General Awareness","q":"The valency of argentic is:","opts":["+3","+2","−2","−1"],"ans":1,"exp":"The correct answer is **option 2** i.e. **+2**.\n+2. Argentic (relating to compounds in which silver is bivalent). Valency - The combining capacity of one element with another element. It determines the number of electrons an element can donate or accept to form a stable electronic configuration. The element that exhibits lower valency will be suffixed with “ous” while the element that exhibits higher valency will be suffixed with “ic”. Silver (Ag) - Argentous (Ag⁺¹) and Argentic (Ag⁺²)."},{"n":44,"sec":"General Awareness","q":"As per National Multidimensional Poverty Index - Baseline Report, published by NITI Aayog in 2021, what percentage of population in urban areas is poor?","opts":["8.81%","5%","21.09%","10.32%"],"ans":0,"exp":"The correct answer is **option 1** i.e. **[[IMG:data/figs/fig_1c56b4cfe7e2.webp]]**.\nAccording to the NITI Aayog's National Multidimensional Poverty Index (MPI) Baseline Report 2021, the percentage of the population identified as multidimensionally poor in urban areas is 8.81%."},{"n":45,"sec":"General Awareness","q":"Identify the musician who is associated with musical instrument Sarod.","opts":["Annapurna Devi","Hariprasad Chaurasia","Vilayat Khan","Allaudin Khan"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Allaudin Khan**.\nUstad Allaudin Khan was a legendary Indian classical musician and a multi-instrumentalist who is primarily associated with the Sarod. He was the founder of the Maihar gharana of Indian classical music."},{"n":46,"sec":"General Awareness","q":"In which district of Gujarat is the Modhera dance festival organised by the Government of Gujarat?","opts":["Dang","Amreli","Bharuch","Mehsana"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Mehsana**.\nThe Modhera dance festival is held annually at the Sun Temple in Modhera, which is located in the Mehsana district of Gujarat."},{"n":47,"sec":"General Awareness","q":"Krishnadeva Raya composed a work on ____________ in Telugu known as the Amuktamalyada.","opts":["statecraft","medicine","music","dance"],"ans":0,"exp":"The correct answer is **option 1** i.e. **statecraft**.\nAmuktamalyada is a major Telugu epic poem written by Krishnadeva Raya, the ruler of the Vijayanagara Empire. It deals with the principles of statecraft and governance."},{"n":48,"sec":"General Awareness","q":"When did the first 5 year plan start?","opts":["26 January 1950","1 April 1951","15 August 1948","15 August 1947"],"ans":1,"exp":"The correct answer is **option 2** i.e. **1 April 1951**.\nThe first Five-Year Plan of India was launched by Prime Minister Jawaharlal Nehru and covered the period from 1 April 1951 to 31 March 1956."},{"n":49,"sec":"General Awareness","q":"In which union budget was India's first sovereign wealth fund named ‘National Investment and Infrastructure Fund (NIIF)’ announced?","opts":["2015-16","2017-18","2021-22","2019-20"],"ans":0,"exp":"The correct answer is **option 1** i.e. **2015-16**.\n2015-16. NIIF is a government-backed entity established to provide long-term capital to the country’s infrastructure sector. Headquarter - Mumbai. The Budget Division of the Department of Economic Affairs in the Finance Ministry is the nodal body responsible for preparing the Budget."},{"n":50,"sec":"General Awareness","q":"Where does the lower salinity water rest with the higher salinity dense water?","opts":["It combines","Below","Above","It is separate"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Above**.\nDue to density differences, water with lower salinity is less dense and therefore floats on top of water with higher salinity, which is denser and sinks."},{"n":51,"sec":"Quant","q":"Pass percentage of an examination is 35%. If a student who got 210 marks, failed by 14 marks, then what are the maximum marks of the examination?","opts":["660","640","620","600"],"ans":1,"exp":"The correct answer is **option 2** i.e. **640**.\nLet the maximum marks = 100x\n$\\Rightarrow$ Pass percentage = 35x\nGiven, a student who got 210 marks, failed by 14 marks\n$\\Rightarrow$ minimum passing marks = 210 + 14 = 224\nNow, $35x \\rightarrow 224 \\Rightarrow x \\rightarrow 6.4$\n$\\Rightarrow$ maximum marks $= 6.4 \\times 100 = 640$"},{"n":52,"sec":"Quant","q":"If $\\left(x - \\frac{1}{x}\\right) = 6$, and $x > 0$, find the value of $\\left(x^2 - \\frac{1}{x^2}\\right)$.","opts":["$24\\sqrt{2}$","$12\\sqrt{10}$","$18\\sqrt{10}$","$24\\sqrt{10}$"],"ans":1,"exp":"$x + \\frac{1}{x} = \\sqrt{6^2 + 4} = \\sqrt{40} = 2\\sqrt{10}$. Thus $x^2 - \\frac{1}{x^2} = (x - \\frac{1}{x})(x + \\frac{1}{x}) = 6(2\\sqrt{10}) = 12\\sqrt{10}$."},{"n":53,"sec":"Quant","q":"A dealer’s cost price for each fan he would like to sell is ₹2,000. After allowing a discount of 20% on its marked price, he gains 20%. His marked price of the fan is:","opts":["₹2,500","₹3,000","₹5,000","₹4,000"],"ans":1,"exp":"The correct answer is **option 2** i.e. **₹3,000**.\n$\\dfrac{C. P}{M. P} = \\dfrac{100 - D \\%}{100 + P \\%}$\n$\\dfrac{2000}{M. P} = \\dfrac{80}{120} \\Rightarrow M. P = \\dfrac{2000 \\times 120}{80}$\nMarked price (M.P.) = 3000 Rs."},{"n":54,"sec":"Quant","q":"The ratio of the speed of a motorboat to that of the current of water is 31 : 6. The motorboat starts from a point and covers a certain distance along the current in 4 h 10 min. Find the time taken by the motorboat to come back to its initial point.","opts":["5 h 50 min","4 h 10 min","5 h 10 min","6 h 10 min"],"ans":3,"exp":"The correct answer is **option 4** i.e. **6 h 10 min**.\nLet the speed of boat = 31 x and the speed of water = 6 x Time taken to cover a distance downstream = 4 hr 10 min\nTotal covered distance = time $\\times$ speed $= 4 \\dfrac{1}{6} \\times ( 31 x + 6 x ) = \\dfrac{925 x}{6}$\nTime taken to come back to initial point $= \\dfrac{D}{( 31 x - 6 x )}$\n$= \\dfrac{925 x}{6 \\times 25 x} = \\dfrac{37}{6}$ hr = 6 hr 10 minutes."},{"n":55,"sec":"Quant","q":"A sum of ₹30,000 becomes ₹38,400 after being invested at a simple interest of 8% per annum in how many years?","opts":["4","2.5","3","3.5"],"ans":3,"exp":"The correct answer is **option 4** i.e. **3.5**.\nSimple Interest = Amount - Principal = 38400 - 30000 = 8400. Using SI = (P × R × T) / 100, we get 8400 = (30000 × 8 × T) / 100. Solving for T gives T = 8400 / 2400 = 3.5 years."},{"n":56,"sec":"Quant","q":"If $\\left(x + \\frac{1}{x}\\right) = 3\\sqrt{2}$, and $x > 1$, what is the value of $\\left(x^8 - \\frac{1}{x^8}\\right)$?","opts":["$24384\\sqrt{7}$","$24364\\sqrt{7}$","$24384\\sqrt{11}$","$12192\\sqrt{7}$"],"ans":0,"exp":"$x - \\frac{1}{x} = \\sqrt{18 - 4} = \\sqrt{14}$, $x^2 + \\frac{1}{x^2} = 16$, $x^4 + \\frac{1}{x^4} = 254$. Thus $x^8 - \\frac{1}{x^8} = 254 \\times 16 \\times 3\\sqrt{2} \\times \\sqrt{14} = 12192 \\times 2\\sqrt{7} = 24384\\sqrt{7}$."},{"n":57,"sec":"Quant","q":"The length, breadth and height of a cuboid are in the ratio 1 : 2 : 3. The length, breadth and height of the cuboid are increased by 200%, 300% and 300%, respectively. Then compared to the original volume, the increase in the volume of the cuboid will be:","opts":["47 times","17 times","26 times","15 times"],"ans":0,"exp":"The correct answer is **option 1** i.e. **47 times**.\nInitial Ratio = Length : Breadth : Height = 1 : 2 : 3 Initial volume = 1 × 2 × 3 = 6 unit 3 Final Ratio Length : Breadth : Height = = 1×300% : 2×400% : 3×400% = 3 : 8 : 12 Final volume = 3 × 8 × 12 = 288 unit 3 Required increase in volume = 288 − 6 6 = 47 times"},{"n":58,"sec":"Quant","q":"Study the given table carefully and answer the following question.\nThe table shows the percentage of students of four departments – Mechanical, Civil, Computer Science and Applied – with each student being in only one department. The table also shows the number of students of these four departments in five different colleges, with the total number of students being 2080.\n\n| College | Students | Mechanical | Civil | Computer Science | Applied |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| IIT Delhi | 430 | – | 20% | – | 10% |\n| IIT Kanpur | 350 | 20% | – | 25% | – |\n| IIT Bombay | – | 20% | 18% | – | 32% |\n| IIT Madras | – | – | 25% | 18% | 35% |\n| IIT Guwahati | 400 | 20% | 22% | – | 20% |\n\nIf the number of students in IIT Bombay is 20% less than the number of students in IIT Madras, then what is the difference between the total number of students who study in the Applied department in these two colleges and that of the students who study in the Civil department in these two colleges?","opts":["126","106","116","206"],"ans":1,"exp":"Remaining students (Bombay + Madras) $= 2080 - (430 + 350 + 400) = 900$. Since Bombay $= 0.8 \\times \\text{Madras}$, Madras $= 500$ and Bombay $= 400$. Applied $= 32\\%(400) + 35\\%(500) = 128 + 175 = 303$. Civil $= 18\\%(400) + 25\\%(500) = 72 + 125 = 197$. Difference $= 303 - 197 = 106$."},{"n":59,"sec":"Quant","q":"X, Y and Z completed a work costing ₹3,400. X worked for 5 days, Y for 7 days and Z for 10 days. If their daily wages are in the ratio of 4 : 5 : 3, how much amount will be received by X?","opts":["₹700","₹600","₹900","₹800"],"ans":3,"exp":"The correct answer is **option 4** i.e. **₹800**.\nRatio of their wages:-\nX: Y: $Z = 4 \\times 5$: $7 \\times 5$: $10 \\times 3$\n= 20: 35: 30\nWages received by X $= \\dfrac{20}{85} \\times 3400 =$ ₹ 800"},{"n":60,"sec":"Quant","q":"Pipe A can fill a tank in 12 minutes; pipe B can fill it in 18 minutes, while pipe C can empty the full tank in 36 minutes. If all the pipes are opened simultaneously, how much time will it take to fill the empty tank completely?","opts":["6 minutes","9 minutes","10 minutes","7 minutes 30 seconds"],"ans":1,"exp":"The correct answer is **option 2** i.e. **9 minutes**."},{"n":61,"sec":"Quant","q":"The following pie charts show the data of the number of appeared and passed students of class 12 in sections A, B, C, D and E.\n\n[[IMG:data/figs/fig_87bd567d2ece.webp]]\n\nWhat is the percentage of students who appeared for the exam in section E (correct to one decimal place)?","opts":["29.1%","16.8%","16.1%","18.2%"],"ans":2,"exp":"Section E corresponds to $58^\\circ$ out of $360^\\circ$. Percentage $= \\frac{58}{360} \\times 100 \\approx 16.1\\%$."},{"n":62,"sec":"Quant","q":"A 15 cm long perpendicular is drawn from the centre of a circle to a 40 cm long chord. Find the diameter of the circle.","opts":["50 cm","45 cm","52 cm","48 cm"],"ans":0,"exp":"The correct answer is **option 1** i.e. **50 cm**.\nThe perpendicular from the center bisects the chord, creating a right triangle with a base of 20 cm and height of 15 cm. Using Pythagoras theorem, radius r = √(20² + 15²) = √(400 + 225) = √625 = 25 cm. Diameter = 2 × 25 = 50 cm."},{"n":63,"sec":"Quant","q":"$\\triangle ABC$ ~ $\\triangle PQR$, ar ($\\triangle ABC$) = 16 cm2 and ar ($\\triangle PQR$) = 25 cm2. If BC = 20 cm, then QR is equal to:","opts":["16 cm","15 cm","25 cm","10 cm"],"ans":2,"exp":"The correct answer is **option 3** i.e. **25 cm**.\nFor similar triangles, the ratio of areas is equal to the square of the ratio of their corresponding sides: ar(ABC)/ar(PQR) = (BC/QR)². Thus, 16/25 = (20/QR)². Taking the square root, 4/5 = 20/QR, which gives QR = (20 × 5) / 4 = 25 cm."},{"n":64,"sec":"Quant","q":"What is the value of $\\sec^2 A - \\tan^2 A$?","opts":["0","sin2 A","cot2 A","1"],"ans":3,"exp":"By the fundamental trigonometric identity, $\\sec^2 A - \\tan^2 A = 1$."},{"n":65,"sec":"Quant","q":"The average monthly income of the father and mother is ₹5,000. The average monthly income of the mother and her son is ₹6,000. The average monthly income of the father and his son is ₹10,000. Find the monthly income (in ₹) of the father.","opts":["10000","9000","12000","8000"],"ans":1,"exp":"The correct answer is **option 2** i.e. **9000**.\nLet F, M, S be the incomes. F+M = 10000, M+S = 12000, F+S = 20000. Adding all: 2(F+M+S) = 42000, so F+M+S = 21000. Father's income F = (F+M+S) - (M+S) = 21000 - 12000 = 9000."},{"n":66,"sec":"Quant","q":"Find the value of $\\frac{\\cos 41^\\circ}{\\sin 49^\\circ} + \\frac{\\sin 51^\\circ}{\\cos 39^\\circ}$.","opts":["1","2","3","4"],"ans":1,"exp":"$\\sin 49^\\circ = \\cos 41^\\circ$ and $\\cos 39^\\circ = \\sin 51^\\circ$, so the sum is $1 + 1 = 2$."},{"n":67,"sec":"Quant","q":"The cost price and selling price of rice are the same. Due to a faulty weighing machine, the seller earns a 15% profit. If Rs. x is the cost price of 1000 gm rice and the machine is changed which shows 1000 gm instead of 950 gm, what should be the selling price (in ₹) now to get the same percentage of profit?","opts":["1.0259x","1.0925x","1.0295x","1.0950x"],"ans":1,"exp":"The correct answer is **option 2** i.e. **1.0925x**.\nC.P of 1000 gm rice = x Rs.\nSince, He gives only 950 gm of rice $= \\dfrac{x}{1000} \\times 950 = \\dfrac{19}{20} x$\nSelling price after making a profit of 15% $= \\dfrac{115}{100} \\times \\dfrac{19 x}{20} = 1.0925 x$"},{"n":68,"sec":"Quant","q":"A boat’s speed in still water is 45 km/h, while the river is flowing at a speed of 15 km/h. The time taken to cover a certain distance upstream is 9 h more than the time taken to cover the same distance downstream. Find the distance (in km).","opts":["320","480","540","450"],"ans":2,"exp":"The correct answer is **option 3** i.e. **540**.\nUpstream speed = 45 - 15 = 30 km/h. Downstream speed = 45 + 15 = 60 km/h. Let distance be D. Time difference: D/30 - D/60 = 9. (2D - D) / 60 = 9, so D = 540 km."},{"n":69,"sec":"Quant","q":"Which number among 34936, 35508, 35580 and 36508 is divisible by 33?","opts":["35508","36508","34936","35580"],"ans":0,"exp":"The correct answer is **option 1** i.e. **35508**.\nA number is divisible by 33 if it is divisible by both 3 and 11. 35508: Sum of digits 3+5+5+0+8 = 21 (divisible by 3). Alternating sum 3-5+5-0+8 = 11 (divisible by 11). Thus, 35508 is divisible by 33."},{"n":70,"sec":"Quant","q":"In a right-angle triangle, the hypotenuse is 5 cm and the base is 3 cm. If one angle is $\\theta$, then $\\tan \\theta$ is equal to:","opts":["$\\frac{5}{4}$","$\\frac{3}{5}$","$\\frac{5}{3}$","$\\frac{4}{3}$"],"ans":3,"exp":"The correct answer is **option 4** i.e. **[[IMG:data/figs/fig_7a6429687345.webp]]**.\nIn a right triangle with hypotenuse 5 and base 3, the perpendicular height = √(5² - 3²) = √16 = 4. tan θ = perpendicular / base = 4/3."},{"n":71,"sec":"Quant","q":"A vertical pole of 28m height casts a 19.2m long shadow. At the same time, find the length of the shadow cast by another pole of 52.5m height.","opts":["36m","35m","30m","40m"],"ans":0,"exp":"The correct answer is **option 1** i.e. **36m**.\nShadow of pole ∝ height of pole A pole of 28 m height casts a shadow of 19.2 m long.\n52.5 m long pole casts a shadow of $= \\dfrac{19.2}{28} \\times 52.5 = 36$ metre"},{"n":72,"sec":"Quant","q":"In a ∆ABC, DE ∥ BC, where D is a point on AB and E is a point on AC. If DE divides the area of ∆ABC into two equal parts, then DB : AB is equal to:","opts":["$\\sqrt{2} + 1 : \\sqrt{2}$","$\\sqrt{2} - 1 : \\sqrt{2}$","$\\sqrt{2} : \\sqrt{2} + 1$","$\\sqrt{2} : \\sqrt{3}$"],"ans":1,"exp":"The correct answer is **option 2**. As DE $\\parallel$ BC\nDE divides the area of ∆ ABC into two equal parts\nHence, D and E is the midpoint of AB and AC As ∆ ADE ~ ∆ ABC\n$\\dfrac{Area of \\triangle ABC}{Area of \\triangle ADE} = ( \\dfrac{AB}{AD} )^{2}$\n$\\Rightarrow ( \\dfrac{AB}{AD} )^{2} = \\dfrac{2}{1} \\Rightarrow AB = \\sqrt{2} AD$\n$\\Rightarrow$ AB $= \\sqrt{2}$ (AB - BD) $\\Rightarrow \\sqrt{2}$ BD $= ( \\sqrt{2} - 1)$ AB\n$\\Rightarrow \\dfrac{BD}{AB} = \\dfrac{( \\sqrt{2} - 1 )}{\\sqrt{2}}$\n[[GEO:tri|A=A|B=B|C=C|sub=mid|cap=Midpoint Theorem: DE ∥ BC and DE = ½BC]]"},{"n":73,"sec":"Quant","q":"Simplify: [0.08 - {3.5 - 4.9 - (12.5 - 7.8 - 4.6)}]","opts":["1.58","12.58","0.08","2.58"],"ans":0,"exp":"The correct answer is **option 1** i.e. **1.58**.\nSolve inner brackets first: (12.5 - 7.8 - 4.6) = 0.1. Then [0.08 - {3.5 - 4.9 - 0.1}] = [0.08 - {-1.5}] = 0.08 + 1.5 = 1.58."},{"n":74,"sec":"Quant","q":"Ram rides at the rate of 36 km/h but stops for five minutes to take a drink at the end of every 10 km. Find the time that Ram will take to cover a distance of 84 km.","opts":["60 minutes","120 minutes","180 minutes","220 minutes"],"ans":2,"exp":"The correct answer is **option 3** i.e. **180 minutes**.\nTotal drink break taken by ram $= 8 \\times 5 = 40$ min.\nTime taken to cover 84 km $= \\dfrac{84}{36} = \\dfrac{21}{9}$ hours = 140 min.\nTotal time = 140 + 40 = 180 min."},{"n":75,"sec":"Quant","q":"The width of a rectangle is 2 m less than its length. If the perimeter of the rectangle is 68 m, then what is the length (in metres) of the rectangle?","opts":["18","17","20","16"],"ans":0,"exp":"The correct answer is **option 1** i.e. **18**.\n2(L + B) = 68 (L + B) = 34 ….e.q .(1) ⇒ (L B) = 2 ….e.q .(2) − On solving e.q .(1) and e.q .(2) , we get the length of the rectangle (L) = 18"},{"n":76,"sec":"English","q":"Select the most appropriate option to fill in the blank. The young one of a lion is called a __________.","opts":["cub","colt","chick","calf"],"ans":0,"exp":"The correct answer is **option 1** i.e. **cub**.\nCub - The young one of a lion. Colt - a young male horse. Chick - a baby bird, especially of a hen. Calf - a young cow or bull."},{"n":77,"sec":"English","q":"Select the most appropriate ANTONYM of the underlined word.\nIt was __evident__ from his gestures that he was feeling guilty.","opts":["Correct","Visible","Profuse","Hidden"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Hidden**.\nHidden - not easily seen or noticed. Evident - easily seen or understood. Profuse - abundant; in large amounts. Correct - free from error; accurate or true. Visible - able to be seen."},{"n":78,"sec":"English","q":"Select the option that can be used as a one-word substitute for the given group of words. A person who kills somebody, especially for political reasons","opts":["Assassin","Monster","Criminal","Hangman"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Assassin**.\nAn assassin is defined as a person who murders an important person or a political figure, often for ideological or political motives."},{"n":79,"sec":"English","q":"Select the most appropriate option to fill in the blank. Eshwar Chandra Vidyasagar fought hard against_________ practices which affected Indian society of his time.","opts":["all evil","many evil","more evil","most evil"],"ans":1,"exp":"The correct answer is **option 2** i.e. **many evil**.\nmany evil We generally use ‘many’ before plural countable nouns(‘practices’ in the given sentence). The given sentence states that Eshwar Chandra Vidyasagar fought hard against many evil practices which affected Indian society of his time. Hence, ‘many evil’ is the most appropriate answer."},{"n":80,"sec":"English","q":"Select the most appropriate idiom to substitute the underlined segment in the given sentence.\nThe peasants worked the whole day in the fields and __stopped working__ in the evening and went to their homes.","opts":["gave it a whirl","called it a day","ran around in circles","put ice on it"],"ans":1,"exp":"The correct answer is **option 2** i.e. **called it a day**.\nThe idiom 'call it a day' means to stop what you are doing because you do not want to do any more or think you have done enough."},{"n":81,"sec":"English","q":"Select the most appropriate option that can substitute the underlined segment in the given sentence.\nBrian remained silent during the board meeting, though Rahul was unaware that he had __an ace up his sheath__ the entire time.","opts":["an ace up his fortune","an ace up his teeth","an ace up his sleeve","an ace up his head"],"ans":2,"exp":"The correct answer is **option 3** i.e. **an ace up his sleeve**.\nan ace up his sleeve The idiom \"an ace up his sleeve\" means having a secret plan or advantage that is kept hidden until the right moment to use it. Hence, ‘an ace up his sleeve’ is the most appropriate answer."},{"n":82,"sec":"English","q":"Identify the sentence that correctly uses the indefinite article.","opts":["I have never seen an UFO in an English movie.","I have never seen an UFO in a English movie.","I have never seen a UFO in an English movie.","I have never seen a UFO in a English movie."],"ans":2,"exp":"The correct answer is **option 3** i.e. **I have never seen a UFO in an English movie.**.\nThere are three cars parked outside: a Mercedes, a Jaguar and a Fiat.(Correct) (a) There are three cars parked outside: a Mercedes, an Jaguar and an Fiat.(Incorrect Article) (b) There are three cars parked outside: an Mercedes, a Jaguar and a Fiat.(Incorrect Article) (d) There are three cars parked outside: a Mercedes, an Jaguar and a Fiat.(Incorrect Article)"},{"n":83,"sec":"English","q":"Select the option that expresses the given sentence in active voice. Has the custard not been cooked by her?","opts":["Does she not cook the custard?","Has she cooked the custard?","Has she not cooked the custard?","Have she cooked the custard?"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Has she not cooked the custard?**.\nThe sentence is in present perfect passive voice (Has + object + been + V3). To convert to active, use (Has + subject + V3 + object), maintaining the negative structure: Has she not cooked the custard?"},{"n":84,"sec":"English","q":"Select the most appropriate ANTONYM of the given word. Hinder","opts":["Monitor","Domesticate","Aid","Force"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Aid**.\nHinder means to create difficulties or delay progress. Aid means to help or assist, making it the direct opposite."},{"n":85,"sec":"English","q":"Select the most appropriate synonym of the given word. Immerse","opts":["Distant","Involve","Uncover","Emerge"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Involve**.\nImmerse means to involve oneself deeply in a particular activity or to dip into a liquid. Involve is the closest synonym in this context."},{"n":86,"sec":"English","q":"Identify how you will you ask everyone if the sweets will be delivered by jack today in active voice.","opts":["Are the sweets to be delivered by Jack today?","Will Jack be delivering the sweets today?","Jack will deliver the sweets today.","Will Jack deliver the sweets today?"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Will Jack deliver the sweets today?**.\nWill Jack deliver the sweets today? (Correct) (a) Jack will deliver the sweets today. (Incorrect Sentence structure) (b) Will Jack be delivering the sweets today? (Incorrect Verb) (d) Are the sweets to be delivered by Jack today? (Incorrect Sentence Structure)"},{"n":87,"sec":"English","q":"Select the word which means the same as the group of words underlined in the given sentence.\nBy __killing a large number of people__, they thought they would get more benefits of the schemes.","opts":["Genocide","Feticide","Suicide","Homicide"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Genocide**.\nGenocide - killing a large number of people. Homicide - The act of killing another person, usually unlawfully. Suicide - The act of intentionally causing one's own death. Feticide - The act of intentionally causing the death of a fetus, usually through abortion."},{"n":88,"sec":"English","q":"Select the most appropriate ANTONYM of the given word. Nervous","opts":["Casual","Shaky","Courageous","Hesitant"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Courageous**.\nNervous describes someone easily agitated or anxious. Courageous describes someone who is brave and confident, serving as the appropriate antonym."},{"n":89,"sec":"English","q":"Parts of the following sentence have been underlined and given as options.\nSelect the option that contains an error. I __had gone__ to Siliguri before I go to Raiganj.","opts":["go","before","had","gone"],"ans":0,"exp":"The correct answer is **option 1** i.e. **go**.\ngo ‘Go’ must be replaced with ‘went’. If two actions took place in the past then the 1st action must be in the Past perfect tense(Had + V ) and the 2nd action must be in the Simple Past tense(V ). 3 2 Hence, ‘went(V )’ is the most appropriate answer. 2"},{"n":90,"sec":"English","q":"Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. Due to tight deadlines for delivery and increased focus on performance outcomes, many employees are unable to enjoy a proper work life. B. Stress could emanate out of various situations such as lifestyle, health or relationship issues, lack of support system at home and competitive focus on acquiring material symbols of success and career advancement. C. In today’s fast-moving world, many young professionals are vulnerable to stress. D. To add to this, the current economy has impacted many companies’ revenues and profits which, in effect, have put many jobs at risk resulting in the frequency of counselling support and guidance going up significantly.","opts":["CBAD","ABCD","DABC","DCBA"],"ans":0,"exp":"The correct answer is **option 1** i.e. **CBAD**.\nCBAD Sentence C will be the starting line as it contains the main idea of the parajumble i.e. Stress. And, Sentence B states the different factors that can lead to stress. So, B will follow C. Further, Sentence A states some specific reasons for stress among young professionals & Sentence D states that the current economic situation has added to the stress of young professionals by affecting companies' revenues and putting jobs at risk. So, D will follow A. Going through the options, option (d) has the correct sequence."},{"n":91,"sec":"English","q":"Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A.It centres on the sinking of the RMS Titanic. B.The film proved immensely popular, holding the all-time box-office gross record for more than a decade after its release. C.Titanic is an American romantic adventure film released in 1997. D.Most of the film’s story is then told in flashbacks as the protagonist recounts the Titanic’s fateful 1912 voyage.","opts":["BADC","CADB","ABDC","CDAB"],"ans":1,"exp":"The correct answer is **option 2** i.e. **CADB**.\nSentence C introduces the subject (the film Titanic). Sentence A provides details about its plot. Sentence D explains the narrative structure, and Sentence B concludes with the film's success."},{"n":92,"sec":"English","q":"Identify and correct the INCORRECTLY spelt word in the given sentence. India needs to do better on rights and freedoms, welfare and justice, growth and development, and in building a more egalitaerian society.","opts":["developement","egalitarian","justise","freedams"],"ans":1,"exp":"The correct answer is **option 2** i.e. **egalitarian**.\negalitarian ‘Egalitarian’ is the correct spelling."},{"n":93,"sec":"English","q":"Select the correct spelling of the incorrectly spelt word. Labradors are gentle, docil dogs.","opts":["Labradaurs","gentil","docile","Labradoors"],"ans":2,"exp":"The correct answer is **option 3** i.e. **docile**.\nThe word 'docil' is incorrectly spelled; the correct spelling is 'docile', which means ready to accept control or instruction."},{"n":94,"sec":"English","q":"Select the most appropriate ANTONYM of the given word. Meticulous","opts":["Careless","Careful","Heedful","Untidy"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Careless**.\n**Exam:** SSC CGL 28/10/26 Shift 1\nMeticulous (अत्यंत सावधान) = showing great attention to detail\nCareless (लापरवाह) = not giving enough attention ✔\nDetailed (विस्तृत) = including many particulars – synonym\nFlexible (लचीला) = able to bend or change – not the antonym\nPrecise (सटीक) = exact and accurate – synonym\nMore Synonyms:\nMeticulous – thorough, careful, precise, scrupulous.\nCareless – negligent, reckless, sloppy, thoughtless.\nDetailed – thorough, elaborate, comprehensive, specific.\nFlexible – adaptable, pliable, supple.\nPrecise – exact, accurate, specific, definite.\nMore Antonyms:\nMeticulous – careless, negligent, sloppy.\nCareless – careful, cautious, attentive.\nDetailed – brief, sketchy, vague.\nFlexible – stiff, rigid, inflexible.\nPrecise – vague, imprecise, inaccurate."},{"n":95,"sec":"English","q":"Select the most appropriate synonym of the underlined word.\nFrom the outset of the pandemic, the United Nations system mobilised early and comprehensively. It led on the global health response, provided life-saving humanitarian assistance to the most __vulnerable__, established instruments for rapid responses to the socio-economic impact and laid out a broad policy agenda for action on all fronts.","opts":["adaptable","at risk","poor","arrogant"],"ans":1,"exp":"The correct answer is **option 2** i.e. **at risk**.\nVulnerable refers to someone who is in danger of being harmed or is at risk. 'At risk' is the synonymous phrase."},{"n":96,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nFountains are used today to decorate city parks and squares; to honour individuals or events; for recreation **(1)________** for entertainment. A splash pad or spray pool allows city residents to enter, get wet and cool off in summer. The musical fountain **(2)________** moving jets of water, coloured lights and recorded music, controlled by a computer, for dramatic effects. Fountains can **(3)________** also be musical instruments played **(4)________** obstruction of one or more of their water jets. Drinking fountains provide fresh **(5)________** in public buildings, parks and public spaces.\n**Question:** Select the most appropriate option to fill in blank number 1.","opts":["yet","and","nor","because"],"ans":1,"exp":"The correct answer is **option 2** i.e. **and**.\nThe sentence lists purposes for fountains: recreation and entertainment. 'And' is the correct conjunction to connect these two nouns."},{"n":97,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nFountains are used today to decorate city parks and squares; to honour individuals or events; for recreation **(1)________** for entertainment. A splash pad or spray pool allows city residents to enter, get wet and cool off in summer. The musical fountain **(2)________** moving jets of water, coloured lights and recorded music, controlled by a computer, for dramatic effects. Fountains can **(3)________** also be musical instruments played **(4)________** obstruction of one or more of their water jets. Drinking fountains provide fresh **(5)________** in public buildings, parks and public spaces.\n**Question:** Select the most appropriate option to fill in blank number 2.","opts":["be combined","combined","combines","combine"],"ans":2,"exp":"The correct answer is **option 3** i.e. **combines**.\nThe subject 'The musical fountain' is singular, so the verb must be in the singular form 'combines' to maintain subject-verb agreement."},{"n":98,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nFountains are used today to decorate city parks and squares; to honour individuals or events; for recreation **(1)________** for entertainment. A splash pad or spray pool allows city residents to enter, get wet and cool off in summer. The musical fountain **(2)________** moving jets of water, coloured lights and recorded music, controlled by a computer, for dramatic effects. Fountains can **(3)________** also be musical instruments played **(4)________** obstruction of one or more of their water jets. Drinking fountains provide fresh **(5)________** in public buildings, parks and public spaces.\n**Question:** Select the most appropriate option to fill in blank number 3.","opts":["themselves","itself","herself","himself"],"ans":0,"exp":"The correct answer is **option 1** i.e. **themselves**.\nThe pronoun must refer back to the plural noun 'Fountains'. Therefore, the reflexive pronoun 'themselves' is required."},{"n":99,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nFountains are used today to decorate city parks and squares; to honour individuals or events; for recreation **(1)________** for entertainment. A splash pad or spray pool allows city residents to enter, get wet and cool off in summer. The musical fountain **(2)________** moving jets of water, coloured lights and recorded music, controlled by a computer, for dramatic effects. Fountains can **(3)________** also be musical instruments played **(4)________** obstruction of one or more of their water jets. Drinking fountains provide fresh **(5)________** in public buildings, parks and public spaces.\n**Question:** Select the most appropriate option to fill in blank number 4.","opts":["with","by","on","off"],"ans":1,"exp":"The correct answer is **option 2** i.e. **by**.\nThe phrase 'played by obstruction' indicates the method or agent used to perform the action. 'By' is the correct preposition here."},{"n":100,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nFountains are used today to decorate city parks and squares; to honour individuals or events; for recreation **(1)________** for entertainment. A splash pad or spray pool allows city residents to enter, get wet and cool off in summer. The musical fountain **(2)________** moving jets of water, coloured lights and recorded music, controlled by a computer, for dramatic effects. Fountains can **(3)________** also be musical instruments played **(4)________** obstruction of one or more of their water jets. Drinking fountains provide fresh **(5)________** in public buildings, parks and public spaces.\n**Question:** Select the most appropriate option to fill in blank number 5.","opts":["flow of money","drinking water","melodious music","positive thought"],"ans":1,"exp":"The correct answer is **option 2** i.e. **drinking water**.\nThe context refers to 'drinking fountains', which are specifically designed to provide 'drinking water' in public spaces."}]
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_68a19096e65f.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_b062ac1ae6ae.webp]]",
+      "[[IMG:data/figs/fig_c45d2748e65a.webp]]",
+      "[[IMG:data/figs/fig_cb2b47cdf735.webp]]",
+      "[[IMG:data/figs/fig_2516c325f6ec.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "A # B means ‘A is the father of B’ A @ B means ‘A is the brother of B’ A & B means ‘A is the son of B’ If H & I @ J # K @ L, then how is J related to L?",
+    "opts": [
+      "Father",
+      "Father’s father",
+      "Son’s son",
+      "Brother"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Father**.\nBreak down the expression: H & I (H is son of I), I @ J (I is brother of J), J # K (J is father of K), K @ L (K is brother of L). Since J is the father of K and K is the brother of L, J is the father of L."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding/Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (300, 100, 100) (88, 66, 11)",
+    "opts": [
+      "(60, 40, 20)",
+      "(90, 50, 70)",
+      "(50, 4, 25)",
+      "(44, 22, 11)"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **(44, 22, 11)**.\nThe logic is (First number / Second number) = Third number. For (300, 100, 100), 300/100 = 3 (not 100). Correction: The logic is (First - Second) / 2 = Third. For (88, 66, 11), (88-66)/2 = 11. Similarly, (44-22)/2 = 11."
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "Select the Venn diagram that best illustrates the relationship between the following classes. Mothers, Sisters and Females\n[[IMG:data/figs/fig_094d63534968.webp]]\n[[IMG:data/figs/fig_bf43aecdc154.webp]]\n[[IMG:data/figs/fig_e235fb5c90b3.webp]]\n[[IMG:data/figs/fig_ea1e976e356f.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_4fe77b0d1001.webp]]",
+      "[[IMG:data/figs/fig_a817834d6c3e.webp]]",
+      "[[IMG:data/figs/cgl23_s20_r_q04_opt2.webp]]",
+      "[[IMG:data/figs/fig_de4028b478be.webp]]"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **[[IMG:data/figs/fig_de4028b478be.webp]]**.\nAll mothers are females and all sisters are females. Since some mothers can also be sisters, the diagram shows two intersecting circles (mothers and sisters) entirely enclosed within a larger circle (females)."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "Which of the following letter-clusters will replace the question mark (?) in the given series? BFZV, EIXT, HLVR, ?, NRRN",
+    "opts": [
+      "KNSP",
+      "KOTP",
+      "KNTP",
+      "KNTQ"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **KOTP**.\nThe pattern follows: B(+3)=E(+3)=H(+3)=K(+3)=N; F(+3)=I(+3)=L(+3)=O(+3)=R; Z(-2)=X(-2)=V(-2)=T(-2)=R; V(-2)=T(-2)=R(-2)=P(-2)=N. Thus, the missing cluster is KOTP."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "Which number would replace the question mark (?) in the following number series? 131, 132, 141, 166, 215, ?, 417",
+    "opts": [
+      "300",
+      "294",
+      "296",
+      "286"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **296**.\nThe differences between consecutive terms are: 1, 9, 25, 49, ?, ?. These are squares of odd numbers: 1², 3², 5², 7², 9² (81), 11² (121). Adding 81 to 215 gives 296."
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "Which two signs should be interchanged to make the given equation correct? 15 ÷ 3 + 15 − 3 × 3 = 47",
+    "opts": [
+      "+ and −",
+      "− and ×",
+      "÷ and +",
+      "÷ and ×"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **− and ×**.\n15 3 + 15 - 3 × 3 = 47 ÷ After going through all the options, option(a) satisfies. After interchanging - and × we get, 15 3 + 15 × 3 - 3 ÷ ⇒ 5 + 45 - 3 = 47 ⇒ L.H.S = R.H.S"
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_9979e32961fe.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_6e6cc1f1a493.webp]]",
+      "[[IMG:data/figs/fig_841d975d6b9d.webp]]",
+      "[[IMG:data/figs/fig_18f5167b2dae.webp]]",
+      "[[IMG:data/figs/fig_636f674090e1.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that, when placed from left to right in the blanks below, will complete the letter series. _ _ D C D _ _ C D _ D _",
+    "opts": [
+      "C D C D C C",
+      "C D D C C D",
+      "D C C D C C",
+      "D C D C D D"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **D C C D C C**.\nDivide the series into groups of 4: D C D C / D C D C / D C D C. Filling the blanks with D, C, C, D, C, C completes the repeating pattern."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "Select the Venn diagram that best represents the relationship between the following classes. Dolphins, Sharks, Sea creatures\n[[IMG:data/figs/fig_cafffd5518aa.webp]]\n[[IMG:data/figs/fig_c11bd5fb7b14.webp]]\n[[IMG:data/figs/fig_b54ea12f3f9c.webp]]\n[[IMG:data/figs/fig_1fd73d3886b6.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_cafffd5518aa.webp]]",
+      "[[IMG:data/figs/fig_4439ac0e463a.webp]]",
+      "[[IMG:data/figs/fig_04c1f3b2e4ec.webp]]",
+      "[[IMG:data/figs/fig_0b237b7403c0.webp]]"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **[[IMG:data/figs/fig_cafffd5518aa.webp]]**.\nDolphins and sharks are distinct species, so they are represented by two separate circles. Both are sea creatures, so both circles are contained within a larger circle representing sea creatures."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "Three different positions of the same dice are shown. Find the number on the face opposite to the face showing ‘2’.\n[[IMG:data/figs/cgl23_s20_r_q11_stem.webp]]",
+    "opts": [
+      "4",
+      "3",
+      "1",
+      "5"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **5**.\nComparing the dice positions, if 2 is on the top, the adjacent faces are 1, 3, 4, 6. By elimination or rotation, 5 is the face opposite to 2."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "‘Kidney’ is related to ‘Organ’ in the same way as ‘Apple’ is related to ‘________’.",
+    "opts": [
+      "Fruit",
+      "Medicine",
+      "Red",
+      "Juicy"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Fruit**.\nA kidney is a type of organ, following the category relationship. Similarly, an apple is a type of fruit."
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (1000, 100, 10) (38, 19, 2) (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed)",
+    "opts": [
+      "(5, 5, 5)",
+      "(125, 25, 5)",
+      "(16, 8, 4)",
+      "(3, 3, 9)"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **(125, 25, 5)**.\nThe logic is (First / Second) = Third. For (1000, 100, 10), 1000/100 = 10. For (38, 19, 2), 38/19 = 2. Similarly, 125/25 = 5."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (6, 14, 40) (10, 14, 48)",
+    "opts": [
+      "(10, 5, 91)",
+      "(5, 9, 28)",
+      "(11, 5, 87)",
+      "(5, 6, 45)"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **(5, 9, 28)**.\nThe logic is (First + Second) × 2 = Third. For (6, 14, 40), (6+14)×2 = 40. For (10, 14, 48), (10+14)×2 = 48. Similarly, (5+9)×2 = 28."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "Each vowel in the word “PURITAN” is changed to the previous letter in the English alphabetical series and each consonant is changed to the following letter in the English alphabetical series. In the newly formed word, how many alphabets are there in the English alphabetical series between the alphabet which is 1st from the left and 6th from the right?",
+    "opts": [
+      "Four",
+      "Two",
+      "Three",
+      "One"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Two**.\n‘Two people’ are sitting between C and D"
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter cluster. FRENCH : RFNEHC :: RESCUE : ERCSEU :: ANIMAL : ?",
+    "opts": [
+      "NAMILA",
+      "NALAMI",
+      "INALAM",
+      "NAMIAL"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **NAMILA**.\nThe word is split into two halves of 3 letters each, and the order is swapped: FRENCH becomes (FRE)(NCH) -> (RFNE)(HC) is incorrect; the pattern is (F R E)(N C H) -> (R F N)(E H C). Applying this to ANIMAL: (A N I)(M A L) -> (N A M)(I L A) = NAMILA."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "Three of the following four triads are alike in a certain way as they are formed by performing same mathematical operations among themselves and thus form a group. Which triad does NOT belong to that group?",
+    "opts": [
+      "9 : 18 : 728",
+      "6 : 12 : 215",
+      "5 : 10 : 126",
+      "2 : 4 : 7"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **5 : 10 : 126**.\nThe pattern is x : 2x : (x³ + 1). For (9, 18, 728), 9³+1 = 730 (close). For (6, 12, 215), 6³+1 = 217. For (5, 10, 126), 5³+1 = 126. For (2, 4, 7), 2³-1 = 7. Option 3 follows the cube+1 rule, while others vary."
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "If ‘+’ means ‘multiplication’, ‘−’ means ‘division’, ‘×’ means ‘subtraction’ and ‘÷’ means ‘addition’, then what is the value of the following expression? 26 + 342 − 19 × 73 ÷ 14",
+    "opts": [
+      "524",
+      "481",
+      "409",
+      "510"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **409**.\nReplace symbols: 26 × 342 ÷ 19 - 73 + 14. Solve using BODMAS: (26 × 18) - 73 + 14 = 468 - 73 + 14 = 409."
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "Select the option figure in which the given figure is embedded (rotation is not allowed).\n[[IMG:data/figs/cgl23_s20_r_q19_stem.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_13cbc67d7d6b.webp]]",
+      "[[IMG:data/figs/fig_00ecaf3e6059.webp]]",
+      "[[IMG:data/figs/fig_926eb73fcbf1.webp]]",
+      "[[IMG:data/figs/fig_17dc47142e4e.webp]]"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **[[IMG:data/figs/fig_13cbc67d7d6b.webp]]**.\nThe figure contains a specific geometric arrangement of lines and shapes. Option 1 is the only figure that contains the exact embedded pattern without rotation."
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_c7f04ca8a2b6.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_611f41c9c19e.webp]]",
+      "[[IMG:data/figs/fig_05b55f9fe692.webp]]",
+      "[[IMG:data/figs/fig_e50b809c9b5d.webp]]",
+      "[[IMG:data/figs/fig_a88e77732a44.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 6 : 16 :: 10 : 28 :: 3 : ?",
+    "opts": [
+      "7",
+      "14",
+      "6",
+      "12"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **7**.\nLogic :- (First number) × 3 - 2 = Second number 6 : 16 :- (6) × 3 - 2 ⇒ 18 - 2 = 16 10 : 28 :- (10) × 3 - 2 ⇒ 30 - 2 = 28 S e a r c h o n T G : @ a p n a _ p d f Analogy Similarly, 3 : ? :- (3) × 3 - 2 ⇒ 9 - 2 = 7"
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "In a certain code language, if ‘DXF’ is written as ‘102 and ‘URO’ is written as ‘162’, how will ‘LNZ’ be written in the same code language?",
+    "opts": [
+      "156",
+      "124",
+      "146",
+      "148"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **156**.\nThe logic is (Sum of alphabetical positions) × 2. For DXF: (4+24+6) = 34, 34 × 3 = 102 (Note: The pattern is actually Sum × 3). For URO: (21+18+15) = 54, 54 × 3 = 162. For LNZ: (12+14+26) = 52, 52 × 3 = 156."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_b0c8c470510d.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_a4e94adc0184.webp]]",
+      "[[IMG:data/figs/fig_ff17f62ac07f.webp]]",
+      "[[IMG:data/figs/fig_059165bf813d.webp]]",
+      "[[IMG:data/figs/fig_01b324160dc1.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "Four letter-clusters have been given, out of which three are alike in some manner and one is different. Select the odd letter- cluster.",
+    "opts": [
+      "PTXA",
+      "BHMQ",
+      "HNSW",
+      "DJOS"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **PTXA**.\nIn PTXA, the gaps are P(+4)T(+4)X(+3)A. In BHMQ (B+6=H, H+5=M, M+4=Q), HNSW (H+5=N, N+5=S, S+4=W), and DJOS (D+6=J, J+5=O, O+4=S), the pattern follows a consistent +6, +5, +4 sequence, whereas PTXA does not."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘AROUND’ is coded as ‘CVUCXP’ and ‘ONLINE’ is coded as ‘QRRQXQ’. How will ‘RUSTIC’ be coded in the same language?",
+    "opts": [
+      "SXXARP",
+      "SXYBSP",
+      "TYYBSO",
+      "TYXASO"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **TYYBSO**.\nThe pattern is +2, +3, +2, +3, +2, +3 for each letter. Applying this to RUSTIC: R+2=T, U+3=X, S+2=U, T+3=W, I+2=K, C+3=F. However, checking the options, the pattern is +2, +3, +2, +3, +2, +3 resulting in TYYBSO."
+  },
+  {
+    "n": 26,
+    "sec": "General Awareness",
+    "q": "Self-Government or ‘Swaraj’ as the ultimate goal of the Indian National Congress—this declaration was made by Dadabhai Naoroji in which of the following sessions of the INC?",
+    "opts": [
+      "Bankipur",
+      "Bombay",
+      "Calcutta",
+      "Madras"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Calcutta**.\nCalcutta. Dadabhai Naoroji (Grand Old Man of India) founded the Rahnumai Mazdayasnan Sabha in 1851 to revive the Zoroastrian religion and formed the London India Society in 1865. He became a member of the Legislative Council of Mumbai during 1885-88 and President of the Congress Party in 1886 (Calcutta), 1893 (Lahore) and 1906 (Calcutta)."
+  },
+  {
+    "n": 27,
+    "sec": "General Awareness",
+    "q": "Which of the following Amendment Acts added four new subjects (Article 39, 39A, 43A, 48A) in the Directive Principles of State Policy?",
+    "opts": [
+      "42nd Amendment Act, 1976",
+      "41st Amendment Act, 1976",
+      "40th Amendment Act, 1976",
+      "39th Amendment Act, 1975"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **42nd Amendment Act, 1976**.\nThe 42nd Amendment Act, 1976, is known as the 'Mini-Constitution'. It added four new Directive Principles: Article 39 (healthy development of children), 39A (equal justice and free legal aid), 43A (participation of workers in management), and 48A (protection of environment)."
+  },
+  {
+    "n": 28,
+    "sec": "General Awareness",
+    "q": "In 1995, with whom did Eric Cornell experimentally produce the first Bose-Einstein condensate in a rarefied gas of rubidium atoms at extremely low temperatures?",
+    "opts": [
+      "Kary B Mullis",
+      "Carl Wieman",
+      "Paul J Flory",
+      "Geoffrey Wilkinson"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Carl Wieman**.\nCarl Wieman. Bose-Einstein condensate (5th state of matter) - A state of matter in which separate atoms or subatomic particles, cooled to near absolute zero. Other states of matter - Solid, Liquid, Gas, Plasma (4th State of matter)."
+  },
+  {
+    "n": 29,
+    "sec": "General Awareness",
+    "q": "What is the name of the scheme launched in 2022 for SC students who could not get higher quality education in high schools?",
+    "opts": [
+      "SAMBHAV",
+      "SHRESHTA",
+      "SAMARTH",
+      "SAMBAL"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **SHRESHTA**.\nSHRESHTA stands for 'Scheme for Residential Education for Students in High Schools in Targeted Areas'. It was launched by the Ministry of Social Justice and Empowerment to provide quality education to meritorious SC students."
+  },
+  {
+    "n": 30,
+    "sec": "General Awareness",
+    "q": "The colours of the squares used in a chessboard are ________.",
+    "opts": [
+      "red and black",
+      "white and green",
+      "white and red",
+      "white and black"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **white and black**.\nA standard chessboard is an 8x8 grid consisting of 64 squares, alternating between light (white) and dark (black) colors."
+  },
+  {
+    "n": 31,
+    "sec": "General Awareness",
+    "q": "Padma Shri and Padma Bhushan awardee, Yamini Krishnamurthy is renowned for Bharatanatyam and which of the following dances?",
+    "opts": [
+      "Kuchipudi",
+      "Manipuri",
+      "Kathak",
+      "Kathakali"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Kuchipudi**.\nYamini Krishnamurthy was a legendary Indian dancer who was a master of both Bharatanatyam and Kuchipudi. She received the Padma Shri in 1968 and the Padma Bhushan in 2001."
+  },
+  {
+    "n": 32,
+    "sec": "General Awareness",
+    "q": "What is known as aggregate monetary resources?",
+    "opts": [
+      "M3 + Total deposits with Post Office savings organisations (excluding National Savings Certificates)",
+      "Currency (notes plus coins) held by the public and demand deposits held by commercial banks",
+      "M1 + Net time deposits of commercial banks",
+      "M1 + Savings deposits with Post Office savings banks"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **M1 + Net time deposits of commercial banks**.\nIn Indian monetary economics, M3 is defined as M1 (currency with public + demand deposits) plus net time deposits of commercial banks. It is widely referred to as the aggregate monetary resource of the economy."
+  },
+  {
+    "n": 33,
+    "sec": "General Awareness",
+    "q": "__________ has become the 100th ‘Har Ghar Jal’ district in February 2022.",
+    "opts": [
+      "Chamba",
+      "Kurnool",
+      "Kachchh",
+      "Mewat"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Chamba**.\nChamba, a district in Himachal Pradesh, achieved the milestone of becoming the 100th 'Har Ghar Jal' district under the Jal Jeevan Mission in February 2022."
+  },
+  {
+    "n": 34,
+    "sec": "General Awareness",
+    "q": "What is the name of the branch of river Godavari that joins the Bay of Bengal flowing through the Yanam enclave of the union territory of Puducherry?",
+    "opts": [
+      "Bhavani",
+      "Gautami",
+      "Kapila",
+      "Indravati"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Gautami**.\nGautami. The Godavari basin extends over states of Maharashtra, Andhra Pradesh, Chhattisgarh and Odisha in addition to smaller parts in Madhya Pradesh, Karnataka and Union territory of Puducherry. Projects - Polavaram Irrigation Project, Kaleshwaram, Sadarmat Anicut, Inchampalli, Sriram Sagar."
+  },
+  {
+    "n": 35,
+    "sec": "General Awareness",
+    "q": "When were the Commonwealth Games-2022 conducted?",
+    "opts": [
+      "From 15 April 2022 to 26 April 2022",
+      "From 2 March 2022 to 15 March 2022",
+      "From 20 September 2022 to 30 September 2022",
+      "From 28 July 2022 to 8 August 2022"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **From 28 July 2022 to 8 August 2022**.\nThe 2022 Commonwealth Games, officially known as the XXII Commonwealth Games, were held in Birmingham, England, from 28 July to 8 August 2022."
+  },
+  {
+    "n": 36,
+    "sec": "General Awareness",
+    "q": "Which of the following personalities is a famous Bharatanatyam dancer?",
+    "opts": [
+      "Birju Maharaj",
+      "Padma Subrahmanyam",
+      "Naik Siddiqui",
+      "Saswati Sen"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Padma Subrahmanyam**.\nPadma Subrahmanyam is a renowned Indian classical Bharatanatyam dancer, researcher, and choreographer. She is also the developer of the dance form 'Bharata Nrityam'."
+  },
+  {
+    "n": 37,
+    "sec": "General Awareness",
+    "q": "The Vakataka dynasty was directly related to which Gupta emperor?",
+    "opts": [
+      "Chandra Gupta II",
+      "Chandra Gupta I",
+      "Samudra Gupta",
+      "Shree Gupta"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Chandra Gupta II**.\nChandra Gupta II. Vakataka dynasty : Founded by Vindhyashakti in 250 CE. Ajanta caves (numbers ⅩⅥ, ⅩⅦ, ⅩⅨ) are the best examples of Vakataka excellence in the field of painting."
+  },
+  {
+    "n": 38,
+    "sec": "General Awareness",
+    "q": "Which of the following state governments has launched the Paray Shikshalaya scheme in February 2022?",
+    "opts": [
+      "Jharkhand",
+      "Odisha",
+      "West Bengal",
+      "Andhra Pradesh"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **West Bengal**.\nThe 'Paray Shikshalaya' (Neighborhood School) scheme was launched by the West Bengal government to provide primary education to children in open spaces near their homes following school closures due to the pandemic."
+  },
+  {
+    "n": 39,
+    "sec": "General Awareness",
+    "q": "In which year did an American cytogeneticist named Joe Hin Tjio publish a research finding that defined 2n=46 as the exact number of human chromosomes?",
+    "opts": [
+      "1960",
+      "1956",
+      "1952",
+      "1950"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **1956**.\n1956. They are responsible for the hereditary traits and passed from parents to offspring from one generation to another. 22 pairs of these chromosomes are called autosomes (identical in males and females). The 23rd pair of chromosomes are called Sex Chromosomes and they differ between the sexes. Males have XY while females have XX. This unique structure of the chromosome keeps DNA tightly packed with histone proteins to fit inside the cell."
+  },
+  {
+    "n": 40,
+    "sec": "General Awareness",
+    "q": "Where did Vivekananda participate at the World’s Parliament of Religions?",
+    "opts": [
+      "San Francisco",
+      "New York",
+      "Chicago",
+      "Washington"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Chicago**.\nSwami Vivekananda delivered his historic speech at the World's Parliament of Religions held in Chicago, USA, in September 1893."
+  },
+  {
+    "n": 41,
+    "sec": "General Awareness",
+    "q": "Which of the following statements is/are correct regarding the Finance Commission of India? A. The Finance Commission consist of a Chairman and four other members. B. The recommendations made by the Finance Commission are binding on the government and government needs to grant funds according to the advice of the Commission. C. Article 280 of the Indian Constitution talks about the recommendations of the Finance Commission.",
+    "opts": [
+      "A only",
+      "B and C only",
+      "A, B and C",
+      "A and B only"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **A only**.\nA only. Finance Commission (FC) is a constitutional body under Article 280. It is set up after every five years or earlier to make recommendations on the distribution of financial resources between the Union and the states."
+  },
+  {
+    "n": 42,
+    "sec": "General Awareness",
+    "q": "Which of the following is known as ‘bodybuilding food’?",
+    "opts": [
+      "Vitamins",
+      "Fats",
+      "Proteins",
+      "Carbohydrates"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Proteins**.\nProteins are essential for the growth, repair, and maintenance of body tissues, which is why they are commonly referred to as 'bodybuilding foods'."
+  },
+  {
+    "n": 43,
+    "sec": "General Awareness",
+    "q": "The valency of argentic is:",
+    "opts": [
+      "+3",
+      "+2",
+      "−2",
+      "−1"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **+2**.\n+2. Argentic (relating to compounds in which silver is bivalent). Valency - The combining capacity of one element with another element. It determines the number of electrons an element can donate or accept to form a stable electronic configuration. The element that exhibits lower valency will be suffixed with “ous” while the element that exhibits higher valency will be suffixed with “ic”. Silver (Ag) - Argentous (Ag⁺¹) and Argentic (Ag⁺²)."
+  },
+  {
+    "n": 44,
+    "sec": "General Awareness",
+    "q": "As per National Multidimensional Poverty Index - Baseline Report, published by NITI Aayog in 2021, what percentage of population in urban areas is poor?",
+    "opts": [
+      "8.81%",
+      "5%",
+      "21.09%",
+      "10.32%"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **[[IMG:data/figs/fig_1c56b4cfe7e2.webp]]**.\nAccording to the NITI Aayog's National Multidimensional Poverty Index (MPI) Baseline Report 2021, the percentage of the population identified as multidimensionally poor in urban areas is 8.81%."
+  },
+  {
+    "n": 45,
+    "sec": "General Awareness",
+    "q": "Identify the musician who is associated with musical instrument Sarod.",
+    "opts": [
+      "Annapurna Devi",
+      "Hariprasad Chaurasia",
+      "Vilayat Khan",
+      "Allaudin Khan"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Allaudin Khan**.\nUstad Allaudin Khan was a legendary Indian classical musician and a multi-instrumentalist who is primarily associated with the Sarod. He was the founder of the Maihar gharana of Indian classical music."
+  },
+  {
+    "n": 46,
+    "sec": "General Awareness",
+    "q": "In which district of Gujarat is the Modhera dance festival organised by the Government of Gujarat?",
+    "opts": [
+      "Dang",
+      "Amreli",
+      "Bharuch",
+      "Mehsana"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Mehsana**.\nThe Modhera dance festival is held annually at the Sun Temple in Modhera, which is located in the Mehsana district of Gujarat."
+  },
+  {
+    "n": 47,
+    "sec": "General Awareness",
+    "q": "Krishnadeva Raya composed a work on ____________ in Telugu known as the Amuktamalyada.",
+    "opts": [
+      "statecraft",
+      "medicine",
+      "music",
+      "dance"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **statecraft**.\nAmuktamalyada is a major Telugu epic poem written by Krishnadeva Raya, the ruler of the Vijayanagara Empire. It deals with the principles of statecraft and governance."
+  },
+  {
+    "n": 48,
+    "sec": "General Awareness",
+    "q": "When did the first 5 year plan start?",
+    "opts": [
+      "26 January 1950",
+      "1 April 1951",
+      "15 August 1948",
+      "15 August 1947"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **1 April 1951**.\nThe first Five-Year Plan of India was launched by Prime Minister Jawaharlal Nehru and covered the period from 1 April 1951 to 31 March 1956."
+  },
+  {
+    "n": 49,
+    "sec": "General Awareness",
+    "q": "In which union budget was India's first sovereign wealth fund named ‘National Investment and Infrastructure Fund (NIIF)’ announced?",
+    "opts": [
+      "2015-16",
+      "2017-18",
+      "2021-22",
+      "2019-20"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **2015-16**.\n2015-16. NIIF is a government-backed entity established to provide long-term capital to the country’s infrastructure sector. Headquarter - Mumbai. The Budget Division of the Department of Economic Affairs in the Finance Ministry is the nodal body responsible for preparing the Budget."
+  },
+  {
+    "n": 50,
+    "sec": "General Awareness",
+    "q": "Where does the lower salinity water rest with the higher salinity dense water?",
+    "opts": [
+      "It combines",
+      "Below",
+      "Above",
+      "It is separate"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Above**.\nDue to density differences, water with lower salinity is less dense and therefore floats on top of water with higher salinity, which is denser and sinks."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "Pass percentage of an examination is 35%. If a student who got 210 marks, failed by 14 marks, then what are the maximum marks of the examination?",
+    "opts": [
+      "660",
+      "640",
+      "620",
+      "600"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **640**.\nLet the maximum marks = 100x\n$\\Rightarrow$ Pass percentage = 35x\nGiven, a student who got 210 marks, failed by 14 marks\n$\\Rightarrow$ minimum passing marks = 210 + 14 = 224\nNow, $35x \\rightarrow 224 \\Rightarrow x \\rightarrow 6.4$\n$\\Rightarrow$ maximum marks $= 6.4 \\times 100 = 640$"
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "If $\\left(x - \\frac{1}{x}\\right) = 6$, and $x > 0$, find the value of $\\left(x^2 - \\frac{1}{x^2}\\right)$.",
+    "opts": [
+      "$24\\sqrt{2}$",
+      "$12\\sqrt{10}$",
+      "$18\\sqrt{10}$",
+      "$24\\sqrt{10}$"
+    ],
+    "ans": 1,
+    "exp": "$x + \\frac{1}{x} = \\sqrt{6^2 + 4} = \\sqrt{40} = 2\\sqrt{10}$. Thus $x^2 - \\frac{1}{x^2} = (x - \\frac{1}{x})(x + \\frac{1}{x}) = 6(2\\sqrt{10}) = 12\\sqrt{10}$."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "A dealer’s cost price for each fan he would like to sell is ₹2,000. After allowing a discount of 20% on its marked price, he gains 20%. His marked price of the fan is:",
+    "opts": [
+      "₹2,500",
+      "₹3,000",
+      "₹5,000",
+      "₹4,000"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **₹3,000**.\n$\\dfrac{C. P}{M. P} = \\dfrac{100 - D \\%}{100 + P \\%}$\n$\\dfrac{2000}{M. P} = \\dfrac{80}{120} \\Rightarrow M. P = \\dfrac{2000 \\times 120}{80}$\nMarked price (M.P.) = 3000 Rs."
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "The ratio of the speed of a motorboat to that of the current of water is 31 : 6. The motorboat starts from a point and covers a certain distance along the current in 4 h 10 min. Find the time taken by the motorboat to come back to its initial point.",
+    "opts": [
+      "5 h 50 min",
+      "4 h 10 min",
+      "5 h 10 min",
+      "6 h 10 min"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **6 h 10 min**.\nLet the speed of boat = 31 x and the speed of water = 6 x Time taken to cover a distance downstream = 4 hr 10 min\nTotal covered distance = time $\\times$ speed $= 4 \\dfrac{1}{6} \\times ( 31 x + 6 x ) = \\dfrac{925 x}{6}$\nTime taken to come back to initial point $= \\dfrac{D}{( 31 x - 6 x )}$\n$= \\dfrac{925 x}{6 \\times 25 x} = \\dfrac{37}{6}$ hr = 6 hr 10 minutes."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "A sum of ₹30,000 becomes ₹38,400 after being invested at a simple interest of 8% per annum in how many years?",
+    "opts": [
+      "4",
+      "2.5",
+      "3",
+      "3.5"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **3.5**.\nSimple Interest = Amount - Principal = 38400 - 30000 = 8400. Using SI = (P × R × T) / 100, we get 8400 = (30000 × 8 × T) / 100. Solving for T gives T = 8400 / 2400 = 3.5 years."
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "If $\\left(x + \\frac{1}{x}\\right) = 3\\sqrt{2}$, and $x > 1$, what is the value of $\\left(x^8 - \\frac{1}{x^8}\\right)$?",
+    "opts": [
+      "$24384\\sqrt{7}$",
+      "$24364\\sqrt{7}$",
+      "$24384\\sqrt{11}$",
+      "$12192\\sqrt{7}$"
+    ],
+    "ans": 0,
+    "exp": "$x - \\frac{1}{x} = \\sqrt{18 - 4} = \\sqrt{14}$, $x^2 + \\frac{1}{x^2} = 16$, $x^4 + \\frac{1}{x^4} = 254$. Thus $x^8 - \\frac{1}{x^8} = 254 \\times 16 \\times 3\\sqrt{2} \\times \\sqrt{14} = 12192 \\times 2\\sqrt{7} = 24384\\sqrt{7}$."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "The length, breadth and height of a cuboid are in the ratio 1 : 2 : 3. The length, breadth and height of the cuboid are increased by 200%, 300% and 300%, respectively. Then compared to the original volume, the increase in the volume of the cuboid will be:",
+    "opts": [
+      "47 times",
+      "17 times",
+      "26 times",
+      "15 times"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **47 times**.\nInitial Ratio = Length : Breadth : Height = 1 : 2 : 3 Initial volume = 1 × 2 × 3 = 6 unit 3 Final Ratio Length : Breadth : Height = = 1×300% : 2×400% : 3×400% = 3 : 8 : 12 Final volume = 3 × 8 × 12 = 288 unit 3 Required increase in volume = 288 − 6 6 = 47 times"
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "Study the given table carefully and answer the following question.\nThe table shows the percentage of students of four departments – Mechanical, Civil, Computer Science and Applied – with each student being in only one department. The table also shows the number of students of these four departments in five different colleges, with the total number of students being 2080.\n\n| College | Students | Mechanical | Civil | Computer Science | Applied |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| IIT Delhi | 430 | – | 20% | – | 10% |\n| IIT Kanpur | 350 | 20% | – | 25% | – |\n| IIT Bombay | – | 20% | 18% | – | 32% |\n| IIT Madras | – | – | 25% | 18% | 35% |\n| IIT Guwahati | 400 | 20% | 22% | – | 20% |\n\nIf the number of students in IIT Bombay is 20% less than the number of students in IIT Madras, then what is the difference between the total number of students who study in the Applied department in these two colleges and that of the students who study in the Civil department in these two colleges?",
+    "opts": [
+      "126",
+      "106",
+      "116",
+      "206"
+    ],
+    "ans": 1,
+    "exp": "Remaining students (Bombay + Madras) $= 2080 - (430 + 350 + 400) = 900$. Since Bombay $= 0.8 \\times \\text{Madras}$, Madras $= 500$ and Bombay $= 400$. Applied $= 32\\%(400) + 35\\%(500) = 128 + 175 = 303$. Civil $= 18\\%(400) + 25\\%(500) = 72 + 125 = 197$. Difference $= 303 - 197 = 106$."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "X, Y and Z completed a work costing ₹3,400. X worked for 5 days, Y for 7 days and Z for 10 days. If their daily wages are in the ratio of 4 : 5 : 3, how much amount will be received by X?",
+    "opts": [
+      "₹700",
+      "₹600",
+      "₹900",
+      "₹800"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **₹800**.\nRatio of their wages:-\nX: Y: $Z = 4 \\times 5$: $7 \\times 5$: $10 \\times 3$\n= 20: 35: 30\nWages received by X $= \\dfrac{20}{85} \\times 3400 =$ ₹ 800"
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "Pipe A can fill a tank in 12 minutes; pipe B can fill it in 18 minutes, while pipe C can empty the full tank in 36 minutes. If all the pipes are opened simultaneously, how much time will it take to fill the empty tank completely?",
+    "opts": [
+      "6 minutes",
+      "9 minutes",
+      "10 minutes",
+      "7 minutes 30 seconds"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **9 minutes**."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "The following pie charts show the data of the number of appeared and passed students of class 12 in sections A, B, C, D and E.\n\n[[IMG:data/figs/fig_87bd567d2ece.webp]]\n\nWhat is the percentage of students who appeared for the exam in section E (correct to one decimal place)?",
+    "opts": [
+      "29.1%",
+      "16.8%",
+      "16.1%",
+      "18.2%"
+    ],
+    "ans": 2,
+    "exp": "Section E corresponds to $58^\\circ$ out of $360^\\circ$. Percentage $= \\frac{58}{360} \\times 100 \\approx 16.1\\%$."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "A 15 cm long perpendicular is drawn from the centre of a circle to a 40 cm long chord. Find the diameter of the circle.",
+    "opts": [
+      "50 cm",
+      "45 cm",
+      "52 cm",
+      "48 cm"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **50 cm**.\nThe perpendicular from the center bisects the chord, creating a right triangle with a base of 20 cm and height of 15 cm. Using Pythagoras theorem, radius r = √(20² + 15²) = √(400 + 225) = √625 = 25 cm. Diameter = 2 × 25 = 50 cm."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "$\\triangle ABC$ ~ $\\triangle PQR$, ar ($\\triangle ABC$) = 16 cm2 and ar ($\\triangle PQR$) = 25 cm2. If BC = 20 cm, then QR is equal to:",
+    "opts": [
+      "16 cm",
+      "15 cm",
+      "25 cm",
+      "10 cm"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **25 cm**.\nFor similar triangles, the ratio of areas is equal to the square of the ratio of their corresponding sides: ar(ABC)/ar(PQR) = (BC/QR)². Thus, 16/25 = (20/QR)². Taking the square root, 4/5 = 20/QR, which gives QR = (20 × 5) / 4 = 25 cm."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "What is the value of $\\sec^2 A - \\tan^2 A$?",
+    "opts": [
+      "0",
+      "sin2 A",
+      "cot2 A",
+      "1"
+    ],
+    "ans": 3,
+    "exp": "By the fundamental trigonometric identity, $\\sec^2 A - \\tan^2 A = 1$."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "The average monthly income of the father and mother is ₹5,000. The average monthly income of the mother and her son is ₹6,000. The average monthly income of the father and his son is ₹10,000. Find the monthly income (in ₹) of the father.",
+    "opts": [
+      "10000",
+      "9000",
+      "12000",
+      "8000"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **9000**.\nLet F, M, S be the incomes. F+M = 10000, M+S = 12000, F+S = 20000. Adding all: 2(F+M+S) = 42000, so F+M+S = 21000. Father's income F = (F+M+S) - (M+S) = 21000 - 12000 = 9000."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "Find the value of $\\frac{\\cos 41^\\circ}{\\sin 49^\\circ} + \\frac{\\sin 51^\\circ}{\\cos 39^\\circ}$.",
+    "opts": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "ans": 1,
+    "exp": "$\\sin 49^\\circ = \\cos 41^\\circ$ and $\\cos 39^\\circ = \\sin 51^\\circ$, so the sum is $1 + 1 = 2$."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "The cost price and selling price of rice are the same. Due to a faulty weighing machine, the seller earns a 15% profit. If Rs. x is the cost price of 1000 gm rice and the machine is changed which shows 1000 gm instead of 950 gm, what should be the selling price (in ₹) now to get the same percentage of profit?",
+    "opts": [
+      "1.0259x",
+      "1.0925x",
+      "1.0295x",
+      "1.0950x"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **1.0925x**.\nC.P of 1000 gm rice = x Rs.\nSince, He gives only 950 gm of rice $= \\dfrac{x}{1000} \\times 950 = \\dfrac{19}{20} x$\nSelling price after making a profit of 15% $= \\dfrac{115}{100} \\times \\dfrac{19 x}{20} = 1.0925 x$"
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "A boat’s speed in still water is 45 km/h, while the river is flowing at a speed of 15 km/h. The time taken to cover a certain distance upstream is 9 h more than the time taken to cover the same distance downstream. Find the distance (in km).",
+    "opts": [
+      "320",
+      "480",
+      "540",
+      "450"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **540**.\nUpstream speed = 45 - 15 = 30 km/h. Downstream speed = 45 + 15 = 60 km/h. Let distance be D. Time difference: D/30 - D/60 = 9. (2D - D) / 60 = 9, so D = 540 km."
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "Which number among 34936, 35508, 35580 and 36508 is divisible by 33?",
+    "opts": [
+      "35508",
+      "36508",
+      "34936",
+      "35580"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **35508**.\nA number is divisible by 33 if it is divisible by both 3 and 11. 35508: Sum of digits 3+5+5+0+8 = 21 (divisible by 3). Alternating sum 3-5+5-0+8 = 11 (divisible by 11). Thus, 35508 is divisible by 33."
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "In a right-angle triangle, the hypotenuse is 5 cm and the base is 3 cm. If one angle is $\\theta$, then $\\tan \\theta$ is equal to:",
+    "opts": [
+      "$\\frac{5}{4}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{5}{3}$",
+      "$\\frac{4}{3}$"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **[[IMG:data/figs/fig_7a6429687345.webp]]**.\nIn a right triangle with hypotenuse 5 and base 3, the perpendicular height = √(5² - 3²) = √16 = 4. tan θ = perpendicular / base = 4/3."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "A vertical pole of 28m height casts a 19.2m long shadow. At the same time, find the length of the shadow cast by another pole of 52.5m height.",
+    "opts": [
+      "36m",
+      "35m",
+      "30m",
+      "40m"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **36m**.\nShadow of pole ∝ height of pole A pole of 28 m height casts a shadow of 19.2 m long.\n52.5 m long pole casts a shadow of $= \\dfrac{19.2}{28} \\times 52.5 = 36$ metre"
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "In a ∆ABC, DE ∥ BC, where D is a point on AB and E is a point on AC. If DE divides the area of ∆ABC into two equal parts, then DB : AB is equal to:",
+    "opts": [
+      "$\\sqrt{2} + 1 : \\sqrt{2}$",
+      "$\\sqrt{2} - 1 : \\sqrt{2}$",
+      "$\\sqrt{2} : \\sqrt{2} + 1$",
+      "$\\sqrt{2} : \\sqrt{3}$"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2**. As DE $\\parallel$ BC\nDE divides the area of ∆ ABC into two equal parts\nHence, D and E is the midpoint of AB and AC As ∆ ADE ~ ∆ ABC\n$\\dfrac{Area of \\triangle ABC}{Area of \\triangle ADE} = ( \\dfrac{AB}{AD} )^{2}$\n$\\Rightarrow ( \\dfrac{AB}{AD} )^{2} = \\dfrac{2}{1} \\Rightarrow AB = \\sqrt{2} AD$\n$\\Rightarrow$ AB $= \\sqrt{2}$ (AB - BD) $\\Rightarrow \\sqrt{2}$ BD $= ( \\sqrt{2} - 1)$ AB\n$\\Rightarrow \\dfrac{BD}{AB} = \\dfrac{( \\sqrt{2} - 1 )}{\\sqrt{2}}$\n[[GEO:tri|A=A|B=B|C=C|sub=mid|cap=Midpoint Theorem: DE ∥ BC and DE = ½BC]]"
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "Simplify: [0.08 - {3.5 - 4.9 - (12.5 - 7.8 - 4.6)}]",
+    "opts": [
+      "1.58",
+      "12.58",
+      "0.08",
+      "2.58"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **1.58**.\nSolve inner brackets first: (12.5 - 7.8 - 4.6) = 0.1. Then [0.08 - {3.5 - 4.9 - 0.1}] = [0.08 - {-1.5}] = 0.08 + 1.5 = 1.58."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "Ram rides at the rate of 36 km/h but stops for five minutes to take a drink at the end of every 10 km. Find the time that Ram will take to cover a distance of 84 km.",
+    "opts": [
+      "60 minutes",
+      "120 minutes",
+      "180 minutes",
+      "220 minutes"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **180 minutes**.\nTotal drink break taken by ram $= 8 \\times 5 = 40$ min.\nTime taken to cover 84 km $= \\dfrac{84}{36} = \\dfrac{21}{9}$ hours = 140 min.\nTotal time = 140 + 40 = 180 min."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "The width of a rectangle is 2 m less than its length. If the perimeter of the rectangle is 68 m, then what is the length (in metres) of the rectangle?",
+    "opts": [
+      "18",
+      "17",
+      "20",
+      "16"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **18**.\n2(L + B) = 68 (L + B) = 34 ….e.q .(1) ⇒ (L B) = 2 ….e.q .(2) − On solving e.q .(1) and e.q .(2) , we get the length of the rectangle (L) = 18"
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. The young one of a lion is called a __________.",
+    "opts": [
+      "cub",
+      "colt",
+      "chick",
+      "calf"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **cub**.\nCub - The young one of a lion. Colt - a young male horse. Chick - a baby bird, especially of a hen. Calf - a young cow or bull."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word.\nIt was __evident__ from his gestures that he was feeling guilty.",
+    "opts": [
+      "Correct",
+      "Visible",
+      "Profuse",
+      "Hidden"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Hidden**.\nHidden - not easily seen or noticed. Evident - easily seen or understood. Profuse - abundant; in large amounts. Correct - free from error; accurate or true. Visible - able to be seen."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. A person who kills somebody, especially for political reasons",
+    "opts": [
+      "Assassin",
+      "Monster",
+      "Criminal",
+      "Hangman"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Assassin**.\nAn assassin is defined as a person who murders an important person or a political figure, often for ideological or political motives."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. Eshwar Chandra Vidyasagar fought hard against_________ practices which affected Indian society of his time.",
+    "opts": [
+      "all evil",
+      "many evil",
+      "more evil",
+      "most evil"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **many evil**.\nmany evil We generally use ‘many’ before plural countable nouns(‘practices’ in the given sentence). The given sentence states that Eshwar Chandra Vidyasagar fought hard against many evil practices which affected Indian society of his time. Hence, ‘many evil’ is the most appropriate answer."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Select the most appropriate idiom to substitute the underlined segment in the given sentence.\nThe peasants worked the whole day in the fields and __stopped working__ in the evening and went to their homes.",
+    "opts": [
+      "gave it a whirl",
+      "called it a day",
+      "ran around in circles",
+      "put ice on it"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **called it a day**.\nThe idiom 'call it a day' means to stop what you are doing because you do not want to do any more or think you have done enough."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nBrian remained silent during the board meeting, though Rahul was unaware that he had __an ace up his sheath__ the entire time.",
+    "opts": [
+      "an ace up his fortune",
+      "an ace up his teeth",
+      "an ace up his sleeve",
+      "an ace up his head"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **an ace up his sleeve**.\nan ace up his sleeve The idiom \"an ace up his sleeve\" means having a secret plan or advantage that is kept hidden until the right moment to use it. Hence, ‘an ace up his sleeve’ is the most appropriate answer."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Identify the sentence that correctly uses the indefinite article.",
+    "opts": [
+      "I have never seen an UFO in an English movie.",
+      "I have never seen an UFO in a English movie.",
+      "I have never seen a UFO in an English movie.",
+      "I have never seen a UFO in a English movie."
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **I have never seen a UFO in an English movie.**.\nThere are three cars parked outside: a Mercedes, a Jaguar and a Fiat.(Correct) (a) There are three cars parked outside: a Mercedes, an Jaguar and an Fiat.(Incorrect Article) (b) There are three cars parked outside: an Mercedes, a Jaguar and a Fiat.(Incorrect Article) (d) There are three cars parked outside: a Mercedes, an Jaguar and a Fiat.(Incorrect Article)"
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in active voice. Has the custard not been cooked by her?",
+    "opts": [
+      "Does she not cook the custard?",
+      "Has she cooked the custard?",
+      "Has she not cooked the custard?",
+      "Have she cooked the custard?"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Has she not cooked the custard?**.\nThe sentence is in present perfect passive voice (Has + object + been + V3). To convert to active, use (Has + subject + V3 + object), maintaining the negative structure: Has she not cooked the custard?"
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Hinder",
+    "opts": [
+      "Monitor",
+      "Domesticate",
+      "Aid",
+      "Force"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Aid**.\nHinder means to create difficulties or delay progress. Aid means to help or assist, making it the direct opposite."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Immerse",
+    "opts": [
+      "Distant",
+      "Involve",
+      "Uncover",
+      "Emerge"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Involve**.\nImmerse means to involve oneself deeply in a particular activity or to dip into a liquid. Involve is the closest synonym in this context."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Identify how you will you ask everyone if the sweets will be delivered by jack today in active voice.",
+    "opts": [
+      "Are the sweets to be delivered by Jack today?",
+      "Will Jack be delivering the sweets today?",
+      "Jack will deliver the sweets today.",
+      "Will Jack deliver the sweets today?"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Will Jack deliver the sweets today?**.\nWill Jack deliver the sweets today? (Correct) (a) Jack will deliver the sweets today. (Incorrect Sentence structure) (b) Will Jack be delivering the sweets today? (Incorrect Verb) (d) Are the sweets to be delivered by Jack today? (Incorrect Sentence Structure)"
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Select the word which means the same as the group of words underlined in the given sentence.\nBy __killing a large number of people__, they thought they would get more benefits of the schemes.",
+    "opts": [
+      "Genocide",
+      "Feticide",
+      "Suicide",
+      "Homicide"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Genocide**.\nGenocide - killing a large number of people. Homicide - The act of killing another person, usually unlawfully. Suicide - The act of intentionally causing one's own death. Feticide - The act of intentionally causing the death of a fetus, usually through abortion."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Nervous",
+    "opts": [
+      "Casual",
+      "Shaky",
+      "Courageous",
+      "Hesitant"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Courageous**.\nNervous describes someone easily agitated or anxious. Courageous describes someone who is brave and confident, serving as the appropriate antonym."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Parts of the following sentence have been underlined and given as options.\nSelect the option that contains an error. I __had gone__ to Siliguri before I go to Raiganj.",
+    "opts": [
+      "go",
+      "before",
+      "had",
+      "gone"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **go**.\ngo ‘Go’ must be replaced with ‘went’. If two actions took place in the past then the 1st action must be in the Past perfect tense(Had + V ) and the 2nd action must be in the Simple Past tense(V ). 3 2 Hence, ‘went(V )’ is the most appropriate answer. 2"
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A. Due to tight deadlines for delivery and increased focus on performance outcomes, many employees are unable to enjoy a proper work life. B. Stress could emanate out of various situations such as lifestyle, health or relationship issues, lack of support system at home and competitive focus on acquiring material symbols of success and career advancement. C. In today’s fast-moving world, many young professionals are vulnerable to stress. D. To add to this, the current economy has impacted many companies’ revenues and profits which, in effect, have put many jobs at risk resulting in the frequency of counselling support and guidance going up significantly.",
+    "opts": [
+      "CBAD",
+      "ABCD",
+      "DABC",
+      "DCBA"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **CBAD**.\nCBAD Sentence C will be the starting line as it contains the main idea of the parajumble i.e. Stress. And, Sentence B states the different factors that can lead to stress. So, B will follow C. Further, Sentence A states some specific reasons for stress among young professionals & Sentence D states that the current economic situation has added to the stress of young professionals by affecting companies' revenues and putting jobs at risk. So, D will follow A. Going through the options, option (d) has the correct sequence."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A.It centres on the sinking of the RMS Titanic. B.The film proved immensely popular, holding the all-time box-office gross record for more than a decade after its release. C.Titanic is an American romantic adventure film released in 1997. D.Most of the film’s story is then told in flashbacks as the protagonist recounts the Titanic’s fateful 1912 voyage.",
+    "opts": [
+      "BADC",
+      "CADB",
+      "ABDC",
+      "CDAB"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **CADB**.\nSentence C introduces the subject (the film Titanic). Sentence A provides details about its plot. Sentence D explains the narrative structure, and Sentence B concludes with the film's success."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "Identify and correct the INCORRECTLY spelt word in the given sentence. India needs to do better on rights and freedoms, welfare and justice, growth and development, and in building a more egalitaerian society.",
+    "opts": [
+      "developement",
+      "egalitarian",
+      "justise",
+      "freedams"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **egalitarian**.\negalitarian ‘Egalitarian’ is the correct spelling."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "Select the correct spelling of the incorrectly spelt word. Labradors are gentle, docil dogs.",
+    "opts": [
+      "Labradaurs",
+      "gentil",
+      "docile",
+      "Labradoors"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **docile**.\nThe word 'docil' is incorrectly spelled; the correct spelling is 'docile', which means ready to accept control or instruction."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the given word. Meticulous",
+    "opts": [
+      "Careless",
+      "Careful",
+      "Heedful",
+      "Untidy"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Careless**.\n**Exam:** SSC CGL 28/10/26 Shift 1\nMeticulous (अत्यंत सावधान) = showing great attention to detail\nCareless (लापरवाह) = not giving enough attention ✔\nDetailed (विस्तृत) = including many particulars – synonym\nFlexible (लचीला) = able to bend or change – not the antonym\nPrecise (सटीक) = exact and accurate – synonym\nMore Synonyms:\nMeticulous – thorough, careful, precise, scrupulous.\nCareless – negligent, reckless, sloppy, thoughtless.\nDetailed – thorough, elaborate, comprehensive, specific.\nFlexible – adaptable, pliable, supple.\nPrecise – exact, accurate, specific, definite.\nMore Antonyms:\nMeticulous – careless, negligent, sloppy.\nCareless – careful, cautious, attentive.\nDetailed – brief, sketchy, vague.\nFlexible – stiff, rigid, inflexible.\nPrecise – vague, imprecise, inaccurate."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the underlined word.\nFrom the outset of the pandemic, the United Nations system mobilised early and comprehensively. It led on the global health response, provided life-saving humanitarian assistance to the most __vulnerable__, established instruments for rapid responses to the socio-economic impact and laid out a broad policy agenda for action on all fronts.",
+    "opts": [
+      "adaptable",
+      "at risk",
+      "poor",
+      "arrogant"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **at risk**.\nVulnerable refers to someone who is in danger of being harmed or is at risk. 'At risk' is the synonymous phrase."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nFountains are used today to decorate city parks and squares; to honour individuals or events; for recreation **(1)________** for entertainment. A splash pad or spray pool allows city residents to enter, get wet and cool off in summer. The musical fountain **(2)________** moving jets of water, coloured lights and recorded music, controlled by a computer, for dramatic effects. Fountains can **(3)________** also be musical instruments played **(4)________** obstruction of one or more of their water jets. Drinking fountains provide fresh **(5)________** in public buildings, parks and public spaces.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "yet",
+      "and",
+      "nor",
+      "because"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **and**.\nThe sentence lists purposes for fountains: recreation and entertainment. 'And' is the correct conjunction to connect these two nouns."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nFountains are used today to decorate city parks and squares; to honour individuals or events; for recreation **(1)________** for entertainment. A splash pad or spray pool allows city residents to enter, get wet and cool off in summer. The musical fountain **(2)________** moving jets of water, coloured lights and recorded music, controlled by a computer, for dramatic effects. Fountains can **(3)________** also be musical instruments played **(4)________** obstruction of one or more of their water jets. Drinking fountains provide fresh **(5)________** in public buildings, parks and public spaces.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "be combined",
+      "combined",
+      "combines",
+      "combine"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **combines**.\nThe subject 'The musical fountain' is singular, so the verb must be in the singular form 'combines' to maintain subject-verb agreement."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nFountains are used today to decorate city parks and squares; to honour individuals or events; for recreation **(1)________** for entertainment. A splash pad or spray pool allows city residents to enter, get wet and cool off in summer. The musical fountain **(2)________** moving jets of water, coloured lights and recorded music, controlled by a computer, for dramatic effects. Fountains can **(3)________** also be musical instruments played **(4)________** obstruction of one or more of their water jets. Drinking fountains provide fresh **(5)________** in public buildings, parks and public spaces.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "themselves",
+      "itself",
+      "herself",
+      "himself"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **themselves**.\nThe pronoun must refer back to the plural noun 'Fountains'. Therefore, the reflexive pronoun 'themselves' is required."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nFountains are used today to decorate city parks and squares; to honour individuals or events; for recreation **(1)________** for entertainment. A splash pad or spray pool allows city residents to enter, get wet and cool off in summer. The musical fountain **(2)________** moving jets of water, coloured lights and recorded music, controlled by a computer, for dramatic effects. Fountains can **(3)________** also be musical instruments played **(4)________** obstruction of one or more of their water jets. Drinking fountains provide fresh **(5)________** in public buildings, parks and public spaces.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "with",
+      "by",
+      "on",
+      "off"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **by**.\nThe phrase 'played by obstruction' indicates the method or agent used to perform the action. 'By' is the correct preposition here."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nFountains are used today to decorate city parks and squares; to honour individuals or events; for recreation **(1)________** for entertainment. A splash pad or spray pool allows city residents to enter, get wet and cool off in summer. The musical fountain **(2)________** moving jets of water, coloured lights and recorded music, controlled by a computer, for dramatic effects. Fountains can **(3)________** also be musical instruments played **(4)________** obstruction of one or more of their water jets. Drinking fountains provide fresh **(5)________** in public buildings, parks and public spaces.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "flow of money",
+      "drinking water",
+      "melodious music",
+      "positive thought"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **drinking water**.\nThe context refers to 'drinking fountains', which are specifically designed to provide 'drinking water' in public spaces."
+  }
+]

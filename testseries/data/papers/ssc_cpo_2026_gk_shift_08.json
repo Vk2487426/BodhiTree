@@ -1,1 +1,356 @@
-[{"q":"To which athletic discipline is the infraction termed double dribble specifically attributed?","opts":["Volleyball","Basketball","Cricket","Wrestling"],"ans":1,"exp":"Double dribble is a basketball violation – dribbling with both hands or dribbling again after stopping.","pts":[],"sec":"General Awareness","topic":"Sports (Static)"},{"q":"What is the special move in chess where the king and rook move together in one turn?","opts":["Promotion","Castling","En passant","Fork"],"ans":1,"exp":"Castling – the king moves two squares towards a rook and the rook jumps over to the other side, in one move.","pts":[],"sec":"General Awareness","topic":"Sports (Static)"},{"q":"The term ‘Alap’ in Indian classical music is derived from the Sanskrit root ‘lap’. What does the root ‘lap’ literally mean?","opts":["To sing or chant","To narrate or talk","To breathe or inhale","To play or perform"],"ans":1,"exp":"The root 'lap' means to speak/talk; 'alap' is the slow, conversational unfolding of a raga.","pts":[],"sec":"General Awareness","topic":"Music and Musical Instruments"},{"q":"Which Maratha leader is described as the greatest of all the Peshwas?","opts":["Bajirao Il","Bajirao I","Balaji Vishwanath","Raghunathrao"],"ans":1,"exp":"Peshwa Bajirao I (1720–40), who never lost a battle and expanded Maratha power to the north, is described as the greatest Peshwa.","pts":[],"sec":"General Awareness","topic":"Marathas"},{"q":"Wood's Despatch led to the establishment of universities in 1857 at which three locations?","opts":["Delhi, Lahore, and Agra","Calcutta, Bombay, and Madras","Allahabad, Banaras, and Aligarh","Lucknow, Patna, and Nagpur"],"ans":1,"exp":"Following Wood's Despatch (1854), universities were set up in 1857 at Calcutta, Bombay and Madras on the London University model.","pts":[],"sec":"General Awareness","topic":"Education and Socio-Religious Reforms"},{"q":"As per Bharatiya Nagarik Suraksha Sanhita, 2023, the six-hour limitation for handing over an arrested person by a private individual was introduced as a new provision in comparison to which earlier law?","opts":["Indian Penal Code, 1860","Indian Evidence Act, 1872","Code of Criminal Procedure, 1973","Police Act, 1861"],"ans":2,"exp":"BNSS Sec. 40 requires a private person who arrests someone to hand him over to police within six hours; under the earlier CrPC, 1973 (Sec. 43) it was 'without unnecessary delay'.","pts":[],"sec":"General Awareness","topic":"Bharatiya Nagarik Suraksha Sanhita, 2023"},{"q":"Which is the correct pair of atmospheric phenomena and their location?","opts":["Aurora Borealis - Equatorial zone","Aurora Australis - Southern polar region","Airglow - Polar climate zones","Monsoon winds - Oceanic deep trenches"],"ans":1,"exp":"Aurora Australis (southern lights) occurs in the southern polar region; Aurora Borealis in the northern polar region.","pts":[],"sec":"General Awareness","topic":"Physical Geography and Atmosphere"},{"q":"Which of the following pairs of iron ore mines is located in Odisha?","opts":["Gurumahisani and Sulaipet","Bailadila and Dalli-Rajhara","Kudremukh and Donimalai","Badampahar and Chandrapur"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Gurumahisani and Sulaipet**.\nGurumahisani, Sulaipet and Badampahar are in Mayurbhanj, Odisha.\n• Bailadila/Dalli-Rajhara – Chhattisgarh; Kudremukh/Donimalai – Karnataka; Chandrapur – Maharashtra.","pts":["Bailadila/Dalli-Rajhara – Chhattisgarh; Kudremukh/Donimalai – Karnataka; Chandrapur – Maharashtra."],"sec":"General Awareness","topic":"Minerals and Energy Resources"},{"q":"Which processing industry traditionally relies on animal hides and skins as its principal raw material?","opts":["Pulp manufacturing","Synthetic textiles production","Leather production","Softwood industries"],"ans":2,"exp":"Leather (tanning) industry uses animal hides and skins as raw material.","pts":[],"sec":"General Awareness","topic":"Industries, Transport and Agriculture"},{"q":"When central banks sell substantial quantities of gold in the market, what is the primary effect on the market supply of gold?","opts":["The supply curve shifts leftward.","The demand curve shifts rightward.","The supply curve shifts rightward.","There is a contraction in supply."],"ans":2,"exp":"Additional gold offered at every price increases supply → the supply curve shifts rightward.","pts":[],"sec":"General Awareness","topic":"Demand, Supply and Elasticity"},{"q":"The historic Industrial Policy Resolution of 1956 classified India's industrial sector into how many distinct schedules based on ownership and state control?","opts":["One","Two","Three","Four"],"ans":2,"exp":"Three schedules: A – exclusive state responsibility (17 industries), B – progressively state-owned (12), C – rest left to the private sector.","pts":[],"sec":"General Awareness","topic":"Five-Year Plans and Industrial Policy"},{"q":"The WTO (World Trade Organization), established in 1995, succeeded which earlier international trade agreement?","opts":["GATT (General Agreement on Tariffs and Trade)","NAFTA (North American Free Trade Agreement)","UNDP (United Nations Development Programme)","IMF (International Monetary Fund)"],"ans":0,"exp":"WTO replaced GATT (General Agreement on Tariffs and Trade, 1947) after the Uruguay Round.","pts":[],"sec":"General Awareness","topic":"LPG Reforms, Trade and Development"},{"q":"Under which condition can a country experience economic growth and modernisation without a corresponding improvement in the living standards of large sections of its population?","opts":["The benefits of economic growth increase participation of the population in public sector economic activities.","The benefits of economic growth increase access to imported goods through government policy.","The benefits of economic growth are distributed inequitably across the population.","The benefits of economic growth increase participation of the population in service sector economic activities."],"ans":2,"exp":"If growth benefits are distributed inequitably, GDP rises while large sections remain poor (growth without development).","pts":[],"sec":"General Awareness","topic":"LPG Reforms, Trade and Development"},{"q":"What is the representation consisting of smooth curves whose tangent at each point indicates the direction of the electric field called?","opts":["Equipotential surface","Field line diagram","Flux distribution curve","Charge density plot"],"ans":1,"exp":"Electric field lines: the tangent at any point gives the direction of the electric field there.","pts":[],"sec":"General Awareness","topic":"Electricity and Magnetism"},{"q":"Which enzyme acts as the main catalyst for DNA replication in living cells?","opts":["DNA polymerase enzymes","DNA ligase enzymes","DNA helicase enzymes","DNA primase enzymes"],"ans":0,"exp":"The correct answer is **option 1** i.e. **DNA polymerase enzymes**.\nDNA polymerase adds nucleotides to build the new strand.\n• Helicase unwinds, primase makes primers, ligase joins fragments.","pts":["Helicase unwinds, primase makes primers, ligase joins fragments."],"sec":"General Awareness","topic":"Genetics and Molecular Biology"},{"q":"In 2025, where was the static test of KALAM-1200, a solid rocket motor developed by an Indian private space startup, successfully conducted?","opts":["Satish Dhawan Space Centre","Vikram Sarabhai Space Centre","U R Rao Satellite Centre","ISRO Propulsion Complex"],"ans":0,"exp":"Skyroot Aerospace's KALAM-1200 (stage of Vikram-1) was static-fired at Satish Dhawan Space Centre, Sriharikota.","pts":[],"sec":"General Awareness","topic":"ISRO and Space Missions"},{"q":"What is the most immediate consequence of removing decomposers from a food web?","opts":["Increased primary productivity and permanently enhanced plant growth.","Organic matter accumulation and nutrient lock up.","Immediate disappearance of carnivores and collapse of higher trophic levels.","Increased atmospheric nitrogen fixation and greater nitrogen availability."],"ans":1,"exp":"Without decomposers, dead organic matter piles up and nutrients are not recycled back to the soil.","pts":[],"sec":"General Awareness","topic":"Ecology and Sustainable Development"},{"q":"Which of the following rivers has emerged as India's second-largest breeding habitat for the critically endangered gharial in 2026?","opts":["Kosi River","Ganga River","Gandak River","Bagmati River"],"ans":2,"exp":"The Gandak river (Bihar) has emerged as the second- largest gharial breeding habitat after the Chambal (as per the official answer key).","pts":[],"sec":"General Awareness","topic":"Wildlife and Conservation"},{"q":"As of 2026, who is serving as the Minister of Law and Justice (Independent Charge) in India and overseeing the implementation of the new criminal laws?","opts":["Arjun Ram Meghwal","Kiren Rijiju","Mansukh Mandaviya","S. Jaishankar"],"ans":0,"exp":"Arjun Ram Meghwal is the Minister of State (Independent Charge) for Law and Justice (as per the official answer key).","pts":[],"sec":"General Awareness","topic":"Appointments and Persons in News"},{"q":"Consider the following statements regarding executive appointments in Indian Public Sector Enterprises:\nStatement 1: Kumar Shanker was appointed as the Managing Director (MD) of Indraprastha Gas Limited (IGL) in June 2026.\nStatement 2: Dr. Ashok Kumar Panda assumed charge as the Chairman & Managing Director (CMD) of Steel Authority of India Limited (SAIL) in May 2026. Which of the statements given above is/are correct?","opts":["Only 1","Only 2","Both 1 and 2","Neither 1 nor 2"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Both 1 and 2**.\nBoth statements are correct (as per the official answer key).","pts":[],"sec":"General Awareness","topic":"Appointments and Persons in News"},{"q":"At which venue were the field hockey matches held during the Paris 2024 Olympic Games?","opts":["Stade de France","Yves-du-Manoir Stadium","Parc des Princes","Pierre de Coubertin Stadium"],"ans":1,"exp":"Hockey at Paris 2024 was played at Yves-du-Manoir Stadium, Colombes (India won bronze).","pts":[],"sec":"General Awareness","topic":"Sports (Current)"},{"q":"According to the Global Peace Index 2026, which of the following pairs of countries are the most peaceful in the Asia- Pacific region?","opts":["New Zealand and Singapore","Cambodia and Japan","Australia and South Korea","Papua New Guinea and Malaysia"],"ans":0,"exp":"New Zealand and Singapore are the most peaceful countries in Asia-Pacific in GPI 2026 (as per the official answer key).","pts":[],"sec":"General Awareness","topic":"Reports and Indices"},{"q":"Consider the following statements about India in Network Readiness Index, 2025:\n1. India ranked 45th in 2025.\n2. China ranked 24th in 2025.\nWhich of the statements given above is/are correct?","opts":["1 only","2 only","Both 1 and 2","Neither 1 nor 2"],"ans":2,"exp":"Both correct (as per the official answer key): India 45th and China 24th in the Network Readiness Index 2025 (Portulans Institute).","pts":[],"sec":"General Awareness","topic":"Reports and Indices"},{"q":"How many farmers are expected to directly benefit from the PM Dhan-Dhaanya Krishi Yojana in India?","opts":["50 Lakh","1.7 Crore","5 Crore","10 Crore"],"ans":1,"exp":"PM Dhan-Dhaanya Krishi Yojana (100 low-productivity districts, 36 schemes converged) is expected to benefit about 1.7 crore farmers.","pts":[],"sec":"General Awareness","topic":"Government Schemes and Missions"},{"q":"Consider the following features of the new fertilizer grades added to the Nutrient Based Subsidy Scheme from Kharif 2024: 1.The Single Superphosphate grade with composition (0:16:0:11) is fortified with Magnesium, Zinc, and Boron. 2.The Nitrogen Phosphorus Potassium grade with composition (10:40:15) is fortified with Sulphur along with other specified micronutrients. Which of the statements given above is/are correct?","opts":["Only 1 is correct","Only 2 is correct","Both 1 and 2 are correct","Neither 1 nor 2 is correct"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Only 1 is correct**.\nOnly statement 1 is correct (as per the official answer key).","pts":[],"sec":"General Awareness","topic":"Government Schemes and Missions"}]
+[
+  {
+    "q": "To which athletic discipline is the infraction termed double dribble specifically attributed?",
+    "opts": [
+      "Volleyball",
+      "Basketball",
+      "Cricket",
+      "Wrestling"
+    ],
+    "ans": 1,
+    "exp": "Double dribble is a basketball violation – dribbling with both hands or dribbling again after stopping.",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "Sports (Static)"
+  },
+  {
+    "q": "What is the special move in chess where the king and rook move together in one turn?",
+    "opts": [
+      "Promotion",
+      "Castling",
+      "En passant",
+      "Fork"
+    ],
+    "ans": 1,
+    "exp": "Castling – the king moves two squares towards a rook and the rook jumps over to the other side, in one move.",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "Sports (Static)"
+  },
+  {
+    "q": "The term ‘Alap’ in Indian classical music is derived from the Sanskrit root ‘lap’. What does the root ‘lap’ literally mean?",
+    "opts": [
+      "To sing or chant",
+      "To narrate or talk",
+      "To breathe or inhale",
+      "To play or perform"
+    ],
+    "ans": 1,
+    "exp": "The root 'lap' means to speak/talk; 'alap' is the slow, conversational unfolding of a raga.",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "Music and Musical Instruments"
+  },
+  {
+    "q": "Which Maratha leader is described as the greatest of all the Peshwas?",
+    "opts": [
+      "Bajirao Il",
+      "Bajirao I",
+      "Balaji Vishwanath",
+      "Raghunathrao"
+    ],
+    "ans": 1,
+    "exp": "Peshwa Bajirao I (1720–40), who never lost a battle and expanded Maratha power to the north, is described as the greatest Peshwa.",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "Marathas"
+  },
+  {
+    "q": "Wood's Despatch led to the establishment of universities in 1857 at which three locations?",
+    "opts": [
+      "Delhi, Lahore, and Agra",
+      "Calcutta, Bombay, and Madras",
+      "Allahabad, Banaras, and Aligarh",
+      "Lucknow, Patna, and Nagpur"
+    ],
+    "ans": 1,
+    "exp": "Following Wood's Despatch (1854), universities were set up in 1857 at Calcutta, Bombay and Madras on the London University model.",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "Education and Socio-Religious Reforms"
+  },
+  {
+    "q": "As per Bharatiya Nagarik Suraksha Sanhita, 2023, the six-hour limitation for handing over an arrested person by a private individual was introduced as a new provision in comparison to which earlier law?",
+    "opts": [
+      "Indian Penal Code, 1860",
+      "Indian Evidence Act, 1872",
+      "Code of Criminal Procedure, 1973",
+      "Police Act, 1861"
+    ],
+    "ans": 2,
+    "exp": "BNSS Sec. 40 requires a private person who arrests someone to hand him over to police within six hours; under the earlier CrPC, 1973 (Sec. 43) it was 'without unnecessary delay'.",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "Bharatiya Nagarik Suraksha Sanhita, 2023"
+  },
+  {
+    "q": "Which is the correct pair of atmospheric phenomena and their location?",
+    "opts": [
+      "Aurora Borealis - Equatorial zone",
+      "Aurora Australis - Southern polar region",
+      "Airglow - Polar climate zones",
+      "Monsoon winds - Oceanic deep trenches"
+    ],
+    "ans": 1,
+    "exp": "Aurora Australis (southern lights) occurs in the southern polar region; Aurora Borealis in the northern polar region.",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "Physical Geography and Atmosphere"
+  },
+  {
+    "q": "Which of the following pairs of iron ore mines is located in Odisha?",
+    "opts": [
+      "Gurumahisani and Sulaipet",
+      "Bailadila and Dalli-Rajhara",
+      "Kudremukh and Donimalai",
+      "Badampahar and Chandrapur"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Gurumahisani and Sulaipet**.\nGurumahisani, Sulaipet and Badampahar are in Mayurbhanj, Odisha.\n• Bailadila/Dalli-Rajhara – Chhattisgarh; Kudremukh/Donimalai – Karnataka; Chandrapur – Maharashtra.",
+    "pts": [
+      "Bailadila/Dalli-Rajhara – Chhattisgarh; Kudremukh/Donimalai – Karnataka; Chandrapur – Maharashtra."
+    ],
+    "sec": "General Awareness",
+    "topic": "Minerals and Energy Resources"
+  },
+  {
+    "q": "Which processing industry traditionally relies on animal hides and skins as its principal raw material?",
+    "opts": [
+      "Pulp manufacturing",
+      "Synthetic textiles production",
+      "Leather production",
+      "Softwood industries"
+    ],
+    "ans": 2,
+    "exp": "Leather (tanning) industry uses animal hides and skins as raw material.",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "Industries, Transport and Agriculture"
+  },
+  {
+    "q": "When central banks sell substantial quantities of gold in the market, what is the primary effect on the market supply of gold?",
+    "opts": [
+      "The supply curve shifts leftward.",
+      "The demand curve shifts rightward.",
+      "The supply curve shifts rightward.",
+      "There is a contraction in supply."
+    ],
+    "ans": 2,
+    "exp": "Additional gold offered at every price increases supply → the supply curve shifts rightward.",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "Demand, Supply and Elasticity"
+  },
+  {
+    "q": "The historic Industrial Policy Resolution of 1956 classified India's industrial sector into how many distinct schedules based on ownership and state control?",
+    "opts": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "ans": 2,
+    "exp": "Three schedules: A – exclusive state responsibility (17 industries), B – progressively state-owned (12), C – rest left to the private sector.",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "Five-Year Plans and Industrial Policy"
+  },
+  {
+    "q": "The WTO (World Trade Organization), established in 1995, succeeded which earlier international trade agreement?",
+    "opts": [
+      "GATT (General Agreement on Tariffs and Trade)",
+      "NAFTA (North American Free Trade Agreement)",
+      "UNDP (United Nations Development Programme)",
+      "IMF (International Monetary Fund)"
+    ],
+    "ans": 0,
+    "exp": "WTO replaced GATT (General Agreement on Tariffs and Trade, 1947) after the Uruguay Round.",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "LPG Reforms, Trade and Development"
+  },
+  {
+    "q": "Under which condition can a country experience economic growth and modernisation without a corresponding improvement in the living standards of large sections of its population?",
+    "opts": [
+      "The benefits of economic growth increase participation of the population in public sector economic activities.",
+      "The benefits of economic growth increase access to imported goods through government policy.",
+      "The benefits of economic growth are distributed inequitably across the population.",
+      "The benefits of economic growth increase participation of the population in service sector economic activities."
+    ],
+    "ans": 2,
+    "exp": "If growth benefits are distributed inequitably, GDP rises while large sections remain poor (growth without development).",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "LPG Reforms, Trade and Development"
+  },
+  {
+    "q": "What is the representation consisting of smooth curves whose tangent at each point indicates the direction of the electric field called?",
+    "opts": [
+      "Equipotential surface",
+      "Field line diagram",
+      "Flux distribution curve",
+      "Charge density plot"
+    ],
+    "ans": 1,
+    "exp": "Electric field lines: the tangent at any point gives the direction of the electric field there.",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "Electricity and Magnetism"
+  },
+  {
+    "q": "Which enzyme acts as the main catalyst for DNA replication in living cells?",
+    "opts": [
+      "DNA polymerase enzymes",
+      "DNA ligase enzymes",
+      "DNA helicase enzymes",
+      "DNA primase enzymes"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **DNA polymerase enzymes**.\nDNA polymerase adds nucleotides to build the new strand.\n• Helicase unwinds, primase makes primers, ligase joins fragments.",
+    "pts": [
+      "Helicase unwinds, primase makes primers, ligase joins fragments."
+    ],
+    "sec": "General Awareness",
+    "topic": "Genetics and Molecular Biology"
+  },
+  {
+    "q": "In 2025, where was the static test of KALAM-1200, a solid rocket motor developed by an Indian private space startup, successfully conducted?",
+    "opts": [
+      "Satish Dhawan Space Centre",
+      "Vikram Sarabhai Space Centre",
+      "U R Rao Satellite Centre",
+      "ISRO Propulsion Complex"
+    ],
+    "ans": 0,
+    "exp": "Skyroot Aerospace's KALAM-1200 (stage of Vikram-1) was static-fired at Satish Dhawan Space Centre, Sriharikota.",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "ISRO and Space Missions"
+  },
+  {
+    "q": "What is the most immediate consequence of removing decomposers from a food web?",
+    "opts": [
+      "Increased primary productivity and permanently enhanced plant growth.",
+      "Organic matter accumulation and nutrient lock up.",
+      "Immediate disappearance of carnivores and collapse of higher trophic levels.",
+      "Increased atmospheric nitrogen fixation and greater nitrogen availability."
+    ],
+    "ans": 1,
+    "exp": "Without decomposers, dead organic matter piles up and nutrients are not recycled back to the soil.",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "Ecology and Sustainable Development"
+  },
+  {
+    "q": "Which of the following rivers has emerged as India's second-largest breeding habitat for the critically endangered gharial in 2026?",
+    "opts": [
+      "Kosi River",
+      "Ganga River",
+      "Gandak River",
+      "Bagmati River"
+    ],
+    "ans": 2,
+    "exp": "The Gandak river (Bihar) has emerged as the second- largest gharial breeding habitat after the Chambal (as per the official answer key).",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "Wildlife and Conservation"
+  },
+  {
+    "q": "As of 2026, who is serving as the Minister of Law and Justice (Independent Charge) in India and overseeing the implementation of the new criminal laws?",
+    "opts": [
+      "Arjun Ram Meghwal",
+      "Kiren Rijiju",
+      "Mansukh Mandaviya",
+      "S. Jaishankar"
+    ],
+    "ans": 0,
+    "exp": "Arjun Ram Meghwal is the Minister of State (Independent Charge) for Law and Justice (as per the official answer key).",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "Appointments and Persons in News"
+  },
+  {
+    "q": "Consider the following statements regarding executive appointments in Indian Public Sector Enterprises:\nStatement 1: Kumar Shanker was appointed as the Managing Director (MD) of Indraprastha Gas Limited (IGL) in June 2026.\nStatement 2: Dr. Ashok Kumar Panda assumed charge as the Chairman & Managing Director (CMD) of Steel Authority of India Limited (SAIL) in May 2026. Which of the statements given above is/are correct?",
+    "opts": [
+      "Only 1",
+      "Only 2",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Both 1 and 2**.\nBoth statements are correct (as per the official answer key).",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "Appointments and Persons in News"
+  },
+  {
+    "q": "At which venue were the field hockey matches held during the Paris 2024 Olympic Games?",
+    "opts": [
+      "Stade de France",
+      "Yves-du-Manoir Stadium",
+      "Parc des Princes",
+      "Pierre de Coubertin Stadium"
+    ],
+    "ans": 1,
+    "exp": "Hockey at Paris 2024 was played at Yves-du-Manoir Stadium, Colombes (India won bronze).",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "Sports (Current)"
+  },
+  {
+    "q": "According to the Global Peace Index 2026, which of the following pairs of countries are the most peaceful in the Asia- Pacific region?",
+    "opts": [
+      "New Zealand and Singapore",
+      "Cambodia and Japan",
+      "Australia and South Korea",
+      "Papua New Guinea and Malaysia"
+    ],
+    "ans": 0,
+    "exp": "New Zealand and Singapore are the most peaceful countries in Asia-Pacific in GPI 2026 (as per the official answer key).",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "Reports and Indices"
+  },
+  {
+    "q": "Consider the following statements about India in Network Readiness Index, 2025:\n1. India ranked 45th in 2025.\n2. China ranked 24th in 2025.\nWhich of the statements given above is/are correct?",
+    "opts": [
+      "1 only",
+      "2 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+    ],
+    "ans": 2,
+    "exp": "Both correct (as per the official answer key): India 45th and China 24th in the Network Readiness Index 2025 (Portulans Institute).",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "Reports and Indices"
+  },
+  {
+    "q": "How many farmers are expected to directly benefit from the PM Dhan-Dhaanya Krishi Yojana in India?",
+    "opts": [
+      "50 Lakh",
+      "1.7 Crore",
+      "5 Crore",
+      "10 Crore"
+    ],
+    "ans": 1,
+    "exp": "PM Dhan-Dhaanya Krishi Yojana (100 low-productivity districts, 36 schemes converged) is expected to benefit about 1.7 crore farmers.",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "Government Schemes and Missions"
+  },
+  {
+    "q": "Consider the following features of the new fertilizer grades added to the Nutrient Based Subsidy Scheme from Kharif 2024: 1.The Single Superphosphate grade with composition (0:16:0:11) is fortified with Magnesium, Zinc, and Boron. 2.The Nitrogen Phosphorus Potassium grade with composition (10:40:15) is fortified with Sulphur along with other specified micronutrients. Which of the statements given above is/are correct?",
+    "opts": [
+      "Only 1 is correct",
+      "Only 2 is correct",
+      "Both 1 and 2 are correct",
+      "Neither 1 nor 2 is correct"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Only 1 is correct**.\nOnly statement 1 is correct (as per the official answer key).",
+    "pts": [],
+    "sec": "General Awareness",
+    "topic": "Government Schemes and Missions"
+  }
+]

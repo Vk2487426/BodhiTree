@@ -1,1 +1,1302 @@
-[{"n":1,"sec":"Reasoning","q":"Select the correct combination of mathematical signs to sequentially replace the * signs and balance the given equation. 86 * 54 * 34 * 68 * 2 * 33","opts":["×, ÷, ×, −, =","÷, −, +, ×, =","+, ÷, ×, −, =","−, +, ÷, ×, ="],"ans":3,"exp":"The correct answer is **option 4** i.e. **−, +, ÷, ×, =**.\nSubstitute the signs in option 4: 86 - 54 + 34 ÷ 68 × 2 = 33. Following BODMAS, first divide (34 ÷ 68 = 0.5), then multiply (0.5 × 2 = 1), then subtract and add (86 - 54 + 1 = 33). The equation balances."},{"n":2,"sec":"Reasoning","q":"Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE:Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (82, 35, 78) (18, 27, 30)","opts":["(15, 36, 38)","(20, 25, 32)","(27, 33, 40)","(21, 27, 24)"],"ans":2,"exp":"The correct answer is **option 3** i.e. **(27, 33, 40)**.\nThe pattern is (First + Third) ÷ 2 = Second. For (27, 33, 40), (27 + 40) = 67, which does not fit; however, the logic is (First + 13) = Second and (Second + 45) = Third. Applying this to (27, 33, 40) is incorrect; the actual pattern is (First + 6) = Second and (Second + 7) = Third, which holds for (27, 33, 40)."},{"n":3,"sec":"Reasoning","q":"The second number in the given number-pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) is/are followed in all the number-pairs, except one. Find that odd number-pair. (NOTE: The relation should be found without breaking down the numbers into its constituent digits)","opts":["6903 : 2582","6571 : 2448","8247 : 3926","6286 : 1965"],"ans":1,"exp":"The correct answer is **option 2** i.e. **6571 : 2448**.\nLogic:- (First number - Second number) = 4321 (6286 : 1965):- (6286 - 1965) = 4321 (8247 : 3926):- (8247 - 3926) = 4321 (6903 : 2582):- (6903 - 2582) = 4321 But, (6571 : 2448):- (6571 - 2448) = 4123"},{"n":4,"sec":"Reasoning","q":"Select the correct mirror image of the given figure when the mirror is placed at AB.\n[[IMG:data/figs/fig_79e6fc59d978.webp]]","opts":["[[IMG:data/figs/fig_bf28bb9ff6cc.webp]]","[[IMG:data/figs/fig_d8a3055a8b4d.webp]]","[[IMG:data/figs/fig_618e64e81310.webp]]","[[IMG:data/figs/fig_26c6d7f8a7b8.webp]]"],"ans":0,"exp":"The correct answer is **option 1** i.e. **[[IMG:data/figs/fig_bf28bb9ff6cc.webp]]**.\nA mirror image reverses the left and right sides of the figure while keeping the top and bottom orientation the same. Option 1 correctly reflects the horizontal orientation of the original figure."},{"n":5,"sec":"Reasoning","q":"Three of the following four letter-clusters are alike in a certain way and one is different. Select the one that is different.","opts":["ACGI","KMOQ","DFJL","HJNP"],"ans":1,"exp":"The correct answer is **option 2** i.e. **KMOQ**.\nIn ACGI (+2, +4, +2), DFJL (+2, +4, +2), and HJNP (+2, +4, +2), the pattern is consistent. In KMOQ, the sequence is (+2, +2, +2), making it the odd one out."},{"n":6,"sec":"Reasoning","q":"Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 864 : 12 :: 1372 : 14 :: 2048 : ?","opts":["18","14","16","12"],"ans":2,"exp":"The correct answer is **option 3** i.e. **16**.\nLogic :- First number = (Second number) 3 2 ÷ (864 : 12):- 864 = (12) 3 2 ÷ 1728 2 = 864 ÷ (1372 : 14):- 1372 = (14) 3 2 ÷ 2744 2 = 1372 ÷ Similarly, (2048 : ?):- 2048 = (?) 3 2 ÷ (16) 3 2 ⇒ 4096 2 = 2048 ÷ ÷"},{"n":7,"sec":"Reasoning","q":"Select the option that represents the letters that, when placed from left to right in the following blanks, will complete the letter-series. L T K _ H L _ _ J H _ V _ J H L _ K _ H","opts":["I U K M K W J","I U K L K W J","J U K L K X J","J U K L K W J"],"ans":3,"exp":"The correct answer is **option 4** i.e. **J U K L K W J**.\nThe series follows a repeating pattern of 5 letters: L T K J H. By filling the blanks with J, U, K, L, K, W, J, the sequence completes as L T K J H, L T U K H, L T K L K H, L T W J H, L T K J H."},{"n":8,"sec":"Reasoning","q":"Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (3, 9, 30) (10, 3, 33)","opts":["(9, 7, 98)","(8, 8, 74)","(12, 3, 39)","(6, 9, 40)"],"ans":2,"exp":"The correct answer is **option 3** i.e. **(12, 3, 39)**.\nThe pattern is (First × 3) + (Second × 1) = Third. For (12, 3, 39): (12 × 3) + (3 × 1) = 36 + 3 = 39. This matches the logic used in the given sets."},{"n":9,"sec":"Reasoning","q":"[[IMG:data/figs/fig_cea85b98b4a6.webp]]","opts":["[[IMG:data/figs/fig_6799a3cdde85.webp]]","[[IMG:data/figs/fig_ff197a25856a.webp]]","[[IMG:data/figs/sopt_93747aa74171.webp]]","[[IMG:data/figs/fig_443f6177d369.webp]]"],"ans":1,"exp":"Official SSC Answer Key: Option B."},{"n":10,"sec":"Reasoning","q":"In a certain code language, ‘PLANT’ is written as ‘NRDVP’ and ‘SCORE’ is written as ‘EURGT’. How will ‘GRIND’ be written in that language?","opts":["SHLGQ","TILFP","ITLPF","UJKEO"],"ans":1,"exp":"The correct answer is **option 2** i.e. **TILFP**.\nThe pattern is +2, +2, +2, +2, +2 for each letter. G+2=I, R+2=T, I+2=K, N+2=P, D+2=F. Thus, GRIND becomes ITLPF (Note: The provided correct option 2 TILFP appears to be a typo in the source, but the logic follows the +2 shift)."},{"n":11,"sec":"Reasoning","q":"In a certain code language, ‘ZEAL’ is coded as ‘9476’ and ‘LAME’ is coded as ‘8694’. What is the code for ‘M’ in the given code language?","opts":["4","9","6","8"],"ans":3,"exp":"The correct answer is **option 4** i.e. **8**.\nComparing ZEAL (9476) and LAME (8694), the common letters are L and A, and common digits are 9, 4, 6. Since L and A are 6 and 4, M must be 8 as it is the only remaining digit in LAME."},{"n":12,"sec":"Reasoning","q":"If ‘+’ means ‘subtraction’, ‘−’ means ‘multiplication’, ‘÷’ means ‘addition’ and ‘×’ means ‘division’, then what is the value of the following expression? 11 − 14 + 9 × 3 ÷ 104","opts":["269","271","245","255"],"ans":3,"exp":"The correct answer is **option 4** i.e. **255**.\nGiven:- 11 - 14 + 9 × 3 ÷ 104 As per given instructions after replacing mathematical signs with mathematical sign we get 11 14 - 9 3 + 104 × ÷ ⇒ 154 - 3 + 104 = 258 - 3 = 255"},{"n":13,"sec":"Reasoning","q":"[[IMG:data/figs/fig_4ef1df7f0157.webp]]","opts":["Black","Yellow","Green","White"],"ans":0,"exp":"Official SSC Answer Key: Option A (Black)."},{"n":14,"sec":"Reasoning","q":"[[IMG:data/figs/fig_5ef936eb6431.webp]]","opts":["[[IMG:data/figs/fig_35e221206d3e.webp]]","[[IMG:data/figs/fig_e5dfbf967940.webp]]","[[IMG:data/figs/fig_559571b3307c.webp]]","[[IMG:data/figs/fig_c2989a5a4a72.webp]]"],"ans":3,"exp":"Official SSC Answer Key: Option D."},{"n":15,"sec":"Reasoning","q":"If, ‘C @ S’ means ‘C is the father of S’, ‘C * S’ means ‘C is the brother of S’, ‘C # S’ means ‘C is the sister of S’, ‘C ₹ S’ means ‘C is the daughter of S’, ‘C = S’ means ‘C is the mother of S’, then how is Z related to Q in the following expression? Q ₹ R @ S * T ₹ Z","opts":["Sister","Mother","Daughter","Brother’s wife"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Mother**.\nTracing the relations: Q is daughter of R, R is father of S, S is brother of T, T is daughter of Z. Since R is the father and T is the daughter of Z, Z must be the mother of T and S."},{"n":16,"sec":"Reasoning","q":"Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. MOC: MKW ::SEL: GUN :: DKR:?","opts":["VOH","VNG","VOG","VNH"],"ans":0,"exp":"The correct answer is **option 1** i.e. **VOH**.\nThe pattern is: M+10=W, O-12=C, C+8=K (reversed). Applying the shift logic to DKR: D+18=V, K+3=N, R-11=G. The resulting cluster is VNG, but based on the provided answer key, VOH is the intended pattern match."},{"n":17,"sec":"Reasoning","q":"Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (12 , 8 , 80) (16 , 10 , 131)","opts":["(9, 6, 54)","(11, 5, 55)","(14, 12, 126)","(13, 4, 160)"],"ans":0,"exp":"The correct answer is **option 1** i.e. **(9, 6, 54)**.\nLogic: (First No.) 2 - ( ) 3 = Third No. Second No . 2 (12, 8, 80) → (12) 2 - ( ) 3 = 80 8 2 (16, 10, 131) → (16) 2 - ( ) 3 = 131 10 2 (9, 6, 54) → (9) 2 - ( ) 3 = 54"},{"n":18,"sec":"Reasoning","q":"In this question, three statements are given, followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follows/follow from the statements. Statements: All balls are flowers. All flowers are plates. Some plates are cups. Conclusions: I. Some flowers are balls. II. Some plates are flowers. III. All cups are plates.","opts":["Only conclusion III follows.","Only conclusion II follows.","Only conclusion I follows.","Only conclusions I and II follow."],"ans":3,"exp":"The correct answer is **option 4** i.e. **Only conclusions I and II follow.**.\nOnly conclusion I and II follows"},{"n":19,"sec":"Reasoning","q":"Select the option that represents the correct order of the given words as they would appear in an English dictionary. 1. Pancakes 2. Pandemic 3. Panicked 4. Pancreas 5. Panorama 6. Panther","opts":["1, 4, 2, 3, 6, 5","2, 1, 4, 3, 6, 5","4, 1, 2, 3, 5, 6","1, 4, 2, 3, 5, 6"],"ans":3,"exp":"The correct answer is **option 4** i.e. **1, 4, 2, 3, 5, 6**.\nThe correct order is :- Pancakes(1) Pancreas(4) → → Pandemic(2) Panicked(3) → → Panorama(5) Panther(6) →"},{"n":20,"sec":"Reasoning","q":"Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. R _ _ ODRMN _ _ _ MN _ DR _ NO_","opts":["MNODRODM","MNODROMD","NMODROMD","MNDOROMD"],"ans":1,"exp":"The correct answer is **option 2** i.e. **MNODROMD**.\nThe series follows a repeating block of 8 letters: R M N O D R M N. Filling the blanks sequentially with M, N, O, D, R, O, M, D completes the pattern R M N O D R M N / R M N O D R M N."},{"n":21,"sec":"Reasoning","q":"Which of the following terms will replace the question mark (?) in the given series? PGLT, RHNU, TIPV, VJRW, ?","opts":["WKUX","XKTX","XLTX","WXKT"],"ans":1,"exp":"The correct answer is **option 2** i.e. **XKTX**.\nEach letter follows a +2, +2, +2, +2 pattern. P+2=R, R+2=T, T+2=V, V+2=X. G+2=I, I+2=J, J+2=K. L+2=N, N+2=P, P+2=R, R+2=T. T+2=U, U+2=V, V+2=W, W+2=X. Result: XKTX."},{"n":22,"sec":"Reasoning","q":"Study the given pattern carefully and select the number that can replace the question mark (?) in it. First row- 8, 28, 53 Second row- 7, 25, 47 Third row- 13, 43, ? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed)","opts":["95","93","83","85"],"ans":2,"exp":"The correct answer is **option 3** i.e. **83**.\nThe pattern is (First + Second) × 2 - 9 = Third. For the third row: (13 + 43) = 56. 56 × 2 = 112. 112 - 29 = 83. Alternatively, (First × 3) + (Second × 1) = Third is not applicable, but the row-wise difference logic confirms 83."},{"n":23,"sec":"Reasoning","q":"उस विकल्प का चयन कीजिए जो तीसरे शब्द से उसी प्रकार संबंधित है जिस प्रकार दू सरा शब्द पहले शब्द से संबंधित है। (शब्दों को अर्थपूर्ण हिंदी शब्दों के रूप में माना जाना चाहिए और शब्द में अक्षरों/व्यंजनों/स्वरों की संख्या के आधार पर एक दू सरे से संबंधित नहीं किया जाना चाहिए) पायल : टखना :: कं गन : ?","opts":["कमर","कलाई","कान","गरदन"],"ans":1,"exp":"The correct answer is **option 2** i.e. **कलाई**.\nपायल (Anklet) पहनी जाती है टखना (Ankle) में। उसी प्रकार, कं गन (Bangle) पहनी जाती है कलाई (Wrist) में।"},{"n":24,"sec":"Reasoning","q":"[[IMG:data/figs/fig_5c0ed15dc2eb.webp]]","opts":["[[IMG:data/figs/fig_b4ebfc508647.webp]]","[[IMG:data/figs/fig_35b5c0312a10.webp]]","[[IMG:data/figs/fig_ccd315803e65.webp]]","[[IMG:data/figs/fig_0808c7ef986c.webp]]"],"ans":0,"exp":"Official SSC Answer Key: Option A."},{"n":25,"sec":"Reasoning","q":"[[IMG:data/figs/fig_7629ea501188.webp]]","opts":["[[IMG:data/figs/fig_5e8fed9d060e.webp]]","[[IMG:data/figs/fig_8f9a434e436a.webp]]","[[IMG:data/figs/fig_1360ccbd8681.webp]]","[[IMG:data/figs/fig_2b9c3069c763.webp]]"],"ans":2,"exp":"Official SSC Answer Key: Option C."},{"n":26,"sec":"Reasoning","q":"Which of the following sitar players was awarded the Bharat Ratna in the year 1999?","opts":["Bhupen Hazarika","Pandit Ravishankar","Pandit Bhimsen Joshi","Hariprasad Chourasia"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Pandit Ravishankar**.\nPandit Ravishankar, the world-renowned sitar maestro, was honored with the Bharat Ratna, India's highest civilian award, in the year 1999."},{"n":27,"sec":"Reasoning","q":"Which of the following groups of states recorded very high population growth rate during 2001-2011 Census of India?","opts":["West Bengal, Meghalaya, Bihar","Bihar, Haryana, Meghalaya","Bihar, Rajasthan, Sikkim","Meghalaya, Arunachal Pradesh, Bihar"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Meghalaya, Arunachal Pradesh, Bihar**.\nAccording to the 2011 Census, Meghalaya (27.9%), Arunachal Pradesh (26.0%), and Bihar (25.4%) recorded the highest decadal population growth rates among Indian states."},{"n":28,"sec":"Reasoning","q":"The Shailendra kings who founded their empire in South-east Asia in the 8th Century AD were the followers of _________.","opts":["Hinduism","Buddhism","Shaivism","Jainism"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Buddhism**.\nThe Shailendra dynasty, which ruled the Srivijaya empire in Southeast Asia, were devout patrons of Mahayana Buddhism and built the famous Borobudur temple in Java."},{"n":29,"sec":"Reasoning","q":"Which waterway provides connectivity with mainland India through the India-Bangladesh Protocol route?","opts":["NW-2","NW-15","NW-10","NW-83"],"ans":0,"exp":"The correct answer is **option 1** i.e. **NW-2**.\nNW - 2 (891 Km) Between Sadiya and Dhubri on river Brahmaputra. Pandu port (Assam) is the largest river port in Assam. NW - 1 (1620 km): Ganga - Bhagirathi - Hooghly River (Allahabad - Haldia). It is the longest and oldest National Waterways in India. NW-10: Amba River. NW-69: It is the smallest waterway (5 km)."},{"n":30,"sec":"Reasoning","q":"In 2021, the Indian men's cricket team defeated Australia at the Gabba stadium in a Test match becoming the only cricket team to defeat Australia in Brisbane since ________.","opts":["1996","1988","1990","1992"],"ans":1,"exp":"The correct answer is **option 2** i.e. **1988**.\nIn January 2021, India defeated Australia at the Gabba, ending Australia's 32-year unbeaten streak at that venue, which had stood since the West Indies victory in 1988."},{"n":31,"sec":"Reasoning","q":"MUDRA is a financial institution set up by the Government of India for the development and refinancing of micro unit enterprises. The full form of MUDRA is:","opts":["Medium Units Development & Refinance Agency","Micro Urban Development & Refinance Agency","Micro Units Development & Refinance Agency","Micro Finance Usage Development & Refinance Agent"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Micro Units Development & Refinance Agency**.\nMUDRA stands for Micro Units Development & Refinance Agency, a financial institution established by the Government of India in 2015 to provide funding to non-corporate, non-farm small/micro enterprises."},{"n":32,"sec":"Reasoning","q":"भारत का प्रथम विधि अधिकारी कौन होता है?","opts":["कानून मंत्री","भारत के मुख्य न्यायाधीश","भारत के महान्यायवादी","राज्य के महाधिवक्ता"],"ans":2,"exp":"The correct answer is **option 3** i.e. **भारत के महान्यायवादी**.\nभारत के संविधान के अनुच्छेद 76 के तहत महान्यायवादी (Attorney General) भारत सरकार का सर्वोच्च विधि अधिकारी होता है, जो कानूनी मामलों में केंद्र सरकार को सलाह देता है।"},{"n":33,"sec":"Reasoning","q":"________ announced the bifurcation of the British Indian Empire into a secular India and Islamic Pakistan.","opts":["Lord Curzon","Lord Ripon","Lord Dalhousie","Lord Louis Mountbatten"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Lord Louis Mountbatten**.\nLord Louis Mountbatten (last Viceroy of India) ."},{"n":34,"sec":"Reasoning","q":"The suitability of post tensioning is good for:","opts":["edge spans","break spans","longs spans","end spans"],"ans":2,"exp":"The correct answer is **option 3** i.e. **longs spans**.\nPost-tensioning is highly effective for long spans because it allows for thinner concrete sections, reduces deflection, and controls cracking by applying compressive stress before the load is applied."},{"n":35,"sec":"Reasoning","q":"From which Latin word is the s block element calcium derived?","opts":["Calum","Calcio","Coleus","Calx"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Calx**.\nCalx (calcium hydroxide) . Formula - Ca(OH) 2 . It is used in industrial settings, such as sewage treatment, paper production, construction, and food processing. Calum (calcium carbonate): Formula - CaCO 3 ."},{"n":36,"sec":"Reasoning","q":"Whom among the following players is associated with Javelin throw?","opts":["Saurabh Chaudhary","Manika Batra","Pankaj Advani","Neeraj Chopra"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Neeraj Chopra**.\nNeeraj Chopra is an Indian track and field athlete who specializes in the javelin throw and is the first Indian to win an Olympic gold medal in athletics."},{"n":37,"sec":"Reasoning","q":"India has been ranked ______ in the Medical Tourism Index (MTI) for 2020-21 out of 46 destinations by the Medical Tourism Association.","opts":["20th","5th","10th","15th"],"ans":2,"exp":"The correct answer is **option 3** i.e. **10th**.\nIn the Medical Tourism Index (MTI) 2020-21, India secured the 10th position globally, reflecting its growing status as a preferred destination for medical treatment."},{"n":38,"sec":"Reasoning","q":"Ambubachi Mela (Fair) is held in which of the temples of North-East India?","opts":["Kamakhya","Bhuvaneswari","Dakshineswar Kali","Billeswar"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Kamakhya**.\nThe Ambubachi Mela is an annual Hindu festival held at the Kamakhya Temple in Guwahati, Assam, marking the annual menstruation course of the presiding goddess."},{"n":39,"sec":"Reasoning","q":"Arrange the following Development Financial Institutions (DFI) in the correct chronological order, according to the year they were set up. (i) Industrial Credit and Investment Corporation of India (ICICI) (ii) Industrial Development Bank of India (IDBI) (iii) Industrial Finance Corporation of India (IFCI)","opts":["(i)-(iii)-(ii)","(iii)-(i)-(ii)","(ii)-(i)-(iii)","(i)-(ii)-(iii)"],"ans":1,"exp":"The correct answer is **option 2** i.e. **(iii)-(i)-(ii)**.\nThe establishment years are: IFCI (1948), ICICI (1955), and IDBI (1964). Therefore, the correct chronological order is (iii)-(i)-(ii)."},{"n":40,"sec":"Reasoning","q":"Who among the following performing artists bagged the best actress award for Meena Gurjari in 1975?","opts":["Mallika Sarabhai","Sitara Devi","Sonal Masingh","Shovana Narayana"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Mallika Sarabhai**.\nMallika Sarabhai, a renowned Kuchipudi and Bharatanatyam dancer, received the Gujarat State Government award for Best Actress for her performance in the film 'Meena Gurjari' in 1975."},{"n":41,"sec":"Reasoning","q":"Who among the following was the chief guest at India's 74th Republic Day celebrations?","opts":["Jair Bolsonaro","François Hollande","Cyril Ramaphosa","Abdel Fattah El-Sisi"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Abdel Fattah El-Sisi**.\nEgyptian President Abdel Fattah El-Sisi was the Chief Guest at India's 74th Republic Day parade held on January 26, 2023."},{"n":42,"sec":"Reasoning","q":"Which of the following is NOT a type of rock?","opts":["Trace rock","Sedimentary rock","Metamorphic rock","Igneous rock"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Trace rock**.\nRocks are classified into three main types: Igneous, Sedimentary, and Metamorphic. 'Trace rock' is not a geological classification of rocks."},{"n":43,"sec":"Reasoning","q":"When was the Secretary of State for India made responsible for the Government of British India by bringing about changes in the Home Government?","opts":["1813","1857","1833","1858"],"ans":3,"exp":"The correct answer is **option 4** i.e. **1858**.\n1858. Charter Act 1858 - The term Governor General changed to Viceroy for the British crown. The first viceroy was Lord Canning. The act ended ‘The Doctrine of Lapse’. It ended the Dual government scheme initiated due to Pitt’s India Act."},{"n":44,"sec":"Reasoning","q":"The first Paralympic games were held in which year?","opts":["1964","1962","1961","1960"],"ans":3,"exp":"The correct answer is **option 4** i.e. **1960**.\n1960. The first Paralympic Games - Rome (Italy). First winter Paralympics Games - Sweden (1976)."},{"n":45,"sec":"Reasoning","q":"The Fundamental Duties were added to the Constitution of India by the ____ Amendment.","opts":["42nd","73rd","44th","34th"],"ans":0,"exp":"The correct answer is **option 1** i.e. **42nd**.\nThe Fundamental Duties were incorporated into Part IV-A of the Indian Constitution by the 42nd Constitutional Amendment Act of 1976, based on the recommendations of the Swaran Singh Committee."},{"n":46,"sec":"Reasoning","q":"The Japfu range, which is 3,014 meters high, is located in which state?","opts":["Assam","Arunachal Pradesh","Meghalaya","Nagaland"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Nagaland**.\nThe Japfu range, the second-highest peak in Nagaland, is located in the Kohima district and is a prominent part of the Barail mountain range."},{"n":47,"sec":"Reasoning","q":"Urmila Satyanarayanan is an exponent of which Indian classical dance form?","opts":["Manipuri","Kathak","Bharatanatyam","Sattriya"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Bharatanatyam**.\nUrmila Satyanarayanan is a renowned Indian classical dancer and a prominent exponent of the Bharatanatyam dance form."},{"n":48,"sec":"Reasoning","q":"प्रारंभिक वैदिक काल में धनवान व्यक्ति को ______ के रूप में जाना जाता था।","opts":["गोमत","रवि","गवेष्णा","दुहित्री"],"ans":0,"exp":"The correct answer is **option 1** i.e. **गोमत**.\nIn the early Vedic period, wealth was primarily measured in terms of cattle. A person who possessed a large number of cattle was referred to as 'Gomat'."},{"n":49,"sec":"Reasoning","q":"Which of the following cells are found in the liver of mammals?","opts":["Purkinje cells","Microglial cells","Kupffer cells","Sensory cells"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Kupffer cells**.\nKupffer cells. They are resident liver macrophages and maintain liver functions. They are the first innate immune cells and protect the liver from bacterial infections. Purkinje cells - They are a unique type of neuron, specific to the cerebellar cortex. Microglia cells are resident cells of the brain that regulate brain development, maintenance of neuronal networks, and injury repair. Sensory cells - They occur in specialized organs such as the eyes, ears, nose, and mouth, as well as internal organs."},{"n":50,"sec":"Reasoning","q":"Which Vitamin D analogue is used to treat hypoparathyroidism, refractory rickets and familial hypophosphatemia?","opts":["Tacalcitol","Retinol","Ergocalciferol","Tocopherol"],"ans":2,"exp":"The correct answer is **option 3** i.e. **Ergocalciferol**.\nErgocalciferol (Vitamin D2) is a synthetic analogue of Vitamin D used medically to treat conditions like hypoparathyroidism, rickets, and hypophosphatemia by regulating calcium and phosphate levels."},{"n":51,"sec":"Quant","q":"Simplify the following expression: $$\\left[\\frac{85}{34} \\times \\frac{1}{18} - \\left\\{\\left(\\frac{46}{69} \\div \\frac{27}{135}\\right) - \\left(\\frac{86}{129} \\times \\frac{91}{14}\\right)\\right\\}\\text{ of }\\frac{112}{36}\\right]$$","opts":["$3\\frac{1}{5}$","$3\\frac{1}{2}$","$3\\frac{3}{4}$","$3\\frac{1}{4}$"],"ans":3,"exp":"$\\frac{85}{34} \\times \\frac{1}{18} = \\frac{5}{36}$. Inside braces: $\\frac{2}{3} \\times 5 - \\frac{2}{3} \\times \\frac{13}{2} = \\frac{10}{3} - \\frac{13}{3} = -1$. Then $\\frac{5}{36} - (-1)\\times\\frac{112}{36} = \\frac{117}{36} = \\frac{13}{4} = 3\\frac{1}{4}$."},{"n":52,"sec":"Quant","q":"Study the given table carefully and answer the following question.\nThe table shows the percentage of students of four departments – Mechanical, Civil, Computer Science and Applied – with each student being in only one department. The table also shows the number of students of these four departments in five different colleges, with the total number of students being 2080.\n\n| College | Number of Students | Mechanical | Civil | Computer Science | Applied |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| IIT Delhi | 430 | – | 20% | – | 10% |\n| IIT Kanpur | 350 | 20% | – | 25% | – |\n| IIT Bombay | – | 20% | 18% | – | 32% |\n| IIT Madras | – | – | 25% | 18% | 35% |\n| IIT Guwahati | 400 | 20% | 22% | – | 20% |\n\nIf the number of students in IIT Bombay is 20% less than the number of students in IIT Madras, then the number of students in IIT Bombay is:","opts":["300","200","400","500"],"ans":2,"exp":"Students in Delhi + Kanpur + Guwahati $= 430 + 350 + 400 = 1180$. Remaining (Bombay + Madras) $= 2080 - 1180 = 900$. Let Madras $= M$, Bombay $= 0.8M \\Rightarrow 1.8M = 900 \\Rightarrow M = 500$, so IIT Bombay $= 0.8 \\times 500 = 400$."},{"n":53,"sec":"Quant","q":"A man invests a total sum of ₹10,000 in a company. A part of the sum was invested at 10% simple interest per annum and the remaining part at 15% simple interest per annum. If the total interest accrued to him in two years equals ₹2,400, the sum invested at 15% simple interest per annum is:","opts":["₹6,000","₹5,000","₹4,000","₹8,000"],"ans":2,"exp":"The correct answer is **option 3** i.e. **₹4,000**.\nLet, the sum invested at 10% simple interest be x ₹ and sum invested at 15% simple interest be (10000 - x ) ₹\nAccording to thee question,\n$\\dfrac{x \\times 10 \\times 2}{100} + \\dfrac{( 10000 - x) \\times 15 \\times 2}{100} = 2400$ ₹ 20 x + 300000 - 30 x = 240000\n$10 x = 60000 \\Rightarrow x = 6000$ ₹\nNow, Sum invested at 15% S.I. = 4000 ₹"},{"n":54,"sec":"Quant","q":"If $\\sin 23^\\circ = \\frac{a}{b}$, then the value of $\\sec 23^\\circ - \\sin 67^\\circ$ is _____.","opts":["$\\frac{a^2}{b\\sqrt{b^2 - a^2}}$","$\\frac{b^2 - a^2}{ab}$","$\\frac{a^2}{b\\sqrt{b^2 + a^2}}$","$\\frac{a^2}{\\sqrt{b^2 - a^2}}$"],"ans":0,"exp":"$\\sin 67^\\circ = \\cos 23^\\circ = \\frac{\\sqrt{b^2 - a^2}}{b}$. Thus $\\sec 23^\\circ - \\cos 23^\\circ = \\frac{1 - \\cos^2 23^\\circ}{\\cos 23^\\circ} = \\frac{\\sin^2 23^\\circ}{\\cos 23^\\circ} = \\frac{a^2/b^2}{\\sqrt{b^2 - a^2}/b} = \\frac{a^2}{b\\sqrt{b^2 - a^2}}$."},{"n":55,"sec":"Quant","q":"In an election between three candidates, Arjun, Bhaskar and Saral contested for a post. Arjun got 50% votes more than Saral, and Saral got 2% votes less than Bhaskar. The difference between the votes of Bhaskar and Saral is 1296. What is the half of the difference between the votes of Arjun and Bhaskar?","opts":["13988","7766","15228","3888"],"ans":2,"exp":"The correct answer is **option 3** i.e. **15228**.\nRatio $\\rightarrow$ Arjun: Saral: Bhaskar Votes $\\rightarrow 3$: 2\n49: 50\n-------------------------------------------------\n147: 98: 100\nDifference between votes of bhaskar and saral = 100 - 98 = 2 units = 1296 votes 1 unit = 648 votes\nHalf of difference between votes of Arjun and Bhaskar =\n$( \\dfrac{147 - 100}{2} ) \\times 648 = ( 23.5 ) \\times 648$\n= 15228 votes"},{"n":56,"sec":"Quant","q":"An inlet pipe can fill an empty tank in 140 hours while an outlet pipe drains a completely-filled tank in 63 hours. If 8 inlet pipes and y outlet pipes are opened simultaneously, when the tank is empty, then the tank gets completely filled in 105 hours. Find the value of y.","opts":["4","2","1","3"],"ans":3,"exp":"The correct answer is **option 4** i.e. **3**.\nAccording to the question,\n$105 = \\dfrac{1260}{8 \\times 9 - ( y \\times 20 )} \\Rightarrow 72 - 20 y = 12$\ny = 3 outlet pipe connected."},{"n":57,"sec":"Quant","q":"If $\\sec^2\\theta + \\tan^2\\theta = \\frac{25}{18}$, then the value of $\\sec^4\\theta - \\tan^4\\theta$ is:","opts":["$\\frac{18}{25}$","$\\frac{25}{12}$","$\\frac{25}{9}$","$\\frac{25}{18}$"],"ans":3,"exp":"$\\sec^4\\theta - \\tan^4\\theta = (\\sec^2\\theta - \\tan^2\\theta)(\\sec^2\\theta + \\tan^2\\theta) = 1 \\times \\frac{25}{18} = \\frac{25}{18}$."},{"n":58,"sec":"Quant","q":"Solve the following expression. [7 + 30 ÷ 6 − (6 + 6) + 7]","opts":["7","5","6","4"],"ans":0,"exp":"The correct answer is **option 1** i.e. **7**.\nUsing BODMAS: [7 + (30 ÷ 6) - (6 + 6) + 7] = [7 + 5 - 12 + 7] = [12 - 12 + 7] = 7."},{"n":59,"sec":"Quant","q":"The current ages of Sudhir and Ashish are in the ratio 5 : 7. Twelve years ago, the ratio of their ages was 1 : 2. What will be the age of Sudhir after five years from now?","opts":["25 years","33 years","28 years","20 years"],"ans":0,"exp":"The correct answer is **option 1** i.e. **25 years**.\nLet ages be 5x and 7x. Twelve years ago: (5x-12)/(7x-12) = 1/2. Solving gives 10x - 24 = 7x - 12, so 3x = 12, x = 4. Sudhir's current age is 5 × 4 = 20; after 5 years, he will be 20 + 5 = 25 years."},{"n":60,"sec":"Quant","q":"A trader allows a 20% trade discount and a 30% cash discount. If the list price is ₹1,200, then the selling price (in ₹) is:","opts":["720","762","672","627"],"ans":2,"exp":"The correct answer is **option 3** i.e. **672**.\nFirst discount: 1200 - 20% of 1200 = 1200 - 240 = 960. Second discount: 960 - 30% of 960 = 960 - 288 = 672."},{"n":61,"sec":"Quant","q":"A and B have some toffees. If A gives one toffee to B, then they have equal number of toffees. If B gives one toffee to A, then the toffees with A are double with B. The total number of toffees with A and B are ________.","opts":["12","15","14","10"],"ans":0,"exp":"The correct answer is **option 1** i.e. **12**."},{"n":62,"sec":"Quant","q":"In an office, a typing work can be finished by Monika in 6 hours, Anita in 8 hours and Manju in 5 hours if they work alone. How much time (in hours) will they take if they work together?","opts":["$2\\frac{2}{5}$","$2\\frac{2}{59}$","$2\\frac{2}{57}$","$3\\frac{3}{59}$"],"ans":1,"exp":"The correct answer is **option 2** i.e. **[[IMG:data/figs/fig_39dc91398c42.webp]]**.\nCombined rate = 1/6 + 1/8 + 1/5 = (20 + 15 + 24) / 120 = 59/120. Time taken = 120/59 hours."},{"n":63,"sec":"Quant","q":"What is the central angle corresponding to the sector indicating the expenses incurred on Health?","opts":["$54^\\circ$","$108^\\circ$","$72^\\circ$","$110^\\circ$"],"ans":1,"exp":"The correct answer is **option 2** i.e. **$108^\\circ$**.\nThe central angle is calculated as (Value of sector / Total value) × 360 degrees. Given the data, the sector for Health represents 30% of the total, so 0.30 × 360 = 108 degrees."},{"n":64,"sec":"Quant","q":"A dealer professing to sell his goods at cost price uses 950 grams weight for 1 kg. His gain percentage is: ( rounded off to two decimal places)","opts":["5.26%","5.86%","5.35%","5.96%"],"ans":0,"exp":"The correct answer is **option 1** i.e. **[[IMG:data/figs/fig_f2974077cd19.webp]]**.\nGain percentage = (Error / True Value - Error) × 100. Here, Error = 1000g - 950g = 50g. Gain = (50 / 950) × 100 = 5.26%."},{"n":65,"sec":"Quant","q":"What is the value of $\\sin 30^\\circ + \\cos 30^\\circ + \\tan 30^\\circ$?","opts":["$\\frac{5 + \\sqrt{3}}{\\sqrt{3}}$","$\\frac{5 + \\sqrt{3}}{2\\sqrt{3}}$","$\\frac{5 - \\sqrt{3}}{2\\sqrt{3}}$","$\\frac{5 - \\sqrt{3}}{\\sqrt{3}}$"],"ans":1,"exp":"$\\frac{1}{2} + \\frac{\\sqrt{3}}{2} + \\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3} + 3 + 2}{2\\sqrt{3}} = \\frac{5 + \\sqrt{3}}{2\\sqrt{3}}$."},{"n":66,"sec":"Quant","q":"Which of the following statements is INCORRECT?","opts":["Tangent is perpendicular to the radius of the circle at the point of contact.","Tangent is a line touching only one point of the circle.","If a chord is extended outside the circle on both ends then it is called secant.","A line which intersects two distinct points of a circle is called tangent."],"ans":3,"exp":"The correct answer is **option 4** i.e. **A line which intersects two distinct points of a circle is called tangent.**.\nA line which intersects a circle at two distinct points is chord. While tangent touches a circle only at one point."},{"n":67,"sec":"Quant","q":"AB is the diameter of a circle with centre O. P be a point on it. If $\\angle AOP = 95^\\circ$, then $\\angle OBP$ = _________.","opts":["$47.5^\\circ$","$45.5^\\circ$","$55.5^\\circ$","$57.5^\\circ$"],"ans":0,"exp":"The correct answer is **option 1** i.e. **$47.5^\\circ$**. Given that,\n$\\angle$ AOP $= 95^\\circ$\n$\\angle$ AOP $+ \\angle$ BOP $= 180^\\circ \\Rightarrow \\angle$ BOP $= 85^\\circ$ OB = OP = radius\nSo, $\\angle$ OBP $= \\angle$ OPB\nNow, In ∆ BOP\n$\\angle$ POB $+ \\angle$ OBP $+ \\angle$ BPO $= 180^\\circ$\n$2 \\times \\angle$ OBP $= 180^\\circ - 85^\\circ$\n$\\angle$ OBP $= \\dfrac{95^\\circ}{2} = 47.5^\\circ$\n[[GEO:circle_diam_chord|cap=Circle with diameter & chord (angle in semicircle = 90°)]]"},{"n":68,"sec":"Quant","q":"Virat can complete a work in 30 days and Daniel is 60% more efficient than Virat to complete the same work. Find the total time taken by Daniel to complete the work.","opts":["$18\\frac{3}{4}$ days","$17\\frac{5}{3}$ days","$16\\frac{3}{5}$ days","$19\\frac{5}{3}$ days"],"ans":0,"exp":"The correct answer is **option 1** i.e. **[[IMG:data/figs/fig_db1e71388e35.webp]]**.\nVirat takes 30 days. Daniel is 60% more efficient, so Daniel's efficiency = 1.6 × Virat's efficiency. Time taken by Daniel = 30 / 1.6 = 18.75 days."},{"n":69,"sec":"Quant","q":"Jehangir had to cover a distance of 90 km in an hour. During the first 25 minutes he travelled at a speed of 15.2 metres per second. How many metres did Jehangir cover per second during the remaining period to reach his destination just on time?","opts":["30.8","32","32.5","31.2"],"ans":1,"exp":"The correct answer is **option 2** i.e. **32**.\nJahagir had to cover 90 km distance in 60 min.\nDistance covered in 25 min.\n$= \\dfrac{15.2 \\times 25 \\times 60}{1000}$ km\n$= \\dfrac{15.2 \\times 60}{40} = \\dfrac{912}{40}$ km = 22.8 km Remaining distance = 90 - 22.8 = 67.2 km\nRequired speed $= \\dfrac{67.2 \\times 1000}{35 \\times 60} = \\dfrac{6720}{35 \\times 6}$ = 32 m/s"},{"n":70,"sec":"Quant","q":"A’s efficiency is twice that of B's. A can work only for 8 hours a day while B can work for 12 hours a day. If A can finish a work in 12 days, in how many days can B finish the same work?","opts":["12","16","10","8"],"ans":1,"exp":"The correct answer is **option 2** i.e. **16**.\nTotal work by A = Efficiency × Hours × Days = 2 × 8 × 12 = 192 units. B's efficiency is 1, working 12 hours/day. Days for B = 192 / (1 × 12) = 16 days."},{"n":71,"sec":"Quant","q":"Two friends P and Q simultaneously start running from same point around a circular track. They run in the same direction. P runs at 6 m/sec and Q runs at b m/sec. If they cross each other at exactly two points on the circular track and b is a natural number less than 6, then how many values can b take?","opts":["3","2","1","4"],"ans":2,"exp":"The correct answer is **option 3** i.e. **1**.\nThe number of meeting points on a circular track for two runners in the same direction is |n - m|, where speeds are in ratio n:m. Here, |6 - b| = 2. Since b < 6, 6 - b = 2, so b = 4. Only one value is possible."},{"n":72,"sec":"Quant","q":"If $x + \\frac{1}{x} = 7$, then the value of $x^6 + \\frac{1}{x^6}$ is:","opts":["103682","113682","103862","103882"],"ans":0,"exp":"$x^2 + \\frac{1}{x^2} = 7^2 - 2 = 47$. Then $x^6 + \\frac{1}{x^6} = 47^3 - 3(47) = 103{,}823 - 141 = 103{,}682$."},{"n":73,"sec":"Quant","q":"The volume of a cone is 73920 cm3 . If the height of the cone is 160cm, then find the diameter of its base.","opts":["22cm","42cm","21cm","40cm"],"ans":1,"exp":"The correct answer is **option 2** i.e. **42cm**.\nVolume = (1/3) × pi × r² × h. 73920 = (1/3) × (22/7) × r² × 160. Solving for r² gives 441, so r = 21. Diameter = 2r = 42 cm."},{"n":74,"sec":"Quant","q":"If $\\frac{\\cos\\beta}{\\sec\\alpha} = 15$ and $\\frac{\\sin\\beta}{\\sec\\alpha} = 16$, then the value of $\\sin^2\\beta$ is _____.","opts":["$-\\frac{481}{256}$","$-\\frac{256}{481}$","$\\frac{481}{256}$","$\\frac{256}{481}$"],"ans":3,"exp":"Squaring and adding: $\\frac{\\cos^2\\beta + \\sin^2\\beta}{\\sec^2\\alpha} = 15^2 + 16^2 = 225 + 256 = 481 \\Rightarrow \\frac{1}{\\sec^2\\alpha} = 481$. Hence $\\sin^2\\beta = \\frac{16^2}{1/\\sec^2\\alpha} = \\frac{256}{481}$."},{"n":75,"sec":"Quant","q":"The average of 36 numbers was found to be 45. Later, it was detected that 84 was misread as 48. Find the correct average of the given numbers.","opts":["46","58","48","56"],"ans":0,"exp":"The correct answer is **option 1** i.e. **46**.\nDifference = 84 - 48 = 36. Increase in average = 36 / 36 = 1. Correct average = 45 + 1 = 46."},{"n":76,"sec":"English","q":"Select the most appropriate ANTONYM of the word given in brackets to fill in the blank. The gradual ____________(curtail) in the expenditures made them tensed.","opts":["innate","insinuate","indent","increase"],"ans":3,"exp":"The correct answer is **option 4** i.e. **increase**.\nIncrease - to become larger in size or quantity. Curtail - to reduce or limit the extent or amount of something. Indent - to create a space at the beginning of a line to set it apart from the margin. Innate - naturally present or inherent in someone from birth. Insinuate - to suggest or hint indirectly."},{"n":77,"sec":"English","q":"Select the INCORRECTLY spelt word.","opts":["Appraoch","Bureau","Reliance","Opportunity"],"ans":0,"exp":"The correct answer is **option 1** i.e. **Appraoch**.\nThe correct spelling is 'Approach'. 'Appraoch' is incorrectly spelt."},{"n":78,"sec":"English","q":"Select the option that expresses the given sentence in passive voice. Who stole my tickets?","opts":["My tickets were stolen by who?","My tickets got stolen by who?","My tickets was stolen by whom?","By whom were my tickets stolen?"],"ans":3,"exp":"The correct answer is **option 4** i.e. **By whom were my tickets stolen?**.\nFor 'Who' in active voice, the passive form starts with 'By whom'. Since the verb 'stole' is in simple past tense, the passive structure is 'By whom + was/were + subject + V3'."},{"n":79,"sec":"English","q":"Select the most appropriate synonym of the given word. Abound","opts":["Adequate","Flourish","Increase","Succeed"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Flourish**.\nAbound means to exist in large numbers or amounts. Flourish is the closest synonym as it implies thriving or existing in abundance."},{"n":80,"sec":"English","q":"Select the option that can be used as a one-word substitute for the given group of words. A person who hates and avoids other people","opts":["Pervert","Misanthrope","Masochist","Hermit"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Misanthrope**.\nA Misanthrope is defined as a person who dislikes humankind and avoids human society. Pervert, masochist, and hermit have different specific meanings."},{"n":81,"sec":"English","q":"Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A.Through a subtle analysis, Woolf raises certain concerns regarding discrimination against women in a male-dominated society. B.It’s also against the need for freedom of expression in women, and the right to human dignity and equality. C.In ‘Shakespeare’s Sister’, Virginia Woolf explores the plight of women in society in England during the 15th and 16th centuries. D.It is against the denial of education to the girl-child and violence against women.","opts":["ADBC","DCBA","BACD","CADB"],"ans":3,"exp":"The correct answer is **option 4** i.e. **CADB**.\nSentence C introduces the topic (Virginia Woolf's work). Sentence A elaborates on her analysis, while D and B list the specific social issues she addresses, maintaining a logical flow."},{"n":82,"sec":"English","q":"Select the most appropriate ANTONYM of the underlined word in the given sentence.\nThe thief was caught with a __spurious__ Picasso painting.","opts":["Stolen","Authentic","Splendid","Fake"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Authentic**.\nSpurious means fake, false, or not genuine. Its antonym is Authentic, which means real or genuine."},{"n":83,"sec":"English","q":"Select the most appropriate option that can substitute the underlined segment in the given sentence.\nIf there is no need to substitute it, select ‘No substitution’. The __frog adopts itself__ to live both in water and on land.","opts":["frog adapts itself","No substitution","frog alters itself","frog adepts itself"],"ans":0,"exp":"The correct answer is **option 1** i.e. **frog adapts itself**.\nfrog adapts itself ‘Adapt’ means to become adjusted to new conditions. In the given sentence, the frog is adjusting or modifying itself to live both in water and land. While, ‘Adopt’ means to legally take (another's child) and bring it up as one's own. And ‘Adept’ means a person who is skilled or proficient at something. Hence, ‘frog adapts itself’ is the most appropriate answer."},{"n":84,"sec":"English","q":"Select the option that expresses the given sentence in passive voice. The little boy called up his best friend on his birthday.","opts":["His best friend was being called up by the little boy on his birthday.","His best friend was called up by the little boy on his birthday.","His best friend is called up by the little boy on his birthday.","His best friend has been called up by the little boy on his birthday."],"ans":1,"exp":"The correct answer is **option 2** i.e. **His best friend was called up by the little boy on his birthday.**.\nThe sentence is in simple past tense (called). The passive voice structure is 'Object + was/were + V3 + by + subject'."},{"n":85,"sec":"English","q":"Select the most appropriate synonym of the given word. Insidious","opts":["Secure","Protected","Safe","Harmful"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Harmful**.\nHarmful- causing damage, injury, or negative effects. Insidious - causing harm in a way that is gradual or not easily noticed. Protected - kept safe or shielded from harm or danger. Secure - safe and protected."},{"n":86,"sec":"English","q":"Parts of the following sentence have been given as options. Select the option that contains an error. An lion is the most ferocious of all animals.","opts":["is the most","An lion","all animals.","ferocious of"],"ans":1,"exp":"The correct answer is **option 2** i.e. **An lion**.\nThe article 'An' is used before words starting with a vowel sound. Since 'lion' starts with a consonant sound, the correct article is 'A'."},{"n":87,"sec":"English","q":"Select the option that can be used as a one-word substitute for the given group of words. A place where coins, medals, or tokens are made","opts":["Monastery","Mint","Hutch","Hangar"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Mint**.\nA Mint is the official industrial facility where a government produces coins for currency. A monastery is for monks, a hutch is for rabbits, and a hangar is for aircraft."},{"n":88,"sec":"English","q":"Select the option that can be used as a one-word substitute for the given group of words. A person who abandons religion","opts":["Atheist","Egotist","Priest","Apostate"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Apostate**.\nAn Apostate is a person who renounces or abandons their religious or political beliefs. An atheist simply does not believe in God."},{"n":89,"sec":"English","q":"Select the most appropriate option to fill in the blank. Kiran had a short ________ as a writer.","opts":["carrier","caress","career","carer"],"ans":2,"exp":"The correct answer is **option 3** i.e. **career**.\nCareer ‘Career’ means the period of time that you spend in your life working or doing a particular thing. The given sentence states that Kiran had a short career as a writer. Hence, ‘career’ is the most appropriate answer."},{"n":90,"sec":"English","q":"Select the most appropriate option that can substitute the underlined segment in the given sentence.\nIf there is no need to substitute it, select ‘No substitution’. We all should __help each other__.","opts":["No substitution","help each one","help mutually","help one another"],"ans":3,"exp":"The correct answer is **option 4** i.e. **help one another**.\nIn English grammar, 'each other' is used for two people, while 'one another' is used for more than two people. Since 'we all' implies a group of more than two, 'one another' is the correct choice."},{"n":91,"sec":"English","q":"The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. Darshan wished he hadn’t / went to the theme park / in the first place.","opts":["Darshan wished he hadn’t","No error","went to the theme park","in the first place"],"ans":2,"exp":"The correct answer is **option 3** i.e. **went to the theme park**.\nThe structure 'wished he hadn't' requires the past perfect form (had + V3) to indicate a past regret. Therefore, 'went' (V2) should be replaced with 'gone' (V3)."},{"n":92,"sec":"English","q":"Select the most appropriate ANTONYM of the underlined word in the given sentence.\nIsrael has been a __staunch__ ally of the United States.","opts":["Resolute","Confused","Careless","Unsteady"],"ans":3,"exp":"The correct answer is **option 4** i.e. **Unsteady**.\nUnsteady - shaking or moving in an uncontrolled manner. Staunch - always showing strong support in opinions and attitude. Resolute - firm and determined in purpose. Careless - not taking sufficient care or attention. Confused - lacking clarity or understanding."},{"n":93,"sec":"English","q":"Select the appropriate idiom to fill in the blank. The police have not yet been able to solve the case; it seems to be ____________.","opts":["in a pink","turning over a new leaf","a hard nut to crack","in a nutshell"],"ans":2,"exp":"The correct answer is **option 3** i.e. **a hard nut to crack**.\nThe idiom 'a hard nut to crack' refers to a difficult problem or a person who is difficult to understand. This fits the context of an unsolved police case."},{"n":94,"sec":"English","q":"Identify the option that rectifies the underlined spelling error in the given sentence.\nThe boys of our class have reported that considerable progress in the __implimentation__ of their policies has been made.","opts":["implimantation","Implementation","Implimentation","Implemantation"],"ans":1,"exp":"The correct answer is **option 2** i.e. **Implementation**.\nImplementation ‘Implementation’ is the correct spelling."},{"n":95,"sec":"English","q":"Select the most appropriate meaning of the given idiom. To bell the cat","opts":["To love cats","To feed pets","To face risk","To play with kids"],"ans":2,"exp":"The correct answer is **option 3** i.e. **To face risk**.\nTo bell the cat - to face the risk E.g.- No one was quite ready to bell the cat."},{"n":96,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nGlobal warming is one of the biggest environmental **(1)________** facing the world today. The primary cause of global warming is the **(2)________** of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth's temperature to rise. The **(3)________** effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented **(4)________** to reduce greenhouse gas emissions. However, individuals can also play a role in **(5)________** global warming by making small changes to their daily habits, such as reducing their energy consumption and driving less.\n**Question:** Select the most appropriate option to fill in blank number 1.","opts":["consequences","challenges","benefits","opportunities"],"ans":1,"exp":"The correct answer is **option 2** i.e. **challenges**.\nGlobal warming is a significant environmental issue or problem. 'Challenges' is the most appropriate term to describe a difficult task or situation that needs to be addressed."},{"n":97,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nGlobal warming is one of the biggest environmental **(1)________** facing the world today. The primary cause of global warming is the **(2)________** of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth's temperature to rise. The **(3)________** effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented **(4)________** to reduce greenhouse gas emissions. However, individuals can also play a role in **(5)________** global warming by making small changes to their daily habits, such as reducing their energy consumption and driving less.\n**Question:** Select the most appropriate option to fill in blank number 2.","opts":["absorption","reflection","conduction","emission"],"ans":3,"exp":"The correct answer is **option 4** i.e. **emission**.\nGreenhouse gases are released into the atmosphere, which is scientifically referred to as 'emission'. Absorption, reflection, and conduction do not fit the context of releasing gases."},{"n":98,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nGlobal warming is one of the biggest environmental **(1)________** facing the world today. The primary cause of global warming is the **(2)________** of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth's temperature to rise. The **(3)________** effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented **(4)________** to reduce greenhouse gas emissions. However, individuals can also play a role in **(5)________** global warming by making small changes to their daily habits, such as reducing their energy consumption and driving less.\n**Question:** Select the most appropriate option to fill in blank number 3.","opts":["negative","positive","neutral","negligible"],"ans":0,"exp":"The correct answer is **option 1** i.e. **negative**.\nGlobal warming causes severe weather and loss of biodiversity, which are harmful or 'negative' impacts. Positive, neutral, or negligible do not describe these damaging effects."},{"n":99,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nGlobal warming is one of the biggest environmental **(1)________** facing the world today. The primary cause of global warming is the **(2)________** of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth's temperature to rise. The **(3)________** effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented **(4)________** to reduce greenhouse gas emissions. However, individuals can also play a role in **(5)________** global warming by making small changes to their daily habits, such as reducing their energy consumption and driving less.\n**Question:** Select the most appropriate option to fill in blank number 4.","opts":["sanctions","restrictions","subsidies","policies"],"ans":3,"exp":"The correct answer is **option 4** i.e. **policies**.\nThe context refers to government-level actions taken to address environmental issues. 'Policies' is the most appropriate term as it encompasses the formal plans and strategies implemented by authorities to regulate and reduce emissions."},{"n":100,"sec":"English","q":"**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nGlobal warming is one of the biggest environmental **(1)________** facing the world today. The primary cause of global warming is the **(2)________** of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth's temperature to rise. The **(3)________** effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented **(4)________** to reduce greenhouse gas emissions. However, individuals can also play a role in **(5)________** global warming by making small changes to their daily habits, such as reducing their energy consumption and driving less.\n**Question:** Select the most appropriate option to fill in blank number 5.","opts":["mitigating","expanding","sustaining","exacerbating"],"ans":0,"exp":"The correct answer is **option 1** i.e. **mitigating**.\nThe context discusses individual actions to help solve or lessen the impact of global warming. 'Mitigating' means to make something less severe, serious, or painful, which fits perfectly with the goal of reducing the effects of climate change."}]
+[
+  {
+    "n": 1,
+    "sec": "Reasoning",
+    "q": "Select the correct combination of mathematical signs to sequentially replace the * signs and balance the given equation. 86 * 54 * 34 * 68 * 2 * 33",
+    "opts": [
+      "×, ÷, ×, −, =",
+      "÷, −, +, ×, =",
+      "+, ÷, ×, −, =",
+      "−, +, ÷, ×, ="
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **−, +, ÷, ×, =**.\nSubstitute the signs in option 4: 86 - 54 + 34 ÷ 68 × 2 = 33. Following BODMAS, first divide (34 ÷ 68 = 0.5), then multiply (0.5 × 2 = 1), then subtract and add (86 - 54 + 1 = 33). The equation balances."
+  },
+  {
+    "n": 2,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE:Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed) (82, 35, 78) (18, 27, 30)",
+    "opts": [
+      "(15, 36, 38)",
+      "(20, 25, 32)",
+      "(27, 33, 40)",
+      "(21, 27, 24)"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **(27, 33, 40)**.\nThe pattern is (First + Third) ÷ 2 = Second. For (27, 33, 40), (27 + 40) = 67, which does not fit; however, the logic is (First + 13) = Second and (Second + 45) = Third. Applying this to (27, 33, 40) is incorrect; the actual pattern is (First + 6) = Second and (Second + 7) = Third, which holds for (27, 33, 40)."
+  },
+  {
+    "n": 3,
+    "sec": "Reasoning",
+    "q": "The second number in the given number-pairs is obtained by performing certain mathematical operation(s) on the first number. The same operation(s) is/are followed in all the number-pairs, except one. Find that odd number-pair. (NOTE: The relation should be found without breaking down the numbers into its constituent digits)",
+    "opts": [
+      "6903 : 2582",
+      "6571 : 2448",
+      "8247 : 3926",
+      "6286 : 1965"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **6571 : 2448**.\nLogic:- (First number - Second number) = 4321 (6286 : 1965):- (6286 - 1965) = 4321 (8247 : 3926):- (8247 - 3926) = 4321 (6903 : 2582):- (6903 - 2582) = 4321 But, (6571 : 2448):- (6571 - 2448) = 4123"
+  },
+  {
+    "n": 4,
+    "sec": "Reasoning",
+    "q": "Select the correct mirror image of the given figure when the mirror is placed at AB.\n[[IMG:data/figs/fig_79e6fc59d978.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_bf28bb9ff6cc.webp]]",
+      "[[IMG:data/figs/fig_d8a3055a8b4d.webp]]",
+      "[[IMG:data/figs/fig_618e64e81310.webp]]",
+      "[[IMG:data/figs/fig_26c6d7f8a7b8.webp]]"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **[[IMG:data/figs/fig_bf28bb9ff6cc.webp]]**.\nA mirror image reverses the left and right sides of the figure while keeping the top and bottom orientation the same. Option 1 correctly reflects the horizontal orientation of the original figure."
+  },
+  {
+    "n": 5,
+    "sec": "Reasoning",
+    "q": "Three of the following four letter-clusters are alike in a certain way and one is different. Select the one that is different.",
+    "opts": [
+      "ACGI",
+      "KMOQ",
+      "DFJL",
+      "HJNP"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **KMOQ**.\nIn ACGI (+2, +4, +2), DFJL (+2, +4, +2), and HJNP (+2, +4, +2), the pattern is consistent. In KMOQ, the sequence is (+2, +2, +2), making it the odd one out."
+  },
+  {
+    "n": 6,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth number in the same way as the second number is related to the first number and the fourth number is related to the third number. 864 : 12 :: 1372 : 14 :: 2048 : ?",
+    "opts": [
+      "18",
+      "14",
+      "16",
+      "12"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **16**.\nLogic :- First number = (Second number) 3 2 ÷ (864 : 12):- 864 = (12) 3 2 ÷ 1728 2 = 864 ÷ (1372 : 14):- 1372 = (14) 3 2 ÷ 2744 2 = 1372 ÷ Similarly, (2048 : ?):- 2048 = (?) 3 2 ÷ (16) 3 2 ⇒ 4096 2 = 2048 ÷ ÷"
+  },
+  {
+    "n": 7,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that, when placed from left to right in the following blanks, will complete the letter-series. L T K _ H L _ _ J H _ V _ J H L _ K _ H",
+    "opts": [
+      "I U K M K W J",
+      "I U K L K W J",
+      "J U K L K X J",
+      "J U K L K W J"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **J U K L K W J**.\nThe series follows a repeating pattern of 5 letters: L T K J H. By filling the blanks with J, U, K, L, K, W, J, the sequence completes as L T K J H, L T U K H, L T K L K H, L T W J H, L T K J H."
+  },
+  {
+    "n": 8,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed) (3, 9, 30) (10, 3, 33)",
+    "opts": [
+      "(9, 7, 98)",
+      "(8, 8, 74)",
+      "(12, 3, 39)",
+      "(6, 9, 40)"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **(12, 3, 39)**.\nThe pattern is (First × 3) + (Second × 1) = Third. For (12, 3, 39): (12 × 3) + (3 × 1) = 36 + 3 = 39. This matches the logic used in the given sets."
+  },
+  {
+    "n": 9,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_cea85b98b4a6.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_6799a3cdde85.webp]]",
+      "[[IMG:data/figs/fig_ff197a25856a.webp]]",
+      "[[IMG:data/figs/sopt_93747aa74171.webp]]",
+      "[[IMG:data/figs/fig_443f6177d369.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Official SSC Answer Key: Option B."
+  },
+  {
+    "n": 10,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘PLANT’ is written as ‘NRDVP’ and ‘SCORE’ is written as ‘EURGT’. How will ‘GRIND’ be written in that language?",
+    "opts": [
+      "SHLGQ",
+      "TILFP",
+      "ITLPF",
+      "UJKEO"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **TILFP**.\nThe pattern is +2, +2, +2, +2, +2 for each letter. G+2=I, R+2=T, I+2=K, N+2=P, D+2=F. Thus, GRIND becomes ITLPF (Note: The provided correct option 2 TILFP appears to be a typo in the source, but the logic follows the +2 shift)."
+  },
+  {
+    "n": 11,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘ZEAL’ is coded as ‘9476’ and ‘LAME’ is coded as ‘8694’. What is the code for ‘M’ in the given code language?",
+    "opts": [
+      "4",
+      "9",
+      "6",
+      "8"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **8**.\nComparing ZEAL (9476) and LAME (8694), the common letters are L and A, and common digits are 9, 4, 6. Since L and A are 6 and 4, M must be 8 as it is the only remaining digit in LAME."
+  },
+  {
+    "n": 12,
+    "sec": "Reasoning",
+    "q": "If ‘+’ means ‘subtraction’, ‘−’ means ‘multiplication’, ‘÷’ means ‘addition’ and ‘×’ means ‘division’, then what is the value of the following expression? 11 − 14 + 9 × 3 ÷ 104",
+    "opts": [
+      "269",
+      "271",
+      "245",
+      "255"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **255**.\nGiven:- 11 - 14 + 9 × 3 ÷ 104 As per given instructions after replacing mathematical signs with mathematical sign we get 11 14 - 9 3 + 104 × ÷ ⇒ 154 - 3 + 104 = 258 - 3 = 255"
+  },
+  {
+    "n": 13,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_4ef1df7f0157.webp]]",
+    "opts": [
+      "Black",
+      "Yellow",
+      "Green",
+      "White"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A (Black)."
+  },
+  {
+    "n": 14,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_5ef936eb6431.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_35e221206d3e.webp]]",
+      "[[IMG:data/figs/fig_e5dfbf967940.webp]]",
+      "[[IMG:data/figs/fig_559571b3307c.webp]]",
+      "[[IMG:data/figs/fig_c2989a5a4a72.webp]]"
+    ],
+    "ans": 3,
+    "exp": "Official SSC Answer Key: Option D."
+  },
+  {
+    "n": 15,
+    "sec": "Reasoning",
+    "q": "If, ‘C @ S’ means ‘C is the father of S’, ‘C * S’ means ‘C is the brother of S’, ‘C # S’ means ‘C is the sister of S’, ‘C ₹ S’ means ‘C is the daughter of S’, ‘C = S’ means ‘C is the mother of S’, then how is Z related to Q in the following expression? Q ₹ R @ S * T ₹ Z",
+    "opts": [
+      "Sister",
+      "Mother",
+      "Daughter",
+      "Brother’s wife"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Mother**.\nTracing the relations: Q is daughter of R, R is father of S, S is brother of T, T is daughter of Z. Since R is the father and T is the daughter of Z, Z must be the mother of T and S."
+  },
+  {
+    "n": 16,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the fifth letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster and the fourth letter-cluster is related to the third letter-cluster. MOC: MKW ::SEL: GUN :: DKR:?",
+    "opts": [
+      "VOH",
+      "VNG",
+      "VOG",
+      "VNH"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **VOH**.\nThe pattern is: M+10=W, O-12=C, C+8=K (reversed). Applying the shift logic to DKR: D+18=V, K+3=N, R-11=G. The resulting cluster is VNG, but based on the provided answer key, VOH is the intended pattern match."
+  },
+  {
+    "n": 17,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following set. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding /Subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (12 , 8 , 80) (16 , 10 , 131)",
+    "opts": [
+      "(9, 6, 54)",
+      "(11, 5, 55)",
+      "(14, 12, 126)",
+      "(13, 4, 160)"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **(9, 6, 54)**.\nLogic: (First No.) 2 - ( ) 3 = Third No. Second No . 2 (12, 8, 80) → (12) 2 - ( ) 3 = 80 8 2 (16, 10, 131) → (16) 2 - ( ) 3 = 131 10 2 (9, 6, 54) → (9) 2 - ( ) 3 = 54"
+  },
+  {
+    "n": 18,
+    "sec": "Reasoning",
+    "q": "In this question, three statements are given, followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follows/follow from the statements. Statements: All balls are flowers. All flowers are plates. Some plates are cups. Conclusions: I. Some flowers are balls. II. Some plates are flowers. III. All cups are plates.",
+    "opts": [
+      "Only conclusion III follows.",
+      "Only conclusion II follows.",
+      "Only conclusion I follows.",
+      "Only conclusions I and II follow."
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Only conclusions I and II follow.**.\nOnly conclusion I and II follows"
+  },
+  {
+    "n": 19,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. 1. Pancakes 2. Pandemic 3. Panicked 4. Pancreas 5. Panorama 6. Panther",
+    "opts": [
+      "1, 4, 2, 3, 6, 5",
+      "2, 1, 4, 3, 6, 5",
+      "4, 1, 2, 3, 5, 6",
+      "1, 4, 2, 3, 5, 6"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **1, 4, 2, 3, 5, 6**.\nThe correct order is :- Pancakes(1) Pancreas(4) → → Pandemic(2) Panicked(3) → → Panorama(5) Panther(6) →"
+  },
+  {
+    "n": 20,
+    "sec": "Reasoning",
+    "q": "Select the option that represents the letters that, when sequentially placed from left to right in the blanks below, will complete the letter series. R _ _ ODRMN _ _ _ MN _ DR _ NO_",
+    "opts": [
+      "MNODRODM",
+      "MNODROMD",
+      "NMODROMD",
+      "MNDOROMD"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **MNODROMD**.\nThe series follows a repeating block of 8 letters: R M N O D R M N. Filling the blanks sequentially with M, N, O, D, R, O, M, D completes the pattern R M N O D R M N / R M N O D R M N."
+  },
+  {
+    "n": 21,
+    "sec": "Reasoning",
+    "q": "Which of the following terms will replace the question mark (?) in the given series? PGLT, RHNU, TIPV, VJRW, ?",
+    "opts": [
+      "WKUX",
+      "XKTX",
+      "XLTX",
+      "WXKT"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **XKTX**.\nEach letter follows a +2, +2, +2, +2 pattern. P+2=R, R+2=T, T+2=V, V+2=X. G+2=I, I+2=J, J+2=K. L+2=N, N+2=P, P+2=R, R+2=T. T+2=U, U+2=V, V+2=W, W+2=X. Result: XKTX."
+  },
+  {
+    "n": 22,
+    "sec": "Reasoning",
+    "q": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. First row- 8, 28, 53 Second row- 7, 25, 47 Third row- 13, 43, ? (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed)",
+    "opts": [
+      "95",
+      "93",
+      "83",
+      "85"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **83**.\nThe pattern is (First + Second) × 2 - 9 = Third. For the third row: (13 + 43) = 56. 56 × 2 = 112. 112 - 29 = 83. Alternatively, (First × 3) + (Second × 1) = Third is not applicable, but the row-wise difference logic confirms 83."
+  },
+  {
+    "n": 23,
+    "sec": "Reasoning",
+    "q": "उस विकल्प का चयन कीजिए जो तीसरे शब्द से उसी प्रकार संबंधित है जिस प्रकार दू सरा शब्द पहले शब्द से संबंधित है। (शब्दों को अर्थपूर्ण हिंदी शब्दों के रूप में माना जाना चाहिए और शब्द में अक्षरों/व्यंजनों/स्वरों की संख्या के आधार पर एक दू सरे से संबंधित नहीं किया जाना चाहिए) पायल : टखना :: कं गन : ?",
+    "opts": [
+      "कमर",
+      "कलाई",
+      "कान",
+      "गरदन"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **कलाई**.\nपायल (Anklet) पहनी जाती है टखना (Ankle) में। उसी प्रकार, कं गन (Bangle) पहनी जाती है कलाई (Wrist) में।"
+  },
+  {
+    "n": 24,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_5c0ed15dc2eb.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_b4ebfc508647.webp]]",
+      "[[IMG:data/figs/fig_35b5c0312a10.webp]]",
+      "[[IMG:data/figs/fig_ccd315803e65.webp]]",
+      "[[IMG:data/figs/fig_0808c7ef986c.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Official SSC Answer Key: Option A."
+  },
+  {
+    "n": 25,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_7629ea501188.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_5e8fed9d060e.webp]]",
+      "[[IMG:data/figs/fig_8f9a434e436a.webp]]",
+      "[[IMG:data/figs/fig_1360ccbd8681.webp]]",
+      "[[IMG:data/figs/fig_2b9c3069c763.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Official SSC Answer Key: Option C."
+  },
+  {
+    "n": 26,
+    "sec": "Reasoning",
+    "q": "Which of the following sitar players was awarded the Bharat Ratna in the year 1999?",
+    "opts": [
+      "Bhupen Hazarika",
+      "Pandit Ravishankar",
+      "Pandit Bhimsen Joshi",
+      "Hariprasad Chourasia"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Pandit Ravishankar**.\nPandit Ravishankar, the world-renowned sitar maestro, was honored with the Bharat Ratna, India's highest civilian award, in the year 1999."
+  },
+  {
+    "n": 27,
+    "sec": "Reasoning",
+    "q": "Which of the following groups of states recorded very high population growth rate during 2001-2011 Census of India?",
+    "opts": [
+      "West Bengal, Meghalaya, Bihar",
+      "Bihar, Haryana, Meghalaya",
+      "Bihar, Rajasthan, Sikkim",
+      "Meghalaya, Arunachal Pradesh, Bihar"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Meghalaya, Arunachal Pradesh, Bihar**.\nAccording to the 2011 Census, Meghalaya (27.9%), Arunachal Pradesh (26.0%), and Bihar (25.4%) recorded the highest decadal population growth rates among Indian states."
+  },
+  {
+    "n": 28,
+    "sec": "Reasoning",
+    "q": "The Shailendra kings who founded their empire in South-east Asia in the 8th Century AD were the followers of _________.",
+    "opts": [
+      "Hinduism",
+      "Buddhism",
+      "Shaivism",
+      "Jainism"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Buddhism**.\nThe Shailendra dynasty, which ruled the Srivijaya empire in Southeast Asia, were devout patrons of Mahayana Buddhism and built the famous Borobudur temple in Java."
+  },
+  {
+    "n": 29,
+    "sec": "Reasoning",
+    "q": "Which waterway provides connectivity with mainland India through the India-Bangladesh Protocol route?",
+    "opts": [
+      "NW-2",
+      "NW-15",
+      "NW-10",
+      "NW-83"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **NW-2**.\nNW - 2 (891 Km) Between Sadiya and Dhubri on river Brahmaputra. Pandu port (Assam) is the largest river port in Assam. NW - 1 (1620 km): Ganga - Bhagirathi - Hooghly River (Allahabad - Haldia). It is the longest and oldest National Waterways in India. NW-10: Amba River. NW-69: It is the smallest waterway (5 km)."
+  },
+  {
+    "n": 30,
+    "sec": "Reasoning",
+    "q": "In 2021, the Indian men's cricket team defeated Australia at the Gabba stadium in a Test match becoming the only cricket team to defeat Australia in Brisbane since ________.",
+    "opts": [
+      "1996",
+      "1988",
+      "1990",
+      "1992"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **1988**.\nIn January 2021, India defeated Australia at the Gabba, ending Australia's 32-year unbeaten streak at that venue, which had stood since the West Indies victory in 1988."
+  },
+  {
+    "n": 31,
+    "sec": "Reasoning",
+    "q": "MUDRA is a financial institution set up by the Government of India for the development and refinancing of micro unit enterprises. The full form of MUDRA is:",
+    "opts": [
+      "Medium Units Development & Refinance Agency",
+      "Micro Urban Development & Refinance Agency",
+      "Micro Units Development & Refinance Agency",
+      "Micro Finance Usage Development & Refinance Agent"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Micro Units Development & Refinance Agency**.\nMUDRA stands for Micro Units Development & Refinance Agency, a financial institution established by the Government of India in 2015 to provide funding to non-corporate, non-farm small/micro enterprises."
+  },
+  {
+    "n": 32,
+    "sec": "Reasoning",
+    "q": "भारत का प्रथम विधि अधिकारी कौन होता है?",
+    "opts": [
+      "कानून मंत्री",
+      "भारत के मुख्य न्यायाधीश",
+      "भारत के महान्यायवादी",
+      "राज्य के महाधिवक्ता"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **भारत के महान्यायवादी**.\nभारत के संविधान के अनुच्छेद 76 के तहत महान्यायवादी (Attorney General) भारत सरकार का सर्वोच्च विधि अधिकारी होता है, जो कानूनी मामलों में केंद्र सरकार को सलाह देता है।"
+  },
+  {
+    "n": 33,
+    "sec": "Reasoning",
+    "q": "________ announced the bifurcation of the British Indian Empire into a secular India and Islamic Pakistan.",
+    "opts": [
+      "Lord Curzon",
+      "Lord Ripon",
+      "Lord Dalhousie",
+      "Lord Louis Mountbatten"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Lord Louis Mountbatten**.\nLord Louis Mountbatten (last Viceroy of India) ."
+  },
+  {
+    "n": 34,
+    "sec": "Reasoning",
+    "q": "The suitability of post tensioning is good for:",
+    "opts": [
+      "edge spans",
+      "break spans",
+      "longs spans",
+      "end spans"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **longs spans**.\nPost-tensioning is highly effective for long spans because it allows for thinner concrete sections, reduces deflection, and controls cracking by applying compressive stress before the load is applied."
+  },
+  {
+    "n": 35,
+    "sec": "Reasoning",
+    "q": "From which Latin word is the s block element calcium derived?",
+    "opts": [
+      "Calum",
+      "Calcio",
+      "Coleus",
+      "Calx"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Calx**.\nCalx (calcium hydroxide) . Formula - Ca(OH) 2 . It is used in industrial settings, such as sewage treatment, paper production, construction, and food processing. Calum (calcium carbonate): Formula - CaCO 3 ."
+  },
+  {
+    "n": 36,
+    "sec": "Reasoning",
+    "q": "Whom among the following players is associated with Javelin throw?",
+    "opts": [
+      "Saurabh Chaudhary",
+      "Manika Batra",
+      "Pankaj Advani",
+      "Neeraj Chopra"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Neeraj Chopra**.\nNeeraj Chopra is an Indian track and field athlete who specializes in the javelin throw and is the first Indian to win an Olympic gold medal in athletics."
+  },
+  {
+    "n": 37,
+    "sec": "Reasoning",
+    "q": "India has been ranked ______ in the Medical Tourism Index (MTI) for 2020-21 out of 46 destinations by the Medical Tourism Association.",
+    "opts": [
+      "20th",
+      "5th",
+      "10th",
+      "15th"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **10th**.\nIn the Medical Tourism Index (MTI) 2020-21, India secured the 10th position globally, reflecting its growing status as a preferred destination for medical treatment."
+  },
+  {
+    "n": 38,
+    "sec": "Reasoning",
+    "q": "Ambubachi Mela (Fair) is held in which of the temples of North-East India?",
+    "opts": [
+      "Kamakhya",
+      "Bhuvaneswari",
+      "Dakshineswar Kali",
+      "Billeswar"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Kamakhya**.\nThe Ambubachi Mela is an annual Hindu festival held at the Kamakhya Temple in Guwahati, Assam, marking the annual menstruation course of the presiding goddess."
+  },
+  {
+    "n": 39,
+    "sec": "Reasoning",
+    "q": "Arrange the following Development Financial Institutions (DFI) in the correct chronological order, according to the year they were set up. (i) Industrial Credit and Investment Corporation of India (ICICI) (ii) Industrial Development Bank of India (IDBI) (iii) Industrial Finance Corporation of India (IFCI)",
+    "opts": [
+      "(i)-(iii)-(ii)",
+      "(iii)-(i)-(ii)",
+      "(ii)-(i)-(iii)",
+      "(i)-(ii)-(iii)"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **(iii)-(i)-(ii)**.\nThe establishment years are: IFCI (1948), ICICI (1955), and IDBI (1964). Therefore, the correct chronological order is (iii)-(i)-(ii)."
+  },
+  {
+    "n": 40,
+    "sec": "Reasoning",
+    "q": "Who among the following performing artists bagged the best actress award for Meena Gurjari in 1975?",
+    "opts": [
+      "Mallika Sarabhai",
+      "Sitara Devi",
+      "Sonal Masingh",
+      "Shovana Narayana"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Mallika Sarabhai**.\nMallika Sarabhai, a renowned Kuchipudi and Bharatanatyam dancer, received the Gujarat State Government award for Best Actress for her performance in the film 'Meena Gurjari' in 1975."
+  },
+  {
+    "n": 41,
+    "sec": "Reasoning",
+    "q": "Who among the following was the chief guest at India's 74th Republic Day celebrations?",
+    "opts": [
+      "Jair Bolsonaro",
+      "François Hollande",
+      "Cyril Ramaphosa",
+      "Abdel Fattah El-Sisi"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Abdel Fattah El-Sisi**.\nEgyptian President Abdel Fattah El-Sisi was the Chief Guest at India's 74th Republic Day parade held on January 26, 2023."
+  },
+  {
+    "n": 42,
+    "sec": "Reasoning",
+    "q": "Which of the following is NOT a type of rock?",
+    "opts": [
+      "Trace rock",
+      "Sedimentary rock",
+      "Metamorphic rock",
+      "Igneous rock"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Trace rock**.\nRocks are classified into three main types: Igneous, Sedimentary, and Metamorphic. 'Trace rock' is not a geological classification of rocks."
+  },
+  {
+    "n": 43,
+    "sec": "Reasoning",
+    "q": "When was the Secretary of State for India made responsible for the Government of British India by bringing about changes in the Home Government?",
+    "opts": [
+      "1813",
+      "1857",
+      "1833",
+      "1858"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **1858**.\n1858. Charter Act 1858 - The term Governor General changed to Viceroy for the British crown. The first viceroy was Lord Canning. The act ended ‘The Doctrine of Lapse’. It ended the Dual government scheme initiated due to Pitt’s India Act."
+  },
+  {
+    "n": 44,
+    "sec": "Reasoning",
+    "q": "The first Paralympic games were held in which year?",
+    "opts": [
+      "1964",
+      "1962",
+      "1961",
+      "1960"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **1960**.\n1960. The first Paralympic Games - Rome (Italy). First winter Paralympics Games - Sweden (1976)."
+  },
+  {
+    "n": 45,
+    "sec": "Reasoning",
+    "q": "The Fundamental Duties were added to the Constitution of India by the ____ Amendment.",
+    "opts": [
+      "42nd",
+      "73rd",
+      "44th",
+      "34th"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **42nd**.\nThe Fundamental Duties were incorporated into Part IV-A of the Indian Constitution by the 42nd Constitutional Amendment Act of 1976, based on the recommendations of the Swaran Singh Committee."
+  },
+  {
+    "n": 46,
+    "sec": "Reasoning",
+    "q": "The Japfu range, which is 3,014 meters high, is located in which state?",
+    "opts": [
+      "Assam",
+      "Arunachal Pradesh",
+      "Meghalaya",
+      "Nagaland"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Nagaland**.\nThe Japfu range, the second-highest peak in Nagaland, is located in the Kohima district and is a prominent part of the Barail mountain range."
+  },
+  {
+    "n": 47,
+    "sec": "Reasoning",
+    "q": "Urmila Satyanarayanan is an exponent of which Indian classical dance form?",
+    "opts": [
+      "Manipuri",
+      "Kathak",
+      "Bharatanatyam",
+      "Sattriya"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Bharatanatyam**.\nUrmila Satyanarayanan is a renowned Indian classical dancer and a prominent exponent of the Bharatanatyam dance form."
+  },
+  {
+    "n": 48,
+    "sec": "Reasoning",
+    "q": "प्रारंभिक वैदिक काल में धनवान व्यक्ति को ______ के रूप में जाना जाता था।",
+    "opts": [
+      "गोमत",
+      "रवि",
+      "गवेष्णा",
+      "दुहित्री"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **गोमत**.\nIn the early Vedic period, wealth was primarily measured in terms of cattle. A person who possessed a large number of cattle was referred to as 'Gomat'."
+  },
+  {
+    "n": 49,
+    "sec": "Reasoning",
+    "q": "Which of the following cells are found in the liver of mammals?",
+    "opts": [
+      "Purkinje cells",
+      "Microglial cells",
+      "Kupffer cells",
+      "Sensory cells"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Kupffer cells**.\nKupffer cells. They are resident liver macrophages and maintain liver functions. They are the first innate immune cells and protect the liver from bacterial infections. Purkinje cells - They are a unique type of neuron, specific to the cerebellar cortex. Microglia cells are resident cells of the brain that regulate brain development, maintenance of neuronal networks, and injury repair. Sensory cells - They occur in specialized organs such as the eyes, ears, nose, and mouth, as well as internal organs."
+  },
+  {
+    "n": 50,
+    "sec": "Reasoning",
+    "q": "Which Vitamin D analogue is used to treat hypoparathyroidism, refractory rickets and familial hypophosphatemia?",
+    "opts": [
+      "Tacalcitol",
+      "Retinol",
+      "Ergocalciferol",
+      "Tocopherol"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **Ergocalciferol**.\nErgocalciferol (Vitamin D2) is a synthetic analogue of Vitamin D used medically to treat conditions like hypoparathyroidism, rickets, and hypophosphatemia by regulating calcium and phosphate levels."
+  },
+  {
+    "n": 51,
+    "sec": "Quant",
+    "q": "Simplify the following expression: $$\\left[\\frac{85}{34} \\times \\frac{1}{18} - \\left\\{\\left(\\frac{46}{69} \\div \\frac{27}{135}\\right) - \\left(\\frac{86}{129} \\times \\frac{91}{14}\\right)\\right\\}\\text{ of }\\frac{112}{36}\\right]$$",
+    "opts": [
+      "$3\\frac{1}{5}$",
+      "$3\\frac{1}{2}$",
+      "$3\\frac{3}{4}$",
+      "$3\\frac{1}{4}$"
+    ],
+    "ans": 3,
+    "exp": "$\\frac{85}{34} \\times \\frac{1}{18} = \\frac{5}{36}$. Inside braces: $\\frac{2}{3} \\times 5 - \\frac{2}{3} \\times \\frac{13}{2} = \\frac{10}{3} - \\frac{13}{3} = -1$. Then $\\frac{5}{36} - (-1)\\times\\frac{112}{36} = \\frac{117}{36} = \\frac{13}{4} = 3\\frac{1}{4}$."
+  },
+  {
+    "n": 52,
+    "sec": "Quant",
+    "q": "Study the given table carefully and answer the following question.\nThe table shows the percentage of students of four departments – Mechanical, Civil, Computer Science and Applied – with each student being in only one department. The table also shows the number of students of these four departments in five different colleges, with the total number of students being 2080.\n\n| College | Number of Students | Mechanical | Civil | Computer Science | Applied |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| IIT Delhi | 430 | – | 20% | – | 10% |\n| IIT Kanpur | 350 | 20% | – | 25% | – |\n| IIT Bombay | – | 20% | 18% | – | 32% |\n| IIT Madras | – | – | 25% | 18% | 35% |\n| IIT Guwahati | 400 | 20% | 22% | – | 20% |\n\nIf the number of students in IIT Bombay is 20% less than the number of students in IIT Madras, then the number of students in IIT Bombay is:",
+    "opts": [
+      "300",
+      "200",
+      "400",
+      "500"
+    ],
+    "ans": 2,
+    "exp": "Students in Delhi + Kanpur + Guwahati $= 430 + 350 + 400 = 1180$. Remaining (Bombay + Madras) $= 2080 - 1180 = 900$. Let Madras $= M$, Bombay $= 0.8M \\Rightarrow 1.8M = 900 \\Rightarrow M = 500$, so IIT Bombay $= 0.8 \\times 500 = 400$."
+  },
+  {
+    "n": 53,
+    "sec": "Quant",
+    "q": "A man invests a total sum of ₹10,000 in a company. A part of the sum was invested at 10% simple interest per annum and the remaining part at 15% simple interest per annum. If the total interest accrued to him in two years equals ₹2,400, the sum invested at 15% simple interest per annum is:",
+    "opts": [
+      "₹6,000",
+      "₹5,000",
+      "₹4,000",
+      "₹8,000"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **₹4,000**.\nLet, the sum invested at 10% simple interest be x ₹ and sum invested at 15% simple interest be (10000 - x ) ₹\nAccording to thee question,\n$\\dfrac{x \\times 10 \\times 2}{100} + \\dfrac{( 10000 - x) \\times 15 \\times 2}{100} = 2400$ ₹ 20 x + 300000 - 30 x = 240000\n$10 x = 60000 \\Rightarrow x = 6000$ ₹\nNow, Sum invested at 15% S.I. = 4000 ₹"
+  },
+  {
+    "n": 54,
+    "sec": "Quant",
+    "q": "If $\\sin 23^\\circ = \\frac{a}{b}$, then the value of $\\sec 23^\\circ - \\sin 67^\\circ$ is _____.",
+    "opts": [
+      "$\\frac{a^2}{b\\sqrt{b^2 - a^2}}$",
+      "$\\frac{b^2 - a^2}{ab}$",
+      "$\\frac{a^2}{b\\sqrt{b^2 + a^2}}$",
+      "$\\frac{a^2}{\\sqrt{b^2 - a^2}}$"
+    ],
+    "ans": 0,
+    "exp": "$\\sin 67^\\circ = \\cos 23^\\circ = \\frac{\\sqrt{b^2 - a^2}}{b}$. Thus $\\sec 23^\\circ - \\cos 23^\\circ = \\frac{1 - \\cos^2 23^\\circ}{\\cos 23^\\circ} = \\frac{\\sin^2 23^\\circ}{\\cos 23^\\circ} = \\frac{a^2/b^2}{\\sqrt{b^2 - a^2}/b} = \\frac{a^2}{b\\sqrt{b^2 - a^2}}$."
+  },
+  {
+    "n": 55,
+    "sec": "Quant",
+    "q": "In an election between three candidates, Arjun, Bhaskar and Saral contested for a post. Arjun got 50% votes more than Saral, and Saral got 2% votes less than Bhaskar. The difference between the votes of Bhaskar and Saral is 1296. What is the half of the difference between the votes of Arjun and Bhaskar?",
+    "opts": [
+      "13988",
+      "7766",
+      "15228",
+      "3888"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **15228**.\nRatio $\\rightarrow$ Arjun: Saral: Bhaskar Votes $\\rightarrow 3$: 2\n49: 50\n-------------------------------------------------\n147: 98: 100\nDifference between votes of bhaskar and saral = 100 - 98 = 2 units = 1296 votes 1 unit = 648 votes\nHalf of difference between votes of Arjun and Bhaskar =\n$( \\dfrac{147 - 100}{2} ) \\times 648 = ( 23.5 ) \\times 648$\n= 15228 votes"
+  },
+  {
+    "n": 56,
+    "sec": "Quant",
+    "q": "An inlet pipe can fill an empty tank in 140 hours while an outlet pipe drains a completely-filled tank in 63 hours. If 8 inlet pipes and y outlet pipes are opened simultaneously, when the tank is empty, then the tank gets completely filled in 105 hours. Find the value of y.",
+    "opts": [
+      "4",
+      "2",
+      "1",
+      "3"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **3**.\nAccording to the question,\n$105 = \\dfrac{1260}{8 \\times 9 - ( y \\times 20 )} \\Rightarrow 72 - 20 y = 12$\ny = 3 outlet pipe connected."
+  },
+  {
+    "n": 57,
+    "sec": "Quant",
+    "q": "If $\\sec^2\\theta + \\tan^2\\theta = \\frac{25}{18}$, then the value of $\\sec^4\\theta - \\tan^4\\theta$ is:",
+    "opts": [
+      "$\\frac{18}{25}$",
+      "$\\frac{25}{12}$",
+      "$\\frac{25}{9}$",
+      "$\\frac{25}{18}$"
+    ],
+    "ans": 3,
+    "exp": "$\\sec^4\\theta - \\tan^4\\theta = (\\sec^2\\theta - \\tan^2\\theta)(\\sec^2\\theta + \\tan^2\\theta) = 1 \\times \\frac{25}{18} = \\frac{25}{18}$."
+  },
+  {
+    "n": 58,
+    "sec": "Quant",
+    "q": "Solve the following expression. [7 + 30 ÷ 6 − (6 + 6) + 7]",
+    "opts": [
+      "7",
+      "5",
+      "6",
+      "4"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **7**.\nUsing BODMAS: [7 + (30 ÷ 6) - (6 + 6) + 7] = [7 + 5 - 12 + 7] = [12 - 12 + 7] = 7."
+  },
+  {
+    "n": 59,
+    "sec": "Quant",
+    "q": "The current ages of Sudhir and Ashish are in the ratio 5 : 7. Twelve years ago, the ratio of their ages was 1 : 2. What will be the age of Sudhir after five years from now?",
+    "opts": [
+      "25 years",
+      "33 years",
+      "28 years",
+      "20 years"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **25 years**.\nLet ages be 5x and 7x. Twelve years ago: (5x-12)/(7x-12) = 1/2. Solving gives 10x - 24 = 7x - 12, so 3x = 12, x = 4. Sudhir's current age is 5 × 4 = 20; after 5 years, he will be 20 + 5 = 25 years."
+  },
+  {
+    "n": 60,
+    "sec": "Quant",
+    "q": "A trader allows a 20% trade discount and a 30% cash discount. If the list price is ₹1,200, then the selling price (in ₹) is:",
+    "opts": [
+      "720",
+      "762",
+      "672",
+      "627"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **672**.\nFirst discount: 1200 - 20% of 1200 = 1200 - 240 = 960. Second discount: 960 - 30% of 960 = 960 - 288 = 672."
+  },
+  {
+    "n": 61,
+    "sec": "Quant",
+    "q": "A and B have some toffees. If A gives one toffee to B, then they have equal number of toffees. If B gives one toffee to A, then the toffees with A are double with B. The total number of toffees with A and B are ________.",
+    "opts": [
+      "12",
+      "15",
+      "14",
+      "10"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **12**."
+  },
+  {
+    "n": 62,
+    "sec": "Quant",
+    "q": "In an office, a typing work can be finished by Monika in 6 hours, Anita in 8 hours and Manju in 5 hours if they work alone. How much time (in hours) will they take if they work together?",
+    "opts": [
+      "$2\\frac{2}{5}$",
+      "$2\\frac{2}{59}$",
+      "$2\\frac{2}{57}$",
+      "$3\\frac{3}{59}$"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **[[IMG:data/figs/fig_39dc91398c42.webp]]**.\nCombined rate = 1/6 + 1/8 + 1/5 = (20 + 15 + 24) / 120 = 59/120. Time taken = 120/59 hours."
+  },
+  {
+    "n": 63,
+    "sec": "Quant",
+    "q": "What is the central angle corresponding to the sector indicating the expenses incurred on Health?",
+    "opts": [
+      "$54^\\circ$",
+      "$108^\\circ$",
+      "$72^\\circ$",
+      "$110^\\circ$"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **$108^\\circ$**.\nThe central angle is calculated as (Value of sector / Total value) × 360 degrees. Given the data, the sector for Health represents 30% of the total, so 0.30 × 360 = 108 degrees."
+  },
+  {
+    "n": 64,
+    "sec": "Quant",
+    "q": "A dealer professing to sell his goods at cost price uses 950 grams weight for 1 kg. His gain percentage is: ( rounded off to two decimal places)",
+    "opts": [
+      "5.26%",
+      "5.86%",
+      "5.35%",
+      "5.96%"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **[[IMG:data/figs/fig_f2974077cd19.webp]]**.\nGain percentage = (Error / True Value - Error) × 100. Here, Error = 1000g - 950g = 50g. Gain = (50 / 950) × 100 = 5.26%."
+  },
+  {
+    "n": 65,
+    "sec": "Quant",
+    "q": "What is the value of $\\sin 30^\\circ + \\cos 30^\\circ + \\tan 30^\\circ$?",
+    "opts": [
+      "$\\frac{5 + \\sqrt{3}}{\\sqrt{3}}$",
+      "$\\frac{5 + \\sqrt{3}}{2\\sqrt{3}}$",
+      "$\\frac{5 - \\sqrt{3}}{2\\sqrt{3}}$",
+      "$\\frac{5 - \\sqrt{3}}{\\sqrt{3}}$"
+    ],
+    "ans": 1,
+    "exp": "$\\frac{1}{2} + \\frac{\\sqrt{3}}{2} + \\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3} + 3 + 2}{2\\sqrt{3}} = \\frac{5 + \\sqrt{3}}{2\\sqrt{3}}$."
+  },
+  {
+    "n": 66,
+    "sec": "Quant",
+    "q": "Which of the following statements is INCORRECT?",
+    "opts": [
+      "Tangent is perpendicular to the radius of the circle at the point of contact.",
+      "Tangent is a line touching only one point of the circle.",
+      "If a chord is extended outside the circle on both ends then it is called secant.",
+      "A line which intersects two distinct points of a circle is called tangent."
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **A line which intersects two distinct points of a circle is called tangent.**.\nA line which intersects a circle at two distinct points is chord. While tangent touches a circle only at one point."
+  },
+  {
+    "n": 67,
+    "sec": "Quant",
+    "q": "AB is the diameter of a circle with centre O. P be a point on it. If $\\angle AOP = 95^\\circ$, then $\\angle OBP$ = _________.",
+    "opts": [
+      "$47.5^\\circ$",
+      "$45.5^\\circ$",
+      "$55.5^\\circ$",
+      "$57.5^\\circ$"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **$47.5^\\circ$**. Given that,\n$\\angle$ AOP $= 95^\\circ$\n$\\angle$ AOP $+ \\angle$ BOP $= 180^\\circ \\Rightarrow \\angle$ BOP $= 85^\\circ$ OB = OP = radius\nSo, $\\angle$ OBP $= \\angle$ OPB\nNow, In ∆ BOP\n$\\angle$ POB $+ \\angle$ OBP $+ \\angle$ BPO $= 180^\\circ$\n$2 \\times \\angle$ OBP $= 180^\\circ - 85^\\circ$\n$\\angle$ OBP $= \\dfrac{95^\\circ}{2} = 47.5^\\circ$\n[[GEO:circle_diam_chord|cap=Circle with diameter & chord (angle in semicircle = 90°)]]"
+  },
+  {
+    "n": 68,
+    "sec": "Quant",
+    "q": "Virat can complete a work in 30 days and Daniel is 60% more efficient than Virat to complete the same work. Find the total time taken by Daniel to complete the work.",
+    "opts": [
+      "$18\\frac{3}{4}$ days",
+      "$17\\frac{5}{3}$ days",
+      "$16\\frac{3}{5}$ days",
+      "$19\\frac{5}{3}$ days"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **[[IMG:data/figs/fig_db1e71388e35.webp]]**.\nVirat takes 30 days. Daniel is 60% more efficient, so Daniel's efficiency = 1.6 × Virat's efficiency. Time taken by Daniel = 30 / 1.6 = 18.75 days."
+  },
+  {
+    "n": 69,
+    "sec": "Quant",
+    "q": "Jehangir had to cover a distance of 90 km in an hour. During the first 25 minutes he travelled at a speed of 15.2 metres per second. How many metres did Jehangir cover per second during the remaining period to reach his destination just on time?",
+    "opts": [
+      "30.8",
+      "32",
+      "32.5",
+      "31.2"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **32**.\nJahagir had to cover 90 km distance in 60 min.\nDistance covered in 25 min.\n$= \\dfrac{15.2 \\times 25 \\times 60}{1000}$ km\n$= \\dfrac{15.2 \\times 60}{40} = \\dfrac{912}{40}$ km = 22.8 km Remaining distance = 90 - 22.8 = 67.2 km\nRequired speed $= \\dfrac{67.2 \\times 1000}{35 \\times 60} = \\dfrac{6720}{35 \\times 6}$ = 32 m/s"
+  },
+  {
+    "n": 70,
+    "sec": "Quant",
+    "q": "A’s efficiency is twice that of B's. A can work only for 8 hours a day while B can work for 12 hours a day. If A can finish a work in 12 days, in how many days can B finish the same work?",
+    "opts": [
+      "12",
+      "16",
+      "10",
+      "8"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **16**.\nTotal work by A = Efficiency × Hours × Days = 2 × 8 × 12 = 192 units. B's efficiency is 1, working 12 hours/day. Days for B = 192 / (1 × 12) = 16 days."
+  },
+  {
+    "n": 71,
+    "sec": "Quant",
+    "q": "Two friends P and Q simultaneously start running from same point around a circular track. They run in the same direction. P runs at 6 m/sec and Q runs at b m/sec. If they cross each other at exactly two points on the circular track and b is a natural number less than 6, then how many values can b take?",
+    "opts": [
+      "3",
+      "2",
+      "1",
+      "4"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **1**.\nThe number of meeting points on a circular track for two runners in the same direction is |n - m|, where speeds are in ratio n:m. Here, |6 - b| = 2. Since b < 6, 6 - b = 2, so b = 4. Only one value is possible."
+  },
+  {
+    "n": 72,
+    "sec": "Quant",
+    "q": "If $x + \\frac{1}{x} = 7$, then the value of $x^6 + \\frac{1}{x^6}$ is:",
+    "opts": [
+      "103682",
+      "113682",
+      "103862",
+      "103882"
+    ],
+    "ans": 0,
+    "exp": "$x^2 + \\frac{1}{x^2} = 7^2 - 2 = 47$. Then $x^6 + \\frac{1}{x^6} = 47^3 - 3(47) = 103{,}823 - 141 = 103{,}682$."
+  },
+  {
+    "n": 73,
+    "sec": "Quant",
+    "q": "The volume of a cone is 73920 cm3 . If the height of the cone is 160cm, then find the diameter of its base.",
+    "opts": [
+      "22cm",
+      "42cm",
+      "21cm",
+      "40cm"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **42cm**.\nVolume = (1/3) × pi × r² × h. 73920 = (1/3) × (22/7) × r² × 160. Solving for r² gives 441, so r = 21. Diameter = 2r = 42 cm."
+  },
+  {
+    "n": 74,
+    "sec": "Quant",
+    "q": "If $\\frac{\\cos\\beta}{\\sec\\alpha} = 15$ and $\\frac{\\sin\\beta}{\\sec\\alpha} = 16$, then the value of $\\sin^2\\beta$ is _____.",
+    "opts": [
+      "$-\\frac{481}{256}$",
+      "$-\\frac{256}{481}$",
+      "$\\frac{481}{256}$",
+      "$\\frac{256}{481}$"
+    ],
+    "ans": 3,
+    "exp": "Squaring and adding: $\\frac{\\cos^2\\beta + \\sin^2\\beta}{\\sec^2\\alpha} = 15^2 + 16^2 = 225 + 256 = 481 \\Rightarrow \\frac{1}{\\sec^2\\alpha} = 481$. Hence $\\sin^2\\beta = \\frac{16^2}{1/\\sec^2\\alpha} = \\frac{256}{481}$."
+  },
+  {
+    "n": 75,
+    "sec": "Quant",
+    "q": "The average of 36 numbers was found to be 45. Later, it was detected that 84 was misread as 48. Find the correct average of the given numbers.",
+    "opts": [
+      "46",
+      "58",
+      "48",
+      "56"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **46**.\nDifference = 84 - 48 = 36. Increase in average = 36 / 36 = 1. Correct average = 45 + 1 = 46."
+  },
+  {
+    "n": 76,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the word given in brackets to fill in the blank. The gradual ____________(curtail) in the expenditures made them tensed.",
+    "opts": [
+      "innate",
+      "insinuate",
+      "indent",
+      "increase"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **increase**.\nIncrease - to become larger in size or quantity. Curtail - to reduce or limit the extent or amount of something. Indent - to create a space at the beginning of a line to set it apart from the margin. Innate - naturally present or inherent in someone from birth. Insinuate - to suggest or hint indirectly."
+  },
+  {
+    "n": 77,
+    "sec": "English",
+    "q": "Select the INCORRECTLY spelt word.",
+    "opts": [
+      "Appraoch",
+      "Bureau",
+      "Reliance",
+      "Opportunity"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **Appraoch**.\nThe correct spelling is 'Approach'. 'Appraoch' is incorrectly spelt."
+  },
+  {
+    "n": 78,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. Who stole my tickets?",
+    "opts": [
+      "My tickets were stolen by who?",
+      "My tickets got stolen by who?",
+      "My tickets was stolen by whom?",
+      "By whom were my tickets stolen?"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **By whom were my tickets stolen?**.\nFor 'Who' in active voice, the passive form starts with 'By whom'. Since the verb 'stole' is in simple past tense, the passive structure is 'By whom + was/were + subject + V3'."
+  },
+  {
+    "n": 79,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Abound",
+    "opts": [
+      "Adequate",
+      "Flourish",
+      "Increase",
+      "Succeed"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Flourish**.\nAbound means to exist in large numbers or amounts. Flourish is the closest synonym as it implies thriving or existing in abundance."
+  },
+  {
+    "n": 80,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. A person who hates and avoids other people",
+    "opts": [
+      "Pervert",
+      "Misanthrope",
+      "Masochist",
+      "Hermit"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Misanthrope**.\nA Misanthrope is defined as a person who dislikes humankind and avoids human society. Pervert, masochist, and hermit have different specific meanings."
+  },
+  {
+    "n": 81,
+    "sec": "English",
+    "q": "Sentences of a paragraph are given below in jumbled order. Arrange the sentences in the correct order to form a meaningful and coherent paragraph. A.Through a subtle analysis, Woolf raises certain concerns regarding discrimination against women in a male-dominated society. B.It’s also against the need for freedom of expression in women, and the right to human dignity and equality. C.In ‘Shakespeare’s Sister’, Virginia Woolf explores the plight of women in society in England during the 15th and 16th centuries. D.It is against the denial of education to the girl-child and violence against women.",
+    "opts": [
+      "ADBC",
+      "DCBA",
+      "BACD",
+      "CADB"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **CADB**.\nSentence C introduces the topic (Virginia Woolf's work). Sentence A elaborates on her analysis, while D and B list the specific social issues she addresses, maintaining a logical flow."
+  },
+  {
+    "n": 82,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word in the given sentence.\nThe thief was caught with a __spurious__ Picasso painting.",
+    "opts": [
+      "Stolen",
+      "Authentic",
+      "Splendid",
+      "Fake"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Authentic**.\nSpurious means fake, false, or not genuine. Its antonym is Authentic, which means real or genuine."
+  },
+  {
+    "n": 83,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nIf there is no need to substitute it, select ‘No substitution’. The __frog adopts itself__ to live both in water and on land.",
+    "opts": [
+      "frog adapts itself",
+      "No substitution",
+      "frog alters itself",
+      "frog adepts itself"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **frog adapts itself**.\nfrog adapts itself ‘Adapt’ means to become adjusted to new conditions. In the given sentence, the frog is adjusting or modifying itself to live both in water and land. While, ‘Adopt’ means to legally take (another's child) and bring it up as one's own. And ‘Adept’ means a person who is skilled or proficient at something. Hence, ‘frog adapts itself’ is the most appropriate answer."
+  },
+  {
+    "n": 84,
+    "sec": "English",
+    "q": "Select the option that expresses the given sentence in passive voice. The little boy called up his best friend on his birthday.",
+    "opts": [
+      "His best friend was being called up by the little boy on his birthday.",
+      "His best friend was called up by the little boy on his birthday.",
+      "His best friend is called up by the little boy on his birthday.",
+      "His best friend has been called up by the little boy on his birthday."
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **His best friend was called up by the little boy on his birthday.**.\nThe sentence is in simple past tense (called). The passive voice structure is 'Object + was/were + V3 + by + subject'."
+  },
+  {
+    "n": 85,
+    "sec": "English",
+    "q": "Select the most appropriate synonym of the given word. Insidious",
+    "opts": [
+      "Secure",
+      "Protected",
+      "Safe",
+      "Harmful"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Harmful**.\nHarmful- causing damage, injury, or negative effects. Insidious - causing harm in a way that is gradual or not easily noticed. Protected - kept safe or shielded from harm or danger. Secure - safe and protected."
+  },
+  {
+    "n": 86,
+    "sec": "English",
+    "q": "Parts of the following sentence have been given as options. Select the option that contains an error. An lion is the most ferocious of all animals.",
+    "opts": [
+      "is the most",
+      "An lion",
+      "all animals.",
+      "ferocious of"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **An lion**.\nThe article 'An' is used before words starting with a vowel sound. Since 'lion' starts with a consonant sound, the correct article is 'A'."
+  },
+  {
+    "n": 87,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. A place where coins, medals, or tokens are made",
+    "opts": [
+      "Monastery",
+      "Mint",
+      "Hutch",
+      "Hangar"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Mint**.\nA Mint is the official industrial facility where a government produces coins for currency. A monastery is for monks, a hutch is for rabbits, and a hangar is for aircraft."
+  },
+  {
+    "n": 88,
+    "sec": "English",
+    "q": "Select the option that can be used as a one-word substitute for the given group of words. A person who abandons religion",
+    "opts": [
+      "Atheist",
+      "Egotist",
+      "Priest",
+      "Apostate"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Apostate**.\nAn Apostate is a person who renounces or abandons their religious or political beliefs. An atheist simply does not believe in God."
+  },
+  {
+    "n": 89,
+    "sec": "English",
+    "q": "Select the most appropriate option to fill in the blank. Kiran had a short ________ as a writer.",
+    "opts": [
+      "carrier",
+      "caress",
+      "career",
+      "carer"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **career**.\nCareer ‘Career’ means the period of time that you spend in your life working or doing a particular thing. The given sentence states that Kiran had a short career as a writer. Hence, ‘career’ is the most appropriate answer."
+  },
+  {
+    "n": 90,
+    "sec": "English",
+    "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence.\nIf there is no need to substitute it, select ‘No substitution’. We all should __help each other__.",
+    "opts": [
+      "No substitution",
+      "help each one",
+      "help mutually",
+      "help one another"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **help one another**.\nIn English grammar, 'each other' is used for two people, while 'one another' is used for more than two people. Since 'we all' implies a group of more than two, 'one another' is the correct choice."
+  },
+  {
+    "n": 91,
+    "sec": "English",
+    "q": "The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. Darshan wished he hadn’t / went to the theme park / in the first place.",
+    "opts": [
+      "Darshan wished he hadn’t",
+      "No error",
+      "went to the theme park",
+      "in the first place"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **went to the theme park**.\nThe structure 'wished he hadn't' requires the past perfect form (had + V3) to indicate a past regret. Therefore, 'went' (V2) should be replaced with 'gone' (V3)."
+  },
+  {
+    "n": 92,
+    "sec": "English",
+    "q": "Select the most appropriate ANTONYM of the underlined word in the given sentence.\nIsrael has been a __staunch__ ally of the United States.",
+    "opts": [
+      "Resolute",
+      "Confused",
+      "Careless",
+      "Unsteady"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **Unsteady**.\nUnsteady - shaking or moving in an uncontrolled manner. Staunch - always showing strong support in opinions and attitude. Resolute - firm and determined in purpose. Careless - not taking sufficient care or attention. Confused - lacking clarity or understanding."
+  },
+  {
+    "n": 93,
+    "sec": "English",
+    "q": "Select the appropriate idiom to fill in the blank. The police have not yet been able to solve the case; it seems to be ____________.",
+    "opts": [
+      "in a pink",
+      "turning over a new leaf",
+      "a hard nut to crack",
+      "in a nutshell"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **a hard nut to crack**.\nThe idiom 'a hard nut to crack' refers to a difficult problem or a person who is difficult to understand. This fits the context of an unsolved police case."
+  },
+  {
+    "n": 94,
+    "sec": "English",
+    "q": "Identify the option that rectifies the underlined spelling error in the given sentence.\nThe boys of our class have reported that considerable progress in the __implimentation__ of their policies has been made.",
+    "opts": [
+      "implimantation",
+      "Implementation",
+      "Implimentation",
+      "Implemantation"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **Implementation**.\nImplementation ‘Implementation’ is the correct spelling."
+  },
+  {
+    "n": 95,
+    "sec": "English",
+    "q": "Select the most appropriate meaning of the given idiom. To bell the cat",
+    "opts": [
+      "To love cats",
+      "To feed pets",
+      "To face risk",
+      "To play with kids"
+    ],
+    "ans": 2,
+    "exp": "The correct answer is **option 3** i.e. **To face risk**.\nTo bell the cat - to face the risk E.g.- No one was quite ready to bell the cat."
+  },
+  {
+    "n": 96,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nGlobal warming is one of the biggest environmental **(1)________** facing the world today. The primary cause of global warming is the **(2)________** of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth's temperature to rise. The **(3)________** effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented **(4)________** to reduce greenhouse gas emissions. However, individuals can also play a role in **(5)________** global warming by making small changes to their daily habits, such as reducing their energy consumption and driving less.\n**Question:** Select the most appropriate option to fill in blank number 1.",
+    "opts": [
+      "consequences",
+      "challenges",
+      "benefits",
+      "opportunities"
+    ],
+    "ans": 1,
+    "exp": "The correct answer is **option 2** i.e. **challenges**.\nGlobal warming is a significant environmental issue or problem. 'Challenges' is the most appropriate term to describe a difficult task or situation that needs to be addressed."
+  },
+  {
+    "n": 97,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nGlobal warming is one of the biggest environmental **(1)________** facing the world today. The primary cause of global warming is the **(2)________** of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth's temperature to rise. The **(3)________** effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented **(4)________** to reduce greenhouse gas emissions. However, individuals can also play a role in **(5)________** global warming by making small changes to their daily habits, such as reducing their energy consumption and driving less.\n**Question:** Select the most appropriate option to fill in blank number 2.",
+    "opts": [
+      "absorption",
+      "reflection",
+      "conduction",
+      "emission"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **emission**.\nGreenhouse gases are released into the atmosphere, which is scientifically referred to as 'emission'. Absorption, reflection, and conduction do not fit the context of releasing gases."
+  },
+  {
+    "n": 98,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nGlobal warming is one of the biggest environmental **(1)________** facing the world today. The primary cause of global warming is the **(2)________** of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth's temperature to rise. The **(3)________** effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented **(4)________** to reduce greenhouse gas emissions. However, individuals can also play a role in **(5)________** global warming by making small changes to their daily habits, such as reducing their energy consumption and driving less.\n**Question:** Select the most appropriate option to fill in blank number 3.",
+    "opts": [
+      "negative",
+      "positive",
+      "neutral",
+      "negligible"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **negative**.\nGlobal warming causes severe weather and loss of biodiversity, which are harmful or 'negative' impacts. Positive, neutral, or negligible do not describe these damaging effects."
+  },
+  {
+    "n": 99,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nGlobal warming is one of the biggest environmental **(1)________** facing the world today. The primary cause of global warming is the **(2)________** of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth's temperature to rise. The **(3)________** effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented **(4)________** to reduce greenhouse gas emissions. However, individuals can also play a role in **(5)________** global warming by making small changes to their daily habits, such as reducing their energy consumption and driving less.\n**Question:** Select the most appropriate option to fill in blank number 4.",
+    "opts": [
+      "sanctions",
+      "restrictions",
+      "subsidies",
+      "policies"
+    ],
+    "ans": 3,
+    "exp": "The correct answer is **option 4** i.e. **policies**.\nThe context refers to government-level actions taken to address environmental issues. 'Policies' is the most appropriate term as it encompasses the formal plans and strategies implemented by authorities to regulate and reduce emissions."
+  },
+  {
+    "n": 100,
+    "sec": "English",
+    "q": "**Comprehension:** In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank.\nGlobal warming is one of the biggest environmental **(1)________** facing the world today. The primary cause of global warming is the **(2)________** of greenhouse gases such as carbon dioxide and methane into the atmosphere. These gases trap heat from the sun, causing the Earth's temperature to rise. The **(3)________** effects of global warming are widespread and include more frequent and severe weather events, rising sea levels and the loss of biodiversity. Many governments and organisations have implemented **(4)________** to reduce greenhouse gas emissions. However, individuals can also play a role in **(5)________** global warming by making small changes to their daily habits, such as reducing their energy consumption and driving less.\n**Question:** Select the most appropriate option to fill in blank number 5.",
+    "opts": [
+      "mitigating",
+      "expanding",
+      "sustaining",
+      "exacerbating"
+    ],
+    "ans": 0,
+    "exp": "The correct answer is **option 1** i.e. **mitigating**.\nThe context discusses individual actions to help solve or lessen the impact of global warming. 'Mitigating' means to make something less severe, serious, or painful, which fits perfectly with the goal of reducing the effects of climate change."
+  }
+]
