@@ -4,7 +4,23 @@
   <base href="/math/">
   <script>if(location.pathname==="/math"){try{history.replaceState(null,"","/math/"+location.search+location.hash);}catch(_){}}</script>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <script>
+    (function(){
+      function syncAppH(){
+        var h = window.innerHeight || document.documentElement.clientHeight || 0;
+        if (window.visualViewport && window.visualViewport.height > 200) {
+          h = Math.min(h || window.visualViewport.height, window.visualViewport.height);
+        }
+        if (h > 200) document.documentElement.style.setProperty('--app-h', Math.floor(h) + 'px');
+      }
+      syncAppH();
+      window.addEventListener('resize', syncAppH, { passive: true });
+      window.addEventListener('orientationchange', function(){ setTimeout(syncAppH, 120); }, { passive: true });
+      if (window.visualViewport) window.visualViewport.addEventListener('resize', syncAppH, { passive: true });
+      document.addEventListener('DOMContentLoaded', syncAppH);
+    })();
+  </script>
   <meta name="theme-color" content="#F3F6F9" id="meta-theme-color" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
@@ -4789,6 +4805,23 @@
     }
     .quiz-answer-box {
       max-width: min(290px, 88%);
+    }
+
+  
+    /* v185: Bulletproof mobile viewport height so keypad row 4 (0 / Backspace) never clips behind Android nav bars */
+    html, body, .app-viewport, .app-shell {
+      height: 100svh !important;
+      height: var(--app-h, 100svh) !important;
+      max-height: var(--app-h, 100svh) !important;
+    }
+    @media (min-width: 1024px) {
+      .app-shell {
+        height: calc(var(--app-h, 100svh) - 32px) !important;
+        max-height: calc(var(--app-h, 100svh) - 32px) !important;
+      }
+    }
+    #screen-quiz .keypad {
+      padding-bottom: max(18px, env(safe-area-inset-bottom, 0px)) !important;
     }
 
   </style>
