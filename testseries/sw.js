@@ -1,6 +1,6 @@
-const SHELL_CACHE = "testseries-offline-v75";
-const PAPER_CACHE = "testseries-papers-v36";
-const FIG_CACHE = "testseries-figs-v6";
+const SHELL_CACHE = "testseries-offline-v70";
+const PAPER_CACHE = "testseries-papers-v27";
+const FIG_CACHE = "testseries-figs-v5";
 const SHELL_ASSETS = [
   "/testseries/",
   "/testseries/index.html",
@@ -25,7 +25,7 @@ self.addEventListener("activate", (e) => {
     caches.keys()
       .then((keys) => Promise.all(
         keys
-          .filter((k) => (k.startsWith("testseries-offline-") && k !== SHELL_CACHE) || (k.startsWith("testseries-papers-") && k !== PAPER_CACHE) || (k.startsWith("testseries-figs-") && k !== FIG_CACHE))
+          .filter((k) => (k.startsWith("testseries-offline-") && k !== SHELL_CACHE) || (k.startsWith("testseries-papers-") && k !== PAPER_CACHE))
           .map((k) => caches.delete(k))
       ))
       .then(() => self.clients.claim())

@@ -2481,6 +2481,8 @@ body.tcs-mode .cbt-sec-pill.active {
     box-shadow: 0 2px 8px rgba(79, 70, 229, 0.28);
   }
   .tr-sol-lang-pill { cursor: pointer; font-family: inherit; }
+  /* v166: Keep drawers/modals cleanly above floating palette FAB */
+  .sheet-bg { z-index: 200 !important; }
 
 </style>
 <link rel="preload" as="style" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" onload="this.onload=null;this.rel='stylesheet'">
@@ -3851,61 +3853,167 @@ function fmtRich(raw, qObj) {
     } catch (_) {}
   }
 
-  async function trEnToHi(raw) {
-    if (!raw) return "";
-    const txt = String(raw);
-    if (!txt.trim()) return txt;
-    const cache = _getHiCache();
-    if (cache[txt]) return cache[txt];
-    // Protect diagrams, images, LaTeX math, and HTML tags from translation
+  function _isPureMathOrNum(s) {
+    const t = String(s || "")
+      .replace(/\[\[(?:IMG|GEO):[\s\S]*?\]\]/g, "")
+      .replace(/\$\$[\s\S]*?\$\$|\$[^$\n]+?\$/g, "")
+      .replace(/<[^>]+>/g, "")
+      .trim();
+    if (!t) return true;
+    return !/[a-zA-Z]{2,}/.test(t);
+  }
+
+  function _maskForTr(str) {
     const tokens = [];
-    const masked = txt.replace(/\[\[(?:IMG|GEO):[\s\S]*?\]\]|\$\$[\s\S]*?\$\$|\$[^$\n]+?\$|<[^>]+>/g, (m) => {
+    const masked = String(str || "").replace(/\[\[(?:IMG|GEO):[\s\S]*?\]\]|\$\$[\s\S]*?\$\$|\$[^$\n]+?\$|<[^>]+>/g, (m) => {
       const idx = tokens.length;
       tokens.push(m);
-      return `@@${idx}@@`;
+      return " WMX" + idx + "X ";
     });
-    if (!masked.replace(/@@\d+@@/g, "").trim()) return txt;
-    const url = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=hi&dt=t&q=" + encodeURIComponent(masked);
-    const res = await fetch(url);
-    if (!res.ok) throw new Error("HTTP " + res.status);
-    const data = await res.json();
-    let out = Array.isArray(data && data[0]) ? data[0].map(seg => (seg && seg[0]) ? seg[0] : "").join("") : masked;
-    out = out.replace(/@\s*@\s*(\d+)\s*@\s*@/g, (_, idx) => {
-      const i = parseInt(idx, 10);
-      return (i >= 0 && i < tokens.length) ? tokens[i] : _;
+    return { masked, tokens };
+  }
+
+  function _unmaskFromTr(str, tokens) {
+    if (!tokens || !tokens.length) return String(str || "").trim();
+    return String(str || "").replace(/\s*WMX\s*(\d+)\s*X\s*/gi, (_, i) => {
+      const tok = tokens[parseInt(i, 10)];
+      return tok !== undefined ? (" " + tok + " ") : "";
+    }).replace(/[ \t]{2,}/g, " ").trim();
+  }
+
+  async function _trSingleProvider(maskedTxt) {
+    // Provider 1: Google Translate GTX
+    try {
+      const u1 = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=hi&dt=t&q=" + encodeURIComponent(maskedTxt);
+      const r1 = await fetch(u1);
+      if (r1.ok) {
+        const d1 = await r1.json();
+        const t1 = Array.isArray(d1 && d1[0]) ? d1[0].map(seg => (seg && seg[0]) ? seg[0] : "").join("").trim() : "";
+        if (t1) return t1;
+      }
+    } catch (_) {}
+    // Provider 2: MyMemory (free CORS-enabled fallback)
+    try {
+      const u2 = "https://api.mymemory.translated.net/get?q=" + encodeURIComponent(maskedTxt.slice(0, 480)) + "&langpair=en|hi";
+      const r2 = await fetch(u2);
+      if (r2.ok) {
+        const d2 = await r2.json();
+        const t2 = d2 && d2.responseData && d2.responseData.translatedText ? String(d2.responseData.translatedText).trim() : "";
+        if (t2 && !/MYMEMORY WARNING/i.test(t2)) return t2;
+      }
+    } catch (_) {}
+    // Provider 3: Lingva public fallback
+    try {
+      const u3 = "https://lingva.ml/api/v1/en/hi/" + encodeURIComponent(maskedTxt.slice(0, 600));
+      const r3 = await fetch(u3);
+      if (r3.ok) {
+        const d3 = await r3.json();
+        if (d3 && d3.translation) return String(d3.translation).trim();
+      }
+    } catch (_) {}
+    return "";
+  }
+
+  async function trBatchEnToHi(texts) {
+    const cache = _getHiCache();
+    const missing = [];
+    const seen = new Set();
+    texts.forEach(raw => {
+      const s = String(raw || "").trim();
+      if (s && !cache[s] && !seen.has(s) && !_isPureMathOrNum(s)) {
+        seen.add(s);
+        missing.push(s);
+      }
     });
-    cache[txt] = out;
-    _saveHiCache();
-    return out;
+    if (!missing.length) return true;
+
+    const maskedItems = missing.map(s => _maskForTr(s));
+    // Fast path: 1 single batched request to Google Translate GTX
+    try {
+      const sep = "\n|||\n";
+      const joined = maskedItems.map(x => x.masked).join(sep);
+      if (joined.length <= 3500) {
+        const url = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=hi&dt=t&q=" + encodeURIComponent(joined);
+        const res = await fetch(url);
+        if (res.ok) {
+          const data = await res.json();
+          const full = Array.isArray(data && data[0]) ? data[0].map(seg => (seg && seg[0]) ? seg[0] : "").join("") : "";
+          const parts = full.split(/\s*\|\|\|\s*/);
+          if (parts.length === missing.length && parts.every(p => p.trim())) {
+            missing.forEach((orig, idx) => {
+              cache[orig] = _unmaskFromTr(parts[idx].trim(), maskedItems[idx].tokens);
+            });
+            _saveHiCache();
+            return true;
+          }
+        }
+      }
+    } catch (_) {}
+
+    // Fallback path: sequential per-item across Google GTX -> MyMemory -> Lingva
+    let anyOk = false;
+    for (let i = 0; i < missing.length; i++) {
+      const tr = await _trSingleProvider(maskedItems[i].masked);
+      if (tr) {
+        cache[missing[i]] = _unmaskFromTr(tr, maskedItems[i].tokens);
+        anyOk = true;
+      }
+    }
+    if (anyOk) _saveHiCache();
+    return anyOk;
+  }
+
+  function _getCachedHi(raw) {
+    const s = String(raw || "").trim();
+    if (!s || _isPureMathOrNum(s)) return raw;
+    const cache = _getHiCache();
+    return cache[s] || raw;
   }
 
   function applyQuestionTranslation(q, expRaw) {
     if (st.lang !== "hi" || !q) return;
     const seq = ++st._trSeq;
     const pill = document.getElementById("langPillBtn");
-    if (pill) pill.innerHTML = `हिं …`;
     const opts = Array.isArray(q.opts) ? q.opts : [];
     const expBox = document.querySelector("#app .exp-box .exp-body");
     const needExp = !!(expBox && expRaw && String(expRaw).trim());
-    Promise.all([
-      trEnToHi(q.q),
-      Promise.all(opts.map(o => trEnToHi(o))),
-      needExp ? trEnToHi(expRaw) : Promise.resolve("")
-    ]).then(([hiQ, hiOpts, hiExp]) => {
+    const batch = [q.q, ...opts];
+    if (needExp) batch.push(expRaw);
+
+    const cache = _getHiCache();
+    const allCached = batch.every(s => {
+      const t = String(s || "").trim();
+      return !t || _isPureMathOrNum(t) || !!cache[t];
+    });
+    if (pill && !allCached) pill.innerHTML = `हिं …`;
+
+    trBatchEnToHi(batch).then((ok) => {
       if (seq !== st._trSeq || st.lang !== "hi") return;
       const stemEl = document.querySelector("#app .q-stem");
-      if (stemEl && hiQ) stemEl.innerHTML = fmtRich(hiQ, q);
+      if (stemEl && q.q) stemEl.innerHTML = fmtRich(_getCachedHi(q.q), q);
       const optEls = document.querySelectorAll("#app .opt-text");
       optEls.forEach((el, idx) => {
-        if (hiOpts[idx] != null) el.innerHTML = fmtRichOpt(hiOpts[idx]);
+        if (opts[idx] != null) el.innerHTML = fmtRichOpt(_getCachedHi(opts[idx]));
       });
-      if (needExp && hiExp) {
+      if (needExp) {
         const eb = document.querySelector("#app .exp-box .exp-body");
-        if (eb) eb.innerHTML = fmtRich(hiExp, null);
+        if (eb) eb.innerHTML = fmtRich(_getCachedHi(expRaw), null);
       }
       const p2 = document.getElementById("langPillBtn");
-      if (p2) p2.innerHTML = `हिं <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`;
+      if (p2) {
+        if (ok) {
+          p2.innerHTML = `हिं <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`;
+        } else {
+          p2.innerHTML = `EN <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`;
+          if (typeof toast === "function") toast("Hindi translation unavailable right now — check internet");
+        }
+      }
       runKatex();
+      // Silently prefetch next question in Hindi so Next feels instant
+      if (ok && st.view === "test" && st.qs && st.qs[st.cur + 1]) {
+        const nq = st.qs[st.cur + 1];
+        trBatchEnToHi([nq.q, ...(Array.isArray(nq.opts) ? nq.opts : [])]).catch(() => {});
+      }
     }).catch(() => {
       if (seq !== st._trSeq) return;
       const p2 = document.getElementById("langPillBtn");
@@ -4038,7 +4146,6 @@ function fmtRich(raw, qObj) {
     }).join("")}</div>`;
     document.getElementById("app").innerHTML = html;
     runKatex();
-    if (st.lang === "hi" && item) applyQuestionTranslation(item.q, (_getAiExpCache()[_expCacheKey(item.q)] || item.q.exp || ""));
   }
 
   function renderOrg() {
@@ -4746,6 +4853,7 @@ function fmtRich(raw, qObj) {
       </div>`;
     document.getElementById("app").innerHTML = html;
     runKatex();
+    if (st.lang === "hi" && item) applyQuestionTranslation(item.q, (_getAiExpCache()[_expCacheKey(item.q)] || item.q.exp || ""));
     // Auto-load step-by-step solution from start if user saved a Gemini API key
     if ((localStorage.getItem("ts_gemini_api_key") || "").trim()) {
       const autoBtn = document.querySelector("#app .exp-ai-btn[data-gen-exp]");
