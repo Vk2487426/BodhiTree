@@ -2404,8 +2404,10 @@
 
     /* Phone-Friendly Speed-Math Shortcuts Screen */
     .shortcuts-tabs-4 {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
+      display: flex;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 999px;
@@ -2414,12 +2416,14 @@
       box-shadow: var(--shadow-sm);
       margin-bottom: 12px;
     }
+    .shortcuts-tabs-4::-webkit-scrollbar { display: none; }
 
     .shortcuts-tab-btn {
+      flex: 1 0 auto;
       border: none;
       background: transparent;
       border-radius: 999px;
-      padding: 9px 2px;
+      padding: 9px 10px;
       font-size: 11.5px;
       font-weight: 700;
       color: var(--primary);
@@ -2427,6 +2431,91 @@
       transition: all 0.15s;
       white-space: nowrap;
       text-align: center;
+    }
+
+
+    /* v189 Pythagorean Triplets in Learn section */
+    .triplet-info-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 13px 15px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+    .triplet-info-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+    .triplet-info-formula {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--primary);
+      font-variant-numeric: tabular-nums;
+    }
+    .triplet-info-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+    .triplet-filter-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .triplet-table-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+    .triplet-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-variant-numeric: tabular-nums;
+    }
+    .triplet-table thead th {
+      background: var(--primary);
+      color: #FFFFFF;
+      font-size: 13.5px;
+      font-weight: 800;
+      padding: 11px 8px;
+      text-align: center;
+    }
+    .triplet-table tbody tr {
+      border-bottom: 1px solid var(--border);
+      cursor: pointer;
+      transition: background 0.12s;
+    }
+    .triplet-table tbody tr:nth-child(even) {
+      background: rgba(20, 123, 167, 0.035);
+    }
+    .triplet-table tbody tr:last-child {
+      border-bottom: none;
+    }
+    .triplet-table tbody td {
+      padding: 12px 8px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+    .triplet-table tbody td.triplet-c {
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .triplet-prim-dot {
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #0F9D58;
+      margin-right: 6px;
+      vertical-align: middle;
     }
 
     .learn-table-ranges {
@@ -6059,6 +6148,7 @@
             <button class="shortcuts-tab-btn" data-stab="frac">Frac %</button>
             <button class="shortcuts-tab-btn" data-stab="squares">Squares</button>
             <button class="shortcuts-tab-btn" data-stab="cubes">Cubes</button>
+            <button class="shortcuts-tab-btn" data-stab="triplets">Triplets</button>
             <button class="shortcuts-tab-btn" data-stab="tricks">Tricks</button>
           </div>
 
@@ -9185,6 +9275,8 @@
         { badge: '×25', title: 'Multiply by 25', desc: 'Divide the number by 4 and multiply by 100.', ex: '48 × 25 → (48÷4) × 100 = 1200' }
       ];
 
+      const PYTHAGOREAN_TRIPLETS = [[3, 4, 5, 1], [5, 12, 13, 1], [6, 8, 10, 0], [7, 24, 25, 1], [8, 15, 17, 1], [9, 12, 15, 0], [9, 40, 41, 1], [10, 24, 26, 0], [11, 60, 61, 1], [12, 16, 20, 0], [12, 35, 37, 1], [13, 84, 85, 1], [14, 48, 50, 0], [15, 20, 25, 0], [15, 36, 39, 0], [16, 30, 34, 0], [16, 63, 65, 1], [18, 24, 30, 0], [18, 80, 82, 0], [20, 21, 29, 1], [20, 48, 52, 0], [21, 28, 35, 0], [21, 72, 75, 0], [24, 32, 40, 0], [24, 45, 51, 0], [24, 70, 74, 0], [25, 60, 65, 0], [27, 36, 45, 0], [28, 45, 53, 1], [28, 96, 100, 0], [30, 40, 50, 0], [30, 72, 78, 0], [32, 60, 68, 0], [33, 44, 55, 0], [33, 56, 65, 1], [35, 84, 91, 0], [36, 48, 60, 0], [36, 77, 85, 1], [39, 52, 65, 0], [39, 80, 89, 1], [40, 42, 58, 0], [40, 75, 85, 0], [42, 56, 70, 0], [45, 60, 75, 0], [48, 55, 73, 1], [48, 64, 80, 0], [51, 68, 85, 0], [54, 72, 90, 0], [57, 76, 95, 0], [60, 63, 87, 0], [60, 80, 100, 0], [65, 72, 97, 1]];
+
       const shortcutsState = {
         tab: 'tables',
         query: '',
@@ -9193,7 +9285,8 @@
         tableRange: '2-10',
         selectedTable: 2,
         squareRange: 'all',
-        cubeRange: 'all'
+        cubeRange: 'all',
+        tripletFilter: 'all'
       };
 
       function renderShortcutsScreen() {
@@ -9226,6 +9319,67 @@
               </div>
             </div>
           `).join('') : '<div style="text-align:center;padding:30px;color:var(--text-muted);font-size:14px;">No matching tricks</div>';
+          return;
+        }
+
+        if (shortcutsState.tab === 'triplets') {
+          const baseList = shortcutsState.tripletFilter === 'primitive'
+            ? PYTHAGOREAN_TRIPLETS.filter(t => t[3] === 1)
+            : PYTHAGOREAN_TRIPLETS;
+          const filtered = baseList.filter(([a, b, c]) => {
+            if (!q) return true;
+            const s = `${a} ${b} ${c} ${a},${b},${c}`;
+            return s.includes(q);
+          });
+          const primCount = PYTHAGOREAN_TRIPLETS.filter(t => t[3] === 1).length;
+          body.innerHTML = `
+            <div class="triplet-info-card">
+              <div class="triplet-info-title">Pythagorean Triplets (1 to 100)</div>
+              <div class="triplet-info-formula">Formula: a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup> &nbsp;(1 ≤ a &lt; b &lt; c ≤ 100)</div>
+              <div class="triplet-info-sub">Memorize row-wise · Green dot marks primitive triplets</div>
+            </div>
+            <div class="triplet-filter-row">
+              <button type="button" class="learn-range-pill ${shortcutsState.tripletFilter === 'all' ? 'active' : ''}" data-tfilter="all">All (${PYTHAGOREAN_TRIPLETS.length})</button>
+              <button type="button" class="learn-range-pill ${shortcutsState.tripletFilter === 'primitive' ? 'active' : ''}" data-tfilter="primitive">Primitive Only (${primCount})</button>
+            </div>
+            <div class="triplet-table-card">
+              <table class="triplet-table">
+                <thead>
+                  <tr><th>Side a</th><th>Side b</th><th>Side c</th></tr>
+                </thead>
+                <tbody>
+                  ${filtered.length ? filtered.map(([a, b, c, isPrim]) => `
+                    <tr class="triplet-row ${shortcutsState.masked ? 'is-masked' : ''}" data-tc="${c}">
+                      <td>${isPrim ? '<span class="triplet-prim-dot" title="Primitive triplet"></span>' : ''}${a}</td>
+                      <td>${b}</td>
+                      <td class="triplet-c">${shortcutsState.masked ? '<span class="cheat-hidden-cell">Tap</span>' : c}</td>
+                    </tr>
+                  `).join('') : '<tr><td colspan="3" style="padding:24px;color:var(--text-muted);font-size:14px;">No matching triplets</td></tr>'}
+                </tbody>
+              </table>
+            </div>
+          `;
+          body.querySelectorAll('[data-tfilter]').forEach(btn => {
+            btn.addEventListener('click', () => {
+              shortcutsState.tripletFilter = btn.dataset.tfilter;
+              renderShortcutsScreen();
+            });
+          });
+          body.querySelectorAll('.triplet-row').forEach(tr => {
+            tr.addEventListener('click', () => {
+              if (!shortcutsState.masked) return;
+              const cell = tr.querySelector('.triplet-c');
+              if (!cell) return;
+              if (tr.classList.contains('is-masked')) {
+                tr.classList.remove('is-masked');
+                cell.textContent = tr.dataset.tc;
+              } else {
+                tr.classList.add('is-masked');
+                cell.innerHTML = '<span class="cheat-hidden-cell">Tap</span>';
+              }
+              triggerHaptic(8);
+            });
+          });
           return;
         }
 

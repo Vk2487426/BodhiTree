@@ -1,5 +1,5 @@
 // Math Workout Instant Offline Service Worker
-const CACHE_NAME = "math-offline-v61";
+const CACHE_NAME = "math-offline-v62";
 const CDN_CACHE = "math-cdn-v1";
 const SHELL = ["/math/", "/math/index.html"];
 
