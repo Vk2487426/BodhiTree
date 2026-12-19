@@ -2498,6 +2498,231 @@ body.tcs-mode .cbt-sec-pill.active {
     word-break: break-word !important;
   }
 
+
+  /* v169: Reference Eduquity Mobile CBT Redesign */
+  .topbar.edu-topbar {
+    background: #141821 !important;
+    border-bottom: 1px solid #1f2533 !important;
+    color: #ffffff !important;
+    padding: 0 12px !important;
+    height: 56px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18) !important;
+  }
+  .edu-tb-left {
+    display: flex; align-items: center; gap: 10px; min-width: 0; flex: 1;
+  }
+  .edu-pause-btn {
+    width: 34px; height: 34px; border-radius: 50%; flex-shrink: 0;
+    border: 2px solid rgba(255, 255, 255, 0.85);
+    background: transparent; color: #ffffff;
+    display: inline-flex; align-items: center; justify-content: center;
+    cursor: pointer; padding: 0; transition: background 0.15s;
+  }
+  .edu-pause-btn:active { background: rgba(255, 255, 255, 0.16); }
+  .edu-tb-meta { min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+  .edu-tb-timer {
+    font-size: 15.5px; font-weight: 800; color: #ffffff;
+    letter-spacing: 0.3px; line-height: 1.15;
+    font-variant-numeric: tabular-nums;
+  }
+  .edu-tb-timer.low { color: #fca5a5; }
+  .edu-tb-title {
+    font-size: 11.5px; font-weight: 500; color: #94a3b8;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    line-height: 1.2; max-width: 195px;
+  }
+  .edu-tb-right {
+    display: flex; align-items: center; gap: 6px; flex-shrink: 0;
+  }
+  .edu-tb-ico {
+    height: 32px; min-width: 32px; padding: 0 6px; border-radius: 8px;
+    border: none; background: rgba(255, 255, 255, 0.08); color: #f8fafc;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 12px; font-weight: 700; cursor: pointer; transition: background 0.15s;
+  }
+  .edu-tb-ico:active { background: rgba(255, 255, 255, 0.2); }
+  .edu-book-btn {
+    padding: 0 7px; background: rgba(255, 255, 255, 0.1);
+  }
+  .edu-book-btn.active {
+    background: #0066ff !important; color: #ffffff !important;
+    box-shadow: 0 0 0 1.5px rgba(96, 165, 250, 0.65);
+  }
+  .edu-book-btn.loading { opacity: 0.6; }
+
+  /* Underline Section Tab Bar */
+  .edu-sec-tabs-bar {
+    background: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex; align-items: stretch; justify-content: space-between;
+    padding: 0 8px 0 4px; gap: 6px;
+  }
+  .edu-sec-tabs {
+    display: flex; align-items: stretch; overflow-x: auto;
+    scrollbar-width: none; flex: 1; min-width: 0; gap: 4px;
+  }
+  .edu-sec-tabs::-webkit-scrollbar { display: none; }
+  .edu-sec-tab {
+    border: none; background: transparent; cursor: pointer;
+    padding: 12px 12px 10px; font-size: 13.5px; font-weight: 600;
+    color: #94a3b8; white-space: nowrap; flex-shrink: 0;
+    border-bottom: 2.5px solid transparent; transition: color 0.15s, border-color 0.15s;
+    font-family: inherit;
+  }
+  .edu-sec-tab.active {
+    color: #0f172a; font-weight: 700; border-bottom-color: #0f172a;
+  }
+  .edu-sec-tab.done { color: #059669; }
+  .edu-sec-tab.locked { opacity: 0.55; cursor: not-allowed; }
+  .edu-sub-btn {
+    align-self: center; flex-shrink: 0;
+    height: 30px; padding: 0 11px; border-radius: 999px; border: none;
+    background: linear-gradient(135deg, #059669, #10b981);
+    color: #ffffff; font-size: 11.5px; font-weight: 700; cursor: pointer;
+    box-shadow: 0 2px 6px rgba(5, 150, 105, 0.25); white-space: nowrap;
+  }
+  .edu-sub-btn:active { transform: scale(0.96); }
+
+  /* Slim Status Strip */
+  .edu-status-strip {
+    background: #f8fafc;
+    border-bottom: 1px solid #f1f5f9;
+    padding: 8px 14px;
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: 12.5px; color: #475569; font-weight: 500;
+  }
+  .edu-ans-pill {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 24px; height: 22px; padding: 0 7px; border-radius: 999px;
+    background: #fef3c7; color: #d97706; font-weight: 800; font-size: 12px;
+    margin-left: 4px;
+  }
+  .edu-rem-pill {
+    display: inline-flex; align-items: center;
+    padding: 3px 10px; border-radius: 999px;
+    background: #ffe4e6; color: #e11d48; font-weight: 700; font-size: 11.5px;
+  }
+
+  /* Minimal Question Meta Row */
+  .edu-qmeta {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 4px 0 14px; gap: 8px;
+  }
+  .edu-qmeta-left {
+    display: flex; align-items: center; gap: 9px;
+  }
+  .edu-qno-badge {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 30px; height: 28px; padding: 0 8px; border-radius: 6px;
+    background: #0066ff; color: #ffffff; font-size: 13.5px; font-weight: 700;
+  }
+  .edu-qmeta-div {
+    width: 1px; height: 16px; background: #e2e8f0;
+  }
+  .edu-qtime {
+    display: inline-flex; align-items: center; gap: 4px;
+    font-size: 12.5px; font-weight: 500; color: #64748b;
+    font-variant-numeric: tabular-nums;
+  }
+  .edu-mk-tag {
+    font-size: 11.5px; font-weight: 700; color: #059669;
+    background: #ecfdf5; padding: 2px 7px; border-radius: 999px;
+  }
+  .edu-mk-tag span { color: #e11d48; }
+  .edu-qmeta-right {
+    display: flex; align-items: center; gap: 10px;
+  }
+  .edu-meta-ico {
+    background: transparent; border: none; color: #64748b;
+    padding: 4px; cursor: pointer; display: inline-flex;
+    align-items: center; justify-content: center; border-radius: 6px;
+  }
+  .edu-meta-ico.saved { color: #0066ff; }
+  .edu-clear-chip {
+    border: 1px solid #fecaca; background: #fff1f2; color: #e11d48;
+    border-radius: 999px; padding: 3px 9px; font-size: 11.5px; font-weight: 700;
+    cursor: pointer;
+  }
+
+  /* Spacious Numbered Option Cards (1., 2., 3., 4.) */
+  .edu-opt-list {
+    display: flex; flex-direction: column; gap: 11px; margin-top: 14px;
+  }
+  .edu-opt-card {
+    width: 100%; text-align: left; cursor: pointer;
+    display: flex; align-items: flex-start; gap: 12px;
+    padding: 14px 15px; border-radius: 10px;
+    border: 1px solid #d5dbe3; background: #ffffff; color: #0f172a;
+    font-family: inherit; transition: border-color 0.14s, background 0.14s, box-shadow 0.14s;
+  }
+  .edu-opt-card:active { transform: scale(0.992); }
+  .edu-opt-num {
+    font-size: calc(var(--qfont, 15px) * 0.94); font-style: italic;
+    font-weight: 500; color: #64748b; min-width: 22px; flex-shrink: 0;
+    line-height: 1.45;
+  }
+  .edu-opt-card.selected {
+    border: 1.5px solid #0066ff; background: #eff6ff;
+    box-shadow: 0 2px 10px rgba(0, 102, 255, 0.1);
+  }
+  .edu-opt-card.selected .edu-opt-num { color: #0066ff; font-weight: 700; }
+  .edu-opt-card.correct {
+    border: 1.5px solid #10b981; background: #ecfdf5;
+  }
+  .edu-opt-card.correct .edu-opt-num { color: #059669; font-weight: 700; }
+  .edu-opt-card.wrong {
+    border: 1.5px solid #ef4444; background: #fef2f2;
+  }
+  .edu-opt-card.wrong .edu-opt-num { color: #dc2626; font-weight: 700; }
+
+  /* Clean 3-Button Bottom Bar */
+  .edu-bottom-bar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 100;
+    background: #ffffff; border-top: 1px solid #e2e8f0;
+    padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+  }
+  .edu-nav-bar {
+    display: flex; align-items: center; gap: 10px; max-width: 720px; margin: 0 auto;
+  }
+  .edu-nav-btn {
+    height: 40px; border-radius: 8px; font-size: 13.5px; font-weight: 600;
+    cursor: pointer; font-family: inherit; padding: 0 14px;
+    border: 1.5px solid #0066ff; background: #ffffff; color: #0066ff;
+    transition: background 0.14s, opacity 0.14s; white-space: nowrap;
+  }
+  .edu-nav-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+  .edu-nav-btn.mfr { flex: 1; }
+  .edu-nav-btn.mfr.marked {
+    background: #eef2ff; border-color: #4f46e5; color: #4f46e5;
+  }
+  .edu-nav-btn.primary {
+    background: #0066ff; color: #ffffff; border-color: #0066ff; font-weight: 700;
+    padding: 0 18px;
+  }
+  .edu-nav-btn.primary.submit-last {
+    background: linear-gradient(135deg, #059669, #10b981); border-color: transparent;
+  }
+
+  /* Dark Mode Overrides for v169 Eduquity UI */
+  [data-theme="dark"] .edu-sec-tabs-bar { background: #0f172a; border-bottom-color: #1e293b; }
+  [data-theme="dark"] .edu-sec-tab { color: #64748b; }
+  [data-theme="dark"] .edu-sec-tab.active { color: #f8fafc; border-bottom-color: #3b82f6; }
+  [data-theme="dark"] .edu-status-strip { background: #1e293b; border-bottom-color: #334155; color: #cbd5e1; }
+  [data-theme="dark"] .edu-ans-pill { background: rgba(245, 158, 11, 0.2); color: #fbbf24; }
+  [data-theme="dark"] .edu-rem-pill { background: rgba(244, 63, 94, 0.2); color: #fb7185; }
+  [data-theme="dark"] .edu-qmeta-div { background: #334155; }
+  [data-theme="dark"] .edu-meta-ico { color: #94a3b8; }
+  [data-theme="dark"] .edu-opt-card { background: #1e293b; border-color: #334155; color: #f1f5f9; }
+  [data-theme="dark"] .edu-opt-num { color: #94a3b8; }
+  [data-theme="dark"] .edu-opt-card.selected { background: rgba(0, 102, 255, 0.18); border-color: #3b82f6; }
+  [data-theme="dark"] .edu-bottom-bar { background: #0f172a; border-top-color: #1e293b; }
+  [data-theme="dark"] .edu-nav-btn { background: #0f172a; color: #60a5fa; border-color: #3b82f6; }
+  [data-theme="dark"] .edu-nav-btn.primary { background: #2563eb; color: #ffffff; border-color: #2563eb; }
+
 </style>
 <link rel="preload" as="style" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"></noscript>
@@ -3500,10 +3725,14 @@ function fmtRich(raw, qObj) {
           seg = seg.replace(/\s+and\s+([‘'"]?A\s*[^A-Za-z0-9\s]{1,2}\s*B[’'"]?\s+means\s+)/gi, " and<br>$1");
           seg = seg.replace(/\.\s*(Which of the following|If\s+[A-Z]|How is\s+|In the following)/i, '.<span class="q-para-gap"></span>$1');
         }
-        // Statement / Conclusion / Assertion / Reason breaks
-        seg = seg.replace(/\s+(Statements?\s*[123IVX]*:|Conclusions?\s*[123IVX]*:|Assertion\s*\([AR]\):|Reason\s*\([AR]\):|Question:)/gi, "<br><strong>$1</strong>");
+        // Statement / Conclusion / Assertion / Reason breaks (with clean per-statement lines)
+        seg = seg.replace(/(^|\s)(Statements?\s*[123IVX]*:|Conclusions?\s*[123IVX]*:|Assertion\s*\([AR]\):|Reason\s*\([AR]\):|Question:)/gi, (m, pre, lbl) => (pre ? "<br>" : "") + "<strong>" + lbl + "</strong><br>");
+        // Split consecutive syllogism statements ("All ... Some ... No ...") onto separate lines
+        if (/<strong>Statements?\s*:<\/strong>/i.test(seg)) {
+          seg = seg.replace(/\.\s+(?=(?:All|Some|No|Only|Every|None|Most)\s+[a-zA-Z])/g, ".<br>");
+        }
         // Roman numeral list items (i., ii., iii., iv., I., II., III., IV., (i)-(iv)) on separate clean lines
-        seg = seg.replace(/([?.:;])\s+(i\.|ii\.|iii\.|iv\.|v\.|I\.|II\.|III\.|IV\.|\(i\)|\(ii\)|\(iii\)|\(iv\)|\(I\)|\(II\))\s+/g, "$1<br>$2 ");
+        seg = seg.replace(/([?.:;])\s+(i\.|ii\.|iii\.|iv\.|v\.|I\.|II\.|III\.|IV\.|\(i\)|\(ii\)|\(iii\)|\(iv\)|\(I\)|\(II\))\s*/g, "$1<br>$2 ");
         seg = seg.replace(/\s+(ii\.|iii\.|iv\.|v\.|II\.|III\.|IV\.|\(ii\)|\(iii\)|\(iv\)|\(II\))\s+/g, "<br>$1 ");
         // Numbered statements (1., 2., 3.) when preceded by colon/question mark
         seg = seg.replace(/([?:])\s+(1\.|2\.|3\.|I\.|II\.)\s+/g, "$1<br><strong>$2</strong> ");
@@ -4044,7 +4273,7 @@ function fmtRich(raw, qObj) {
       const t = String(s || "").trim();
       return !t || _isPureMathOrNum(t) || !!cache[t];
     });
-    if (pill && !allCached) pill.innerHTML = `हिं …`;
+    if (pill && !allCached) { if (pill.classList.contains("edu-book-btn")) pill.classList.add("loading"); else pill.innerHTML = `हिं …`; }
 
     trBatchEnToHi(batch).then((ok) => {
       if (seq !== st._trSeq || st.lang !== "hi") return;
@@ -4060,7 +4289,11 @@ function fmtRich(raw, qObj) {
       }
       const p2 = document.getElementById("langPillBtn");
       if (p2) {
-        if (ok) {
+        p2.classList.remove("loading");
+        if (p2.classList.contains("edu-book-btn")) {
+          p2.classList.toggle("active", !!ok);
+          if (!ok && typeof toast === "function") toast("Hindi translation unavailable right now — check internet");
+        } else if (ok) {
           p2.innerHTML = `हिं <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`;
         } else {
           p2.innerHTML = `EN <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`;
@@ -4073,7 +4306,7 @@ function fmtRich(raw, qObj) {
     }).catch(() => {
       if (seq !== st._trSeq) return;
       const p2 = document.getElementById("langPillBtn");
-      if (p2) p2.innerHTML = `EN <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`;
+      if (p2) { p2.classList.remove("loading"); if (p2.classList.contains("edu-book-btn")) p2.classList.remove("active"); else p2.innerHTML = `EN <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`; }
       if (typeof toast === "function") toast("Hindi translation needs internet connection");
     });
   }
@@ -4121,47 +4354,34 @@ function fmtRich(raw, qObj) {
     const isTcs = st.view === "test" && st.iface === "old";
     document.body.classList.toggle("cbt-active", st.view === "test");
     document.body.classList.toggle("tcs-mode", isTcs);
-    if (st.view === "test" && isTcs) {
-      const hh = String(Math.floor(st.leftSec / 3600)).padStart(2, "0");
-      const mm = String(Math.floor((st.leftSec % 3600) / 60)).padStart(2, "0");
-      const ss = String(st.leftSec % 60).padStart(2, "0");
-      const lowCls = st.leftSec <= 120 ? "low" : "";
-      tb.className = "topbar exam-mode";
+    if (st.view === "test") {
+      const curQ = st.qs && st.qs[st.cur];
+      const hideLang = curQ && _isEnglishSec(curQ.sec);
+      const pTitle = (st.paper && st.paper.title) ? st.paper.title : "Mock Test";
+      tb.className = "topbar exam-mode edu-topbar";
       tb.innerHTML = `
-        <div class="tb-left" style="gap:6px;">
-          <button type="button" class="cbt-min-btn" id="tbBackBtn" title="Exit" aria-label="Back">←</button>
-          <button type="button" class="cbt-min-btn" id="fontDecBtn" title="Decrease Font" aria-label="Decrease Font">−</button>
-          <button type="button" class="cbt-min-btn" id="fontIncBtn" title="Increase Font" aria-label="Increase Font">+</button>
-        </div>
-        <div class="tb-right" style="gap:7px;">
-          <button type="button" class="tcs-pause-ico" id="pauseBtn" title="Pause" aria-label="Pause">
+        <div class="edu-tb-left">
+          <button type="button" class="edu-pause-btn" id="pauseBtn" title="Pause / Save &amp; Exit" aria-label="Pause">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
           </button>
-          <div class="tcs-timer-row">
-            <span class="tcs-tbox ${lowCls}" id="tcsH">${hh}</span>
-            <span class="tcs-tsep">:</span>
-            <span class="tcs-tbox ${lowCls}" id="tcsM">${mm}</span>
-            <span class="tcs-tsep">:</span>
-            <span class="tcs-tbox ${lowCls}" id="tcsS">${ss}</span>
+          <div class="edu-tb-meta">
+            <div class="edu-tb-timer ${st.leftSec <= 120 ? "low" : ""}" id="tbTimer">${fmtHMS(st.leftSec)}</div>
+            <div class="edu-tb-title">${esc(pTitle)}</div>
           </div>
-          <button type="button" class="ts-submit-pill" id="tcsSubmitBtn" title="Submit Test">Submit</button>
-        </div>`;
-      return;
-    }
-    if (st.view === "test") {
-      tb.className = "topbar exam-mode";
-      tb.innerHTML = `
-        <div class="tb-left" style="gap:6px;">
-          <button type="button" class="cbt-min-btn" id="tbBackBtn" title="Exit" aria-label="Back">←</button>
-          <button type="button" class="cbt-min-btn" id="fontIncBtn" title="Increase Font" aria-label="Increase Font">+</button>
-          <button type="button" class="cbt-min-btn" id="fontDecBtn" title="Decrease Font" aria-label="Decrease Font">−</button>
         </div>
-        <div class="tb-right" style="gap:10px;">
-          <button type="button" class="tcs-pause-ico" id="pauseBtn" title="Pause" aria-label="Pause"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg></button>
-          <div class="cbt-timer-wrap">
-            <span class="cbt-timer-lbl">Time Left</span>
-            <div class="cbt-timer-pill ${st.leftSec <= 120 ? "low" : ""}" id="tbTimer">${fmtHMS(st.leftSec)}</div>
-          </div>
+        <div class="edu-tb-right">
+          <button type="button" class="edu-tb-ico" id="fontDecBtn" title="Decrease Text Size" aria-label="Decrease Text Size">A−</button>
+          <button type="button" class="edu-tb-ico" id="fontIncBtn" title="Increase Text Size" aria-label="Increase Text Size">A+</button>
+          ${hideLang ? "" : `<button type="button" class="edu-tb-ico edu-book-btn ${st.lang === "hi" ? "active" : ""}" id="langPillBtn" title="Switch Language (EN / Hindi)" aria-label="Translate">
+            <svg width="20" height="18" viewBox="0 0 26 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+              <path d="M2 3.5L13 2v15.5L2 19V3.5z"/><path d="M24 3.5L13 2v15.5L24 19V3.5z"/>
+              <text x="5.2" y="13" fill="currentColor" stroke="none" font-size="7.5" font-weight="800" font-family="sans-serif">E</text>
+              <text x="15.2" y="13.2" fill="currentColor" stroke="none" font-size="7.5" font-weight="800" font-family="sans-serif">अ</text>
+            </svg>
+          </button>`}
+          <button type="button" class="edu-tb-ico" id="openPalBtn" title="Question Palette" aria-label="Question Palette">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
         </div>`;
       return;
     }
@@ -4391,64 +4611,65 @@ function fmtRich(raw, qObj) {
     const isTcs = st.iface === "old";
     const sb = document.getElementById("secBarWrap");
     if (isTcs) {
+      renderTopbar();
       sb.innerHTML = `
-        <div class="cbt-sec-strip">
-          <div class="cbt-sec-pills ${secs.length <= 4 ? "fit-4" : ""}">${secs.map((s, si) => {
+        <div class="edu-sec-tabs-bar">
+          <div class="edu-sec-tabs">${secs.map((s) => {
             const firstIdx = st.qs.findIndex(x => (x.sec || "General") === s);
             const isAct = curSec === s;
-            const secDone = secs.length > 1 && st.qs.some((x, idx) => (x.sec || "General") === s && st.ans[idx] !== -1);
-            return `<button type="button" class="cbt-sec-pill ${isAct ? "active" : ""}" data-jump-sec="${firstIdx}">${esc(trSecName(s))}</button>`;
+            return `<button type="button" class="edu-sec-tab ${isAct ? "active" : ""}" data-jump-sec="${firstIdx}">${esc(trSecName(s))}</button>`;
           }).join("")}</div>
+          <button type="button" class="edu-sub-btn" id="tcsSubmitBtn" title="Submit Test">Submit</button>
+        </div>
+        <div class="edu-status-strip">
+          <div>Total Questions Answered: <span class="edu-ans-pill">${totalAns}</span></div>
+          <div class="edu-rem-pill" id="cbtRemMin">Last ${minsLeft} Mins</div>
         </div>`;
       const showExp = st.instant && picked !== -1;
+      const isSavedBm = !!store.bookmarks[bmKey(st.paper.id, st.cur)];
       document.getElementById("app").innerHTML = `
-        <div class="cbt-sheet" style="padding-top:8px;">
-          <div class="tcs-qmeta">
-            <div class="tcs-qmeta-left">
-              <span class="tcs-qno">No. ${st.cur + 1}</span>
-              <span class="tcs-qclk">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+        <div class="cbt-sheet" style="padding:12px 16px 96px;">
+          <div class="edu-qmeta">
+            <div class="edu-qmeta-left">
+              <span class="edu-qno-badge">${st.cur + 1}</span>
+              <span class="edu-qmeta-div"></span>
+              <span class="edu-qtime">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
                 <span id="curQTime">${fmtTime(st.qTime[st.cur] || 0)}</span>
               </span>
-              <span class="tcs-mk">+${st.paper.pos}/ <span>-${st.paper.neg}</span></span>
+              <span class="edu-mk-tag">+${st.paper.pos}/<span>-${st.paper.neg}</span></span>
             </div>
-            <div class="tcs-qmeta-right">
-              ${_isEnglishSec(curSec) ? "" : `<button type="button" class="tcs-lang-pill ${st.lang === "hi" ? "active" : ""}" id="langPillBtn" title="Switch Language (EN / Hindi)">${st.lang === "hi" ? "हिं" : "EN"} <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>`}
-              <button type="button" class="tcs-ico-btn ${store.bookmarks[bmKey(st.paper.id, st.cur)] ? "saved" : ""}" id="bmQBtn" title="Bookmark" aria-label="Bookmark">
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="${store.bookmarks[bmKey(st.paper.id, st.cur)] ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            <div class="edu-qmeta-right">
+              <button type="button" class="edu-meta-ico" id="repQBtn" title="Report issue" aria-label="Report issue">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
               </button>
-              <button type="button" class="tcs-ico-btn report" id="repQBtn" title="Report issue" aria-label="Report issue">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="7.86 2 16.14 2 22 7.86 22 16.14 16.14 22 7.86 22 2 16.14 2 7.86 7.86 2"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+              <button type="button" class="edu-meta-ico ${isSavedBm ? "saved" : ""}" id="bmQBtn" title="Bookmark" aria-label="Bookmark">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="${isSavedBm ? "currentColor" : "none"}" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
               </button>
             </div>
           </div>
           <div class="q-stem">${fmtRich(q.q, q)}</div>
-          <div class="tcs-opt-list">
+          <div class="edu-opt-list">
             ${q.opts.map((opt, oi) => {
-              let cls = "tcs-opt-card";
+              let cls = "edu-opt-card";
               if (showExp) {
                 if (oi === q.ans || q.bonus) cls += " correct";
                 else if (oi === picked) cls += " wrong";
               } else if (oi === picked) {
                 cls += " selected";
               }
-              return `<button type="button" class="${cls}" data-pick="${oi}"><span class="tcs-radio"></span><span class="opt-text" style="flex:1;min-width:0;">${fmtRichOpt(opt)}</span></button>`;
+              return `<button type="button" class="${cls}" data-pick="${oi}"><span class="edu-opt-num">${oi + 1}.</span><span class="opt-text" style="flex:1;min-width:0;">${fmtRichOpt(opt)}</span></button>`;
             }).join("")}
           </div>
           ${showExp ? renderExpBox(q) : ""}
         </div>`;
       document.getElementById("dockWrap").innerHTML = `
-        <button type="button" class="cbt-pal-fab" id="openPalBtn" title="Question Palette" aria-label="Question Palette" style="bottom:80px;background:#16a34a;">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
-            <line x1="4" y1="6" x2="20" y2="6"/><line x1="8" y1="12" x2="20" y2="12"/><line x1="12" y1="18" x2="20" y2="18"/>
-          </svg>
-        </button>
-        <div class="tcs-bottom-bar">
-          <div class="tcs-bgrid">
-            <button type="button" class="tcs-bbtn prev" id="prevQBtn" ${isFirstInSec ? "disabled" : ""}>Previous<br>Question</button>
-            <button type="button" class="tcs-bbtn mfr ${st.rev[st.cur] ? "marked" : ""}" id="markRevBtn">${st.rev[st.cur] ? "Unmark<br>Review" : "Mark & Save<br>For Review"}</button>
-            <button type="button" class="tcs-bbtn clr" id="clearRespBtn" ${picked === -1 ? "disabled" : ""}>Clear<br>Response</button>
-            <button type="button" class="tcs-bbtn nxt ${isLastInSec ? "submit-last" : ""}" id="nextQBtn">${isLastInSec ? "Submit" : "Save & Next"}</button>
+        <div class="edu-bottom-bar">
+          <div class="edu-nav-bar" style="gap:7px;">
+            <button type="button" class="edu-nav-btn" style="padding:0 10px;font-size:12.5px;" id="prevQBtn" ${isFirstInSec ? "disabled" : ""}>Prev</button>
+            <button type="button" class="edu-nav-btn mfr ${st.rev[st.cur] ? "marked" : ""}" style="padding:0 8px;font-size:12.5px;" id="markRevBtn">${st.rev[st.cur] ? "Unmark" : "Review"}</button>
+            <button type="button" class="edu-nav-btn" style="padding:0 10px;font-size:12.5px;border-color:#fca5a5;color:#e11d48;" id="clearRespBtn" ${picked === -1 ? "disabled" : ""}>Clear</button>
+            <button type="button" class="edu-nav-btn primary ${isLastInSec ? "submit-last" : ""}" style="padding:0 14px;font-size:12.5px;" id="nextQBtn">${isLastInSec ? "Submit" : "Save & Next"}</button>
           </div>
         </div>`;
       runKatex();
@@ -4456,78 +4677,70 @@ function fmtRich(raw, qObj) {
       return;
     }
 
+    renderTopbar();
     sb.innerHTML = `
-      <div class="cbt-sec-strip">
-        <div class="cbt-sec-pills">${secs.map((s, si) => {
+      <div class="edu-sec-tabs-bar">
+        <div class="edu-sec-tabs">${secs.map((s) => {
           const firstIdx = st.qs.findIndex(x => (x.sec || "General") === s);
           const isAct = curSec === s;
           const isDone = st.secLocked && st.secDone[s];
           const isLocked = st.secLocked && !isAct && !isDone;
-          const lbl = (isDone ? "✓ " : "") + (secs.length === 1 ? "Part A" : `Part ${String.fromCharCode(65 + si)} · ${s}`);
-          return `<button type="button" class="cbt-sec-pill ${isAct ? "active" : ""} ${isDone ? "done" : ""} ${isLocked ? "locked" : ""}" ${isLocked || isDone ? "disabled" : `data-jump-sec="${firstIdx}"`}>${esc(lbl)}</button>`;
+          const lbl = (isDone ? "✓ " : "") + fullSecName(s);
+          return `<button type="button" class="edu-sec-tab ${isAct ? "active" : ""} ${isDone ? "done" : ""} ${isLocked ? "locked" : ""}" ${isLocked || isDone ? "disabled" : `data-jump-sec="${firstIdx}"`}>${esc(lbl)}</button>`;
         }).join("")}</div>
-        <div class="cbt-sec-actions">
-          ${picked !== -1 ? `<button type="button" class="cbt-act-chip" id="clearRespBtn">Clear</button>` : ""}
-          <button type="button" class="cbt-act-chip submit" id="tbSubmitBtn">${isFinalSec ? "Submit Test" : "Submit Section →"}</button>
-        </div>
+        <button type="button" class="edu-sub-btn" id="tbSubmitBtn">${isFinalSec ? "Submit Test" : "Submit Sec →"}</button>
       </div>
-      <div class="cbt-subj-bar">
-        <div class="cbt-subj-title">${esc(fullSecName(curSec))}</div>
-        <div class="cbt-ans-meta">Total Answered : <span class="cbt-ans-badge">${totalAns}</span></div>
-      </div>
-      <div class="cbt-qmeta-bar">
-        <div class="cbt-qnum-lbl">
-          <span>Question : ${st.cur + 1}</span>
-          <button type="button" class="q-bm" id="bmQBtn" title="Bookmark" style="width:28px;height:28px;font-size:15px;">${store.bookmarks[bmKey(st.paper.id, st.cur)] ? "⭐" : "☆"}</button>
-        </div>
-        <div class="cbt-rem-lbl" id="cbtRemMin">Last ${minsLeft} min remaining</div>
+      <div class="edu-status-strip">
+        <div>Total Questions Answered: <span class="edu-ans-pill">${totalAns}</span></div>
+        <div class="edu-rem-pill" id="cbtRemMin">Last ${minsLeft} Mins</div>
       </div>`;
 
     const showExp = st.instant && picked !== -1;
+    const isSavedBm = !!store.bookmarks[bmKey(st.paper.id, st.cur)];
     document.getElementById("app").innerHTML = `
-      <div class="cbt-sheet">
-        <div class="cbt-mini-meta">
-          <div class="cbt-mini-left">
-            <span class="cbt-qtimer" id="curQTime">⏱ ${fmtTime(st.qTime[st.cur] || 0)}</span>
-            <span class="cbt-mk-pill">+${st.paper.pos}/ <span>-${st.paper.neg}</span></span>
+      <div class="cbt-sheet" style="padding:12px 16px 96px;">
+        <div class="edu-qmeta">
+          <div class="edu-qmeta-left">
+            <span class="edu-qno-badge">${st.cur + 1}</span>
+            <span class="edu-qmeta-div"></span>
+            <span class="edu-qtime">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+              <span id="curQTime">${fmtTime(st.qTime[st.cur] || 0)}</span>
+            </span>
+            <span class="edu-mk-tag">+${st.paper.pos}/<span>-${st.paper.neg}</span></span>
           </div>
-          <div class="tcs-qmeta-right">
-            ${_isEnglishSec(curSec) ? "" : `<button type="button" class="tcs-lang-pill ${st.lang === "hi" ? "active" : ""}" id="langPillBtn" title="Switch Language (EN / Hindi)">${st.lang === "hi" ? "हिं" : "EN"} <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>`}
-            <button type="button" class="tcs-ico-btn ${store.bookmarks[bmKey(st.paper.id, st.cur)] ? "saved" : ""}" id="bmQBtn" title="Bookmark" aria-label="Bookmark">
-              <svg width="19" height="19" viewBox="0 0 24 24" fill="${store.bookmarks[bmKey(st.paper.id, st.cur)] ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <div class="edu-qmeta-right">
+            ${picked !== -1 ? `<button type="button" class="edu-clear-chip" id="clearRespBtn">Clear</button>` : ""}
+            <button type="button" class="edu-meta-ico" id="repQBtn" title="Report issue" aria-label="Report issue">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
             </button>
-            <button type="button" class="tcs-ico-btn report" id="repQBtn" title="Report issue" aria-label="Report issue">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="7.86 2 16.14 2 22 7.86 22 16.14 16.14 22 7.86 22 2 16.14 2 7.86 7.86 2"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            <button type="button" class="edu-meta-ico ${isSavedBm ? "saved" : ""}" id="bmQBtn" title="Bookmark" aria-label="Bookmark">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="${isSavedBm ? "currentColor" : "none"}" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
             </button>
           </div>
         </div>
         <div class="q-stem">${fmtRich(q.q, q)}</div>
-        <div class="cbt-opt-table">
+        <div class="edu-opt-list">
           ${q.opts.map((opt, oi) => {
-            let cls = "cbt-opt-row";
+            let cls = "edu-opt-card";
             if (showExp) {
               if (oi === q.ans || q.bonus) cls += " correct";
               else if (oi === picked) cls += " wrong";
             } else if (oi === picked) {
               cls += " selected";
             }
-            return `<button type="button" class="${cls}" data-pick="${oi}"><span class="cbt-rad-cell"><span class="cbt-radio"></span></span><span class="cbt-opt-body opt-text">${fmtRichOpt(opt)}</span></button>`;
+            return `<button type="button" class="${cls}" data-pick="${oi}"><span class="edu-opt-num">${oi + 1}.</span><span class="opt-text" style="flex:1;min-width:0;">${fmtRichOpt(opt)}</span></button>`;
           }).join("")}
         </div>
         ${showExp ? renderExpBox(q) : ""}
       </div>`;
 
     document.getElementById("dockWrap").innerHTML = `
-      <button type="button" class="cbt-pal-fab" id="openPalBtn" title="Question Palette" aria-label="Question Palette">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
-          <line x1="4" y1="6" x2="20" y2="6"/><line x1="8" y1="12" x2="20" y2="12"/><line x1="12" y1="18" x2="20" y2="18"/>
-        </svg>
-      </button>
-      <div class="cbt-bottom-bar">
-        <div class="cbt-nav-bar">
-          <button type="button" class="cbt-nav-btn" id="prevQBtn" ${isFirstInSec ? "disabled" : ""}>Previous</button>
-          <button type="button" class="cbt-nav-btn ${st.rev[st.cur] ? "marked" : ""}" id="markRevBtn">${st.rev[st.cur] ? "Unmark Review" : "Mark For Review"}</button>
-          <button type="button" class="cbt-nav-btn ${isLastInSec ? "submit-last" : ""}" id="nextQBtn">${nextLbl}</button>
+      <div class="edu-bottom-bar">
+        <div class="edu-nav-bar">
+          <button type="button" class="edu-nav-btn" id="prevQBtn" ${isFirstInSec ? "disabled" : ""}>Previous</button>
+          <button type="button" class="edu-nav-btn mfr ${st.rev[st.cur] ? "marked" : ""}" id="markRevBtn">${st.rev[st.cur] ? "Unmark Review" : "Mark For Review"}</button>
+          <button type="button" class="edu-nav-btn primary ${isLastInSec ? "submit-last" : ""}" id="nextQBtn">${nextLbl}</button>
         </div>
       </div>`;
     runKatex();
