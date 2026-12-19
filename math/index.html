@@ -4357,6 +4357,362 @@
       text-align: right;
       font-variant-numeric: tabular-nums;
     }
+
+    /* === v186 Cheat Table & Interactive Learning Mode === */
+    .cheat-mode-seg {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 4px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+    .cheat-mode-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 9px 6px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .cheat-mode-btn.active {
+      background: var(--primary);
+      color: #FFFFFF;
+      box-shadow: 0 2px 8px rgba(20, 123, 167, 0.24);
+    }
+    .cheat-tabs {
+      display: flex;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      gap: 8px;
+      margin-bottom: 14px;
+      padding-bottom: 2px;
+    }
+    .cheat-tabs::-webkit-scrollbar { display: none; }
+    .cheat-tab-pill {
+      flex: 0 0 auto;
+      padding: 9px 14px;
+      min-height: 40px;
+      font-size: 13.5px;
+      white-space: nowrap;
+    }
+    .cheat-toolbar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .cheat-search-wrap {
+      flex: 1;
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+    .cheat-search-input {
+      width: 100%;
+      height: 40px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-main);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 0 34px 0 14px;
+      outline: none;
+      box-shadow: var(--shadow-sm);
+    }
+    .cheat-search-input:focus {
+      border-color: var(--primary);
+    }
+    .cheat-search-clear {
+      position: absolute;
+      right: 8px;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: none;
+      background: var(--bg-soft, rgba(128,128,128,0.14));
+      color: var(--text-muted);
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+    .cheat-mask-btn {
+      flex: 0 0 auto;
+      height: 40px;
+      padding: 0 12px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--primary);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      box-shadow: var(--shadow-sm);
+    }
+    .cheat-mask-btn.active {
+      background: rgba(20, 123, 167, 0.14);
+      border-color: var(--primary);
+    }
+    .cheat-exact {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--primary);
+      font-variant-numeric: tabular-nums;
+    }
+    .cheat-dec-col {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+    .cheat-row-tap {
+      cursor: pointer;
+      transition: background 0.12s;
+    }
+    .cheat-row-tap:active {
+      background: rgba(20, 123, 167, 0.06);
+    }
+    .cheat-hidden-cell {
+      display: inline-block;
+      min-width: 64px;
+      padding: 4px 10px;
+      border-radius: 10px;
+      background: rgba(20, 123, 167, 0.10);
+      color: var(--primary);
+      font-size: 12.5px;
+      font-weight: 700;
+      text-align: center;
+      user-select: none;
+    }
+    .cheat-dir-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .cheat-dir-pills {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 3px;
+      gap: 3px;
+    }
+    .cheat-dir-pill {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 6px 10px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+    .cheat-dir-pill.active {
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+    .cheat-learn-stat {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+    .cheat-fc-progress {
+      height: 6px;
+      border-radius: 99px;
+      background: var(--border);
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+    .cheat-fc-progress-fill {
+      height: 100%;
+      background: var(--primary);
+      border-radius: 99px;
+      transition: width 0.25s ease;
+    }
+    .cheat-fc-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 24px;
+      padding: 28px 20px 24px;
+      min-height: 220px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(15, 38, 56, 0.08);
+      margin-bottom: 14px;
+      user-select: none;
+      transition: transform 0.14s ease, border-color 0.15s ease;
+    }
+    .cheat-fc-card:active { transform: scale(0.985); }
+    .cheat-fc-card.flipped { border-color: var(--primary); }
+    .cheat-fc-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+    .cheat-fc-main {
+      font-size: 44px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.15;
+      font-variant-numeric: tabular-nums;
+    }
+    .cheat-fc-answer {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border);
+      width: 100%;
+    }
+    .cheat-fc-exact {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--primary);
+      font-variant-numeric: tabular-nums;
+    }
+    .cheat-fc-dec {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+    .cheat-fc-hint {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 12px;
+    }
+    .cheat-fc-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .cheat-fc-btn {
+      height: 46px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-main);
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+    .cheat-fc-btn.good {
+      background: #0F9D58;
+      border-color: #0F9D58;
+      color: #FFFFFF;
+    }
+    .cheat-fc-btn.again {
+      background: rgba(234, 88, 12, 0.10);
+      border-color: rgba(234, 88, 12, 0.35);
+      color: #C2410C;
+    }
+    .cheat-fc-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .cheat-fc-nav .cheat-fc-btn {
+      flex: 1;
+      height: 40px;
+      font-size: 13.5px;
+    }
+    .cheat-quiz-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 24px 18px 20px;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(15, 38, 56, 0.07);
+      margin-bottom: 14px;
+    }
+    .cheat-quiz-prompt {
+      font-size: 42px;
+      font-weight: 800;
+      color: var(--text-main);
+      margin: 6px 0 4px;
+      font-variant-numeric: tabular-nums;
+    }
+    .cheat-quiz-sub {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+    .cheat-quiz-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .cheat-quiz-opt {
+      min-height: 62px;
+      padding: 10px 8px;
+      border-radius: 16px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--text-main);
+      font-size: 18px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      font-variant-numeric: tabular-nums;
+      transition: all 0.14s;
+    }
+    .cheat-quiz-opt small {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+    .cheat-quiz-opt.correct {
+      background: rgba(15, 157, 88, 0.14);
+      border-color: #0F9D58;
+      color: #0B7A43;
+    }
+    .cheat-quiz-opt.wrong {
+      background: rgba(220, 38, 38, 0.12);
+      border-color: #DC2626;
+      color: #B91C1C;
+    }
+    .cheat-quiz-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
     .cheat-trick-row {
       display: flex;
       align-items: center;
@@ -5037,6 +5393,12 @@
                 <span class="tile-icon" style="font-size:18px;font-weight:700;">%</span>
                 <span class="tile-label">% of num</span>
               </button>
+              <button class="tile-btn teal" id="btn-open-cheat-learn">
+                <span class="tile-icon">
+                  <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                </span>
+                <span class="tile-label">Learn Table</span>
+              </button>
             </div>
           </div>
 
@@ -5441,23 +5803,31 @@
             <button class="icon-btn circle-surface" id="btn-cheat-back" aria-label="Back">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="15 18 9 12 15 6"/></svg>
             </button>
-            <h2 class="page-title">Cheat table</h2>
+            <h2 class="page-title">Fraction → % Table</h2>
           </div>
         </header>
 
         <div class="scroll-content">
+          <div class="cheat-mode-seg" id="cheat-mode-seg">
+            <button class="cheat-mode-btn active" data-cmode="table">Cheat Table</button>
+            <button class="cheat-mode-btn" data-cmode="flashcards">Flashcards</button>
+            <button class="cheat-mode-btn" data-cmode="quiz">Learn Quiz</button>
+          </div>
           <div class="cheat-tabs" id="cheat-tabs">
-            <button class="cheat-tab-pill active" data-ctab="unit">1/n</button>
-            <button class="cheat-tab-pill" data-ctab="eighths">Eighths</button>
-            <button class="cheat-tab-pill" data-ctab="thirds">Thirds &amp; sixths</button>
-            <button class="cheat-tab-pill" data-ctab="fifths">Fifths &amp; tenths</button>
+            <button class="cheat-tab-pill active" data-ctab="unit">1/1 – 1/30</button>
+            <button class="cheat-tab-pill" data-ctab="thirds">3rds &amp; 6ths</button>
+            <button class="cheat-tab-pill" data-ctab="sevenths">7ths &amp; 14ths</button>
+            <button class="cheat-tab-pill" data-ctab="eighths">8ths &amp; 16ths</button>
+            <button class="cheat-tab-pill" data-ctab="ninths">9ths &amp; 11ths</button>
+            <button class="cheat-tab-pill" data-ctab="fifths">5ths, 15ths &amp; 20ths</button>
+            <button class="cheat-tab-pill" data-ctab="special">SSC Special</button>
             <button class="cheat-tab-pill" data-ctab="tricks">Tricks</button>
           </div>
           <div id="cheat-table-content"></div>
         </div>
 
         <div class="bottom-cta-bar">
-          <button class="primary-cta" id="btn-cheat-practice">Practice</button>
+          <button class="primary-cta" id="btn-cheat-practice">Practice Frac → %</button>
         </div>
       </section>
 
@@ -9653,124 +10023,402 @@
         });
       }
 
-      const CHEAT_TABLE_TABS = {
-        unit: {
-          tipSub: 'Divide the top by the bottom, then × 100',
-          tipEx: '3 ÷ 4 = 0.75 → <span class="accent">75%</span>',
-          rows: [
-            ['1','2','0.5','50%'], ['1','3','0.333...','33.33%'], ['1','4','0.25','25%'],
-            ['1','5','0.2','20%'], ['1','6','0.1666...','16.67%'], ['1','7','0.1428...','14.29%'],
-            ['1','8','0.125','12.5%'], ['1','9','0.111...','11.11%'], ['1','10','0.1','10%'],
-            ['1','11','0.0909...','9.09%'], ['1','12','0.0833...','8.33%'], ['1','13','0.0769...','7.69%'],
-            ['1','14','0.0714...','7.14%'], ['1','15','0.0666...','6.67%'], ['1','16','0.0625','6.25%'],
-            ['1','20','0.05','5%']
-          ]
-        },
-        eighths: {
-          tipSub: 'Each eighth adds 12.5% (half of 25%)',
-          tipEx: '5 × 12.5% = <span class="accent">62.5%</span>',
-          rows: [
-            ['1','8','0.125','12.5%'], ['2','8','0.25','25%'], ['3','8','0.375','37.5%'],
-            ['4','8','0.5','50%'], ['5','8','0.625','62.5%'], ['6','8','0.75','75%'],
-            ['7','8','0.875','87.5%'], ['1','16','0.0625','6.25%'], ['3','16','0.1875','18.75%'],
-            ['5','16','0.3125','31.25%'], ['7','16','0.4375','43.75%'], ['9','16','0.5625','56.25%']
-          ]
-        },
-        thirds: {
-          tipSub: 'Sixths are half of thirds; ninths repeat the numerator',
-          tipEx: '5/6 = 1 − 1/6 = <span class="accent">83.33%</span>',
-          rows: [
-            ['1','3','0.333...','33.33%'], ['2','3','0.666...','66.67%'],
-            ['1','6','0.1666...','16.67%'], ['5','6','0.8333...','83.33%'],
-            ['1','9','0.111...','11.11%'], ['2','9','0.222...','22.22%'],
-            ['4','9','0.444...','44.44%'], ['5','9','0.555...','55.56%'],
-            ['7','9','0.777...','77.78%'], ['8','9','0.888...','88.89%'],
-            ['1','12','0.0833...','8.33%'], ['5','12','0.4166...','41.67%'],
-            ['7','12','0.5833...','58.33%'], ['11','12','0.9166...','91.67%']
-          ]
-        },
-        fifths: {
-          tipSub: 'Multiply fifths by 20%, tenths by 10%, twentieths by 5%',
-          tipEx: '7/20 = 7 × 5% = <span class="accent">35%</span>',
-          rows: [
-            ['1','5','0.2','20%'], ['2','5','0.4','40%'], ['3','5','0.6','60%'], ['4','5','0.8','80%'],
-            ['1','10','0.1','10%'], ['3','10','0.3','30%'], ['7','10','0.7','70%'], ['9','10','0.9','90%'],
-            ['1','20','0.05','5%'], ['3','20','0.15','15%'], ['7','20','0.35','35%'],
-            ['9','20','0.45','45%'], ['11','20','0.55','55%'], ['13','20','0.65','65%'],
-            ['17','20','0.85','85%'], ['19','20','0.95','95%']
-          ]
-        },
-        tricks: [
-          { badge: '50%', title: 'Take half', ex: '50% of 80 = 40' },
-          { badge: '25%', title: 'Divide by 4', ex: '25% of 80 = 20' },
-          { badge: '10%', title: 'Divide by 10', ex: '10% of 80 = 8' },
-          { badge: '5%', title: 'Half of 10%', ex: '5% of 80 = 4' },
-          { badge: '1%', title: 'Divide by 100', ex: '1% of 80 = 0.8' },
-          { badge: '75%', title: '50% + 25%', ex: '75% of 80 = 60' },
-          { badge: 'a ⇄ b', title: 'Swap: a% of b = b% of a', ex: '8% of 25 = 25% of 8 = 2' },
-          { badge: '?%', title: 'Part ÷ whole × 100', ex: '45 of 180 → 25%' }
-        ]
-      };
+      const CHEAT_TABLE_TABS = {"unit": {"label": "1/1 – 1/30", "tipSub": "Master 1/1 to 1/30 first — almost every SSC percentage is a multiple of these", "tipEx": "1/7 = 14 2/7% → <span class=\"accent\">3/7 = 42 6/7%</span>", "rows": [["1", "1", "100%", "100%"], ["1", "2", "50%", "50%"], ["1", "3", "33 1/3%", "33.33%"], ["1", "4", "25%", "25%"], ["1", "5", "20%", "20%"], ["1", "6", "16 2/3%", "16.67%"], ["1", "7", "14 2/7%", "14.29%"], ["1", "8", "12 1/2%", "12.5%"], ["1", "9", "11 1/9%", "11.11%"], ["1", "10", "10%", "10%"], ["1", "11", "9 1/11%", "9.09%"], ["1", "12", "8 1/3%", "8.33%"], ["1", "13", "7 9/13%", "7.69%"], ["1", "14", "7 1/7%", "7.14%"], ["1", "15", "6 2/3%", "6.67%"], ["1", "16", "6 1/4%", "6.25%"], ["1", "17", "5 15/17%", "5.88%"], ["1", "18", "5 5/9%", "5.56%"], ["1", "19", "5 5/19%", "5.26%"], ["1", "20", "5%", "5%"], ["1", "21", "4 16/21%", "4.76%"], ["1", "22", "4 6/11%", "4.55%"], ["1", "23", "4 8/23%", "4.35%"], ["1", "24", "4 1/6%", "4.17%"], ["1", "25", "4%", "4%"], ["1", "26", "3 11/13%", "3.85%"], ["1", "27", "3 19/27%", "3.70%"], ["1", "28", "3 4/7%", "3.57%"], ["1", "29", "3 13/29%", "3.45%"], ["1", "30", "3 1/3%", "3.33%"], ["1", "40", "2 1/2%", "2.5%"], ["1", "50", "2%", "2%"], ["1", "100", "1%", "1%"]]}, "thirds": {"label": "3rds, 6ths & 12ths", "tipSub": "Sixths are half of thirds; twelfths are half of sixths", "tipEx": "5/6 = 1 − 1/6 = <span class=\"accent\">83 1/3% (83.33%)</span>", "rows": [["1", "3", "33 1/3%", "33.33%"], ["2", "3", "66 2/3%", "66.67%"], ["4", "3", "133 1/3%", "133.33%"], ["5", "3", "166 2/3%", "166.67%"], ["1", "6", "16 2/3%", "16.67%"], ["5", "6", "83 1/3%", "83.33%"], ["7", "6", "116 2/3%", "116.67%"], ["1", "12", "8 1/3%", "8.33%"], ["5", "12", "41 2/3%", "41.67%"], ["7", "12", "58 1/3%", "58.33%"], ["11", "12", "91 2/3%", "91.67%"], ["13", "12", "108 1/3%", "108.33%"]]}, "sevenths": {"label": "7ths & 14ths", "tipSub": "All sevenths cycle the digits 142857! Just multiply 14 2/7% by the numerator", "tipEx": "4/7 = 4 × 14 2/7% = <span class=\"accent\">57 1/7% (57.14%)</span>", "rows": [["1", "7", "14 2/7%", "14.29%"], ["2", "7", "28 4/7%", "28.57%"], ["3", "7", "42 6/7%", "42.86%"], ["4", "7", "57 1/7%", "57.14%"], ["5", "7", "71 3/7%", "71.43%"], ["6", "7", "85 5/7%", "85.71%"], ["8", "7", "114 2/7%", "114.29%"], ["1", "14", "7 1/7%", "7.14%"], ["3", "14", "21 3/7%", "21.43%"], ["5", "14", "35 5/7%", "35.71%"], ["9", "14", "64 2/7%", "64.29%"], ["11", "14", "78 4/7%", "78.57%"], ["13", "14", "92 6/7%", "92.86%"]]}, "eighths": {"label": "8ths & 16ths", "tipSub": "Each eighth adds 12.5%; each sixteenth adds 6.25%", "tipEx": "5/8 = 5 × 12.5% = <span class=\"accent\">62 1/2% (62.5%)</span>", "rows": [["1", "8", "12 1/2%", "12.5%"], ["2", "8", "25%", "25%"], ["3", "8", "37 1/2%", "37.5%"], ["4", "8", "50%", "50%"], ["5", "8", "62 1/2%", "62.5%"], ["6", "8", "75%", "75%"], ["7", "8", "87 1/2%", "87.5%"], ["9", "8", "112 1/2%", "112.5%"], ["11", "8", "137 1/2%", "137.5%"], ["1", "16", "6 1/4%", "6.25%"], ["3", "16", "18 3/4%", "18.75%"], ["5", "16", "31 1/4%", "31.25%"], ["7", "16", "43 3/4%", "43.75%"], ["9", "16", "56 1/4%", "56.25%"], ["11", "16", "68 3/4%", "68.75%"], ["13", "16", "81 1/4%", "81.25%"], ["15", "16", "93 3/4%", "93.75%"]]}, "ninths": {"label": "9ths & 11ths", "tipSub": "Mirror trick: n/9 repeats n (11.11% × n); n/11 is multiples of 9 (9.09% × n)", "tipEx": "4/9 = <span class=\"accent\">44 4/9%</span> &nbsp;·&nbsp; 4/11 = <span class=\"accent\">36 4/11%</span>", "rows": [["1", "9", "11 1/9%", "11.11%"], ["2", "9", "22 2/9%", "22.22%"], ["4", "9", "44 4/9%", "44.44%"], ["5", "9", "55 5/9%", "55.56%"], ["7", "9", "77 7/9%", "77.78%"], ["8", "9", "88 8/9%", "88.89%"], ["1", "11", "9 1/11%", "9.09%"], ["2", "11", "18 2/11%", "18.18%"], ["3", "11", "27 3/11%", "27.27%"], ["4", "11", "36 4/11%", "36.36%"], ["5", "11", "45 5/11%", "45.45%"], ["6", "11", "54 6/11%", "54.55%"], ["7", "11", "63 7/11%", "63.64%"], ["8", "11", "72 8/11%", "72.73%"], ["9", "11", "81 9/11%", "81.82%"], ["10", "11", "90 10/11%", "90.91%"]]}, "fifths": {"label": "5ths, 15ths & 20ths", "tipSub": "Fifths = ×20%, Tenths = ×10%, Fifteenths = ×6 2/3%, Twentieths = ×5%, 25ths = ×4%", "tipEx": "7/15 = 7 × 6 2/3% = <span class=\"accent\">46 2/3% (46.67%)</span>", "rows": [["1", "5", "20%", "20%"], ["2", "5", "40%", "40%"], ["3", "5", "60%", "60%"], ["4", "5", "80%", "80%"], ["1", "10", "10%", "10%"], ["3", "10", "30%", "30%"], ["7", "10", "70%", "70%"], ["9", "10", "90%", "90%"], ["1", "15", "6 2/3%", "6.67%"], ["2", "15", "13 1/3%", "13.33%"], ["4", "15", "26 2/3%", "26.67%"], ["7", "15", "46 2/3%", "46.67%"], ["8", "15", "53 1/3%", "53.33%"], ["11", "15", "73 1/3%", "73.33%"], ["13", "15", "86 2/3%", "86.67%"], ["14", "15", "93 1/3%", "93.33%"], ["1", "20", "5%", "5%"], ["3", "20", "15%", "15%"], ["7", "20", "35%", "35%"], ["9", "20", "45%", "45%"], ["11", "20", "55%", "55%"], ["13", "20", "65%", "65%"], ["17", "20", "85%", "85%"], ["19", "20", "95%", "95%"], ["1", "25", "4%", "4%"], ["2", "25", "8%", "8%"], ["3", "25", "12%", "12%"], ["4", "25", "16%", "16%"], ["6", "25", "24%", "24%"], ["7", "25", "28%", "28%"], ["8", "25", "32%", "32%"], ["9", "25", "36%", "36%"], ["12", "25", "48%", "48%"]]}, "special": {"label": "SSC Special", "tipSub": "High-frequency exam multiples & improper fractions (>100% splits cleanly as 1 + r/d)", "tipEx": "137.5% = 100% + 37.5% = <span class=\"accent\">1 + 3/8 = 11/8</span>", "rows": [["3", "4", "75%", "75%"], ["5", "4", "125%", "125%"], ["7", "4", "175%", "175%"], ["2", "13", "15 5/13%", "15.38%"], ["3", "13", "23 1/13%", "23.08%"], ["4", "13", "30 10/13%", "30.77%"], ["5", "13", "38 6/13%", "38.46%"], ["2", "17", "11 13/17%", "11.76%"], ["3", "17", "17 11/17%", "17.65%"], ["4", "17", "23 9/17%", "23.53%"], ["5", "18", "27 7/9%", "27.78%"], ["7", "18", "38 8/9%", "38.89%"], ["11", "18", "61 1/9%", "61.11%"], ["2", "19", "10 10/19%", "10.53%"], ["3", "19", "15 15/19%", "15.79%"], ["4", "19", "21 1/19%", "21.05%"], ["5", "24", "20 5/6%", "20.83%"], ["7", "24", "29 1/6%", "29.17%"], ["11", "24", "45 5/6%", "45.83%"], ["3", "40", "7 1/2%", "7.5%"], ["7", "40", "17 1/2%", "17.5%"], ["9", "40", "22 1/2%", "22.5%"], ["11", "40", "27 1/2%", "27.5%"], ["13", "40", "32 1/2%", "32.5%"], ["17", "40", "42 1/2%", "42.5%"], ["19", "40", "47 1/2%", "47.5%"]]}, "tricks": [{"badge": "1 − 1/n", "title": "Complement trick for (n−1)/n", "ex": "7/8 = 100% − 12.5% = 87.5% · 11/12 = 100% − 8 1/3% = 91 2/3%"}, {"badge": "9 ⇄ 11", "title": "9ths & 11ths mirror pair", "ex": "1/9 = 11.11% (×11) · 1/11 = 9.09% (×9)"}, {"badge": "÷ 2", "title": "Halving chain for fast recall", "ex": "1/3 (33.33%) → 1/6 (16.67%) → 1/12 (8.33%) → 1/24 (4.17%)"}, {"badge": ">100%", "title": "Split above 100% into whole + fraction", "ex": "116 2/3% = 1 + 1/6 = 7/6 · 142 6/7% = 1 + 3/7 = 10/7"}, {"badge": "50%", "title": "Take half", "ex": "50% of 80 = 40"}, {"badge": "25%", "title": "Divide by 4", "ex": "25% of 80 = 20"}, {"badge": "10%", "title": "Divide by 10", "ex": "10% of 80 = 8"}, {"badge": "5%", "title": "Half of 10%", "ex": "5% of 80 = 4"}, {"badge": "1%", "title": "Divide by 100", "ex": "1% of 80 = 0.8"}, {"badge": "a ⇄ b", "title": "Swap: a% of b = b% of a", "ex": "8% of 25 = 25% of 8 = 2"}, {"badge": "?%", "title": "Part ÷ whole × 100", "ex": "45 of 180 → 1/4 = 25%"}]};
+
+      const CHEAT_ALL_ROWS = (() => {
+        const seen = new Set();
+        const out = [];
+        ['unit', 'thirds', 'sevenths', 'eighths', 'ninths', 'fifths', 'special'].forEach(k => {
+          (CHEAT_TABLE_TABS[k]?.rows || []).forEach(r => {
+            const key = r[0] + '/' + r[1];
+            if (!seen.has(key)) { seen.add(key); out.push(r); }
+          });
+        });
+        return out;
+      })();
 
       let _activeCheatTab = 'unit';
-      function renderCheatTableScreen(tabKey) {
-        _activeCheatTab = tabKey || _activeCheatTab || 'unit';
+      let _activeCheatMode = 'table'; // 'table' | 'flashcards' | 'quiz'
+      let _cheatReturnScreen = 'screen-standard-setup';
+      let _cheatSearch = '';
+      let _cheatMaskMode = 'none'; // 'none' | 'pct' | 'frac'
+      let _cheatRevealedSet = new Set();
+      let _cheatLearnDir = 'f2p'; // 'f2p' | 'p2f'
+      let _cheatDeck = [];
+      let _cheatDeckIdx = 0;
+      let _cheatCardFlipped = false;
+      let _cheatMastered = new Set();
+      try {
+        const savedM = JSON.parse(localStorage.getItem('mw_frac_mastered_v1') || '[]');
+        if (Array.isArray(savedM)) savedM.forEach(k => _cheatMastered.add(k));
+      } catch (_) {}
+      function saveCheatMastered() {
+        try { localStorage.setItem('mw_frac_mastered_v1', JSON.stringify(Array.from(_cheatMastered))); } catch (_) {}
+      }
+
+      let _cheatQuizState = { q: null, options: [], answered: false, pickedIdx: -1, streak: 0, right: 0, total: 0 };
+
+      function getCheatPoolForTab(tabKey) {
+        if (!tabKey || tabKey === 'tricks') return CHEAT_ALL_ROWS.slice();
+        return (CHEAT_TABLE_TABS[tabKey]?.rows || CHEAT_ALL_ROWS).slice();
+      }
+
+      function resetCheatDeck(shuffleIt) {
+        const pool = getCheatPoolForTab(_activeCheatTab);
+        _cheatDeck = pool.slice();
+        if (shuffleIt) {
+          for (let i = _cheatDeck.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [_cheatDeck[i], _cheatDeck[j]] = [_cheatDeck[j], _cheatDeck[i]];
+          }
+        }
+        _cheatDeckIdx = 0;
+        _cheatCardFlipped = false;
+      }
+
+      function nextCheatQuizQuestion() {
+        const pool = getCheatPoolForTab(_activeCheatTab);
+        const q = pool[Math.floor(Math.random() * pool.length)];
+        const qKey = q[0] + '/' + q[1];
+        const distractorSource = pool.length >= 6 ? pool : CHEAT_ALL_ROWS;
+        const opts = [q];
+        const usedKeys = new Set([qKey]);
+        const usedExact = new Set([q[2]]);
+        let guard = 0;
+        while (opts.length < 4 && guard < 120) {
+          guard++;
+          const cand = distractorSource[Math.floor(Math.random() * distractorSource.length)];
+          const ck = cand[0] + '/' + cand[1];
+          if (!usedKeys.has(ck) && !usedExact.has(cand[2])) {
+            usedKeys.add(ck);
+            usedExact.add(cand[2]);
+            opts.push(cand);
+          }
+        }
+        for (let i = opts.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [opts[i], opts[j]] = [opts[j], opts[i]];
+        }
+        _cheatQuizState.q = q;
+        _cheatQuizState.options = opts;
+        _cheatQuizState.answered = false;
+        _cheatQuizState.pickedIdx = -1;
+      }
+
+      function renderCheatTableScreen(tabKey, modeKey) {
+        if (tabKey) {
+          _activeCheatTab = tabKey;
+          _cheatRevealedSet.clear();
+          resetCheatDeck(false);
+          if (_activeCheatMode === 'quiz') nextCheatQuizQuestion();
+        }
+        if (modeKey) {
+          _activeCheatMode = modeKey;
+          if (_activeCheatMode !== 'table' && _activeCheatTab === 'tricks') {
+            _activeCheatTab = 'unit';
+          }
+          if (_activeCheatMode === 'flashcards') resetCheatDeck(false);
+          if (_activeCheatMode === 'quiz') nextCheatQuizQuestion();
+        }
+        document.querySelectorAll('#cheat-mode-seg .cheat-mode-btn').forEach(b => {
+          b.classList.toggle('active', b.dataset.cmode === _activeCheatMode);
+        });
         document.querySelectorAll('#cheat-tabs .cheat-tab-pill').forEach(b => {
+          const isTricks = b.dataset.ctab === 'tricks';
+          b.style.display = (_activeCheatMode !== 'table' && isTricks) ? 'none' : '';
           b.classList.toggle('active', b.dataset.ctab === _activeCheatTab);
         });
         const container = document.getElementById('cheat-table-content');
         if (!container) return;
-        if (_activeCheatTab === 'tricks') {
-          container.innerHTML = `
-            <div class="cheat-table-card">
-              ${CHEAT_TABLE_TABS.tricks.map(t => `
-                <div class="cheat-trick-row">
-                  <div class="cheat-trick-badge">${t.badge}</div>
-                  <div class="cheat-trick-info">
-                    <div class="cheat-trick-rule">${t.title}</div>
-                    <div class="cheat-trick-sample">${t.ex}</div>
+
+        // ---- MODE 1: CHEAT TABLE VIEW ----
+        if (_activeCheatMode === 'table') {
+          if (_activeCheatTab === 'tricks') {
+            container.innerHTML = `
+              <div class="cheat-table-card">
+                ${CHEAT_TABLE_TABS.tricks.map(t => `
+                  <div class="cheat-trick-row">
+                    <div class="cheat-trick-badge">${t.badge}</div>
+                    <div class="cheat-trick-info">
+                      <div class="cheat-trick-rule">${t.title}</div>
+                      <div class="cheat-trick-sample">${t.ex}</div>
+                    </div>
                   </div>
-                </div>
-              `).join('')}
+                `).join('')}
+              </div>
+            `;
+            return;
+          }
+          const tab = CHEAT_TABLE_TABS[_activeCheatTab] || CHEAT_TABLE_TABS.unit;
+          const qStr = (_cheatSearch || '').trim().toLowerCase();
+          const rows = qStr
+            ? CHEAT_ALL_ROWS.filter(([n, d, ex, dec]) =>
+                (n + '/' + d).includes(qStr) ||
+                ex.toLowerCase().includes(qStr) ||
+                dec.toLowerCase().includes(qStr)
+              )
+            : tab.rows;
+          const maskLabel = _cheatMaskMode === 'none'
+            ? 'Hide %'
+            : (_cheatMaskMode === 'pct' ? 'Hide Frac' : 'Show All');
+          container.innerHTML = `
+            <div class="cheat-toolbar">
+              <div class="cheat-search-wrap">
+                <input type="text" class="cheat-search-input" id="cheat-search-input" placeholder="Search 1/7, 16.6, /12..." value="${_cheatSearch.replace(/"/g, '&quot;')}" autocomplete="off" />
+                <button type="button" class="cheat-search-clear" id="cheat-search-clear" style="display:${qStr ? 'flex' : 'none'};">×</button>
+              </div>
+              <button type="button" class="cheat-mask-btn ${_cheatMaskMode !== 'none' ? 'active' : ''}" id="cheat-mask-toggle">${maskLabel}</button>
+            </div>
+            ${!qStr ? `
+              <div class="cheat-tip-card">
+                <div class="cheat-tip-sub">${tab.tipSub}</div>
+                <div class="cheat-tip-ex">${tab.tipEx}</div>
+              </div>
+            ` : `<div class="cheat-tip-sub" style="margin:0 4px 10px;">Showing ${rows.length} matching fraction${rows.length === 1 ? '' : 's'} across all tables</div>`}
+            <div class="cheat-table-card">
+              <table class="cheat-full-table">
+                <thead><tr><th>Fraction</th><th>Exact %</th><th style="text-align:right;">Decimal %</th></tr></thead>
+                <tbody>
+                  ${rows.length === 0 ? `<tr><td colspan="3" style="text-align:center;color:var(--text-muted);padding:20px;">No matching fraction found</td></tr>` : rows.map(([n, d, exact, dec]) => {
+                    const rKey = n + '/' + d;
+                    const isRev = _cheatRevealedSet.has(rKey);
+                    const hideFrac = _cheatMaskMode === 'frac' && !isRev;
+                    const hidePct = _cheatMaskMode === 'pct' && !isRev;
+                    return `
+                      <tr class="cheat-row-tap" data-rkey="${rKey}">
+                        <td>${hideFrac ? `<span class="cheat-hidden-cell">Tap</span>` : `<span class="cheat-frac"><span>${n}</span><span class="cheat-frac-bar"></span><span>${d}</span></span>`}</td>
+                        <td class="cheat-exact">${hidePct ? `<span class="cheat-hidden-cell">Tap to show</span>` : exact}</td>
+                        <td class="cheat-dec-col">${hidePct ? `<span class="cheat-hidden-cell">?</span>` : dec}</td>
+                      </tr>
+                    `;
+                  }).join('')}
+                </tbody>
+              </table>
             </div>
           `;
+          const sInput = document.getElementById('cheat-search-input');
+          if (sInput) {
+            sInput.addEventListener('input', (e) => {
+              const pos = e.target.selectionStart;
+              _cheatSearch = e.target.value;
+              renderCheatTableScreen();
+              const again = document.getElementById('cheat-search-input');
+              if (again) { again.focus(); try { again.setSelectionRange(pos, pos); } catch (_) {} }
+            });
+          }
+          document.getElementById('cheat-search-clear')?.addEventListener('click', () => {
+            _cheatSearch = '';
+            renderCheatTableScreen();
+          });
+          document.getElementById('cheat-mask-toggle')?.addEventListener('click', () => {
+            _cheatMaskMode = _cheatMaskMode === 'none' ? 'pct' : (_cheatMaskMode === 'pct' ? 'frac' : 'none');
+            _cheatRevealedSet.clear();
+            renderCheatTableScreen();
+          });
+          container.querySelectorAll('.cheat-row-tap').forEach(tr => {
+            tr.addEventListener('click', () => {
+              if (_cheatMaskMode === 'none') return;
+              const rk = tr.dataset.rkey;
+              if (_cheatRevealedSet.has(rk)) _cheatRevealedSet.delete(rk);
+              else _cheatRevealedSet.add(rk);
+              renderCheatTableScreen();
+            });
+          });
           return;
         }
-        const tab = CHEAT_TABLE_TABS[_activeCheatTab];
+
+        // ---- MODE 2: FLASHCARDS LEARN MODE ----
+        if (_activeCheatMode === 'flashcards') {
+          if (!_cheatDeck.length) resetCheatDeck(false);
+          if (_cheatDeckIdx >= _cheatDeck.length) _cheatDeckIdx = 0;
+          const card = _cheatDeck[_cheatDeckIdx];
+          const [n, d, exact, dec] = card;
+          const cKey = n + '/' + d;
+          const masteredCount = _cheatDeck.filter(r => _cheatMastered.has(r[0] + '/' + r[1])).length;
+          const pctDone = Math.round((masteredCount / Math.max(1, _cheatDeck.length)) * 100);
+          const isF2P = _cheatLearnDir === 'f2p';
+          const isMast = _cheatMastered.has(cKey);
+          container.innerHTML = `
+            <div class="cheat-dir-row">
+              <div class="cheat-dir-pills">
+                <button type="button" class="cheat-dir-pill ${isF2P ? 'active' : ''}" data-cdir="f2p">Frac → %</button>
+                <button type="button" class="cheat-dir-pill ${!isF2P ? 'active' : ''}" data-cdir="p2f">% → Frac</button>
+              </div>
+              <span class="cheat-learn-stat">${_cheatDeckIdx + 1} / ${_cheatDeck.length} · ${masteredCount} learned</span>
+            </div>
+            <div class="cheat-fc-progress"><div class="cheat-fc-progress-fill" style="width:${pctDone}%;"></div></div>
+            <div class="cheat-fc-card ${_cheatCardFlipped ? 'flipped' : ''}" id="cheat-fc-card">
+              <div class="cheat-fc-kicker">${isF2P ? 'What percentage is' : 'What fraction is'}${isMast ? ' · ✓ Learned' : ''}</div>
+              <div class="cheat-fc-main">${isF2P ? `${n} / ${d}` : exact}</div>
+              ${!isF2P && dec !== exact ? `<div class="cheat-fc-dec">${dec}</div>` : ''}
+              ${_cheatCardFlipped ? `
+                <div class="cheat-fc-answer">
+                  <div class="cheat-fc-exact">${isF2P ? exact : `${n} / ${d}`}</div>
+                  ${isF2P && dec !== exact ? `<div class="cheat-fc-dec">Decimal: ${dec}</div>` : ''}
+                  <div class="cheat-fc-hint">${n} × 100 ÷ ${d} = ${dec}</div>
+                </div>
+              ` : `<div class="cheat-fc-hint">Tap card to reveal answer</div>`}
+            </div>
+            <div class="cheat-fc-actions">
+              <button type="button" class="cheat-fc-btn again" id="cheat-fc-again">Review Again ↻</button>
+              <button type="button" class="cheat-fc-btn good" id="cheat-fc-good">Got it ✓</button>
+            </div>
+            <div class="cheat-fc-nav">
+              <button type="button" class="cheat-fc-btn" id="cheat-fc-prev">‹ Prev</button>
+              <button type="button" class="cheat-fc-btn" id="cheat-fc-shuffle">Shuffle</button>
+              <button type="button" class="cheat-fc-btn" id="cheat-fc-next">Next ›</button>
+            </div>
+          `;
+          container.querySelectorAll('[data-cdir]').forEach(b => {
+            b.addEventListener('click', () => {
+              _cheatLearnDir = b.dataset.cdir;
+              _cheatCardFlipped = false;
+              renderCheatTableScreen();
+            });
+          });
+          document.getElementById('cheat-fc-card')?.addEventListener('click', () => {
+            _cheatCardFlipped = !_cheatCardFlipped;
+            renderCheatTableScreen();
+          });
+          document.getElementById('cheat-fc-good')?.addEventListener('click', () => {
+            _cheatMastered.add(cKey);
+            saveCheatMastered();
+            _cheatDeckIdx = (_cheatDeckIdx + 1) % _cheatDeck.length;
+            _cheatCardFlipped = false;
+            renderCheatTableScreen();
+          });
+          document.getElementById('cheat-fc-again')?.addEventListener('click', () => {
+            _cheatMastered.delete(cKey);
+            saveCheatMastered();
+            if (_cheatDeck.length > 2) {
+              const cur = _cheatDeck.splice(_cheatDeckIdx, 1)[0];
+              _cheatDeck.splice(Math.min(_cheatDeckIdx + 2, _cheatDeck.length), 0, cur);
+            } else {
+              _cheatDeckIdx = (_cheatDeckIdx + 1) % _cheatDeck.length;
+            }
+            _cheatCardFlipped = false;
+            renderCheatTableScreen();
+          });
+          document.getElementById('cheat-fc-prev')?.addEventListener('click', () => {
+            _cheatDeckIdx = (_cheatDeckIdx - 1 + _cheatDeck.length) % _cheatDeck.length;
+            _cheatCardFlipped = false;
+            renderCheatTableScreen();
+          });
+          document.getElementById('cheat-fc-next')?.addEventListener('click', () => {
+            _cheatDeckIdx = (_cheatDeckIdx + 1) % _cheatDeck.length;
+            _cheatCardFlipped = false;
+            renderCheatTableScreen();
+          });
+          document.getElementById('cheat-fc-shuffle')?.addEventListener('click', () => {
+            resetCheatDeck(true);
+            renderCheatTableScreen();
+          });
+          return;
+        }
+
+        // ---- MODE 3: QUICK LEARN QUIZ ----
+        if (!_cheatQuizState.q) nextCheatQuizQuestion();
+        const st = _cheatQuizState;
+        const [qn, qd, qExact, qDec] = st.q;
+        const isF2P = _cheatLearnDir === 'f2p';
         container.innerHTML = `
-          <div class="cheat-tip-card">
-            <div class="cheat-tip-sub">${tab.tipSub}</div>
-            <div class="cheat-tip-ex">${tab.tipEx}</div>
+          <div class="cheat-dir-row">
+            <div class="cheat-dir-pills">
+              <button type="button" class="cheat-dir-pill ${isF2P ? 'active' : ''}" data-cdir="f2p">Frac → %</button>
+              <button type="button" class="cheat-dir-pill ${!isF2P ? 'active' : ''}" data-cdir="p2f">% → Frac</button>
+            </div>
+            <span class="cheat-learn-stat">Streak: ${st.streak} · ${st.right}/${st.total}</span>
           </div>
-          <div class="cheat-table-card">
-            <table class="cheat-full-table">
-              <thead><tr><th>Fraction</th><th>Decimal</th><th>Percent</th></tr></thead>
-              <tbody>
-                ${tab.rows.map(([n, d, dec, pct]) => `
-                  <tr>
-                    <td><span class="cheat-frac"><span>${n}</span><span class="cheat-frac-bar"></span><span>${d}</span></span></td>
-                    <td class="cheat-dec">${dec}</td>
-                    <td class="cheat-pct">${pct}</td>
-                  </tr>
-                `).join('')}
-              </tbody>
-            </table>
+          <div class="cheat-quiz-card">
+            <div class="cheat-fc-kicker">${isF2P ? 'Convert fraction to percentage' : 'Convert percentage to fraction'}</div>
+            <div class="cheat-quiz-prompt">${isF2P ? `${qn} / ${qd}` : qExact}</div>
+            ${!isF2P && qDec !== qExact ? `<div class="cheat-quiz-sub">(${qDec})</div>` : ''}
+            <div class="cheat-quiz-grid">
+              ${st.options.map((opt, idx) => {
+                const isRightOpt = opt[0] === qn && opt[1] === qd;
+                let cls = '';
+                if (st.answered) {
+                  if (isRightOpt) cls = 'correct';
+                  else if (idx === st.pickedIdx) cls = 'wrong';
+                }
+                return `
+                  <button type="button" class="cheat-quiz-opt ${cls}" data-qidx="${idx}" ${st.answered ? 'disabled' : ''}>
+                    <span>${isF2P ? opt[2] : `${opt[0]} / ${opt[1]}`}</span>
+                    ${isF2P && opt[3] !== opt[2] ? `<small>${opt[3]}</small>` : ''}
+                  </button>
+                `;
+              }).join('')}
+            </div>
           </div>
+          ${st.answered ? `<button type="button" class="cheat-fc-btn good" id="cheat-quiz-next" style="width:100%;">Next Question ›</button>` : ''}
         `;
+        container.querySelectorAll('[data-cdir]').forEach(b => {
+          b.addEventListener('click', () => {
+            _cheatLearnDir = b.dataset.cdir;
+            nextCheatQuizQuestion();
+            renderCheatTableScreen();
+          });
+        });
+        container.querySelectorAll('.cheat-quiz-opt').forEach(btn => {
+          btn.addEventListener('click', () => {
+            if (_cheatQuizState.answered) return;
+            const idx = Number(btn.dataset.qidx);
+            const picked = _cheatQuizState.options[idx];
+            const ok = picked[0] === qn && picked[1] === qd;
+            _cheatQuizState.answered = true;
+            _cheatQuizState.pickedIdx = idx;
+            _cheatQuizState.total += 1;
+            if (ok) {
+              _cheatQuizState.right += 1;
+              _cheatQuizState.streak += 1;
+              _cheatMastered.add(qn + '/' + qd);
+              saveCheatMastered();
+            } else {
+              _cheatQuizState.streak = 0;
+            }
+            renderCheatTableScreen();
+            if (ok) {
+              setTimeout(() => {
+                if (_activeCheatMode === 'quiz' && _cheatQuizState.answered) {
+                  nextCheatQuizQuestion();
+                  renderCheatTableScreen();
+                }
+              }, 650);
+            }
+          });
+        });
+        document.getElementById('cheat-quiz-next')?.addEventListener('click', () => {
+          nextCheatQuizQuestion();
+          renderCheatTableScreen();
+        });
       }
 
+      document.querySelectorAll('#cheat-mode-seg .cheat-mode-btn').forEach(btn => {
+        btn.addEventListener('click', () => renderCheatTableScreen(null, btn.dataset.cmode));
+      });
       document.querySelectorAll('#cheat-tabs .cheat-tab-pill').forEach(btn => {
-        btn.addEventListener('click', () => renderCheatTableScreen(btn.dataset.ctab));
+        btn.addEventListener('click', () => renderCheatTableScreen(btn.dataset.ctab, null));
       });
       document.getElementById('btn-cheat-back')?.addEventListener('click', () => {
-        showScreen('screen-standard-setup', 'back');
+        showScreen(_cheatReturnScreen || 'screen-standard-setup', 'back');
       });
       document.getElementById('btn-cheat-practice')?.addEventListener('click', () => {
-        document.getElementById('btn-std-start')?.click();
+        if (_cheatReturnScreen === 'screen-home') {
+          openStandardSetup('frac_to_pct');
+        } else {
+          document.getElementById('btn-std-start')?.click();
+        }
+      });
+      document.getElementById('btn-open-cheat-learn')?.addEventListener('click', () => {
+        openCheatTableSheet('screen-home', 'table');
       });
 
-      function openCheatTableSheet() {
-        renderCheatTableScreen('unit');
+      function openCheatTableSheet(returnTo, startMode) {
+        _cheatReturnScreen = (typeof returnTo === 'string' && returnTo) ? returnTo : 'screen-standard-setup';
+        _cheatSearch = '';
+        _cheatMaskMode = 'none';
+        _cheatRevealedSet.clear();
+        renderCheatTableScreen('unit', startMode || 'table');
         showScreen('screen-cheat-table', 'forward');
       }
       document.getElementById('btn-std-start').addEventListener('click', () => {
