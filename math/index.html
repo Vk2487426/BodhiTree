@@ -4713,6 +4713,504 @@
       margin-bottom: 10px;
     }
 
+
+    /* === v187 Speed Math (Bank · SSC · Railway) Sub-App === */
+    .sm-launch-banner {
+      width: 100%;
+      margin-top: 12px;
+      padding: 14px 16px;
+      border-radius: 20px;
+      border: 1px solid rgba(20, 123, 167, 0.22);
+      background: linear-gradient(135deg, #0F2744 0%, #145374 58%, #0E7490 100%);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      text-align: left;
+      box-shadow: 0 8px 22px rgba(15, 39, 68, 0.18);
+      transition: transform 0.14s ease, box-shadow 0.14s ease;
+    }
+    .sm-launch-banner:active { transform: scale(0.985); }
+    .sm-launch-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+    .sm-launch-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.16);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 21px;
+      flex-shrink: 0;
+    }
+    .sm-launch-title {
+      font-size: 15.5px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      line-height: 1.2;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .sm-launch-tag {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: #F59E0B;
+      color: #1E1B18;
+    }
+    .sm-launch-sub {
+      font-size: 12px;
+      opacity: 0.88;
+      margin-top: 3px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .sm-launch-cta {
+      flex-shrink: 0;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.2);
+      font-size: 12.5px;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    /* Speed Math Hub */
+    .sm-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 4px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+    .sm-tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 10px 6px;
+      border-radius: 12px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      transition: all 0.14s;
+    }
+    .sm-tab-btn.active {
+      background: var(--primary);
+      color: #FFFFFF;
+      box-shadow: 0 3px 10px rgba(20, 123, 167, 0.24);
+    }
+    .sm-err-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 18px;
+      height: 18px;
+      padding: 0 5px;
+      border-radius: 999px;
+      background: #EF4444;
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 800;
+    }
+    .sm-sec-label {
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin: 14px 2px 10px;
+    }
+    .sm-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    @media (min-width: 600px) {
+      .sm-grid { grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    }
+    .sm-tile {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 14px 8px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.12s, border-color 0.14s;
+    }
+    .sm-tile:active { transform: scale(0.96); }
+    .sm-tile-ico {
+      width: 40px;
+      height: 40px;
+      border-radius: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 800;
+      background: rgba(20, 123, 167, 0.11);
+      color: var(--primary);
+    }
+    .sm-tile.adv .sm-tile-ico {
+      background: rgba(15, 118, 110, 0.12);
+      color: #0F766E;
+    }
+    .sm-tile-name {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-main);
+      text-align: center;
+      line-height: 1.2;
+    }
+
+    /* Setup Screen */
+    .sm-setup-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 18px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+    .sm-setup-h {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 10px;
+    }
+    .sm-pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .sm-pill {
+      padding: 9px 14px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-main);
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .sm-pill.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #FFFFFF;
+    }
+    .sm-range-inputs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .sm-field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+    .sm-field input {
+      width: 100%;
+      height: 42px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-main);
+      font-size: 16px;
+      font-weight: 800;
+      padding: 0 12px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Speed Math Quiz Screen (v185 viewport-safe!) */
+    #screen-sm-quiz {
+      display: none;
+      flex-direction: column;
+      height: var(--app-h, 100svh);
+      max-height: var(--app-h, 100svh);
+      overflow: hidden;
+    }
+    #screen-sm-quiz.active { display: flex; }
+    .sm-q-prog-wrap {
+      height: 5px;
+      background: var(--border);
+      margin: 0 16px 8px;
+      border-radius: 999px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    .sm-q-prog-fill {
+      height: 100%;
+      background: var(--primary);
+      transition: width 0.2s ease;
+    }
+    .sm-q-stage {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 18px;
+      overflow-y: auto;
+    }
+    .sm-q-card {
+      width: 100%;
+      max-width: 520px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 20px 18px;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(15, 38, 56, 0.07);
+    }
+    .sm-q-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary);
+      background: rgba(20, 123, 167, 0.1);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .sm-q-expr {
+      font-size: 34px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.2;
+      font-variant-numeric: tabular-nums;
+      word-break: break-word;
+    }
+    .sm-q-expr.compact { font-size: 25px; }
+    .sm-q-di {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-end;
+      font-size: 26px;
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--text-main);
+      font-variant-numeric: tabular-nums;
+      padding: 4px 16px 6px;
+      border-bottom: 2.5px solid var(--text-main);
+      margin: 4px auto 8px;
+    }
+    .sm-q-input-box {
+      margin: 14px auto 4px;
+      min-width: 150px;
+      max-width: 260px;
+      height: 54px;
+      border-radius: 16px;
+      border: 2px solid var(--primary);
+      background: var(--bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--text-main);
+      font-variant-numeric: tabular-nums;
+      padding: 0 14px;
+      transition: all 0.14s;
+    }
+    .sm-q-input-box.correct {
+      border-color: #0F9D58;
+      background: rgba(15, 157, 88, 0.12);
+      color: #0B7A43;
+    }
+    .sm-q-input-box.wrong {
+      border-color: #DC2626;
+      background: rgba(220, 38, 38, 0.10);
+      color: #B91C1C;
+      text-decoration: line-through;
+    }
+    .sm-q-reveal {
+      margin-top: 8px;
+      font-size: 16px;
+      font-weight: 800;
+      color: #0F9D58;
+      min-height: 22px;
+    }
+    .sm-q-mcq {
+      width: 100%;
+      max-width: 520px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .sm-q-mcq-btn {
+      min-height: 58px;
+      border-radius: 16px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--text-main);
+      font-size: 19px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.12s;
+    }
+    .sm-q-mcq-btn.correct { background: rgba(15, 157, 88, 0.16); border-color: #0F9D58; color: #0B7A43; }
+    .sm-q-mcq-btn.wrong { background: rgba(220, 38, 38, 0.13); border-color: #DC2626; color: #B91C1C; }
+    .sm-keypad {
+      width: 100%;
+      max-width: 440px;
+      margin: 0 auto;
+      padding: 6px 14px max(18px, env(safe-area-inset-bottom, 0px));
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .sm-key {
+      height: 52px;
+      border-radius: 14px;
+      border: none;
+      background: var(--primary);
+      color: #FFFFFF;
+      font-size: 22px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 3px 8px rgba(15, 38, 56, 0.12);
+    }
+    .sm-key:active { transform: scale(0.96); }
+    .sm-key.sec {
+      background: var(--surface);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      font-size: 18px;
+    }
+    .sm-key.ok {
+      background: #0F9D58;
+      color: #FFFFFF;
+      font-size: 17px;
+    }
+
+    /* Revision & Error Practice Cards */
+    .sm-rev-pills {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      margin-bottom: 12px;
+      padding-bottom: 2px;
+    }
+    .sm-rev-pills::-webkit-scrollbar { display: none; }
+    .sm-rev-pill {
+      flex: 0 0 auto;
+      padding: 8px 14px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--primary);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .sm-rev-pill.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #FFFFFF;
+    }
+    .sm-trig-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      font-variant-numeric: tabular-nums;
+    }
+    .sm-trig-table th, .sm-trig-table td {
+      padding: 9px 4px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+    .sm-trig-table th { color: var(--text-muted); font-weight: 700; font-size: 12.5px; }
+    .sm-trig-table td:first-child { font-weight: 800; color: var(--primary); text-align: left; padding-left: 6px; }
+    .sm-formula-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+    .sm-formula-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+    .sm-formula-line {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-main);
+      padding: 5px 0;
+      border-bottom: 1px dashed var(--border);
+      line-height: 1.4;
+    }
+    .sm-formula-line:last-child { border-bottom: none; }
+    .sm-err-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      margin-bottom: 8px;
+    }
+    .sm-err-q { font-size: 15.5px; font-weight: 800; color: var(--text-main); }
+    .sm-err-meta { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+    .sm-err-ans { font-size: 15px; font-weight: 800; color: #0F9D58; flex-shrink: 0; }
+    .sm-res-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .sm-res-stat {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 14px;
+      text-align: center;
+    }
+    .sm-res-val { font-size: 24px; font-weight: 800; color: var(--primary); }
+    .sm-res-lbl { font-size: 12px; font-weight: 700; color: var(--text-muted); margin-top: 2px; }
+
     .cheat-trick-row {
       display: flex;
       align-items: center;
@@ -5243,6 +5741,19 @@
               </button>
             </div>
           </div>
+
+          <!-- Speed Math (Bank · SSC · Railway) Access Button -->
+          <button type="button" class="sm-launch-banner" id="btn-open-speed-math">
+            <div class="sm-launch-left">
+              <div class="sm-launch-icon">🚀</div>
+              <div style="min-width:0;">
+                <div class="sm-launch-title">Speed Math <span class="sm-launch-tag">SSC · Bank · Rly</span></div>
+                <div class="sm-launch-sub">Custom Range · DI · Trig · Revision · Error Practice</div>
+              </div>
+            </div>
+            <span class="sm-launch-cta" id="sm-launch-cta">Open →</span>
+          </button>
+
 
           <!-- Battle Arena (1v1 & Group Battle) -->
           <div class="section-block" style="margin-top:14px;">
@@ -6540,6 +7051,107 @@
         </div>
       </section>
 
+
+      <!-- ==================== SPEED MATH HUB (SSC · BANK · RAILWAY) ==================== -->
+      <section id="screen-speed-math" class="screen">
+        <header class="top-bar">
+          <div class="top-bar-left">
+            <button class="icon-btn circle-surface" id="btn-sm-home-back" aria-label="Back to Math Workout">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <h2 class="page-title">Speed Math</h2>
+          </div>
+          <span style="font-size:11.5px;font-weight:800;color:var(--primary);background:rgba(20,123,167,0.1);padding:5px 10px;border-radius:999px;">SSC · Bank · Rly</span>
+        </header>
+
+        <div class="scroll-content" style="padding-bottom:32px;">
+          <div class="sm-tabs" id="sm-main-tabs">
+            <button type="button" class="sm-tab-btn active" data-smtab="practice">Practice</button>
+            <button type="button" class="sm-tab-btn" data-smtab="revision">Revision</button>
+            <button type="button" class="sm-tab-btn" data-smtab="errors">Errors <span class="sm-err-badge" id="sm-tab-err-count" style="display:none;">0</span></button>
+          </div>
+          <div id="sm-hub-body"></div>
+        </div>
+      </section>
+
+      <!-- ==================== SPEED MATH PRACTICE SETUP ==================== -->
+      <section id="screen-sm-setup" class="screen">
+        <header class="top-bar">
+          <div class="top-bar-left">
+            <button class="icon-btn circle-surface" id="btn-sm-setup-back" aria-label="Back">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <h2 class="page-title" id="sm-setup-title">Addition</h2>
+          </div>
+        </header>
+
+        <div class="scroll-content" style="padding-bottom:92px;">
+          <div id="sm-setup-body"></div>
+        </div>
+
+        <div class="bottom-cta-bar">
+          <button type="button" class="primary-cta" id="btn-sm-start">Start Practice</button>
+        </div>
+      </section>
+
+      <!-- ==================== SPEED MATH QUIZ SCREEN ==================== -->
+      <section id="screen-sm-quiz" class="screen">
+        <header class="top-bar">
+          <div class="top-bar-left">
+            <button class="icon-btn circle-surface" id="btn-sm-quiz-exit" aria-label="Exit">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <span style="font-size:15px;font-weight:800;color:var(--text-main);" id="sm-quiz-counter">1 / 20</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <span style="font-size:13px;font-weight:800;color:#0F9D58;" id="sm-quiz-ok">✓ 0</span>
+            <span style="font-size:13px;font-weight:800;color:#DC2626;" id="sm-quiz-bad">✗ 0</span>
+            <span class="timer-pill" id="sm-quiz-timer" style="padding:5px 10px;border-radius:999px;background:var(--surface);border:1px solid var(--border);font-size:13px;font-weight:800;">0:00</span>
+          </div>
+        </header>
+        <div class="sm-q-prog-wrap"><div class="sm-q-prog-fill" id="sm-q-prog-fill" style="width:0%;"></div></div>
+
+        <div class="sm-q-stage">
+          <div class="sm-q-card">
+            <div class="sm-q-tag" id="sm-q-tag">Addition</div>
+            <div id="sm-q-expr-wrap"></div>
+            <div class="sm-q-input-box" id="sm-q-input-box"></div>
+            <div class="sm-q-reveal" id="sm-q-reveal"></div>
+          </div>
+          <div class="sm-q-mcq" id="sm-q-mcq" style="display:none;"></div>
+        </div>
+
+        <div class="sm-keypad" id="sm-keypad">
+          <button type="button" class="sm-key" data-smk="1">1</button>
+          <button type="button" class="sm-key" data-smk="2">2</button>
+          <button type="button" class="sm-key" data-smk="3">3</button>
+          <button type="button" class="sm-key" data-smk="4">4</button>
+          <button type="button" class="sm-key" data-smk="5">5</button>
+          <button type="button" class="sm-key" data-smk="6">6</button>
+          <button type="button" class="sm-key" data-smk="7">7</button>
+          <button type="button" class="sm-key" data-smk="8">8</button>
+          <button type="button" class="sm-key" data-smk="9">9</button>
+          <button type="button" class="sm-key sec" data-smk="back">⌫</button>
+          <button type="button" class="sm-key" data-smk="0">0</button>
+          <button type="button" class="sm-key ok" data-smk="ok">Check ✓</button>
+        </div>
+      </section>
+
+      <!-- ==================== SPEED MATH RESULT SCREEN ==================== -->
+      <section id="screen-sm-result" class="screen">
+        <header class="top-bar">
+          <div class="top-bar-left">
+            <button class="icon-btn circle-surface" id="btn-sm-res-back" aria-label="Back to Speed Math">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <h2 class="page-title">Session Summary</h2>
+          </div>
+        </header>
+        <div class="scroll-content" style="padding-bottom:32px;">
+          <div id="sm-result-body"></div>
+        </div>
+      </section>
+
       <!-- ==================== BOTTOM SHEETS / MODALS ==================== -->
       <div class="sheet-backdrop" id="sheet-backdrop">
         <div class="bottom-sheet" id="sheet-content"></div>
@@ -6841,6 +7453,7 @@
       let _mwHandlingPop = false;
       try { history.replaceState({ mwScreen: 'screen-home' }, ''); } catch (_) {}
 
+      window._mwShowScreen = showScreen;
       function showScreen(id, direction) {
         previousScreen = currentScreen;
         currentScreen = id;
@@ -10413,6 +11026,7 @@
         openCheatTableSheet('screen-home', 'table');
       });
 
+      window._mwOpenCheatTable = openCheatTableSheet;
       function openCheatTableSheet(returnTo, startMode) {
         _cheatReturnScreen = (typeof returnTo === 'string' && returnTo) ? returnTo : 'screen-standard-setup';
         _cheatSearch = '';
@@ -12448,5 +13062,817 @@
       document.addEventListener('touchcancel', function () { triggered = false; endPull(); }, { passive: true });
     })();
   </script>
+
+  <script>
+  (function () {
+    'use strict';
+    const SM_ERR_KEY = 'bt_speedmath_errors_v1';
+
+    const SM_MODES = {
+      // Basics
+      add: { title: 'Addition', group: 'basic', icon: '+', desc: 'Fast mental addition with custom number range', hasRange: true, presets: [{ l: '10–99', a: 10, b: 99 }, { l: '100–999', a: 100, b: 999 }, { l: '1000–9999', a: 1000, b: 9999 }], defMin: 10, defMax: 99 },
+      sub: { title: 'Subtraction', group: 'basic', icon: '−', desc: 'Non-negative subtraction with custom range', hasRange: true, presets: [{ l: '10–99', a: 10, b: 99 }, { l: '100–999', a: 100, b: 999 }, { l: '1000–9999', a: 1000, b: 9999 }], defMin: 10, defMax: 99 },
+      mul: { title: 'Multiplication', group: 'basic', icon: '×', desc: 'Multiply numbers within your chosen range', hasRange: true, presets: [{ l: '2–20', a: 2, b: 20 }, { l: '11–35', a: 11, b: 35 }, { l: '12–99', a: 12, b: 99 }], defMin: 11, defMax: 35 },
+      div: { title: 'Division', group: 'basic', icon: '÷', desc: 'Exact integer division (set divisor range)', hasRange: true, presets: [{ l: '÷ 2–15', a: 2, b: 15 }, { l: '÷ 6–25', a: 6, b: 25 }, { l: '÷ 12–40', a: 12, b: 40 }], defMin: 6, defMax: 25 },
+      pct: { title: 'Percentage', group: 'basic', icon: '%', desc: 'SSC & Bank percentage values (incl. 12.5%, 16 2/3%, 14 2/7%, 37.5%)', hasRange: false, presets: [{ l: 'Standard', a: 1, b: 1 }, { l: 'SSC Fractions', a: 2, b: 2 }, { l: 'Mixed All', a: 3, b: 3 }], defMin: 3, defMax: 3 },
+      comp: { title: 'Complexity', group: 'basic', icon: '±×', desc: 'BODMAS / Simplification multi-operation drills', hasRange: false, presets: [{ l: 'Easy BODMAS', a: 1, b: 1 }, { l: 'SSC Tier-1', a: 2, b: 2 }, { l: 'Bank PO Speed', a: 3, b: 3 }], defMin: 2, defMax: 2 },
+      // Advanced
+      sq: { title: 'Square', group: 'adv', icon: 'x²', desc: 'Squares of numbers in your chosen range', hasRange: true, presets: [{ l: '1–25', a: 1, b: 25 }, { l: '11–40', a: 11, b: 40 }, { l: '11–60', a: 11, b: 60 }], defMin: 11, defMax: 40 },
+      cube: { title: 'Cube', group: 'adv', icon: 'x³', desc: 'Cubes of numbers in your chosen range', hasRange: true, presets: [{ l: '2–15', a: 2, b: 15 }, { l: '2–25', a: 2, b: 25 }, { l: '2–30', a: 2, b: 30 }], defMin: 2, defMax: 25 },
+      sqrt: { title: 'Square Root', group: 'adv', icon: '√x', desc: 'Perfect square roots (set root answer range)', hasRange: true, presets: [{ l: '1–25', a: 1, b: 25 }, { l: '11–40', a: 11, b: 40 }, { l: '11–60', a: 11, b: 60 }], defMin: 11, defMax: 40 },
+      cbrt: { title: 'Cube Root', group: 'adv', icon: '∛x', desc: 'Perfect cube roots (set root answer range)', hasRange: true, presets: [{ l: '2–15', a: 2, b: 15 }, { l: '2–25', a: 2, b: 25 }, { l: '2–30', a: 2, b: 30 }], defMin: 2, defMax: 25 },
+      trig: { title: 'Trigonometry', group: 'adv', icon: 'sin', desc: 'Standard angles (0°–90°) & SSC identities (4-option MCQ)', hasRange: false, isMcq: true, presets: [{ l: 'Angles 0°–90°', a: 1, b: 1 }, { l: 'Identities', a: 2, b: 2 }, { l: 'All Mixed', a: 3, b: 3 }], defMin: 3, defMax: 3 },
+      tables: { title: 'Tables', group: 'adv', icon: '12×', desc: 'Multiplication tables (×2 to ×9) in your chosen range', hasRange: true, presets: [{ l: '12–20', a: 12, b: 20 }, { l: '12–25', a: 12, b: 25 }, { l: '12–30', a: 12, b: 30 }, { l: '2–30', a: 2, b: 30 }], defMin: 12, defMax: 25 },
+      di: { title: 'DI Addition', group: 'adv', icon: 'Σ', desc: 'Stacked 4–5 number Data Interpretation addition', hasRange: false, presets: [{ l: '4 × 2-digit', a: 4, b: 2 }, { l: '5 × 2-digit', a: 5, b: 2 }, { l: '4 × 3-digit', a: 4, b: 3 }, { l: '5 × 3-digit', a: 5, b: 3 }], defMin: 4, defMax: 3 },
+      mixed: { title: 'Mixed Adv.', group: 'adv', icon: '🎲', desc: 'Random mix of Squares, Cubes, Roots, Tables, DI, % & BODMAS', hasRange: false, presets: [{ l: 'Standard Mix', a: 1, b: 1 }, { l: 'Exam Sprint', a: 2, b: 2 }], defMin: 1, defMax: 1 }
+    };
+
+    const TRIG_ANGLE_BANK = [
+      ['sin 0°', '0'], ['sin 30°', '1/2'], ['sin 45°', '1/√2'], ['sin 60°', '√3/2'], ['sin 90°', '1'],
+      ['cos 0°', '1'], ['cos 30°', '√3/2'], ['cos 45°', '1/√2'], ['cos 60°', '1/2'], ['cos 90°', '0'],
+      ['tan 0°', '0'], ['tan 30°', '1/√3'], ['tan 45°', '1'], ['tan 60°', '√3'], ['tan 90°', '∞'],
+      ['cot 0°', '∞'], ['cot 30°', '√3'], ['cot 45°', '1'], ['cot 60°', '1/√3'], ['cot 90°', '0'],
+      ['sec 0°', '1'], ['sec 30°', '2/√3'], ['sec 45°', '√2'], ['sec 60°', '2'], ['sec 90°', '∞'],
+      ['cosec 0°', '∞'], ['cosec 30°', '2'], ['cosec 45°', '√2'], ['cosec 60°', '2/√3'], ['cosec 90°', '1']
+    ];
+    const TRIG_ID_BANK = [
+      ['sin²θ + cos²θ', '1'], ['sec²θ − tan²θ', '1'], ['cosec²θ − cot²θ', '1'],
+      ['sin 30° + cos 60°', '1'], ['tan 45° + cot 45°', '2'], ['sin²45° + cos²45°', '1'],
+      ['2 sin 30° cos 30°', '√3/2'], ['sin 60° · cos 30°', '3/4'], ['tan 30° · tan 60°', '1'],
+      ['sec 60° − tan 45°', '1'], ['cosec 30° + sec 60°', '4'], ['cos 0° + sin 90°', '2'],
+      ['1 + tan²θ', 'sec²θ'], ['1 + cot²θ', 'cosec²θ'], ['sin(90° − θ)', 'cos θ'],
+      ['tan(90° − θ)', 'cot θ'], ['sec(90° − θ)', 'cosec θ'], ['sin θ / cos θ', 'tan θ']
+    ];
+    const TRIG_POOL_VALS = ['0', '1', '2', '4', '1/2', '3/4', '1/√2', '√3/2', '1/√3', '√3', '√2', '2/√3', '∞', 'sec²θ', 'cosec²θ', 'cos θ', 'cot θ', 'tan θ', 'cosec θ'];
+
+    const SSC_PCT_PAIRS = [
+      ['50%', 1, 2], ['25%', 1, 4], ['75%', 3, 4], ['20%', 1, 5], ['40%', 2, 5], ['60%', 3, 5], ['80%', 4, 5],
+      ['10%', 1, 10], ['30%', 3, 10], ['70%', 7, 10], ['12.5%', 1, 8], ['37.5%', 3, 8], ['62.5%', 5, 8], ['87.5%', 7, 8],
+      ['33 1/3%', 1, 3], ['66 2/3%', 2, 3], ['16 2/3%', 1, 6], ['83 1/3%', 5, 6],
+      ['14 2/7%', 1, 7], ['28 4/7%', 2, 7], ['42 6/7%', 3, 7], ['11 1/9%', 1, 9], ['9 1/11%', 1, 11],
+      ['8 1/3%', 1, 12], ['6 2/3%', 1, 15], ['6.25%', 1, 16], ['5%', 1, 20], ['15%', 3, 20], ['35%', 7, 20]
+    ];
+
+    function randInt(a, b) {
+      const lo = Math.min(a, b), hi = Math.max(a, b);
+      return lo + Math.floor(Math.random() * (hi - lo + 1));
+    }
+    function pickArr(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+
+    function loadErrors() {
+      try {
+        const list = JSON.parse(localStorage.getItem(SM_ERR_KEY) || '[]');
+        return Array.isArray(list) ? list : [];
+      } catch (_) { return []; }
+    }
+    function saveErrors(list) {
+      try { localStorage.setItem(SM_ERR_KEY, JSON.stringify(list.slice(0, 120))); } catch (_) {}
+      updateErrorBadges();
+    }
+    function recordError(qObj) {
+      const list = loadErrors();
+      const idx = list.findIndex(e => e.prompt === qObj.prompt && String(e.answer) === String(qObj.answer));
+      if (idx >= 0) {
+        list[idx].misses = (list[idx].misses || 1) + 1;
+        list[idx].ts = Date.now();
+      } else {
+        list.unshift({
+          mode: qObj.mode,
+          tag: qObj.tag,
+          prompt: qObj.prompt,
+          html: qObj.html || null,
+          answer: String(qObj.answer),
+          isMcq: !!qObj.isMcq,
+          options: qObj.options || null,
+          misses: 1,
+          ts: Date.now()
+        });
+      }
+      saveErrors(list);
+    }
+    function removeError(prompt, answer) {
+      const list = loadErrors().filter(e => !(e.prompt === prompt && String(e.answer) === String(answer)));
+      saveErrors(list);
+    }
+    function updateErrorBadges() {
+      const cnt = loadErrors().length;
+      const b1 = document.getElementById('sm-tab-err-count');
+      if (b1) {
+        b1.textContent = String(cnt);
+        b1.style.display = cnt > 0 ? 'inline-flex' : 'none';
+      }
+      const cta = document.getElementById('sm-launch-cta');
+      if (cta) {
+        cta.textContent = cnt > 0 ? `${cnt} Err · Open →` : 'Open →';
+      }
+    }
+
+    function genSmQuestion(mode, minV, maxV) {
+      if (mode === 'mixed') {
+        const subModes = ['sq', 'cube', 'sqrt', 'cbrt', 'tables', 'pct', 'comp', 'di'];
+        const chosen = pickArr(subModes);
+        const m = SM_MODES[chosen];
+        return genSmQuestion(chosen, m.defMin, m.defMax);
+      }
+      if (mode === 'add') {
+        const a = randInt(minV, maxV), b = randInt(minV, maxV);
+        return { mode, tag: 'Addition', prompt: `${a} + ${b}`, answer: String(a + b) };
+      }
+      if (mode === 'sub') {
+        let a = randInt(minV, maxV), b = randInt(minV, maxV);
+        if (a < b) [a, b] = [b, a];
+        return { mode, tag: 'Subtraction', prompt: `${a} − ${b}`, answer: String(a - b) };
+      }
+      if (mode === 'mul') {
+        const a = randInt(minV, maxV), b = randInt(Math.max(2, Math.min(minV, 12)), Math.min(maxV, 99));
+        return { mode, tag: 'Multiplication', prompt: `${a} × ${b}`, answer: String(a * b) };
+      }
+      if (mode === 'div') {
+        const d = randInt(Math.max(2, minV), Math.max(2, maxV));
+        const q = randInt(3, 45);
+        return { mode, tag: 'Division', prompt: `${d * q} ÷ ${d}`, answer: String(q) };
+      }
+      if (mode === 'pct') {
+        const pool = minV === 1 ? SSC_PCT_PAIRS.slice(0, 14) : (minV === 2 ? SSC_PCT_PAIRS.slice(10) : SSC_PCT_PAIRS);
+        const [label, num, den] = pickArr(pool);
+        const mult = randInt(2, 24);
+        const base = den * mult * (den <= 5 ? randInt(2, 6) : 1);
+        const ans = (base / den) * num;
+        return { mode, tag: 'Percentage', prompt: `${label} of ${base}`, answer: String(ans) };
+      }
+      if (mode === 'comp') {
+        const lvl = minV || 2;
+        const kind = randInt(1, 4);
+        if (kind === 1) {
+          const a = randInt(4, lvl === 1 ? 12 : 22), b = randInt(3, lvl === 1 ? 9 : 14), c = randInt(12, 95), d = randInt(5, 45);
+          const ans = a * b + c - d;
+          return { mode, tag: 'Complexity', prompt: `${a} × ${b} + ${c} − ${d}`, answer: String(ans) };
+        } else if (kind === 2) {
+          const d = randInt(3, 15), q = randInt(4, 24), a = randInt(4, 18), b = randInt(3, 12);
+          return { mode, tag: 'Complexity', prompt: `${d * q} ÷ ${d} + ${a} × ${b}`, answer: String(q + a * b) };
+        } else if (kind === 3) {
+          const s = randInt(6, lvl === 1 ? 15 : 25), a = randInt(3, 12), b = randInt(2, 9);
+          const ans = s * s - a * b;
+          if (ans >= 0) return { mode, tag: 'Complexity', prompt: `${s}² − ${a} × ${b}`, html: `${s}<sup>2</sup> − ${a} × ${b}`, answer: String(ans) };
+          return { mode, tag: 'Complexity', prompt: `${s}² + ${a} × ${b}`, html: `${s}<sup>2</sup> + ${a} × ${b}`, answer: String(s * s + a * b) };
+        } else {
+          const a = randInt(15, 80), b = randInt(10, 60), m = randInt(2, 9);
+          return { mode, tag: 'Complexity', prompt: `(${a} + ${b}) × ${m}`, answer: String((a + b) * m) };
+        }
+      }
+      if (mode === 'sq') {
+        const n = randInt(Math.max(1, minV), Math.max(1, maxV));
+        return { mode, tag: 'Square', prompt: `${n}²`, html: `${n}<sup>2</sup>`, answer: String(n * n) };
+      }
+      if (mode === 'cube') {
+        const n = randInt(Math.max(1, minV), Math.min(40, Math.max(1, maxV)));
+        return { mode, tag: 'Cube', prompt: `${n}³`, html: `${n}<sup>3</sup>`, answer: String(n * n * n) };
+      }
+      if (mode === 'sqrt') {
+        const n = randInt(Math.max(1, minV), Math.max(1, maxV));
+        return { mode, tag: 'Square Root', prompt: `√${n * n}`, answer: String(n) };
+      }
+      if (mode === 'cbrt') {
+        const n = randInt(Math.max(1, minV), Math.min(40, Math.max(1, maxV)));
+        return { mode, tag: 'Cube Root', prompt: `∛${n * n * n}`, answer: String(n) };
+      }
+      if (mode === 'tables') {
+        const t = randInt(Math.max(2, minV), Math.max(2, maxV));
+        const m = randInt(2, 9);
+        return { mode, tag: 'Tables', prompt: `${t} × ${m}`, answer: String(t * m) };
+      }
+      if (mode === 'di') {
+        const count = (minV >= 3 && minV <= 6) ? minV : 4;
+        const digits = (maxV === 2 || maxV === 3) ? maxV : 3;
+        const lo = digits === 2 ? 12 : 110;
+        const hi = digits === 2 ? 98 : 899;
+        const nums = Array.from({ length: count }, () => randInt(lo, hi));
+        const sum = nums.reduce((s, x) => s + x, 0);
+        const html = `<div class="sm-q-di">${nums.map((x, i) => `<div>${i === nums.length - 1 ? '+ ' : ''}${x}</div>`).join('')}</div>`;
+        return { mode, tag: 'DI Addition', prompt: nums.join(' + '), html, answer: String(sum) };
+      }
+      if (mode === 'trig') {
+        const src = minV === 1 ? TRIG_ANGLE_BANK : (minV === 2 ? TRIG_ID_BANK : TRIG_ANGLE_BANK.concat(TRIG_ID_BANK));
+        const [p, ans] = pickArr(src);
+        const opts = [ans];
+        let guard = 0;
+        while (opts.length < 4 && guard < 80) {
+          guard++;
+          const cand = pickArr(TRIG_POOL_VALS);
+          if (!opts.includes(cand)) opts.push(cand);
+        }
+        for (let i = opts.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [opts[i], opts[j]] = [opts[j], opts[i]];
+        }
+        return { mode, tag: 'Trigonometry', prompt: `${p} = ?`, answer: ans, isMcq: true, options: opts };
+      }
+      return genSmQuestion('add', 10, 99);
+    }
+
+    // ---- Hub State ----
+    let smTab = 'practice';
+    let smRevTab = 'tables';
+    let smRevTableNum = 13;
+    let smRevTableExt = false;
+    let smRevSqRange = '1-20';
+    let smRevCubeRange = '1-15';
+    let smRevHide = false;
+    let smRevPeek = new Set();
+
+    // ---- Setup State ----
+    let smSetupMode = 'add';
+    let smSetupMin = 10;
+    let smSetupMax = 99;
+    let smSetupCount = 20;
+
+    // ---- Quiz State ----
+    let smQuiz = null;
+    let smTimerId = null;
+
+    function goScreen(id, dir) {
+      if (typeof window._mwShowScreen === 'function') window._mwShowScreen(id, dir);
+    }
+
+    function openSpeedMathHub(tab) {
+      if (tab) smTab = tab;
+      updateErrorBadges();
+      renderSmHub();
+      goScreen('screen-speed-math', 'forward');
+    }
+
+    function renderSmHub() {
+      document.querySelectorAll('#sm-main-tabs .sm-tab-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.smtab === smTab);
+      });
+      const body = document.getElementById('sm-hub-body');
+      if (!body) return;
+
+      if (smTab === 'practice') {
+        const basics = Object.entries(SM_MODES).filter(([, m]) => m.group === 'basic');
+        const advs = Object.entries(SM_MODES).filter(([, m]) => m.group === 'adv');
+        body.innerHTML = `
+          <div class="sm-sec-label" style="margin-top:4px;">Basics</div>
+          <div class="sm-grid">
+            ${basics.map(([k, m]) => `
+              <button type="button" class="sm-tile" data-smmode="${k}">
+                <div class="sm-tile-ico">${m.icon}</div>
+                <div class="sm-tile-name">${m.title}</div>
+              </button>
+            `).join('')}
+          </div>
+          <div class="sm-sec-label">Advanced (SSC · Bank · Railway)</div>
+          <div class="sm-grid">
+            ${advs.map(([k, m]) => `
+              <button type="button" class="sm-tile adv" data-smmode="${k}">
+                <div class="sm-tile-ico">${m.icon}</div>
+                <div class="sm-tile-name">${m.title}</div>
+              </button>
+            `).join('')}
+          </div>
+        `;
+        body.querySelectorAll('[data-smmode]').forEach(btn => {
+          btn.addEventListener('click', () => openSmSetup(btn.dataset.smmode));
+        });
+        return;
+      }
+
+      if (smTab === 'revision') {
+        renderSmRevision(body);
+        return;
+      }
+
+      // Error Practice Tab
+      const errs = loadErrors();
+      if (!errs.length) {
+        body.innerHTML = `
+          <div class="sm-setup-card" style="text-align:center;padding:30px 18px;">
+            <div style="font-size:36px;margin-bottom:8px;">🎯</div>
+            <div style="font-size:17px;font-weight:800;color:var(--text-main);">No Saved Errors Yet</div>
+            <div style="font-size:13.5px;color:var(--text-muted);margin-top:6px;line-height:1.45;">
+              Any wrong answer during Speed Math practice is automatically saved here so you can drill your weak spots until mastered.
+            </div>
+          </div>
+        `;
+        return;
+      }
+      body.innerHTML = `
+        <div style="display:flex;gap:8px;margin-bottom:12px;">
+          <button type="button" class="primary-cta" id="btn-sm-drill-errors" style="flex:1;height:46px;font-size:15px;">Practice ${errs.length} Error${errs.length === 1 ? '' : 's'}</button>
+          <button type="button" class="sm-pill" id="btn-sm-clear-errors" style="color:#DC2626;">Clear All</button>
+        </div>
+        ${errs.map((e, idx) => `
+          <div class="sm-err-row">
+            <div>
+              <div class="sm-err-q">${e.prompt}</div>
+              <div class="sm-err-meta">${e.tag} · Missed ${e.misses || 1}×</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;">
+              <span class="sm-err-ans">= ${e.answer}</span>
+              <button type="button" class="sm-pill" data-delerr="${idx}" style="padding:4px 9px;font-size:12px;">✕</button>
+            </div>
+          </div>
+        `).join('')}
+      `;
+      document.getElementById('btn-sm-drill-errors')?.addEventListener('click', () => startSmErrorDrill());
+      document.getElementById('btn-sm-clear-errors')?.addEventListener('click', () => {
+        saveErrors([]);
+        renderSmHub();
+      });
+      body.querySelectorAll('[data-delerr]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const list = loadErrors();
+          list.splice(Number(btn.dataset.delerr), 1);
+          saveErrors(list);
+          renderSmHub();
+        });
+      });
+    }
+
+    function renderSmRevision(body) {
+      let inner = '';
+      if (smRevTab === 'tables') {
+        const nums = Array.from({ length: 40 }, (_, i) => i + 1);
+        const mults = smRevTableExt ? Array.from({ length: 10 }, (_, i) => i + 11) : Array.from({ length: 10 }, (_, i) => i + 1);
+        inner = `
+          <div class="tref-num-strip" id="sm-rev-tnums" style="margin-bottom:8px;">
+            ${nums.map(n => `<button type="button" class="tref-num-pill ${n === smRevTableNum ? 'active' : ''}" data-tnum="${n}">${n}</button>`).join('')}
+          </div>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;">
+            <div class="cheat-dir-pills">
+              <button type="button" class="cheat-dir-pill ${!smRevTableExt ? 'active' : ''}" data-text="0">×1 – ×10</button>
+              <button type="button" class="cheat-dir-pill ${smRevTableExt ? 'active' : ''}" data-text="1">×11 – ×20</button>
+            </div>
+            <button type="button" class="cheat-mask-btn ${smRevHide ? 'active' : ''}" id="sm-rev-hide-btn">${smRevHide ? 'Show Answers' : 'Hide Answers'}</button>
+          </div>
+          <div class="cheat-table-card">
+            <table class="cheat-full-table">
+              <tbody>
+                ${mults.map(m => {
+                  const k = `t_${smRevTableNum}_${m}`;
+                  const hide = smRevHide && !smRevPeek.has(k);
+                  return `<tr class="cheat-row-tap" data-rpk="${k}">
+                    <td style="font-size:18px;font-weight:800;color:var(--text-main);">${smRevTableNum} × ${m}</td>
+                    <td style="text-align:right;font-size:20px;font-weight:800;color:var(--primary);">${hide ? `<span class="cheat-hidden-cell">Tap</span>` : smRevTableNum * m}</td>
+                  </tr>`;
+                }).join('')}
+              </tbody>
+            </table>
+          </div>
+        `;
+      } else if (smRevTab === 'squares') {
+        const ranges = { '1-20': [1, 20], '21-40': [21, 40], '41-60': [41, 60], 'All': [1, 60] };
+        const [a, b] = ranges[smRevSqRange] || [1, 20];
+        const rows = Array.from({ length: b - a + 1 }, (_, i) => a + i);
+        inner = `
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;flex-wrap:wrap;">
+            <div class="cheat-dir-pills">
+              ${Object.keys(ranges).map(rk => `<button type="button" class="cheat-dir-pill ${smRevSqRange === rk ? 'active' : ''}" data-sqrng="${rk}">${rk}</button>`).join('')}
+            </div>
+            <button type="button" class="cheat-mask-btn ${smRevHide ? 'active' : ''}" id="sm-rev-hide-btn">${smRevHide ? 'Show Answers' : 'Hide Answers'}</button>
+          </div>
+          <div class="cheat-table-card">
+            <table class="cheat-full-table">
+              <thead><tr><th>Number</th><th style="text-align:right;">Square (n²)</th></tr></thead>
+              <tbody>
+                ${rows.map(n => {
+                  const k = `sq_${n}`;
+                  const hide = smRevHide && !smRevPeek.has(k);
+                  return `<tr class="cheat-row-tap" data-rpk="${k}">
+                    <td style="font-size:18px;font-weight:800;color:var(--text-main);">${n}<sup>2</sup></td>
+                    <td style="text-align:right;font-size:20px;font-weight:800;color:var(--primary);">${hide ? `<span class="cheat-hidden-cell">Tap</span>` : n * n}</td>
+                  </tr>`;
+                }).join('')}
+              </tbody>
+            </table>
+          </div>
+        `;
+      } else if (smRevTab === 'cubes') {
+        const ranges = { '1-15': [1, 15], '16-30': [16, 30], 'All': [1, 30] };
+        const [a, b] = ranges[smRevCubeRange] || [1, 15];
+        const rows = Array.from({ length: b - a + 1 }, (_, i) => a + i);
+        inner = `
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;flex-wrap:wrap;">
+            <div class="cheat-dir-pills">
+              ${Object.keys(ranges).map(rk => `<button type="button" class="cheat-dir-pill ${smRevCubeRange === rk ? 'active' : ''}" data-cbrng="${rk}">${rk}</button>`).join('')}
+            </div>
+            <button type="button" class="cheat-mask-btn ${smRevHide ? 'active' : ''}" id="sm-rev-hide-btn">${smRevHide ? 'Show Answers' : 'Hide Answers'}</button>
+          </div>
+          <div class="cheat-table-card">
+            <table class="cheat-full-table">
+              <thead><tr><th>Number</th><th style="text-align:right;">Cube (n³)</th></tr></thead>
+              <tbody>
+                ${rows.map(n => {
+                  const k = `cb_${n}`;
+                  const hide = smRevHide && !smRevPeek.has(k);
+                  return `<tr class="cheat-row-tap" data-rpk="${k}">
+                    <td style="font-size:18px;font-weight:800;color:var(--text-main);">${n}<sup>3</sup></td>
+                    <td style="text-align:right;font-size:20px;font-weight:800;color:var(--primary);">${hide ? `<span class="cheat-hidden-cell">Tap</span>` : n * n * n}</td>
+                  </tr>`;
+                }).join('')}
+              </tbody>
+            </table>
+          </div>
+        `;
+      } else if (smRevTab === 'trig') {
+        inner = `
+          <div class="sm-formula-card">
+            <div class="sm-formula-title">Standard Angles Table (0° – 90°)</div>
+            <table class="sm-trig-table">
+              <thead><tr><th>θ</th><th>0°</th><th>30°</th><th>45°</th><th>60°</th><th>90°</th></tr></thead>
+              <tbody>
+                <tr><td>sin</td><td>0</td><td>1/2</td><td>1/√2</td><td>√3/2</td><td>1</td></tr>
+                <tr><td>cos</td><td>1</td><td>√3/2</td><td>1/√2</td><td>1/2</td><td>0</td></tr>
+                <tr><td>tan</td><td>0</td><td>1/√3</td><td>1</td><td>√3</td><td>∞</td></tr>
+                <tr><td>cot</td><td>∞</td><td>√3</td><td>1</td><td>1/√3</td><td>0</td></tr>
+                <tr><td>sec</td><td>1</td><td>2/√3</td><td>√2</td><td>2</td><td>∞</td></tr>
+                <tr><td>cosec</td><td>∞</td><td>2</td><td>√2</td><td>2/√3</td><td>1</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="sm-formula-card">
+            <div class="sm-formula-title">Pythagorean &amp; SSC Core Identities</div>
+            <div class="sm-formula-line">sin²θ + cos²θ = 1 &nbsp;·&nbsp; sec²θ − tan²θ = 1 &nbsp;·&nbsp; cosec²θ − cot²θ = 1</div>
+            <div class="sm-formula-line">If sec θ + tan θ = k, then sec θ − tan θ = 1/k</div>
+            <div class="sm-formula-line">If cosec θ + cot θ = k, then cosec θ − cot θ = 1/k</div>
+            <div class="sm-formula-line">sin⁴θ + cos⁴θ = 1 − 2 sin²θ cos²θ</div>
+            <div class="sm-formula-line">sin⁶θ + cos⁶θ = 1 − 3 sin²θ cos²θ</div>
+          </div>
+          <div class="sm-formula-card">
+            <div class="sm-formula-title">Complementary (90° − θ) &amp; ASTC Quadrants</div>
+            <div class="sm-formula-line">sin(90°−θ) = cos θ &nbsp;·&nbsp; tan(90°−θ) = cot θ &nbsp;·&nbsp; sec(90°−θ) = cosec θ</div>
+            <div class="sm-formula-line">If A + B = 90°: sin²A + sin²B = 1 · tan A · tan B = 1</div>
+            <div class="sm-formula-line">Quadrants (ASTC): I All + · II Sin/Cosec + · III Tan/Cot + · IV Cos/Sec +</div>
+          </div>
+          <div class="sm-formula-card">
+            <div class="sm-formula-title">Double-Angle &amp; Max / Min Shortcuts</div>
+            <div class="sm-formula-line">sin 2θ = 2 sin θ cos θ = 2 tan θ / (1 + tan²θ)</div>
+            <div class="sm-formula-line">cos 2θ = cos²θ − sin²θ = 2 cos²θ − 1 = 1 − 2 sin²θ</div>
+            <div class="sm-formula-line">Max / Min of (a sin θ + b cos θ) = ±√(a² + b²)</div>
+            <div class="sm-formula-line">Min of (a tan²θ + b cot²θ) = 2√(ab)</div>
+          </div>
+        `;
+      }
+
+      body.innerHTML = `
+        <div class="sm-rev-pills" id="sm-rev-pills">
+          <button type="button" class="sm-rev-pill ${smRevTab === 'tables' ? 'active' : ''}" data-rtab="tables">Tables (1–40)</button>
+          <button type="button" class="sm-rev-pill ${smRevTab === 'squares' ? 'active' : ''}" data-rtab="squares">Squares (1–60)</button>
+          <button type="button" class="sm-rev-pill ${smRevTab === 'cubes' ? 'active' : ''}" data-rtab="cubes">Cubes (1–30)</button>
+          <button type="button" class="sm-rev-pill ${smRevTab === 'trig' ? 'active' : ''}" data-rtab="trig">Trig Formulas</button>
+          <button type="button" class="sm-rev-pill" data-rtab="frac">Frac → % Table ↗</button>
+        </div>
+        ${inner}
+      `;
+      body.querySelectorAll('[data-rtab]').forEach(b => {
+        b.addEventListener('click', () => {
+          if (b.dataset.rtab === 'frac') {
+            if (typeof window._mwOpenCheatTable === 'function') {
+              window._mwOpenCheatTable('screen-speed-math', 'table');
+            }
+            return;
+          }
+          smRevTab = b.dataset.rtab;
+          smRevPeek.clear();
+          renderSmHub();
+        });
+      });
+      body.querySelectorAll('[data-tnum]').forEach(b => {
+        b.addEventListener('click', () => { smRevTableNum = Number(b.dataset.tnum); smRevPeek.clear(); renderSmHub(); });
+      });
+      body.querySelectorAll('[data-text]').forEach(b => {
+        b.addEventListener('click', () => { smRevTableExt = b.dataset.text === '1'; smRevPeek.clear(); renderSmHub(); });
+      });
+      body.querySelectorAll('[data-sqrng]').forEach(b => {
+        b.addEventListener('click', () => { smRevSqRange = b.dataset.sqrng; smRevPeek.clear(); renderSmHub(); });
+      });
+      body.querySelectorAll('[data-cbrng]').forEach(b => {
+        b.addEventListener('click', () => { smRevCubeRange = b.dataset.cbrng; smRevPeek.clear(); renderSmHub(); });
+      });
+      document.getElementById('sm-rev-hide-btn')?.addEventListener('click', () => {
+        smRevHide = !smRevHide;
+        smRevPeek.clear();
+        renderSmHub();
+      });
+      body.querySelectorAll('[data-rpk]').forEach(tr => {
+        tr.addEventListener('click', () => {
+          if (!smRevHide) return;
+          const k = tr.dataset.rpk;
+          if (smRevPeek.has(k)) smRevPeek.delete(k); else smRevPeek.add(k);
+          renderSmHub();
+        });
+      });
+    }
+
+    function openSmSetup(modeKey) {
+      smSetupMode = modeKey;
+      const m = SM_MODES[modeKey];
+      smSetupMin = m.defMin;
+      smSetupMax = m.defMax;
+      document.getElementById('sm-setup-title').textContent = m.title;
+      renderSmSetup();
+      goScreen('screen-sm-setup', 'forward');
+    }
+
+    function renderSmSetup() {
+      const m = SM_MODES[smSetupMode];
+      const body = document.getElementById('sm-setup-body');
+      if (!body) return;
+      body.innerHTML = `
+        <div class="sm-setup-card">
+          <div style="font-size:14px;color:var(--text-muted);line-height:1.45;">${m.desc}</div>
+        </div>
+        <div class="sm-setup-card">
+          <div class="sm-setup-h">${m.hasRange ? 'Number Range' : 'Difficulty / Preset'}</div>
+          <div class="sm-pill-row">
+            ${m.presets.map(p => `
+              <button type="button" class="sm-pill ${(smSetupMin === p.a && smSetupMax === p.b) ? 'active' : ''}" data-pa="${p.a}" data-pb="${p.b}">${p.l}</button>
+            `).join('')}
+          </div>
+          ${m.hasRange ? `
+            <div class="sm-range-inputs">
+              <div class="sm-field">
+                <label for="sm-in-min">Min</label>
+                <input type="number" id="sm-in-min" value="${smSetupMin}" min="1" max="99999" />
+              </div>
+              <div class="sm-field">
+                <label for="sm-in-max">Max</label>
+                <input type="number" id="sm-in-max" value="${smSetupMax}" min="1" max="99999" />
+              </div>
+            </div>
+          ` : ''}
+        </div>
+        <div class="sm-setup-card">
+          <div class="sm-setup-h">Number of Questions</div>
+          <div class="sm-pill-row">
+            ${[10, 20, 30, 50].map(c => `
+              <button type="button" class="sm-pill ${smSetupCount === c ? 'active' : ''}" data-qcnt="${c}">${c} Questions</button>
+            `).join('')}
+          </div>
+        </div>
+      `;
+      body.querySelectorAll('[data-pa]').forEach(b => {
+        b.addEventListener('click', () => {
+          smSetupMin = Number(b.dataset.pa);
+          smSetupMax = Number(b.dataset.pb);
+          renderSmSetup();
+        });
+      });
+      body.querySelectorAll('[data-qcnt]').forEach(b => {
+        b.addEventListener('click', () => {
+          smSetupCount = Number(b.dataset.qcnt);
+          renderSmSetup();
+        });
+      });
+      document.getElementById('sm-in-min')?.addEventListener('change', (e) => {
+        smSetupMin = Math.max(1, parseInt(e.target.value, 10) || 1);
+      });
+      document.getElementById('sm-in-max')?.addEventListener('change', (e) => {
+        smSetupMax = Math.max(1, parseInt(e.target.value, 10) || 10);
+      });
+    }
+
+    function startSmQuiz(questions, title, isErrorDrill) {
+      if (smTimerId) clearInterval(smTimerId);
+      smQuiz = {
+        title,
+        isErrorDrill: !!isErrorDrill,
+        questions,
+        idx: 0,
+        typed: '',
+        locked: false,
+        ok: 0,
+        bad: 0,
+        mistakes: [],
+        startMs: Date.now()
+      };
+      smTimerId = setInterval(() => {
+        if (!smQuiz) return;
+        const sec = Math.floor((Date.now() - smQuiz.startMs) / 1000);
+        const mm = Math.floor(sec / 60), ss = String(sec % 60).padStart(2, '0');
+        const el = document.getElementById('sm-quiz-timer');
+        if (el) el.textContent = `${mm}:${ss}`;
+      }, 250);
+      renderSmQuizQuestion();
+      goScreen('screen-sm-quiz', 'forward');
+    }
+
+    function startSmErrorDrill() {
+      const errs = loadErrors();
+      if (!errs.length) return;
+      const qs = errs.map(e => ({
+        mode: e.mode,
+        tag: e.tag || 'Error Practice',
+        prompt: e.prompt,
+        html: e.html || null,
+        answer: String(e.answer),
+        isMcq: !!e.isMcq,
+        options: e.options || null
+      }));
+      startSmQuiz(qs, 'Error Practice', true);
+    }
+
+    function renderSmQuizQuestion() {
+      if (!smQuiz) return;
+      const q = smQuiz.questions[smQuiz.idx];
+      const total = smQuiz.questions.length;
+      document.getElementById('sm-quiz-counter').textContent = `${smQuiz.idx + 1} / ${total}`;
+      document.getElementById('sm-quiz-ok').textContent = `✓ ${smQuiz.ok}`;
+      document.getElementById('sm-quiz-bad').textContent = `✗ ${smQuiz.bad}`;
+      document.getElementById('sm-q-prog-fill').style.width = `${Math.round((smQuiz.idx / total) * 100)}%`;
+      document.getElementById('sm-q-tag').textContent = smQuiz.isErrorDrill ? `Error Drill · ${q.tag}` : q.tag;
+
+      const exprWrap = document.getElementById('sm-q-expr-wrap');
+      if (q.html && q.html.includes('sm-q-di')) {
+        exprWrap.innerHTML = q.html;
+      } else {
+        const cls = (q.prompt.length > 14) ? 'sm-q-expr compact' : 'sm-q-expr';
+        exprWrap.innerHTML = `<div class="${cls}">${q.html || q.prompt}</div>`;
+      }
+
+      const inpBox = document.getElementById('sm-q-input-box');
+      const revBox = document.getElementById('sm-q-reveal');
+      const mcqBox = document.getElementById('sm-q-mcq');
+      const kpad = document.getElementById('sm-keypad');
+      revBox.textContent = '';
+
+      if (q.isMcq && Array.isArray(q.options)) {
+        inpBox.style.display = 'none';
+        kpad.style.display = 'none';
+        mcqBox.style.display = 'grid';
+        mcqBox.innerHTML = q.options.map((opt, idx) =>
+          `<button type="button" class="sm-q-mcq-btn" data-mcqi="${idx}">${opt}</button>`
+        ).join('');
+        mcqBox.querySelectorAll('.sm-q-mcq-btn').forEach(btn => {
+          btn.addEventListener('click', () => handleSmMcqPick(Number(btn.dataset.mcqi)));
+        });
+      } else {
+        inpBox.style.display = 'flex';
+        inpBox.className = 'sm-q-input-box';
+        inpBox.textContent = smQuiz.typed || '';
+        mcqBox.style.display = 'none';
+        kpad.style.display = 'grid';
+      }
+    }
+
+    function handleSmMcqPick(idx) {
+      if (!smQuiz || smQuiz.locked) return;
+      smQuiz.locked = true;
+      const q = smQuiz.questions[smQuiz.idx];
+      const picked = q.options[idx];
+      const ok = String(picked) === String(q.answer);
+      document.querySelectorAll('#sm-q-mcq .sm-q-mcq-btn').forEach((b, i) => {
+        if (String(q.options[i]) === String(q.answer)) b.classList.add('correct');
+        else if (i === idx && !ok) b.classList.add('wrong');
+      });
+      finalizeSmAnswer(q, ok, picked);
+    }
+
+    function handleSmKey(k) {
+      if (!smQuiz || smQuiz.locked) return;
+      const q = smQuiz.questions[smQuiz.idx];
+      if (q.isMcq) return;
+      const inpBox = document.getElementById('sm-q-input-box');
+      if (k === 'back') {
+        smQuiz.typed = smQuiz.typed.slice(0, -1);
+        inpBox.textContent = smQuiz.typed;
+        return;
+      }
+      if (k === 'ok') {
+        if (!smQuiz.typed.length) return;
+        submitSmTyped();
+        return;
+      }
+      if (smQuiz.typed.length >= 10) return;
+      smQuiz.typed += String(k);
+      inpBox.textContent = smQuiz.typed;
+      // Snappy auto-submit on exact match!
+      if (smQuiz.typed === String(q.answer)) {
+        submitSmTyped();
+      }
+    }
+
+    function submitSmTyped() {
+      if (!smQuiz || smQuiz.locked) return;
+      smQuiz.locked = true;
+      const q = smQuiz.questions[smQuiz.idx];
+      const ok = smQuiz.typed === String(q.answer);
+      const inpBox = document.getElementById('sm-q-input-box');
+      const revBox = document.getElementById('sm-q-reveal');
+      inpBox.classList.add(ok ? 'correct' : 'wrong');
+      if (!ok) revBox.textContent = `✓ ${q.answer}`;
+      finalizeSmAnswer(q, ok, smQuiz.typed);
+    }
+
+    function finalizeSmAnswer(q, ok, userAns) {
+      if (ok) {
+        smQuiz.ok += 1;
+        if (smQuiz.isErrorDrill) removeError(q.prompt, q.answer);
+      } else {
+        smQuiz.bad += 1;
+        smQuiz.mistakes.push({ ...q, userAns });
+        recordError(q);
+      }
+      document.getElementById('sm-quiz-ok').textContent = `✓ ${smQuiz.ok}`;
+      document.getElementById('sm-quiz-bad').textContent = `✗ ${smQuiz.bad}`;
+      setTimeout(() => {
+        if (!smQuiz) return;
+        smQuiz.idx += 1;
+        smQuiz.typed = '';
+        smQuiz.locked = false;
+        if (smQuiz.idx >= smQuiz.questions.length) {
+          finishSmQuiz();
+        } else {
+          renderSmQuizQuestion();
+        }
+      }, ok ? 180 : 950);
+    }
+
+    function finishSmQuiz() {
+      if (smTimerId) { clearInterval(smTimerId); smTimerId = null; }
+      const qz = smQuiz;
+      const elapsedSec = Math.max(1, (Date.now() - qz.startMs) / 1000);
+      const total = qz.questions.length;
+      const acc = Math.round((qz.ok / Math.max(1, total)) * 100);
+      const avg = (elapsedSec / Math.max(1, total)).toFixed(1);
+      const mm = Math.floor(elapsedSec / 60), ss = String(Math.floor(elapsedSec % 60)).padStart(2, '0');
+
+      const body = document.getElementById('sm-result-body');
+      body.innerHTML = `
+        <div class="sm-setup-card" style="text-align:center;">
+          <div style="font-size:30px;">${acc >= 85 ? '🏆' : (acc >= 60 ? '💪' : '📘')}</div>
+          <div style="font-size:20px;font-weight:800;margin-top:4px;">${qz.title} Complete!</div>
+          <div style="font-size:13px;color:var(--text-muted);margin-top:2px;">${qz.ok} correct out of ${total}</div>
+        </div>
+        <div class="sm-res-grid">
+          <div class="sm-res-stat"><div class="sm-res-val">${acc}%</div><div class="sm-res-lbl">Accuracy</div></div>
+          <div class="sm-res-stat"><div class="sm-res-val">${mm}:${ss}</div><div class="sm-res-lbl">Total Time</div></div>
+          <div class="sm-res-stat"><div class="sm-res-val">${avg}s</div><div class="sm-res-lbl">Avg / Question</div></div>
+          <div class="sm-res-stat"><div class="sm-res-val" style="color:${qz.bad ? '#DC2626' : '#0F9D58'};">${qz.bad}</div><div class="sm-res-lbl">Mistakes Saved</div></div>
+        </div>
+        ${qz.mistakes.length ? `
+          <div class="sm-sec-label">Mistakes from this session</div>
+          ${qz.mistakes.map(m => `
+            <div class="sm-err-row">
+              <div><div class="sm-err-q">${m.prompt}</div><div class="sm-err-meta">Your answer: ${m.userAns}</div></div>
+              <span class="sm-err-ans">= ${m.answer}</span>
+            </div>
+          `).join('')}
+          <button type="button" class="primary-cta" id="btn-sm-res-errdrill" style="width:100%;margin-top:8px;">Practice Mistakes Now</button>
+        ` : ''}
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
+          <button type="button" class="cheat-fc-btn" id="btn-sm-res-again">Play Again</button>
+          <button type="button" class="cheat-fc-btn" id="btn-sm-res-hub">Speed Math Home</button>
+        </div>
+      `;
+      document.getElementById('btn-sm-res-errdrill')?.addEventListener('click', () => startSmErrorDrill());
+      document.getElementById('btn-sm-res-again')?.addEventListener('click', () => {
+        if (qz.isErrorDrill) startSmErrorDrill();
+        else {
+          const qs = Array.from({ length: smSetupCount }, () => genSmQuestion(smSetupMode, smSetupMin, smSetupMax));
+          startSmQuiz(qs, SM_MODES[smSetupMode].title, false);
+        }
+      });
+      document.getElementById('btn-sm-res-hub')?.addEventListener('click', () => openSpeedMathHub());
+      updateErrorBadges();
+      goScreen('screen-sm-result', 'forward');
+    }
+
+    // ---- Event Wiring ----
+    document.getElementById('btn-open-speed-math')?.addEventListener('click', () => openSpeedMathHub('practice'));
+    document.getElementById('btn-sm-home-back')?.addEventListener('click', () => goScreen('screen-home', 'back'));
+    document.getElementById('btn-sm-setup-back')?.addEventListener('click', () => openSpeedMathHub('practice'));
+    document.getElementById('btn-sm-res-back')?.addEventListener('click', () => openSpeedMathHub());
+    document.getElementById('btn-sm-quiz-exit')?.addEventListener('click', () => {
+      if (smTimerId) { clearInterval(smTimerId); smTimerId = null; }
+      smQuiz = null;
+      openSpeedMathHub();
+    });
+    document.querySelectorAll('#sm-main-tabs .sm-tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        smTab = btn.dataset.smtab;
+        renderSmHub();
+      });
+    });
+    document.getElementById('btn-sm-start')?.addEventListener('click', () => {
+      const m = SM_MODES[smSetupMode];
+      const qs = Array.from({ length: smSetupCount }, () => genSmQuestion(smSetupMode, smSetupMin, smSetupMax));
+      startSmQuiz(qs, m.title, false);
+    });
+    document.querySelectorAll('#sm-keypad .sm-key').forEach(btn => {
+      btn.addEventListener('click', () => handleSmKey(btn.dataset.smk));
+    });
+    document.addEventListener('keydown', (e) => {
+      const sc = document.getElementById('screen-sm-quiz');
+      if (!sc || !sc.classList.contains('active')) return;
+      if (e.key >= '0' && e.key <= '9') { e.preventDefault(); handleSmKey(e.key); }
+      else if (e.key === 'Backspace') { e.preventDefault(); handleSmKey('back'); }
+      else if (e.key === 'Enter') { e.preventDefault(); handleSmKey('ok'); }
+    });
+
+    updateErrorBadges();
+  })();
+  </script>
+
 </body>
 </html>
