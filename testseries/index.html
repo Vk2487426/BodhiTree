@@ -2473,282 +2473,14 @@ body.tcs-mode .cbt-sec-pill.active {
 }
 
 
-/* v166: Instant figure shimmer placeholder & retry badge */
-@keyframes figShimmer {
-  0% { background-position: -200% 0; }
-  100% { background-position: 200% 0; }
-}
-.q-fig-img.fig-loading {
-  min-width: 110px;
-  min-height: 54px;
-  background: linear-gradient(90deg, #f1f5f9 25%, #e2e8f0 50%, #f1f5f9 75%) !important;
-  background-size: 200% 100% !important;
-  animation: figShimmer 1.2s ease-in-out infinite;
-  border-radius: 6px !important;
-}
-.cbt-opt-body .q-fig-img.fig-loading {
-  min-width: 72px;
-  min-height: 44px;
-}
-.q-fig-retry {
-  display: inline-flex; align-items: center; gap: 5px;
-  padding: 5px 10px; border-radius: 6px;
-  border: 1px dashed var(--border-strong, #cbd5e1);
-  background: var(--surface-2, #f8fafc); color: var(--text-soft, #475569);
-  font-size: 12px; font-weight: 600; cursor: pointer;
-}
-
-
-/* === v168 PREMIUM END-TO-END MOCK SERIES UI POLISH (Oliveboard / Testbook / Eduquity / TCS Grade) === */
-:root {
-  --ts-canvas: #f3f5fa;
-  --ts-card: #ffffff;
-  --ts-ink: #0f172a;
-  --ts-muted: #64748b;
-  --ts-indigo: #3b28cc;
-  --ts-indigo-hover: #2f1fa8;
-  --ts-green: #008f39;
-  --ts-red: #e11d48;
-  --ts-border: #e2e8f0;
-  --ts-soft-bg: #f5f6fb;
-}
-[data-theme="dark"] {
-  --ts-canvas: #0b1120;
-  --ts-card: #111827;
-  --ts-ink: #f1f5f9;
-  --ts-muted: #94a3b8;
-  --ts-border: #1e293b;
-  --ts-soft-bg: #172033;
-}
-body {
-  background: var(--ts-canvas) !important;
-  -webkit-font-smoothing: antialiased;
-}
-
-/* Home & Org Cards */
-.org-card, .tr-exam-row, .tr-paper-row {
-  background: var(--ts-card) !important;
-  border: 1px solid var(--ts-border) !important;
-  border-radius: 14px !important;
-  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04) !important;
-  transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease !important;
-}
-.org-card:hover, .tr-exam-row:hover, .tr-paper-row:hover {
-  border-color: rgba(59, 40, 204, 0.28) !important;
-  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.07) !important;
-}
-.tr-paper-row {
-  padding: 13px 14px !important;
-  margin-bottom: 9px !important;
-}
-.tr-paper-title {
-  font-size: 14.5px !important;
-  font-weight: 700 !important;
-  color: var(--ts-ink) !important;
-  line-height: 1.35 !important;
-}
-.tr-paper-meta {
-  font-size: 12px !important;
-  color: var(--ts-muted) !important;
-  margin-top: 4px !important;
-  gap: 8px !important;
-}
-.tr-start-btn {
-  background: var(--ts-indigo) !important;
-  color: #fff !important;
-  border-radius: 9px !important;
-  font-size: 12.5px !important;
-  font-weight: 700 !important;
-  padding: 7px 14px !important;
-  box-shadow: 0 2px 6px rgba(59, 40, 204, 0.22) !important;
-}
-.tr-anl-btn {
-  background: var(--ts-soft-bg) !important;
-  color: var(--ts-indigo) !important;
-  border: 1px solid rgba(59, 40, 204, 0.22) !important;
-  border-radius: 8px !important;
-  font-size: 11.5px !important;
-  font-weight: 700 !important;
-  padding: 4px 11px !important;
-}
-
-/* Exam Detail Progress Bar */
-.tr-prog-strip {
-  display: flex; align-items: center; gap: 10px;
-  background: var(--ts-card); border: 1px solid var(--ts-border);
-  border-radius: 12px; padding: 10px 14px; margin: 0 0 12px 0;
-}
-.tr-prog-bar {
-  flex: 1; height: 7px; border-radius: 999px;
-  background: var(--ts-soft-bg); overflow: hidden;
-}
-.tr-prog-fill {
-  height: 100%; border-radius: 999px;
-  background: linear-gradient(90deg, #008f39, #22c55e);
-  transition: width 0.35s ease;
-}
-.tr-prog-txt {
-  font-size: 12px; font-weight: 700; color: var(--ts-green); white-space: nowrap;
-}
-
-/* Markdown Tables inside Questions & Solutions */
-.ts-tbl-wrap, .q-stem table, .exp-box table {
-  width: 100%;
-  border-collapse: collapse;
-  margin: 10px 0 !important;
-  font-size: 13px !important;
-  border-radius: 10px;
-  overflow: hidden;
-  border: 1px solid var(--ts-border) !important;
-  background: var(--ts-card);
-}
-.q-stem table th, .exp-box table th, .ts-tbl th {
-  background: var(--ts-soft-bg) !important;
-  color: var(--ts-ink) !important;
-  font-weight: 700 !important;
-  padding: 7px 10px !important;
-  border: 1px solid var(--ts-border) !important;
-  text-align: center;
-}
-.q-stem table td, .exp-box table td, .ts-tbl td {
-  padding: 6px 10px !important;
-  border: 1px solid var(--ts-border) !important;
-  color: var(--ts-ink) !important;
-  font-variant-numeric: tabular-nums;
-}
-.q-stem table tr:nth-child(even) td {
-  background: rgba(148, 163, 184, 0.05);
-}
-
-/* Eduquity Live Exam Screen — Unified Oliveboard/Eduquity Card + Green Active Part Pill */
-.cbt-sec-pill.active {
-  background: #008f39 !important;
-  color: #ffffff !important;
-  border-color: #008f39 !important;
-  box-shadow: 0 2px 6px rgba(0, 143, 57, 0.25) !important;
-}
-.cbt-sheet {
-  background: var(--ts-card) !important;
-  border: 1px solid var(--ts-border) !important;
-  border-radius: 14px !important;
-  margin: 10px 10px 92px 10px !important;
-  padding: 14px 14px 16px 14px !important;
-  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04) !important;
-}
-.cbt-opt-table {
-  border: 1px solid var(--ts-border) !important;
-  border-radius: 12px !important;
-  margin-top: 14px !important;
-  overflow: hidden;
-}
-.cbt-opt-row {
-  min-height: 48px !important;
-  transition: background 0.12s ease !important;
-}
-.cbt-opt-row.selected {
-  background: rgba(59, 40, 204, 0.07) !important;
-}
-.cbt-opt-row.selected .cbt-radio {
-  border-color: var(--ts-indigo) !important;
-  box-shadow: inset 0 0 0 4px var(--ts-indigo) !important;
-}
-
-/* TCS (Old) Live Exam Screen — Authentic Soft-Lavender Options + 4-Color Bottom Dock */
-.tcs-opt-row {
-  background: var(--ts-soft-bg) !important;
-  border: 1.5px solid transparent !important;
-  border-radius: 11px !important;
-  padding: 11px 14px !important;
-  margin-bottom: 9px !important;
-  transition: border-color 0.12s ease, background 0.12s ease !important;
-}
-.tcs-opt-row.selected {
-  background: rgba(59, 40, 204, 0.08) !important;
-  border-color: var(--ts-indigo) !important;
-}
-.tcs-bbtn.prev {
-  background: #8b8d98 !important;
-  color: #ffffff !important;
-  border: none !important;
-  border-radius: 9px !important;
-}
-.tcs-bbtn.mfr {
-  background: var(--ts-card) !important;
-  color: var(--ts-indigo) !important;
-  border: 1.5px solid var(--ts-indigo) !important;
-  border-radius: 9px !important;
-}
-.tcs-bbtn.clr {
-  background: #ef4444 !important;
-  color: #ffffff !important;
-  border: none !important;
-  border-radius: 9px !important;
-}
-.tcs-bbtn.clr:disabled, .tcs-bbtn.prev:disabled {
-  opacity: 0.45 !important;
-}
-.tcs-bbtn.nxt {
-  background: var(--ts-indigo) !important;
-  color: #ffffff !important;
-  border: none !important;
-  border-radius: 9px !important;
-}
-
-/* Result & Performance Report Polish */
-.tr-rep-wrap {
-  padding: 12px 12px 90px 12px !important;
-}
-.tr-kpi-card {
-  background: var(--ts-card) !important;
-  border: 1px solid var(--ts-border) !important;
-  border-radius: 14px !important;
-  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04) !important;
-}
-.tr-kpi-num {
-  font-variant-numeric: tabular-nums !important;
-  letter-spacing: -0.02em !important;
-}
-
-/* Solution Screen & Step-by-Step Solution Box Polish */
-.tr-sol-page {
-  margin-top: 8px !important;
-}
-.tr-sol-opt {
-  border-radius: 10px !important;
-  margin-bottom: 8px !important;
-  border: 1px solid var(--ts-border) !important;
-  padding: 10px 12px !important;
-  background: var(--ts-card) !important;
-}
-.tr-sol-opt.correct {
-  background: rgba(16, 185, 129, 0.09) !important;
-  border-color: #10b981 !important;
-}
-.tr-sol-opt.wrong {
-  background: rgba(239, 68, 68, 0.08) !important;
-  border-color: #ef4444 !important;
-}
-.tr-sol-card {
-  margin-top: 16px !important;
-  background: var(--ts-soft-bg) !important;
-  border: 1px solid var(--ts-border) !important;
-  border-left: 4px solid var(--ts-indigo) !important;
-  border-radius: 12px !important;
-  padding: 13px 14px !important;
-}
-.tr-sol-card-hdr {
-  font-size: 12.5px !important;
-  font-weight: 800 !important;
-  text-transform: uppercase !important;
-  letter-spacing: 0.04em !important;
-  color: var(--ts-indigo) !important;
-  margin-bottom: 8px !important;
-}
-.exp-box {
-  line-height: 1.65 !important;
-  font-size: 13.8px !important;
-  color: var(--ts-ink) !important;
-}
+  /* v165: Active Hindi language pill styling + clickable solution lang button */
+  .tcs-lang-pill.active, .tr-sol-lang-pill.active {
+    background: linear-gradient(135deg, #4f46e5, #2563eb) !important;
+    color: #ffffff !important;
+    border-color: transparent !important;
+    box-shadow: 0 2px 8px rgba(79, 70, 229, 0.28);
+  }
+  .tr-sol-lang-pill { cursor: pointer; font-family: inherit; }
 
 </style>
 <link rel="preload" as="style" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" onload="this.onload=null;this.rel='stylesheet'">
@@ -2934,10 +2666,11 @@ body {
   function saveStore() {
     try { localStorage.setItem(STORE_KEY, JSON.stringify(store)); } catch (_) {}
   }
-  const store = Object.assign({ attempts: {}, bookmarks: {}, qfont: 14 }, loadStore());
+  const store = Object.assign({ attempts: {}, bookmarks: {}, drafts: {}, qfont: 15, lang: "en" }, loadStore());
   if (!store.bookmarks) store.bookmarks = {};
-  if (!store.qfont || store.qfont > 17) { store.qfont = 14; saveStore(); }
-  document.documentElement.style.setProperty("--qfont", store.qfont + "px");
+  if (!store.drafts) store.drafts = {};
+  if (!store.lang) store.lang = "en";
+  document.documentElement.style.setProperty("--qfont", (store.qfont || 15) + "px");
 
   const st = {
     view: "home",
@@ -2962,6 +2695,8 @@ body {
     spentSec: 0,
     timerId: null,
     iface: "old",
+    lang: store.lang || "en",
+    _trSeq: 0,
     secLocked: false,
     secList: [],
     secIdx: 0,
@@ -3034,67 +2769,6 @@ body {
   }, { passive: true });
 
   let _katexState = 0;
-  window.onFigLoad = function(img) {
-    if (!img) return;
-    img.classList.remove("fig-loading");
-    if (img.closest(".q-fig-wrap")) window.fitQFig(img);
-  };
-  window.onFigErr = function(img) {
-    if (!img) return;
-    const tries = Number(img.dataset.retry || 0);
-    if (tries < 2) {
-      img.dataset.retry = String(tries + 1);
-      const base = img.dataset.origSrc || img.src.split("?")[0];
-      img.dataset.origSrc = base;
-      setTimeout(() => { img.src = base + "?r=" + Date.now(); }, tries === 0 ? 450 : 1200);
-      return;
-    }
-    img.classList.remove("fig-loading");
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "q-fig-retry";
-    btn.textContent = "↻ Tap to reload figure";
-    btn.onclick = function(ev) {
-      ev.stopPropagation();
-      img.dataset.retry = "0";
-      img.classList.add("fig-loading");
-      const base = img.dataset.origSrc || img.src.split("?")[0];
-      img.src = base + "?r=" + Date.now();
-      btn.replaceWith(img);
-    };
-    img.replaceWith(btn);
-  };
-  const _preloadedFigs = new Set();
-  function preloadUpcomingFigs(qs, curIdx) {
-    if (!Array.isArray(qs) || !qs.length) return;
-    const end = Math.min(qs.length, curIdx + 10);
-    const urls = [];
-    for (let i = Math.max(0, curIdx); i < end; i++) {
-      const item = qs[i];
-      if (!item) continue;
-      const texts = [item.q || ""].concat(Array.isArray(item.opts) ? item.opts : []);
-      for (const t of texts) {
-        const s = String(t || "");
-        if (s.indexOf("[[IMG:") === -1) continue;
-        let m;
-        const re = /\[\[IMG:([^\]]+)\]\]/g;
-        while ((m = re.exec(s)) !== null) {
-          const raw = m[1];
-          const clean = raw.startsWith("/") || raw.startsWith("http") ? raw : ("/testseries/" + raw.replace(/^\/+/, ""));
-          if (!_preloadedFigs.has(clean)) {
-            _preloadedFigs.add(clean);
-            urls.push(clean);
-          }
-        }
-      }
-    }
-    urls.slice(0, 18).forEach((u) => {
-      const im = new Image();
-      im.decoding = "async";
-      im.src = u;
-    });
-  }
-
   window.fitQFig = function(img) {
     if (!img || !img.naturalWidth) return;
     const wrap = img.closest(".q-fig-wrap");
@@ -3311,7 +2985,7 @@ body {
     if (s.indexOf("[[IMG:") !== -1) {
       return esc(s).replace(/\[\[IMG:([^\]]+)\]\]/g, (_, src) => {
         const cleanSrc = src.startsWith("/") || src.startsWith("http") ? src : ("/testseries/" + src.replace(/^\/+/, ""));
-        return `<img class="q-fig-img fig-loading" style="max-height:90px" src="${cleanSrc}" loading="eager" decoding="async" alt="Option figure" onload="onFigLoad(this)" onerror="onFigErr(this)" onclick="event.stopPropagation();openImgZoom(this.src)">`;
+        return `<img class="q-fig-img" style="max-height:90px" src="${cleanSrc}" loading="lazy" alt="Option figure" onclick="event.stopPropagation();openImgZoom(this.src)">`;
       });
     }
     return esc(s);
@@ -3800,7 +3474,7 @@ function fmtRich(raw, qObj) {
         seg = seg.replace(/\[\[GEO:([^\]]+)\]\]/g, (_, s) => renderGeoSvg(s));
         seg = seg.replace(/\[\[IMG:([^\]]+)\]\]/g, (_, src) => {
           const cleanSrc = src.startsWith("/") || src.startsWith("http") ? src : ("/testseries/" + src.replace(/^\/+/, ""));
-          return `<div class="q-fig-wrap"><img class="q-fig-img fig-loading" src="${cleanSrc}" loading="eager" decoding="async" alt="Question figure" onload="onFigLoad(this)" onerror="onFigErr(this)" onclick="openImgZoom(this.src)"></div><div class="q-fig-swipe-hint">↔ Swipe to read full line · Tap to zoom</div>`;
+          return `<div class="q-fig-wrap"><img class="q-fig-img" src="${cleanSrc}" loading="eager" alt="Question figure" onload="fitQFig(this)" onclick="openImgZoom(this.src)"></div><div class="q-fig-swipe-hint">↔ Swipe to read full line · Tap to zoom</div>`;
         });
         // Add clean visual breaks before Statement / Conclusion markers
         // Clean formatting for SSC coded blood-relation & statement-based questions
@@ -3842,37 +3516,15 @@ function fmtRich(raw, qObj) {
 
   const PAPER_CACHE = new Map();
   const FILE_CACHE = new Map();
-  const INFLIGHT_CACHE = new Map();
   function fetchPaper(paper) {
     if (!paper) return Promise.reject(new Error("Missing paper"));
     if (PAPER_CACHE.has(paper.id)) return Promise.resolve(PAPER_CACHE.get(paper.id));
     const url = paper.file.startsWith("/") ? paper.file : ("/testseries/" + paper.file.replace(/^\.?\//, ""));
-    let rawP;
-    if (FILE_CACHE.has(url)) {
-      rawP = Promise.resolve(FILE_CACHE.get(url));
-    } else if (INFLIGHT_CACHE.has(url)) {
-      rawP = INFLIGHT_CACHE.get(url);
-    } else {
-      const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
-      const tid = ctrl ? setTimeout(() => ctrl.abort(), 12000) : null;
-      rawP = fetch(url, ctrl ? { signal: ctrl.signal } : undefined)
-        .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-        .then(raw => {
-          const arr = Array.isArray(raw) ? raw : (raw && Array.isArray(raw.questions) ? raw.questions : []);
-          FILE_CACHE.set(url, arr);
-          INFLIGHT_CACHE.delete(url);
-          if (tid) clearTimeout(tid);
-          return arr;
-        })
-        .catch(err => {
-          INFLIGHT_CACHE.delete(url);
-          if (tid) clearTimeout(tid);
-          throw err;
-        });
-      INFLIGHT_CACHE.set(url, rawP);
-    }
-    return rawP.then(arr => {
-      const qs = paper.sectionFilter ? arr.filter(q => (q.sec || "General") === paper.sectionFilter) : arr;
+    const rawP = FILE_CACHE.has(url)
+      ? Promise.resolve(FILE_CACHE.get(url))
+      : fetch(url).then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then(raw => { FILE_CACHE.set(url, raw); return raw; });
+    return rawP.then(raw => {
+      const qs = paper.sectionFilter ? raw.filter(q => (q.sec || "General") === paper.sectionFilter) : raw;
       PAPER_CACHE.set(paper.id, qs);
       return qs;
     });
@@ -3995,16 +3647,12 @@ function fmtRich(raw, qObj) {
   function openInterfacePicker(paperId) {
     const paper = PAPERS.find(p => p.id === paperId);
     if (!paper) return;
-    st.pendingPaperId = paperId;
-    fetchPaper(paper).catch(() => {});
-    const m = document.getElementById("ifaceModal");
-    if (m) {
-      m.querySelectorAll("[data-pick-iface]").forEach(btn => {
-        btn.classList.toggle("active", btn.dataset.pickIface === st.iface);
-      });
-      m.classList.add("open");
-      return;
+    if (paper.type === "full" && paper.sections && paper.sections.length > 1) {
+      st.pendingPaperId = paperId;
+      const m = document.getElementById("ifaceModal");
+      if (m) { m.classList.add("open"); return; }
     }
+    st.iface = "old";
     openInstructions(paperId);
   }
 
@@ -4084,6 +3732,7 @@ function fmtRich(raw, qObj) {
     if (!paper) return;
     const app = document.getElementById("app");
     const startWith = (qs) => {
+      if (store.drafts && paper) { delete store.drafts[paper.id]; saveStore(); }
       st.qs = qs;
       st.ans = new Array(qs.length).fill(-1);
       st.rev = new Array(qs.length).fill(false);
@@ -4158,6 +3807,7 @@ function fmtRich(raw, qObj) {
       spentSec: st.spentSec, ts: Date.now(),
       ans: st.ans.slice(), qTime: st.qTime.slice()
     };
+    if (store.drafts && st.paper) delete store.drafts[st.paper.id];
     saveStore();
     st.view = "report";
     render();
@@ -4181,6 +3831,126 @@ function fmtRich(raw, qObj) {
     });
   }
 
+
+  const TS_HI_CACHE_KEY = "ts_hi_cache_v1";
+  let _hiCache = null;
+  function _getHiCache() {
+    if (_hiCache) return _hiCache;
+    try { _hiCache = JSON.parse(localStorage.getItem(TS_HI_CACHE_KEY) || "{}"); } catch (_) { _hiCache = {}; }
+    if (!_hiCache || typeof _hiCache !== "object") _hiCache = {};
+    return _hiCache;
+  }
+  function _saveHiCache() {
+    try {
+      const c = _getHiCache();
+      const keys = Object.keys(c);
+      if (keys.length > 600) {
+        keys.slice(0, keys.length - 500).forEach(k => delete c[k]);
+      }
+      localStorage.setItem(TS_HI_CACHE_KEY, JSON.stringify(c));
+    } catch (_) {}
+  }
+
+  async function trEnToHi(raw) {
+    if (!raw) return "";
+    const txt = String(raw);
+    if (!txt.trim()) return txt;
+    const cache = _getHiCache();
+    if (cache[txt]) return cache[txt];
+    // Protect diagrams, images, LaTeX math, and HTML tags from translation
+    const tokens = [];
+    const masked = txt.replace(/\[\[(?:IMG|GEO):[\s\S]*?\]\]|\$\$[\s\S]*?\$\$|\$[^$\n]+?\$|<[^>]+>/g, (m) => {
+      const idx = tokens.length;
+      tokens.push(m);
+      return `@@${idx}@@`;
+    });
+    if (!masked.replace(/@@\d+@@/g, "").trim()) return txt;
+    const url = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=hi&dt=t&q=" + encodeURIComponent(masked);
+    const res = await fetch(url);
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const data = await res.json();
+    let out = Array.isArray(data && data[0]) ? data[0].map(seg => (seg && seg[0]) ? seg[0] : "").join("") : masked;
+    out = out.replace(/@\s*@\s*(\d+)\s*@\s*@/g, (_, idx) => {
+      const i = parseInt(idx, 10);
+      return (i >= 0 && i < tokens.length) ? tokens[i] : _;
+    });
+    cache[txt] = out;
+    _saveHiCache();
+    return out;
+  }
+
+  function applyQuestionTranslation(q, expRaw) {
+    if (st.lang !== "hi" || !q) return;
+    const seq = ++st._trSeq;
+    const pill = document.getElementById("langPillBtn");
+    if (pill) pill.innerHTML = `हिं …`;
+    const opts = Array.isArray(q.opts) ? q.opts : [];
+    const expBox = document.querySelector("#app .exp-box .exp-body");
+    const needExp = !!(expBox && expRaw && String(expRaw).trim());
+    Promise.all([
+      trEnToHi(q.q),
+      Promise.all(opts.map(o => trEnToHi(o))),
+      needExp ? trEnToHi(expRaw) : Promise.resolve("")
+    ]).then(([hiQ, hiOpts, hiExp]) => {
+      if (seq !== st._trSeq || st.lang !== "hi") return;
+      const stemEl = document.querySelector("#app .q-stem");
+      if (stemEl && hiQ) stemEl.innerHTML = fmtRich(hiQ, q);
+      const optEls = document.querySelectorAll("#app .opt-text");
+      optEls.forEach((el, idx) => {
+        if (hiOpts[idx] != null) el.innerHTML = fmtRichOpt(hiOpts[idx]);
+      });
+      if (needExp && hiExp) {
+        const eb = document.querySelector("#app .exp-box .exp-body");
+        if (eb) eb.innerHTML = fmtRich(hiExp, null);
+      }
+      const p2 = document.getElementById("langPillBtn");
+      if (p2) p2.innerHTML = `हिं <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`;
+      runKatex();
+    }).catch(() => {
+      if (seq !== st._trSeq) return;
+      const p2 = document.getElementById("langPillBtn");
+      if (p2) p2.innerHTML = `EN <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`;
+      if (typeof toast === "function") toast("Hindi translation needs internet connection");
+    });
+  }
+
+  function resumeSavedTest(paperId) {
+    const paper = PAPERS.find(p => p.id === paperId);
+    const dr = store.drafts && store.drafts[paperId];
+    if (!paper || !dr) { openInstructions(paperId); return; }
+    saveScroll();
+    st.paper = paper;
+    const app = document.getElementById("app");
+    if (app) app.innerHTML = `<div class="loading-box"><div class="spin"></div><div style="font-weight:700;color:var(--text);">Resuming your test...</div></div>`;
+    fetchPaper(paper).then(qs => {
+      st.qs = qs;
+      st.ans = (Array.isArray(dr.ans) && dr.ans.length === qs.length) ? dr.ans.slice() : new Array(qs.length).fill(-1);
+      st.rev = (Array.isArray(dr.rev) && dr.rev.length === qs.length) ? dr.rev.slice() : new Array(qs.length).fill(false);
+      st.vis = (Array.isArray(dr.vis) && dr.vis.length === qs.length) ? dr.vis.slice() : new Array(qs.length).fill(false);
+      st.qTime = (Array.isArray(dr.qTime) && dr.qTime.length === qs.length) ? dr.qTime.slice() : new Array(qs.length).fill(0);
+      st.cur = Math.min(Math.max(0, dr.cur || 0), Math.max(0, qs.length - 1));
+      st.vis[st.cur] = true;
+      st.iface = dr.iface || "new";
+      st.instant = !!dr.instant;
+      const allSecs = Array.from(new Set(qs.map(x => x.sec || "General")));
+      st.secList = (Array.isArray(dr.secList) && dr.secList.length) ? dr.secList.slice() : allSecs;
+      st.secIdx = Math.min(Math.max(0, dr.secIdx || 0), Math.max(0, st.secList.length - 1));
+      st.secDone = dr.secDone ? Object.assign({}, dr.secDone) : {};
+      st.secLocked = !!dr.secLocked;
+      st.leftSec = Math.max(10, dr.leftSec || (paper.mins * 60));
+      st.spentSec = dr.spentSec || 0;
+      st.paused = false;
+      st.view = "test";
+      render();
+      startTimer();
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }).catch(() => {
+      if (typeof toast === "function") toast("Could not resume test. Please try again.");
+      st.view = "exam";
+      render();
+    });
+  }
+
   function renderTopbar() {
     const tb = document.getElementById("topbar");
     const isDark = document.documentElement.getAttribute("data-theme") === "dark";
@@ -4194,10 +3964,10 @@ function fmtRich(raw, qObj) {
       const lowCls = st.leftSec <= 120 ? "low" : "";
       tb.className = "topbar exam-mode";
       tb.innerHTML = `
-        <div class="tb-left" style="gap:5px;">
+        <div class="tb-left" style="gap:6px;">
           <button type="button" class="cbt-min-btn" id="tbBackBtn" title="Exit" aria-label="Back">←</button>
-          <button type="button" class="cbt-min-btn tcs-fbtn" id="fontDecBtn" title="Smaller text" aria-label="Smaller text">A−</button>
-          <button type="button" class="cbt-min-btn tcs-fbtn" id="fontIncBtn" title="Larger text" aria-label="Larger text">A+</button>
+          <button type="button" class="cbt-min-btn" id="fontDecBtn" title="Decrease Font" aria-label="Decrease Font">−</button>
+          <button type="button" class="cbt-min-btn" id="fontIncBtn" title="Increase Font" aria-label="Increase Font">+</button>
         </div>
         <div class="tb-right" style="gap:7px;">
           <button type="button" class="tcs-pause-ico" id="pauseBtn" title="Pause" aria-label="Pause">
@@ -4268,6 +4038,7 @@ function fmtRich(raw, qObj) {
     }).join("")}</div>`;
     document.getElementById("app").innerHTML = html;
     runKatex();
+    if (st.lang === "hi" && item) applyQuestionTranslation(item.q, (_getAiExpCache()[_expCacheKey(item.q)] || item.q.exp || ""));
   }
 
   function renderOrg() {
@@ -4310,11 +4081,13 @@ function fmtRich(raw, qObj) {
               <span>🏆 ${p.marks} Marks</span>
               ${p.type === "sectional" && p.subject ? `<span class="pc-tag sec">${esc(p.subject)}</span>` : ""}
               ${rec ? `<span class="pc-tag done">${rec.score}/${rec.max} (${rec.acc}%)</span>` : ""}
+              ${(store.drafts && store.drafts[p.id]) ? `<span class="pc-tag" style="background:rgba(217,119,6,0.13);color:#b45309;font-weight:700;">Paused · ${(store.drafts[p.id].ans || []).filter(a => a !== -1).length}/${p.qs}</span>` : ""}
             </div>
           </div>
         </div>
         <div style="display:flex;flex-direction:column;align-items:flex-end;gap:6px;flex-shrink:0;">
-          <button type="button" class="tr-start-btn" data-start-paper="${p.id}">${rec ? "Re-Attempt" : "Start Now"}</button>
+          ${(store.drafts && store.drafts[p.id]) ? `<button type="button" class="tr-start-btn" style="background:linear-gradient(135deg,#059669,#10b981)!important;box-shadow:0 4px 12px rgba(5,150,105,0.3)!important;" data-resume-paper="${p.id}">Resume</button>` : ""}
+          <button type="button" class="${(store.drafts && store.drafts[p.id]) ? "tr-anl-btn" : "tr-start-btn"}" data-start-paper="${p.id}">${rec ? "Re-Attempt" : ((store.drafts && store.drafts[p.id]) ? "Start Fresh" : "Start Now")}</button>
           ${rec ? `<button type="button" class="tr-anl-btn" data-analysis-paper="${p.id}">Analysis</button>` : ""}
         </div>
       </div>`;
@@ -4351,10 +4124,6 @@ function fmtRich(raw, qObj) {
       <div class="tr-det-head">
         ${orgLogoHtml(ex.cat, 42, "50%")}
         <h2 class="tr-det-title">${esc(ex.name)} Mock Test Series</h2>
-      </div>
-      <div class="tr-prog-strip">
-        <div class="tr-prog-bar"><div class="tr-prog-fill" style="width:${pct}%"></div></div>
-        <span class="tr-prog-txt">${doneCnt}/${ep.length} Done (${pct}%)</span>
       </div>
       <div class="tr-det-tabs">
         <button type="button" class="tr-det-tab ${st.tab === "mock" ? "active" : ""}" data-tab="mock">Mock Tests (${mockCnt})</button>
@@ -4402,26 +4171,15 @@ function fmtRich(raw, qObj) {
           <div class="inst-kpi"><div class="v">${p.marks}</div><div class="l">Max Marks</div></div>
           <div class="inst-kpi"><div class="v">+${p.pos} / -${p.neg}</div><div class="l">Marking</div></div>
         </div>
-        <div class="inst-sec-lbl">Choose Mode</div>
+        <div style="font-size:12.5px;font-weight:800;margin-top:8px;">Choose Mode</div>
         <div class="mode-pick">
           <button type="button" class="mode-opt ${!st.instant ? "active" : ""}" data-pick-mode="cbt">
-            <strong>CBT Exam Mode</strong>
+            <strong>🎯 CBT Exam Mode</strong>
             <span>Real timer · Solutions after submit</span>
           </button>
           <button type="button" class="mode-opt ${st.instant ? "active" : ""}" data-pick-mode="instant">
-            <strong>Instant Practice</strong>
+            <strong>⚡ Instant Practice</strong>
             <span>Check answer &amp; explanation live</span>
-          </button>
-        </div>
-        <div class="inst-sec-lbl">Exam Interface</div>
-        <div class="mode-pick">
-          <button type="button" class="mode-opt ${st.iface === "new" ? "active" : ""}" data-pick-iface="new">
-            <strong>Eduquity <em class="iface-tag new">New</em></strong>
-            <span>Official new SSC layout &amp; section locks</span>
-          </button>
-          <button type="button" class="mode-opt ${st.iface !== "new" ? "active" : ""}" data-pick-iface="old">
-            <strong>TCS iON <em class="iface-tag">Classic</em></strong>
-            <span>Combined timer · Free section switch</span>
           </button>
         </div>
         <div style="font-size:12.5px;font-weight:800;margin-top:10px;">Question Palette Legend</div>
@@ -4444,13 +4202,16 @@ function fmtRich(raw, qObj) {
           <span>I have read and understood the instructions and am ready to begin the test.</span>
         </label>
         <button type="button" class="btn-start" id="beginTestBtn" style="width:100%;height:44px;font-size:14px;background:#3725b8;border-radius:10px;" ${st.declChecked ? "" : "disabled"}>I am ready to begin →</button>
-
+      <div style="text-align:center;margin-top:10px;">
+        <button type="button" id="toggleIfaceBtn" style="background:none;border:none;color:#64748b;font-size:12px;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:3px;">
+          Interface: ${st.iface === "new" ? "New Pattern (Eduquity) · Switch to TestRanking" : "TestRanking (TCS) · Switch to Eduquity"}
+        </button>
+      </div>
       </div>`;
   }
 
   function renderTest() {
     const q = st.qs[st.cur];
-    preloadUpcomingFigs(st.qs, st.cur);
     st.vis[st.cur] = true;
     const picked = st.ans[st.cur];
     const secs = Array.from(new Set(st.qs.map(x => x.sec || "General")));
@@ -4489,7 +4250,7 @@ function fmtRich(raw, qObj) {
               <span class="tcs-mk">+${st.paper.pos}/ <span>-${st.paper.neg}</span></span>
             </div>
             <div class="tcs-qmeta-right">
-              <button type="button" class="tcs-lang-pill" id="langPillBtn" title="Language">EN <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+              <button type="button" class="tcs-lang-pill ${st.lang === "hi" ? "active" : ""}" id="langPillBtn" title="Switch Language (EN / Hindi)">${st.lang === "hi" ? "हिं" : "EN"} <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
               <button type="button" class="tcs-ico-btn ${store.bookmarks[bmKey(st.paper.id, st.cur)] ? "saved" : ""}" id="bmQBtn" title="Bookmark" aria-label="Bookmark">
                 <svg width="19" height="19" viewBox="0 0 24 24" fill="${store.bookmarks[bmKey(st.paper.id, st.cur)] ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
               </button>
@@ -4514,20 +4275,21 @@ function fmtRich(raw, qObj) {
           ${showExp ? renderExpBox(q) : ""}
         </div>`;
       document.getElementById("dockWrap").innerHTML = `
-        <button type="button" class="cbt-pal-fab" id="openPalBtn" title="Question Palette" aria-label="Question Palette">
+        <button type="button" class="cbt-pal-fab" id="openPalBtn" title="Question Palette" aria-label="Question Palette" style="bottom:80px;background:#16a34a;">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
             <line x1="4" y1="6" x2="20" y2="6"/><line x1="8" y1="12" x2="20" y2="12"/><line x1="12" y1="18" x2="20" y2="18"/>
           </svg>
         </button>
         <div class="tcs-bottom-bar">
           <div class="tcs-bgrid">
-            <button type="button" class="tcs-bbtn prev" id="prevQBtn" ${isFirstInSec ? "disabled" : ""}>Prev</button>
-            <button type="button" class="tcs-bbtn mfr ${st.rev[st.cur] ? "marked" : ""}" id="markRevBtn">${st.rev[st.cur] ? "Marked ★" : "Review"}</button>
-            <button type="button" class="tcs-bbtn clr" id="clearRespBtn" ${picked === -1 ? "disabled" : ""}>Clear</button>
+            <button type="button" class="tcs-bbtn prev" id="prevQBtn" ${isFirstInSec ? "disabled" : ""}>Previous<br>Question</button>
+            <button type="button" class="tcs-bbtn mfr ${st.rev[st.cur] ? "marked" : ""}" id="markRevBtn">${st.rev[st.cur] ? "Unmark<br>Review" : "Mark & Save<br>For Review"}</button>
+            <button type="button" class="tcs-bbtn clr" id="clearRespBtn" ${picked === -1 ? "disabled" : ""}>Clear<br>Response</button>
             <button type="button" class="tcs-bbtn nxt ${isLastInSec ? "submit-last" : ""}" id="nextQBtn">${isLastInSec ? "Submit" : "Save & Next"}</button>
           </div>
         </div>`;
       runKatex();
+      if (st.lang === "hi") applyQuestionTranslation(q, showExp ? (_getAiExpCache()[_expCacheKey(q)] || q.exp || "") : "");
       return;
     }
 
@@ -4567,7 +4329,7 @@ function fmtRich(raw, qObj) {
             <span class="cbt-mk-pill">+${st.paper.pos}/ <span>-${st.paper.neg}</span></span>
           </div>
           <div class="tcs-qmeta-right">
-            <button type="button" class="tcs-lang-pill" id="langPillBtn" title="Language">EN <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <button type="button" class="tcs-lang-pill ${st.lang === "hi" ? "active" : ""}" id="langPillBtn" title="Switch Language (EN / Hindi)">${st.lang === "hi" ? "हिं" : "EN"} <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
             <button type="button" class="tcs-ico-btn ${store.bookmarks[bmKey(st.paper.id, st.cur)] ? "saved" : ""}" id="bmQBtn" title="Bookmark" aria-label="Bookmark">
               <svg width="19" height="19" viewBox="0 0 24 24" fill="${store.bookmarks[bmKey(st.paper.id, st.cur)] ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
             </button>
@@ -4606,6 +4368,7 @@ function fmtRich(raw, qObj) {
         </div>
       </div>`;
     runKatex();
+    if (st.lang === "hi") applyQuestionTranslation(q, showExp ? (_getAiExpCache()[_expCacheKey(q)] || q.exp || "") : "");
   }
 
   function _getAiExpCache() {
@@ -4946,7 +4709,7 @@ function fmtRich(raw, qObj) {
             <span>Time ${timeStr}</span>
           </div>
           <div class="tr-sol-actions">
-            <span class="tr-sol-lang-pill">EN <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+            <button type="button" class="tr-sol-lang-pill ${st.lang === "hi" ? "active" : ""}" id="langPillBtn" title="Switch Language (EN / Hindi)">${st.lang === "hi" ? "हिं" : "EN"} <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
             <button type="button" class="tr-sol-icon-btn ${item.bm ? "saved" : ""}" data-sol-bm="${item.i}" title="Bookmark" aria-label="Bookmark">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="${item.bm ? "#3725b8" : "none"}" stroke="${item.bm ? "#3725b8" : "#64748b"}" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>
             </button>
@@ -5030,8 +4793,8 @@ function fmtRich(raw, qObj) {
       try { localStorage.setItem("studyhub_theme_v1", dark ? "light" : "dark"); } catch (_) {}
       renderTopbar(); return;
     }
-    if (t.closest("#fontDecBtn")) { store.qfont = Math.max(12, (store.qfont || 14) - 1); document.documentElement.style.setProperty("--qfont", store.qfont + "px"); saveStore(); return; }
-    if (t.closest("#fontIncBtn")) { store.qfont = Math.min(17, (store.qfont || 14) + 1); document.documentElement.style.setProperty("--qfont", store.qfont + "px"); saveStore(); return; }
+    if (t.closest("#fontDecBtn")) { store.qfont = Math.max(12, (store.qfont || 15) - 1); document.documentElement.style.setProperty("--qfont", store.qfont + "px"); saveStore(); if (typeof toast === "function") toast("Text size: " + store.qfont + "px"); return; }
+    if (t.closest("#fontIncBtn")) { store.qfont = Math.min(22, (store.qfont || 15) + 1); document.documentElement.style.setProperty("--qfont", store.qfont + "px"); saveStore(); if (typeof toast === "function") toast("Text size: " + store.qfont + "px"); return; }
 
     const navH = t.closest('[data-nav="home"]');
     if (navH) { st.view = "home"; render(); return; }
@@ -5051,6 +4814,8 @@ function fmtRich(raw, qObj) {
 
     const stP = t.closest("[data-start-paper]");
     if (stP) { openInterfacePicker(stP.dataset.startPaper); return; }
+    const resP = t.closest("[data-resume-paper]");
+    if (resP) { resumeSavedTest(resP.dataset.resumePaper); return; }
     const anP = t.closest("[data-analysis-paper]");
     if (anP) { openSavedAnalysis(anP.dataset.analysisPaper); return; }
 
@@ -5101,8 +4866,12 @@ function fmtRich(raw, qObj) {
       if (typeof toast === "function") toast("Question #" + (st.cur + 1) + " flagged for review");
       return;
     }
-    if (t.closest("#langPillBtn") && st.view === "test") {
-      if (typeof toast === "function") toast("Paper language: English (EN)");
+    if (t.closest("#langPillBtn") && (st.view === "test" || st.view === "solutions")) {
+      st.lang = (st.lang === "hi") ? "en" : "hi";
+      store.lang = st.lang;
+      saveStore();
+      if (typeof toast === "function") toast(st.lang === "hi" ? "Language: Hindi (हिं)" : "Language: English (EN)");
+      if (st.view === "test") renderTest(); else renderSolutions();
       return;
     }
     if (t.closest("#bmQBtn") && st.view === "test") {
@@ -5134,13 +4903,7 @@ function fmtRich(raw, qObj) {
       st.iface = ifacePick.dataset.pickIface;
       const m = document.getElementById("ifaceModal");
       if (m) m.classList.remove("open");
-      if (st.pendingPaperId) {
-        const pid = st.pendingPaperId;
-        st.pendingPaperId = null;
-        openInstructions(pid);
-      } else if (st.view === "instructions") {
-        renderInstructions();
-      }
+      if (st.pendingPaperId) { openInstructions(st.pendingPaperId); st.pendingPaperId = null; }
       return;
     }
     if (t.closest("#confirmSecSubBtn")) {
@@ -5287,9 +5050,34 @@ function fmtRich(raw, qObj) {
   // === v106: Leave Test Modal & Horizontal Touch Swipe (Test + Solutions) ===
   document.addEventListener("click", (e) => {
     if (e.target && e.target.id === "leaveSaveBtn") {
+      if (st.paper && st.qs && st.qs.length) {
+        store.drafts = store.drafts || {};
+        store.drafts[st.paper.id] = {
+          ans: st.ans.slice(),
+          rev: st.rev.slice(),
+          vis: st.vis.slice(),
+          qTime: st.qTime.slice(),
+          cur: st.cur,
+          leftSec: st.leftSec,
+          spentSec: st.spentSec,
+          iface: st.iface,
+          secLocked: !!st.secLocked,
+          secList: (st.secList || []).slice(),
+          secIdx: st.secIdx || 0,
+          secDone: Object.assign({}, st.secDone || {}),
+          instant: !!st.instant,
+          ts: Date.now()
+        };
+        saveStore();
+        if (typeof toast === "function") toast("Progress saved! Tap Resume anytime.");
+      }
       document.getElementById("leaveModal").classList.remove("open");
       stopTimer(); closeAllSheets(); st.view = "exam"; renderBack();
     } else if (e.target && e.target.id === "leaveDropBtn") {
+      if (st.paper && store.drafts && store.drafts[st.paper.id]) {
+        delete store.drafts[st.paper.id];
+        saveStore();
+      }
       document.getElementById("leaveModal").classList.remove("open");
       stopTimer(); closeAllSheets(); st.view = "exam"; renderBack();
     }
@@ -5431,29 +5219,13 @@ function fmtRich(raw, qObj) {
 
 <div id="ifaceModal" onclick="if(event.target===this)this.classList.remove('open')">
   <div class="iface-card">
-    <div class="iface-head">
-      <div>
-        <h3 class="iface-title">Select Exam Interface</h3>
-        <p class="iface-sub">Choose your preferred CBT exam layout</p>
-      </div>
-      <button type="button" class="iface-close" aria-label="Close" onclick="document.getElementById('ifaceModal').classList.remove('open')">✕</button>
+    <h3 class="iface-title">Test Interface Selection</h3>
+    <p class="iface-sub">Which test interface you want to use?</p>
+    <div class="iface-btns">
+      <button type="button" class="iface-btn" data-pick-iface="new">New Pattern<br>(Eduquity)</button>
+      <button type="button" class="iface-btn" data-pick-iface="old">Old Pattern<br>(TCS)</button>
     </div>
-    <div class="iface-opts">
-      <button type="button" class="iface-opt-card" data-pick-iface="new">
-        <div class="iface-opt-top">
-          <span class="iface-opt-name">Eduquity Pattern</span>
-          <span class="iface-tag new">New SSC</span>
-        </div>
-        <p class="iface-opt-desc">Official new SSC exam screen with section-wise locked timers and compact CBT layout.</p>
-      </button>
-      <button type="button" class="iface-opt-card" data-pick-iface="old">
-        <div class="iface-opt-top">
-          <span class="iface-opt-name">TCS iON Pattern</span>
-          <span class="iface-tag">Classic</span>
-        </div>
-        <p class="iface-opt-desc">Classic SSC exam layout with one combined timer and free switching across sections.</p>
-      </button>
-    </div>
+    <p class="iface-hint">Eduquity locks each section to its official timer. TCS uses one combined timer with free section switching.</p>
   </div>
 </div>
 
@@ -5800,286 +5572,6 @@ input:focus {
 .tr-sol-sec-pill.active {
   box-shadow: 0 2px 6px rgba(55, 37, 184, 0.22);
 }
-
-/* =========================================================
-   v164: Professional Compact CBT UI & Interface Picker
-   ========================================================= */
-.inst-sec-lbl {
-  font-size: 11.5px; font-weight: 700; letter-spacing: 0.04em;
-  text-transform: uppercase; color: var(--text-soft);
-  margin: 12px 0 6px;
-}
-.iface-tag {
-  display: inline-block; font-style: normal; font-size: 10px; font-weight: 700;
-  padding: 2px 6px; border-radius: 4px; margin-left: 4px; vertical-align: middle;
-  background: rgba(100,116,139,0.12); color: #475569; letter-spacing: 0.02em;
-}
-.iface-tag.new {
-  background: rgba(55,37,184,0.12); color: #3725b8;
-}
-[data-theme="dark"] .iface-tag { background: rgba(148,163,184,0.18); color: #cbd5e1; }
-[data-theme="dark"] .iface-tag.new { background: rgba(129,140,248,0.22); color: #a5b4fc; }
-
-/* Upgraded Interface Selection Modal */
-#ifaceModal {
-  background: rgba(15, 23, 42, 0.56) !important;
-  backdrop-filter: blur(5px);
-  -webkit-backdrop-filter: blur(5px);
-}
-.iface-card {
-  max-width: 390px !important;
-  padding: 18px !important;
-  border-radius: 14px !important;
-  border: 1px solid var(--border);
-  text-align: left !important;
-}
-.iface-head {
-  display: flex; align-items: flex-start; justify-content: space-between;
-  gap: 10px; margin-bottom: 14px;
-}
-.iface-title { font-size: 15.5px !important; font-weight: 700 !important; margin: 0 0 2px !important; }
-.iface-sub { font-size: 12px !important; color: var(--text-soft) !important; margin: 0 !important; }
-.iface-close {
-  width: 28px; height: 28px; border-radius: 7px; border: 1px solid var(--border);
-  background: var(--surface-alt); color: var(--text-soft); font-size: 13px;
-  display: inline-flex; align-items: center; justify-content: center; cursor: pointer; flex-shrink: 0;
-}
-.iface-opts { display: flex; flex-direction: column; gap: 9px; }
-.iface-opt-card {
-  width: 100%; text-align: left; cursor: pointer;
-  padding: 12px 13px; border-radius: 10px;
-  border: 1.5px solid var(--border); background: var(--surface-alt);
-  transition: border-color 0.14s, background 0.14s, box-shadow 0.14s;
-}
-.iface-opt-card:hover, .iface-opt-card.active {
-  border-color: #3725b8; background: rgba(55, 37, 184, 0.05);
-  box-shadow: 0 0 0 2px rgba(55, 37, 184, 0.10);
-}
-[data-theme="dark"] .iface-opt-card:hover,
-[data-theme="dark"] .iface-opt-card.active {
-  border-color: #818cf8; background: rgba(99, 102, 241, 0.14);
-}
-.iface-opt-top {
-  display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px;
-}
-.iface-opt-name { font-size: 14px; font-weight: 700; color: var(--text); }
-.iface-opt-desc { margin: 0; font-size: 12px; line-height: 1.4; color: var(--text-soft); }
-
-/* Compact Professional Exam Topbar */
-.topbar.exam-mode {
-  height: 48px !important; min-height: 48px !important;
-  padding: 0 10px !important;
-  border-bottom: 1px solid var(--border) !important;
-  box-shadow: none !important;
-}
-.topbar.exam-mode .cbt-min-btn {
-  width: 30px !important; height: 30px !important; border-radius: 7px !important;
-  font-size: 14px !important; padding: 0 !important;
-  border: 1px solid var(--border) !important; background: var(--surface-alt) !important;
-}
-.topbar.exam-mode .tcs-fbtn {
-  width: auto !important; padding: 0 7px !important;
-  font-size: 11.5px !important; font-weight: 700 !important; color: var(--text-soft) !important;
-}
-.tcs-pause-ico {
-  width: 28px !important; height: 28px !important; border-radius: 7px !important;
-  border: 1px solid var(--border-strong) !important; background: var(--surface-alt) !important;
-  color: var(--text) !important; margin-right: 0 !important;
-}
-.tcs-timer-row {
-  gap: 2px !important; padding: 3px 8px !important; border-radius: 7px !important;
-  background: #f1f5f9 !important; border: 1px solid #e2e8f0 !important;
-}
-[data-theme="dark"] .tcs-timer-row {
-  background: #1e293b !important; border-color: #334155 !important;
-}
-.tcs-tbox {
-  min-width: 20px !important; height: 22px !important; padding: 0 2px !important;
-  border-radius: 4px !important; background: transparent !important; border: none !important;
-  font-size: 13px !important; font-weight: 700 !important; color: #0f172a !important;
-}
-.tcs-tbox.low { color: #dc2626 !important; background: transparent !important; }
-.tcs-tsep { font-size: 12px !important; font-weight: 700 !important; color: #64748b !important; }
-[data-theme="dark"] .tcs-tbox { color: #f1f5f9 !important; }
-.ts-submit-pill {
-  height: 30px !important; padding: 0 12px !important; border-radius: 7px !important;
-  font-size: 12px !important; font-weight: 700 !important; letter-spacing: 0.01em !important;
-  background: #059669 !important; color: #ffffff !important; border: none !important;
-  box-shadow: none !important;
-}
-
-/* Compact Professional Section Strip */
-body.tcs-mode .cbt-sec-strip,
-.cbt-sec-strip {
-  padding: 6px 12px !important;
-  border-bottom: 1px solid var(--border) !important;
-  background: var(--surface) !important;
-}
-body.tcs-mode .cbt-sec-pill,
-.cbt-sec-pill {
-  min-width: auto !important; max-width: none !important;
-  min-height: 28px !important; height: 28px !important;
-  padding: 0 11px !important; border-radius: 6px !important;
-  font-size: 12px !important; font-weight: 600 !important;
-  background: #f1f5f9 !important; color: #475569 !important;
-  border: 1px solid transparent !important;
-}
-body.tcs-mode .cbt-sec-pill.active,
-.cbt-sec-pill.active {
-  background: #3725b8 !important; color: #ffffff !important;
-  font-weight: 600 !important;
-}
-[data-theme="dark"] body.tcs-mode .cbt-sec-pill,
-[data-theme="dark"] .cbt-sec-pill {
-  background: #1e293b !important; color: #94a3b8 !important;
-}
-[data-theme="dark"] body.tcs-mode .cbt-sec-pill.active,
-[data-theme="dark"] .cbt-sec-pill.active {
-  background: #4f46e5 !important; color: #ffffff !important;
-}
-
-/* Compact Question Meta Bar */
-.cbt-sheet { padding: 10px 14px 86px !important; max-width: 760px !important; margin: 0 auto !important; }
-.tcs-qmeta {
-  padding: 2px 0 8px 0 !important; margin-bottom: 10px !important;
-  border-bottom: 1px solid var(--border) !important;
-}
-.tcs-qmeta-left { gap: 8px !important; }
-.tcs-qno { font-size: 13.5px !important; font-weight: 700 !important; color: var(--text) !important; }
-.tcs-qclk { font-size: 12px !important; font-weight: 600 !important; color: var(--text-soft) !important; gap: 3px !important; }
-.tcs-qclk svg { width: 13px !important; height: 13px !important; }
-.tcs-mk {
-  background: #ecfdf5 !important; color: #047857 !important;
-  border: 1px solid #a7f3d0 !important;
-  font-size: 11px !important; font-weight: 700 !important;
-  padding: 2px 7px !important; border-radius: 5px !important;
-}
-[data-theme="dark"] .tcs-mk {
-  background: rgba(16,185,129,0.14) !important; color: #6ee7b7 !important;
-  border-color: rgba(16,185,129,0.28) !important;
-}
-.tcs-qmeta-right { gap: 6px !important; }
-.tcs-lang-pill { height: 24px !important; padding: 0 8px !important; font-size: 11px !important; border-radius: 5px !important; }
-.tcs-ico-btn { width: 26px !important; height: 26px !important; }
-.tcs-ico-btn svg { width: 16px !important; height: 16px !important; }
-
-/* Crisp, Properly Scaled Question Stem & Option Cards */
-.q-stem,
-body.cbt-active .q-stem {
-  font-family: "Inter", "Roboto", -apple-system, BlinkMacSystemFont, sans-serif !important;
-  font-size: var(--qfont, 14px) !important;
-  font-weight: 400 !important;
-  line-height: 1.52 !important;
-  letter-spacing: -0.004em !important;
-  color: #0f172a !important;
-  margin: 0 0 12px 0 !important;
-}
-[data-theme="dark"] .q-stem,
-[data-theme="dark"] body.cbt-active .q-stem { color: #f1f5f9 !important; }
-.q-stem p { margin: 0 0 6px 0 !important; }
-
-.tcs-opt-list { gap: 8px !important; margin-top: 8px !important; }
-.tcs-opt-card {
-  font-family: "Inter", "Roboto", -apple-system, sans-serif !important;
-  font-size: calc(var(--qfont, 14px) * 0.96) !important;
-  font-weight: 400 !important;
-  line-height: 1.42 !important;
-  padding: 10px 12px !important;
-  gap: 10px !important;
-  border-radius: 8px !important;
-  background: #ffffff !important;
-  border: 1px solid #e2e8f0 !important;
-  color: #0f172a !important;
-  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03) !important;
-}
-.tcs-opt-card.selected {
-  background: #eef2ff !important;
-  border: 1.5px solid #3725b8 !important;
-  font-weight: 500 !important;
-}
-.tcs-opt-card.correct {
-  background: #ecfdf5 !important; border: 1.5px solid #059669 !important;
-}
-.tcs-opt-card.wrong {
-  background: #fef2f2 !important; border: 1.5px solid #dc2626 !important;
-}
-[data-theme="dark"] .tcs-opt-card {
-  background: #131c31 !important; border-color: #24324d !important; color: #f1f5f9 !important;
-}
-[data-theme="dark"] .tcs-opt-card.selected {
-  background: rgba(79,70,229,0.20) !important; border-color: #818cf8 !important;
-}
-.tcs-radio {
-  width: 17px !important; height: 17px !important;
-  border: 1.5px solid #94a3b8 !important;
-}
-.tcs-opt-card.selected .tcs-radio { border-color: #3725b8 !important; }
-.tcs-opt-card.selected .tcs-radio::after { width: 8px !important; height: 8px !important; }
-.tcs-opt-card.correct .tcs-radio::after,
-.tcs-opt-card.wrong .tcs-radio::after { width: 8px !important; height: 8px !important; }
-
-/* Sleek Compact Palette FAB */
-.cbt-pal-fab {
-  width: 42px !important; height: 42px !important; border-radius: 12px !important;
-  bottom: 66px !important; right: 14px !important;
-  background: #1e293b !important; color: #ffffff !important;
-  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.24) !important;
-}
-.cbt-pal-fab svg { width: 19px !important; height: 19px !important; }
-[data-theme="dark"] .cbt-pal-fab { background: #4f46e5 !important; }
-
-/* Sleek Single-Row Bottom Action Bar */
-.tcs-bottom-bar, .cbt-bottom-bar {
-  padding: 7px 10px calc(7px + env(safe-area-inset-bottom, 0px)) 10px !important;
-  border-top: 1px solid var(--border) !important;
-  box-shadow: 0 -2px 10px rgba(15, 23, 42, 0.04) !important;
-}
-.tcs-bgrid {
-  grid-template-columns: 0.78fr 0.95fr 0.78fr 1.35fr !important;
-  gap: 6px !important;
-}
-.tcs-bbtn {
-  min-height: 38px !important; height: 38px !important;
-  padding: 0 8px !important; border-radius: 8px !important;
-  font-size: 12.5px !important; font-weight: 600 !important;
-  line-height: 1 !important; white-space: nowrap !important;
-}
-.tcs-bbtn.prev {
-  background: #ffffff !important; color: #334155 !important;
-  border: 1px solid #cbd5e1 !important;
-}
-.tcs-bbtn.prev:disabled {
-  background: #f8fafc !important; color: #94a3b8 !important;
-  border-color: #e2e8f0 !important; opacity: 1 !important;
-}
-.tcs-bbtn.mfr {
-  background: #ffffff !important; color: #6d28d9 !important;
-  border: 1px solid #ddd6fe !important;
-}
-.tcs-bbtn.clr {
-  background: #ffffff !important; color: #dc2626 !important;
-  border: 1px solid #fecaca !important;
-}
-.tcs-bbtn.clr:disabled {
-  background: #f8fafc !important; color: #cbd5e1 !important;
-  border-color: #e2e8f0 !important; opacity: 1 !important;
-}
-.tcs-bbtn.nxt {
-  background: #3725b8 !important; color: #ffffff !important;
-  border: none !important; box-shadow: none !important;
-}
-.tcs-bbtn.nxt.submit-last {
-  background: #059669 !important; box-shadow: none !important;
-}
-[data-theme="dark"] .tcs-bbtn.prev,
-[data-theme="dark"] .tcs-bbtn.mfr,
-[data-theme="dark"] .tcs-bbtn.clr {
-  background: #1e293b !important; border-color: #334155 !important;
-}
-[data-theme="dark"] .tcs-bbtn.prev { color: #cbd5e1 !important; }
-[data-theme="dark"] .tcs-bbtn.mfr { color: #c4b5fd !important; }
-[data-theme="dark"] .tcs-bbtn.clr { color: #fca5a5 !important; }
-
 </style>
 
 </body>
