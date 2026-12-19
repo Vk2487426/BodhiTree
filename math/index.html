@@ -4780,6 +4780,17 @@
       #screen-quiz .quiz-stage { max-width: 720px !important; }
       #screen-quiz .keypad { max-width: 420px !important; }
     }
+  
+    /* v182: Single-line scaling for large 5-6 digit equations (e.g. 689802 + 345633) */
+    .quiz-question.q-long {
+      font-size: clamp(22px, 6.4vw, 38px) !important;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+    .quiz-answer-box {
+      max-width: min(290px, 88%);
+    }
+
   </style>
 
   </head>
@@ -6040,6 +6051,7 @@
                   <button type="button" class="battle-chip" data-bdiff="hard">Hard</button>
                   <button type="button" class="battle-chip" data-bdiff="challenging">Challenging</button>
                   <button type="button" class="battle-chip" data-bdiff="expert">Expert</button>
+                  <button type="button" class="battle-chip" data-bdiff="genius">Genius</button>
                 </div>
 
                 <button type="button" class="battle-primary-btn" id="btn-create-battle-room">Create Battle Room</button>
@@ -7251,14 +7263,14 @@
 
       function diffScale(difficulty) {
         switch (difficulty) {
-          case 'Beginner':    return { add: [1, 10],    mul: [2, 6],   div: [2, 6],   sqrt: [2, 10],  exp: [2, 10],  cube: [2, 6],   pow4: [2, 4],  cbrt: [2, 6] };
-          case 'Easy':        return { add: [2, 25],    mul: [2, 12],  div: [2, 10],  sqrt: [2, 15],  exp: [2, 15],  cube: [2, 10],  pow4: [2, 5],  cbrt: [2, 10] };
-          case 'Medium':      return { add: [15, 75],   mul: [6, 19],  div: [4, 15],  sqrt: [11, 30], exp: [11, 30], cube: [5, 15],  pow4: [3, 8],  cbrt: [5, 15] };
-          case 'Hard':        return { add: [35, 199],  mul: [11, 29], div: [7, 22],  sqrt: [21, 45], exp: [21, 45], cube: [8, 20],  pow4: [4, 11], cbrt: [8, 20] };
-          case 'Challenging': return { add: [75, 499],  mul: [15, 45], div: [11, 30], sqrt: [31, 65], exp: [31, 65], cube: [11, 25], pow4: [6, 14], cbrt: [11, 25] };
-          case 'Expert':      return { add: [150, 999], mul: [21, 75], div: [13, 45], sqrt: [45, 99], exp: [45, 99], cube: [15, 35], pow4: [8, 18], cbrt: [15, 35] };
-          case 'Genius':      return { add: [300, 2500],mul: [25, 99], div: [15, 60], sqrt: [55, 120],exp: [55, 120],cube: [18, 45], pow4: [9, 22], cbrt: [18, 45] };
-          default:            return { add: [2, 25],    mul: [2, 12],  div: [2, 10],  sqrt: [2, 15],  exp: [2, 15],  cube: [2, 10],  pow4: [2, 5],  cbrt: [2, 10] };
+          case 'Beginner':    return { add: [1, 9],             mulA: [2, 9],     mulB: [2, 9],    divD: [2, 9],   divQ: [2, 9],     sqrt: [2, 10],  exp: [2, 10],  cube: [2, 6],   pow4: [2, 4],  cbrt: [2, 6] };
+          case 'Easy':        return { add: [10, 99],           mulA: [11, 20],   mulB: [2, 9],    divD: [2, 9],   divQ: [2, 15],    sqrt: [2, 15],  exp: [2, 15],  cube: [2, 10],  pow4: [2, 6],  cbrt: [2, 10] };
+          case 'Medium':      return { add: [100, 999],         mulA: [12, 49],   mulB: [3, 19],   divD: [4, 19],  divQ: [10, 49],   sqrt: [11, 30], exp: [11, 30], cube: [5, 15],  pow4: [3, 9],  cbrt: [5, 15] };
+          case 'Hard':        return { add: [1000, 9999],       mulA: [15, 99],   mulB: [12, 69],  divD: [7, 29],  divQ: [20, 120],  sqrt: [21, 50], exp: [21, 50], cube: [8, 22],  pow4: [5, 12], cbrt: [8, 22] };
+          case 'Challenging': return { add: [10000, 99999],     mulA: [101, 699], mulB: [12, 89],  divD: [11, 49], divQ: [40, 299],  sqrt: [35, 75], exp: [35, 75], cube: [12, 30], pow4: [7, 16], cbrt: [12, 30] };
+          case 'Expert':      return { add: [100000, 999999],   mulA: [150, 999], mulB: [25, 299], divD: [15, 89], divQ: [80, 699],  sqrt: [50, 120],exp: [50, 120],cube: [16, 45], pow4: [9, 20], cbrt: [16, 45] };
+          case 'Genius':      return { add: [1000000, 9999999], mulA: [300, 2999],mulB: [101, 599],divD: [19, 99], divQ: [150, 999], sqrt: [75, 200],exp: [75, 200],cube: [21, 60], pow4: [11, 25],cbrt: [21, 60] };
+          default:            return { add: [10, 99],           mulA: [11, 20],   mulB: [2, 9],    divD: [2, 9],   divQ: [2, 15],    sqrt: [2, 15],  exp: [2, 15],  cube: [2, 10],  pow4: [2, 6],  cbrt: [2, 10] };
         }
       }
 
@@ -7353,14 +7365,13 @@
           return { html: `${a} − ${b}`, plain: `${a} − ${b}`, answer: String(a - b) };
         }
         if (op === 'mul') {
-          const a = randInt(Math.max(2, rMin ?? s.mul[0]), rMax ?? s.mul[1]);
-          const b = randInt(Math.max(2, rMin ?? s.mul[0]), rMax ?? s.mul[1]);
+          const a = randInt(Math.max(2, rMin ?? s.mulA[0]), rMax ?? s.mulA[1]);
+          const b = randInt(Math.max(2, rMin ?? s.mulB[0]), rMax ?? s.mulB[1]);
           return { html: `${a} × ${b}`, plain: `${a} × ${b}`, answer: String(a * b) };
         }
         if (op === 'div') {
-          const dRange = s.div || s.mul;
-          const b = randInt(Math.max(2, rMin ?? dRange[0]), rMax ?? dRange[1]);
-          const ans = randInt(Math.max(2, rMin ?? s.mul[0]), rMax ?? s.mul[1]);
+          const b = randInt(Math.max(2, rMin ?? s.divD[0]), rMax ?? s.divD[1]);
+          const ans = randInt(Math.max(2, rMin ?? s.divQ[0]), rMax ?? s.divQ[1]);
           const a = b * ans;
           return { html: `${a} ÷ ${b}`, plain: `${a} ÷ ${b}`, answer: String(ans) };
         }
@@ -7765,6 +7776,7 @@
         } else {
           badgeEl.style.display = 'none';
           qEl.innerHTML = q.html;
+          qEl.classList.toggle('q-long', String(q.plain || '').length >= 12);
           qEl.classList.remove('q-pop');
           void qEl.offsetWidth;
           qEl.classList.add('q-pop');
@@ -8084,7 +8096,7 @@
         }
 
         if (!key) return;
-        if (quiz.typed.length >= 8) return;
+        if (quiz.typed.length >= 12) return;
 
         quiz.typed += key;
         ansEl.textContent = quiz.typed;
@@ -9772,6 +9784,7 @@
         launchWorkout({
           title: 'Multiplication Tables',
           difficulty: _tMeta.diff,
+          wrongMode: 'retry',
           qLabel: _tMeta.qLbl,
           rangeLabel: _tMeta.rLbl,
           mode: tablesState.mode,
@@ -10265,7 +10278,8 @@
           medium: 'Medium',
           hard: 'Hard',
           challenging: 'Challenging',
-          expert: 'Expert'
+          expert: 'Expert',
+          genius: 'Genius'
         };
         const normDiff = diffMap[String(diff || 'medium').toLowerCase()] || 'Medium';
         const topicMap = {
