@@ -3341,7 +3341,7 @@ body {
     if (s.indexOf("[[IMG:") !== -1) {
       return esc(s).replace(/\[\[IMG:([^\]]+)\]\]/g, (_, src) => {
         const cleanSrc = src.startsWith("/") || src.startsWith("http") ? src : ("/testseries/" + src.replace(/^\/+/, ""));
-        return `<img class="q-fig-img fig-loading" style="max-height:90px" src="${cleanSrc}" loading="eager" decoding="async" alt="Option figure" onload="onFigLoad(this)" onerror="onFigErr(this)" onclick="event.stopPropagation();openImgZoom(this.src)">`;
+        return `<img class="q-fig-img opt-fig-img fig-loading" style="max-height:90px" src="${cleanSrc}" loading="eager" decoding="async" alt="Option figure" onload="onFigLoad(this)" onerror="onFigErr(this)">`;
       });
     }
     return esc(s);
@@ -5091,11 +5091,43 @@ function fmtRich(raw, qObj) {
     if (modeOpt) { st.instant = modeOpt.dataset.pickMode === "instant"; renderInstructions(); return; }
     if (t.closest("#beginTestBtn")) { if (st.declChecked) beginTestNow(); return; }
 
+    function syncOptionSelectionUI() {
+      const picked = st.ans[st.cur];
+      document.querySelectorAll('#app [data-pick]').forEach(btn => {
+        const oi = parseInt(btn.dataset.pick, 10);
+        btn.classList.toggle("selected", oi === picked);
+      });
+      const clr = document.getElementById("clearRespBtn");
+      if (clr) {
+        if (clr.classList.contains("tcs-bbtn")) {
+          clr.disabled = (picked === -1);
+        } else {
+          clr.style.display = picked === -1 ? "none" : "";
+        }
+      } else if (picked !== -1) {
+        const actWrap = document.querySelector(".cbt-sec-actions");
+        const subBtn = document.getElementById("tbSubmitBtn");
+        if (actWrap && subBtn) {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.className = "cbt-act-chip";
+          b.id = "clearRespBtn";
+          b.textContent = "Clear";
+          actWrap.insertBefore(b, subBtn);
+        }
+      }
+      const ansBadge = document.querySelector(".cbt-ans-badge");
+      if (ansBadge) {
+        ansBadge.textContent = String(st.ans.filter(a => a !== -1).length);
+      }
+    }
+
     const pickB = t.closest("[data-pick]");
     if (pickB && st.view === "test") {
       if (st.instant && st.ans[st.cur] !== -1) return;
       st.ans[st.cur] = parseInt(pickB.dataset.pick, 10);
-      renderTest(); return;
+      if (st.instant) { renderTest(); } else { syncOptionSelectionUI(); }
+      return;
     }
     const genBtn = t.closest("[data-gen-exp]");
     if (genBtn) {
@@ -5140,10 +5172,18 @@ function fmtRich(raw, qObj) {
     }
     if (t.closest("#bmQBtn") && st.view === "test") {
       const k = bmKey(st.paper.id, st.cur);
-      if (store.bookmarks[k]) delete store.bookmarks[k]; else store.bookmarks[k] = 1;
-      saveStore(); renderTest(); return;
+      const saved = !store.bookmarks[k];
+      if (saved) store.bookmarks[k] = 1; else delete store.bookmarks[k];
+      saveStore();
+      document.querySelectorAll("#bmQBtn").forEach(btn => {
+        btn.classList.toggle("saved", saved);
+        const svg = btn.querySelector("svg");
+        if (svg) svg.setAttribute("fill", saved ? "currentColor" : "none");
+        else btn.textContent = saved ? "⭐" : "☆";
+      });
+      return;
     }
-    if (t.closest("#clearRespBtn")) { st.ans[st.cur] = -1; renderTest(); return; }
+    if (t.closest("#clearRespBtn")) { st.ans[st.cur] = -1; if (st.instant) { renderTest(); } else { syncOptionSelectionUI(); } return; }
     if (t.closest("#markRevBtn")) {
       const rng = getActiveSecRange();
       st.rev[st.cur] = !st.rev[st.cur];
@@ -6586,6 +6626,14 @@ body.cbt-active .q-stem,
 .inst-exp {
   font-size: calc(var(--qfont, 14px) * 0.95) !important;
   line-height: 1.58 !important;
+}
+
+
+/* v178: Option figures never trigger zoom modal or flicker on tap */
+.opt-fig-img,
+[data-pick] .q-fig-img {
+  pointer-events: none !important;
+  cursor: pointer !important;
 }
 
 </style>
