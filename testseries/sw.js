@@ -1,5 +1,5 @@
-const SHELL_CACHE = "testseries-offline-v79";
-const PAPER_CACHE = "testseries-papers-v40";
+const SHELL_CACHE = "testseries-offline-v80";
+const PAPER_CACHE = "testseries-papers-v41";
 const FIG_CACHE = "testseries-figs-v6";
 const SHELL_ASSETS = [
   "/testseries/",
