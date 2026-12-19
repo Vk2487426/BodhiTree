@@ -4,7 +4,7 @@
   <base href="/math/">
   <script>if(location.pathname==="/math"){try{history.replaceState(null,"","/math/"+location.search+location.hash);}catch(_){}}</script>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="theme-color" content="#F3F6F9" id="meta-theme-color" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
@@ -4602,6 +4602,111 @@
       border-color: var(--primary);
     }
 
+  
+    /* === WRONG ANSWER STRIKETHROUGH & CHECKMARK ANSWER REVEAL (v176) === */
+    .quiz-timer-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .quiz-timer-penalty {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: #F43F5E;
+      color: #FFFFFF;
+      font-size: 11.5px;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: 0.01em;
+      animation: ansPillPop 0.2s ease both;
+    }
+    .quiz-timer-penalty.show {
+      display: inline-flex;
+    }
+    .quiz-answer-box.wrong,
+    .quiz-frac-box.wrong {
+      border-color: #F43F5E;
+      background: rgba(244, 63, 94, 0.11);
+      color: #E11D48;
+      text-decoration: line-through;
+      text-decoration-thickness: 2.5px;
+      text-decoration-color: #E11D48;
+      animation: shake 0.32s ease;
+    }
+    html[data-theme="dark"] .quiz-answer-box.wrong,
+    html[data-theme="dark"] .quiz-frac-box.wrong {
+      border-color: #FB7185;
+      background: rgba(244, 63, 94, 0.18);
+      color: #FDA4AF;
+      text-decoration-color: #FB7185;
+    }
+    .quiz-ans-reveal {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      margin-top: 14px;
+      animation: ansPillPop 0.2s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    .quiz-ans-reveal.show {
+      display: flex;
+    }
+    .quiz-ans-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: #E6F7F0;
+      color: #0F766E;
+      font-size: 18px;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.01em;
+    }
+    .quiz-ans-pill svg {
+      flex-shrink: 0;
+      stroke: #0D9488;
+    }
+    .quiz-ans-sub {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-align: center;
+      line-height: 1.3;
+    }
+    .quiz-ans-sub:empty {
+      display: none;
+    }
+    html[data-theme="dark"] .quiz-ans-pill {
+      background: rgba(16, 185, 129, 0.18);
+      color: #34D399;
+    }
+    html[data-theme="dark"] .quiz-ans-pill svg {
+      stroke: #34D399;
+    }
+    @keyframes ansPillPop {
+      0% { opacity: 0; transform: translateY(4px) scale(0.94); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @media (max-height: 680px) {
+      .quiz-ans-reveal { margin-top: 8px; gap: 5px; }
+      .quiz-ans-pill { padding: 4px 12px; font-size: 15px; }
+      .quiz-ans-sub { font-size: 12px; }
+    }
+    #screen-quiz:has(.battle-live-bar.active) .quiz-ans-reveal {
+      margin-top: 8px;
+      gap: 4px;
+    }
+    #screen-quiz:has(.battle-live-bar.active) .quiz-ans-pill {
+      padding: 4px 12px;
+      font-size: 15px;
+    }
+
   </style>
 
   </head>
@@ -5292,7 +5397,7 @@
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="15 18 9 12 15 6"/></svg>
             </button>
             <div class="quiz-center-counter" id="quiz-counter">1 / 10</div>
-            <div class="quiz-timer-pill" id="quiz-timer">2:00</div>
+            <div class="quiz-timer-pill" id="quiz-timer-pill"><span id="quiz-timer">2:00</span><span class="quiz-timer-penalty" id="quiz-timer-penalty">+3s</span></div>
           </div>
           <div class="quiz-progress-track">
             <div class="quiz-progress-fill" id="quiz-progress-fill"></div>
@@ -5319,7 +5424,13 @@
               </div>
             </div>
             <div class="quiz-hint" id="quiz-hint"></div>
-            <div class="penalty-toast" id="quiz-penalty-toast"></div>
+            <div class="quiz-ans-reveal" id="quiz-ans-reveal" aria-live="polite">
+              <div class="quiz-ans-pill" id="quiz-ans-pill">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                <span id="quiz-ans-val"></span>
+              </div>
+              <div class="quiz-ans-sub" id="quiz-ans-sub"></div>
+            </div>
           </div>
           <div class="battle-skip-wrap" id="battle-skip-wrap">
             <button type="button" class="battle-skip-btn" id="btn-battle-skip" title="Skip this question">
@@ -7560,8 +7671,7 @@
           suffixEl.style.display = q.suffix ? 'inline' : 'none';
           suffixEl.textContent = q.suffix || '';
         }
-        const penEl = document.getElementById('quiz-penalty-toast');
-        if (penEl) penEl.textContent = '';
+        if (typeof clearAnswerReveal === 'function') clearAnswerReveal();
 
         renderQuizKeypad(q.extraKey || '', !!q.requiresSubmit);
 
@@ -7684,11 +7794,42 @@
         quiz.actionTimers.push(_ct);
       }
 
+      function showAnswerReveal(answerText, subText, showPenaltyBadge) {
+        const revEl = document.getElementById('quiz-ans-reveal');
+        const valEl = document.getElementById('quiz-ans-val');
+        const subEl = document.getElementById('quiz-ans-sub');
+        const penBadge = document.getElementById('quiz-timer-penalty');
+        if (valEl) valEl.textContent = answerText;
+        if (subEl) subEl.textContent = subText || '';
+        if (revEl) {
+          revEl.classList.remove('show');
+          void revEl.offsetWidth;
+          revEl.classList.add('show');
+        }
+        if (penBadge) {
+          penBadge.classList.remove('show');
+          if (showPenaltyBadge) {
+            void penBadge.offsetWidth;
+            penBadge.classList.add('show');
+          }
+        }
+      }
+
+      function clearAnswerReveal() {
+        const revEl = document.getElementById('quiz-ans-reveal');
+        const subEl = document.getElementById('quiz-ans-sub');
+        const penBadge = document.getElementById('quiz-timer-penalty');
+        if (revEl) revEl.classList.remove('show');
+        if (subEl) subEl.textContent = '';
+        if (penBadge) penBadge.classList.remove('show');
+      }
+
       function triggerWrongAnswer(ansEl, target) {
         quiz.wrongAttempts++;
         quiz.combo = 0;
         if (typeof _battlePushProgress === 'function') _battlePushProgress(false);
         updateComboUI();
+        const displayAns = String(target) + (quiz.currentQ.suffix || '');
         if (!quiz.currentHadMistake) {
           quiz.currentHadMistake = true;
           if (quiz.roundLog) {
@@ -7696,7 +7837,7 @@
               html: quiz.currentQ.html,
               plain: quiz.currentQ.plain,
               userAns: (quiz.typed || '—') + (quiz.currentQ.suffix || ''),
-              rightAns: target + (quiz.currentQ.suffix || ''),
+              rightAns: displayAns,
               ok: false,
               op: quiz.currentQ.op || ''
             });
@@ -7704,7 +7845,7 @@
           quiz.mistakes.push({
             question: quiz.currentQ.plain,
             html: quiz.currentQ.html,
-            answer: target + (quiz.currentQ.suffix || ''),
+            answer: displayAns,
             extraKey: quiz.currentQ.extraKey || ''
           });
         }
@@ -7715,39 +7856,53 @@
 
         if (quiz.wrongMode === 'retry' && quiz.mode === 'questions') {
           quiz.elapsedSec += 3;
-          const penEl = document.getElementById('quiz-penalty-toast');
-          if (penEl) penEl.textContent = `Answer: ${target}${quiz.currentQ.suffix || ''}  •  +3s penalty`;
+          updateQuizHeader();
+          showAnswerReveal(displayAns, 'This one comes back in a moment', true);
           const delay = 2 + Math.floor(Math.random() * 3);
           quiz.retryQueue.push({ dueAt: quiz.currentIndex + delay, q: quiz.currentQ });
           const _wt1 = setTimeout(() => {
             if (!quiz.active) return;
+            clearAnswerReveal();
             quiz.currentIndex++;
             quiz.totalQuestions++;
             if (quiz.currentIndex >= quiz.totalQuestions) finishWorkout();
             else loadNextQuestion();
-          }, 950);
+          }, 1150);
           quiz.actionTimers.push(_wt1);
           return;
         }
 
         if (quiz.wrongMode === 'move_on' && quiz.mode === 'questions') {
+          showAnswerReveal(displayAns, '', false);
           const _wt2 = setTimeout(() => {
             if (!quiz.active) return;
+            clearAnswerReveal();
             quiz.currentIndex++;
             if (quiz.currentIndex >= quiz.totalQuestions) finishWorkout();
             else loadNextQuestion();
-          }, 360);
+          }, 900);
           quiz.actionTimers.push(_wt2);
           return;
         }
 
+        showAnswerReveal(displayAns, '', false);
         const _wt3 = setTimeout(() => {
           if (!quiz.active) return;
+          clearAnswerReveal();
           quiz.typed = '';
           ansEl.textContent = '';
           ansEl.classList.remove('wrong');
+          if (quiz.currentQ && quiz.currentQ.isTwoBoxFrac) {
+            const numEl = document.getElementById('quiz-frac-num');
+            const denEl = document.getElementById('quiz-frac-den');
+            quiz.fracNum = '';
+            quiz.fracDen = '';
+            if (numEl) { numEl.textContent = ''; numEl.classList.remove('wrong'); }
+            if (denEl) { denEl.textContent = ''; denEl.classList.remove('wrong'); }
+            setFracActivePart('num');
+          }
           quiz.inputLocked = false;
-        }, 340);
+        }, 850);
         quiz.actionTimers.push(_wt3);
       }
 
@@ -7803,18 +7958,6 @@
             } else {
               numEl.classList.add('wrong');
               denEl.classList.add('wrong');
-              const _ft = setTimeout(() => {
-                if (!quiz.active) return;
-                quiz.fracNum = '';
-                quiz.fracDen = '';
-                numEl.textContent = '';
-                denEl.textContent = '';
-                numEl.classList.remove('wrong');
-                denEl.classList.remove('wrong');
-                setFracActivePart('num');
-                quiz.inputLocked = false;
-              }, 340);
-              quiz.actionTimers.push(_ft);
               triggerWrongAnswer(ansEl, target);
             }
             return;
