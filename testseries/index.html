@@ -2483,6 +2483,20 @@ body.tcs-mode .cbt-sec-pill.active {
   .tr-sol-lang-pill { cursor: pointer; font-family: inherit; }
   /* v166: Keep drawers/modals cleanly above floating palette FAB */
   .sheet-bg { z-index: 200 !important; }
+  /* v168: Fit all 4 TCS section tabs cleanly on mobile without hiding Reasoning */
+  body.tcs-mode .cbt-sec-pills.fit-4 {
+    gap: 5px !important;
+    overflow-x: visible !important;
+  }
+  body.tcs-mode .cbt-sec-pills.fit-4 .cbt-sec-pill {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    padding: 6px 4px !important;
+    font-size: 11.2px !important;
+    line-height: 1.18 !important;
+    word-break: break-word !important;
+  }
 
 </style>
 <link rel="preload" as="style" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" onload="this.onload=null;this.rel='stylesheet'">
@@ -4004,14 +4018,19 @@ function fmtRich(raw, qObj) {
     for (let offset = 1; offset <= 3; offset++) {
       const nq = st.qs[startIdx + offset];
       if (!nq) break;
+      if (_isEnglishSec(nq.sec)) continue;
       items.push(nq.q);
       if (Array.isArray(nq.opts)) items.push(...nq.opts);
     }
     if (items.length) trBatchEnToHi(items).catch(() => {});
   }
 
+  function _isEnglishSec(secName) {
+    return /\benglish\b/i.test(String(secName || ""));
+  }
+
   function applyQuestionTranslation(q, expRaw) {
-    if (st.lang !== "hi" || !q) return;
+    if (st.lang !== "hi" || !q || _isEnglishSec(q.sec)) return;
     const seq = ++st._trSeq;
     const pill = document.getElementById("langPillBtn");
     const opts = Array.isArray(q.opts) ? q.opts : [];
@@ -4374,7 +4393,7 @@ function fmtRich(raw, qObj) {
     if (isTcs) {
       sb.innerHTML = `
         <div class="cbt-sec-strip">
-          <div class="cbt-sec-pills">${secs.map((s, si) => {
+          <div class="cbt-sec-pills ${secs.length <= 4 ? "fit-4" : ""}">${secs.map((s, si) => {
             const firstIdx = st.qs.findIndex(x => (x.sec || "General") === s);
             const isAct = curSec === s;
             const secDone = secs.length > 1 && st.qs.some((x, idx) => (x.sec || "General") === s && st.ans[idx] !== -1);
@@ -4394,7 +4413,7 @@ function fmtRich(raw, qObj) {
               <span class="tcs-mk">+${st.paper.pos}/ <span>-${st.paper.neg}</span></span>
             </div>
             <div class="tcs-qmeta-right">
-              <button type="button" class="tcs-lang-pill ${st.lang === "hi" ? "active" : ""}" id="langPillBtn" title="Switch Language (EN / Hindi)">${st.lang === "hi" ? "हिं" : "EN"} <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+              ${_isEnglishSec(curSec) ? "" : `<button type="button" class="tcs-lang-pill ${st.lang === "hi" ? "active" : ""}" id="langPillBtn" title="Switch Language (EN / Hindi)">${st.lang === "hi" ? "हिं" : "EN"} <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>`}
               <button type="button" class="tcs-ico-btn ${store.bookmarks[bmKey(st.paper.id, st.cur)] ? "saved" : ""}" id="bmQBtn" title="Bookmark" aria-label="Bookmark">
                 <svg width="19" height="19" viewBox="0 0 24 24" fill="${store.bookmarks[bmKey(st.paper.id, st.cur)] ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
               </button>
@@ -4473,7 +4492,7 @@ function fmtRich(raw, qObj) {
             <span class="cbt-mk-pill">+${st.paper.pos}/ <span>-${st.paper.neg}</span></span>
           </div>
           <div class="tcs-qmeta-right">
-            <button type="button" class="tcs-lang-pill ${st.lang === "hi" ? "active" : ""}" id="langPillBtn" title="Switch Language (EN / Hindi)">${st.lang === "hi" ? "हिं" : "EN"} <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+            ${_isEnglishSec(curSec) ? "" : `<button type="button" class="tcs-lang-pill ${st.lang === "hi" ? "active" : ""}" id="langPillBtn" title="Switch Language (EN / Hindi)">${st.lang === "hi" ? "हिं" : "EN"} <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>`}
             <button type="button" class="tcs-ico-btn ${store.bookmarks[bmKey(st.paper.id, st.cur)] ? "saved" : ""}" id="bmQBtn" title="Bookmark" aria-label="Bookmark">
               <svg width="19" height="19" viewBox="0 0 24 24" fill="${store.bookmarks[bmKey(st.paper.id, st.cur)] ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
             </button>
@@ -4853,7 +4872,7 @@ function fmtRich(raw, qObj) {
             <span>Time ${timeStr}</span>
           </div>
           <div class="tr-sol-actions">
-            <button type="button" class="tr-sol-lang-pill ${st.lang === "hi" ? "active" : ""}" id="langPillBtn" title="Switch Language (EN / Hindi)">${st.lang === "hi" ? "हिं" : "EN"} <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+            ${_isEnglishSec(item.q.sec) ? "" : `<button type="button" class="tr-sol-lang-pill ${st.lang === "hi" ? "active" : ""}" id="langPillBtn" title="Switch Language (EN / Hindi)">${st.lang === "hi" ? "हिं" : "EN"} <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>`}
             <button type="button" class="tr-sol-icon-btn ${item.bm ? "saved" : ""}" data-sol-bm="${item.i}" title="Bookmark" aria-label="Bookmark">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="${item.bm ? "#3725b8" : "none"}" stroke="${item.bm ? "#3725b8" : "#64748b"}" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>
             </button>
