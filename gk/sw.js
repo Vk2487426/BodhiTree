@@ -1,4 +1,4 @@
-const CACHE_NAME = "bodhitree-gk-v3";
+const CACHE_NAME = "bodhitree-gk-v4";
 const SHELL = ["./", "./index.html", "./logo.svg"];
 
 self.addEventListener("install", (e) => {

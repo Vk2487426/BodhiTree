@@ -8726,19 +8726,32 @@ input, textarea, .q-stem, .opt-text, .rm-sol-body, .exp-box {
   content-visibility: auto;
   contain-intrinsic-size: 1px 110px;
 }
-
-
-    /* v175: Multi-Device Responsive Optimization (WARMOCK) */
+    /* v181: True Tablet (600px+) & Laptop (1024px+) Adaptivity (WARMOCK) */
     html, body { min-height: 100dvh; overflow-x: hidden; }
     @media (max-width: 380px) {
-      .container { padding-left: 10px; padding-right: 10px; }
+      body:not(.cbt-active) .container { padding-left: 10px; padding-right: 10px; }
     }
-    @media (min-width: 768px) and (max-width: 1023px) {
-      .container { max-width: 860px !important; margin-left: auto !important; margin-right: auto !important; padding: 18px 20px 76px !important; }
+    @media (min-width: 600px) and (max-width: 1023px) {
+      body:not(.cbt-active) .container {
+        max-width: 100% !important;
+        width: 100% !important;
+        padding: 18px 20px 76px !important;
+      }
+      .portal-grid { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 12px !important; }
+      .subj-grid { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 12px !important; }
+      .card-grid { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 12px !important; }
     }
     @media (min-width: 1024px) {
-      .container { max-width: 1120px !important; margin-left: auto !important; margin-right: auto !important; padding: 22px 26px 80px !important; }
+      body:not(.cbt-active) .container {
+        max-width: 1240px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        padding: 22px 28px 80px !important;
+      }
+      .portal-grid { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 14px !important; }
+      .subj-grid { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 16px !important; }
     }
+  
 
   </style>
 <!-- Firebase SDK (Auth + Firestore Cloud Sync) -->

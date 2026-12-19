@@ -2733,9 +2733,7 @@ body.tcs-mode .cbt-sec-pill.active {
   [data-theme="dark"] .edu-bottom-bar { background: #0f172a; border-top-color: #1e293b; }
   [data-theme="dark"] .edu-nav-btn { background: #0f172a; color: #60a5fa; border-color: #3b82f6; }
   [data-theme="dark"] .edu-nav-btn.primary { background: #2563eb; color: #ffffff; border-color: #2563eb; }
-
-
-  /* v175: Multi-Device Responsive Optimization (TestSeries) */
+  /* v181: True Tablet (600px+) & Laptop (1024px+) Adaptivity (TestSeries) */
   html, body { min-height: 100dvh; overflow-x: hidden; }
   .topbar {
     padding-top: env(safe-area-inset-top, 0px);
@@ -2748,26 +2746,50 @@ body.tcs-mode .cbt-sec-pill.active {
     .edu-opt-card { padding: 12px 12px; gap: 9px; }
     .edu-nav-btn { font-size: 12.5px; padding: 0 10px; }
   }
-  @media (min-width: 768px) {
-    #app { max-width: 860px; margin-left: auto; margin-right: auto; }
-    .edu-sec-tabs-bar, .edu-status-strip {
-      max-width: 860px; margin-left: auto; margin-right: auto;
+  @media (min-width: 600px) and (max-width: 1023px) {
+    body:not(.cbt-active) #app {
+      max-width: 100% !important;
+      width: 100% !important;
+      padding-left: 20px !important;
+      padding-right: 20px !important;
     }
-    body.cbt-active .cbt-sheet {
-      max-width: 860px; margin: 12px auto 0; border-radius: 14px;
-      box-shadow: 0 2px 14px rgba(15, 23, 42, 0.06);
-    }
-    .edu-nav-bar { max-width: 820px; }
-  }
-  @media (min-width: 1024px) {
-    body:not(.cbt-active) #app { max-width: 1080px; }
-    .org-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 16px !important; }
+    .org-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 14px !important; }
     .paper-list {
       display: grid !important;
       grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 12px !important;
+    }
+    body.cbt-active #app { max-width: 960px !important; margin-left: auto; margin-right: auto; }
+    .edu-sec-tabs-bar, .edu-status-strip { max-width: 960px !important; margin-left: auto; margin-right: auto; }
+    body.cbt-active .cbt-sheet {
+      max-width: 940px !important; margin: 10px auto 0; border-radius: 14px;
+      box-shadow: 0 2px 14px rgba(15, 23, 42, 0.06);
+    }
+    .edu-nav-bar { max-width: 920px !important; }
+  }
+  @media (min-width: 1024px) {
+    body:not(.cbt-active) #app {
+      max-width: 1200px !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+      padding-left: 24px !important;
+      padding-right: 24px !important;
+    }
+    .org-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 16px !important; }
+    .paper-list {
+      display: grid !important;
+      grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
       gap: 14px !important;
     }
+    body.cbt-active #app { max-width: 980px !important; margin-left: auto; margin-right: auto; }
+    .edu-sec-tabs-bar, .edu-status-strip { max-width: 980px !important; margin-left: auto; margin-right: auto; }
+    body.cbt-active .cbt-sheet {
+      max-width: 960px !important; margin: 14px auto 0; border-radius: 14px;
+      box-shadow: 0 2px 14px rgba(15, 23, 42, 0.06);
+    }
+    .edu-nav-bar { max-width: 940px !important; }
   }
+  
 
   </style>
 <link rel="preload" as="style" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" onload="this.onload=null;this.rel='stylesheet'">
