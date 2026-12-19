@@ -9967,7 +9967,7 @@
               </div>
               <span style="font-size:10px;font-weight:800;color:var(--text-muted);">VS</span>
               <div>
-                <div style="display:flex;justify-content:space-between;gap:4px;"><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${opp.avatar || '👤'} ${_battleEsc(opp.name)}</span><span style="color:#7c3aed;">${oppScore}/${total} (${oppPct}%)</span></div>
+                <div style="display:flex;justify-content:space-between;gap:4px;"><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${opp.avatar || '👤'} ${_battleEsc(opp.name)}</span><span style="color:${opp.finished ? 'var(--success)' : '#7c3aed'};">${opp.finished ? '✓ ' : ''}${oppScore}/${total} (${oppPct}%)</span></div>
                 <div class="battle-mini-prog"><div class="battle-mini-fill opp" style="width:${oppPct}%;"></div></div>
               </div>
             </div>`;
@@ -10001,29 +10001,48 @@
           return (a.finishMs || 9e9) - (b.finishMs || 9e9);
         });
 
+        const is1v1Waiting = rd.mode === '1v1' && rd.status !== 'closed' && !rd.winnerId;
         const winner = players.find(p => p.id === rd.winnerId) || players[0];
-        const iWon = winner && winner.id === me.id;
+        const iWon = !is1v1Waiting && winner && winner.id === me.id;
         const winSec = rd.winnerFinishMs ? (rd.winnerFinishMs / 1000).toFixed(1) + 's' : '';
-        document.getElementById('bres-room-code').textContent = 'Room Closed';
-        document.getElementById('bres-trophy').textContent = iWon ? '🏆' : '👑';
-        document.getElementById('bres-headline').textContent = iWon
-          ? 'You Won the Battle!'
-          : `${winner ? winner.name : (rd.winnerName || 'Winner')} Won the Battle!`;
-        document.getElementById('bres-sub').textContent = winner
-          ? `Winner: ${winner.avatar || '🏆'} ${winner.name} (${rd.winnerScore || winner.score || total}/${total}${winSec ? ' in ' + winSec : ''}) · Room closed`
-          : 'Battle finished · Room closed';
+        if (is1v1Waiting) {
+          const meRec = players.find(p => p.id === me.id);
+          const mySec = meRec && meRec.finishMs ? (meRec.finishMs / 1000).toFixed(1) + 's' : '';
+          document.getElementById('bres-room-code').textContent = 'Live · Opponent Playing';
+          document.getElementById('bres-trophy').textContent = '⏳';
+          document.getElementById('bres-headline').textContent = 'You Finished! Waiting for Opponent...';
+          document.getElementById('bres-sub').textContent = meRec
+            ? `Your score: ${meRec.score || 0}/${total}${mySec ? ' in ' + mySec : ''} · Winner announced once both finish`
+            : 'Waiting for opponent to finish their test...';
+        } else {
+          document.getElementById('bres-room-code').textContent = 'Room Closed';
+          document.getElementById('bres-trophy').textContent = iWon ? '🏆' : '👑';
+          document.getElementById('bres-headline').textContent = iWon
+            ? 'You Won the Battle!'
+            : `${winner ? winner.name : (rd.winnerName || 'Winner')} Won the Battle!`;
+          document.getElementById('bres-sub').textContent = winner
+            ? `Winner: ${winner.avatar || '🏆'} ${winner.name} (${rd.winnerScore != null ? rd.winnerScore : (winner.score || 0)}/${total}${winSec ? ' in ' + winSec : ''}) · Room closed`
+            : 'Battle finished · Room closed';
+        }
 
         const medals = ['🥇', '🥈', '🥉'];
         document.getElementById('bres-leaderboard').innerHTML = players.map((p, i) => {
-          const isW = rd.winnerId ? (p.id === rd.winnerId) : (i === 0);
+          const isW = !is1v1Waiting && (rd.winnerId ? (p.id === rd.winnerId) : (i === 0));
           const sec = p.finishMs ? (p.finishMs / 1000).toFixed(1) + 's' : '';
-          const sub = isW
-            ? `Winner · ${p.accuracy || 100}% acc${sec ? ' · ' + sec : ''}`
-            : (p.finished ? `${p.accuracy || 0}% acc · ${sec}` : `Stopped at ${p.score || 0}/${total}`);
+          let sub;
+          if (is1v1Waiting) {
+            sub = p.finished
+              ? `Finished · ${p.accuracy || 100}% acc${sec ? ' · ' + sec : ''}`
+              : `Playing live… (${p.score || 0}/${total} so far)`;
+          } else {
+            sub = isW
+              ? `Winner · ${p.accuracy || 100}% acc${sec ? ' · ' + sec : ''}`
+              : (p.finished ? `${p.accuracy || 0}% acc · ${sec}` : `Stopped at ${p.score || 0}/${total}`);
+          }
           return `
             <div class="battle-rank-row ${isW ? 'winner' : ''}">
               <div class="battle-player-left">
-                <span class="battle-rank-medal">${isW ? '🏆' : (medals[i] || ('#' + (i + 1)))}</span>
+                <span class="battle-rank-medal">${is1v1Waiting ? (p.finished ? '✅' : '⏳') : (isW ? '🏆' : (medals[i] || ('#' + (i + 1))))}</span>
                 <span class="battle-av">${p.avatar || '🎯'}</span>
                 <div style="min-width:0;">
                   <div style="display:flex;align-items:center;gap:6px;"><span style="font-size:14px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${_battleEsc(p.name)}${p.id === me.id ? ' (You)' : ''}</span>${p.playerId ? `<span class="battle-pid-pill">${_battleEsc(p.playerId)}</span>` : ''}</div>
@@ -10038,7 +10057,7 @@
 
         const rematchBtn = document.getElementById('btn-battle-rematch');
         if (rematchBtn) {
-          rematchBtn.style.display = 'block';
+          rematchBtn.style.display = is1v1Waiting ? 'none' : 'block';
           rematchBtn.textContent = 'Start New Battle';
         }
       }
@@ -10066,13 +10085,23 @@
         _battleRenderLiveHud();
       }
 
+      function _battlePick1v1Winner(playersMap) {
+        const list = Object.values(playersMap || {});
+        list.sort((a, b) => {
+          if ((b.score || 0) !== (a.score || 0)) return (b.score || 0) - (a.score || 0);
+          if ((b.accuracy || 0) !== (a.accuracy || 0)) return (b.accuracy || 0) - (a.accuracy || 0);
+          return (a.finishMs || 9e9) - (b.finishMs || 9e9);
+        });
+        return list[0] || null;
+      }
+
       function _battleOnMatchFinish(accuracy) {
         if (!battleState.inMatch) return false;
         const me = _battleGetMyProfile();
         const finishMs = Math.max(100, Date.now() - (battleState.startedAt || Date.now()));
-        const alreadyWon = !!(battleState.roomData && battleState.roomData.winnerId);
-        const patch = {};
-        patch['players.' + me.id] = {
+        const rd = battleState.roomData || {};
+        const is1v1 = rd.mode === '1v1';
+        const myRec = {
           id: me.id,
           playerId: me.playerId,
           name: me.name,
@@ -10084,6 +10113,59 @@
           accuracy: typeof accuracy === 'number' ? accuracy : 100,
           updatedAt: Date.now()
         };
+        const patch = {};
+        patch['players.' + me.id] = myRec;
+
+        if (!rd.players) rd.players = {};
+        rd.players[me.id] = myRec;
+
+        const allPlayers = Object.values(rd.players);
+        const alreadyWon = !!rd.winnerId;
+
+        if (is1v1) {
+          // 1v1: Let BOTH players finish before deciding winner & closing room
+          const allFinished = allPlayers.length >= 2 && allPlayers.every(p => !!p.finished);
+          if (allFinished && !alreadyWon) {
+            const win = _battlePick1v1Winner(rd.players);
+            if (win) {
+              patch.status = 'closed';
+              patch.winnerId = win.id;
+              patch.winnerName = win.name;
+              patch.winnerAvatar = win.avatar || '🏆';
+              patch.winnerScore = win.score || 0;
+              patch.winnerFinishMs = win.finishMs || finishMs;
+              patch.closedAt = Date.now();
+              rd.status = 'closed';
+              rd.winnerId = win.id;
+              rd.winnerName = win.name;
+              rd.winnerAvatar = win.avatar || '🏆';
+              rd.winnerScore = win.score || 0;
+              rd.winnerFinishMs = win.finishMs || finishMs;
+            }
+          }
+          if (battleState.roomCode && _btFbDb) {
+            _btFbDb.collection('math_battles').doc(battleState.roomCode).update(patch).catch(() => {});
+          }
+          battleState.inMatch = false;
+          const bar = document.getElementById('battle-live-bar');
+          if (bar) bar.classList.remove('active');
+          _battleRenderResults();
+          showScreen('screen-battle-results');
+          if (rd.status === 'closed' && rd.winnerId) {
+            _battleRecordHistory(rd);
+            if (rd.winnerId === me.id) {
+              showToast('🏆 You won the 1v1 Battle!');
+              try { setTimeout(launchConfetti, 120); } catch (_) {}
+            } else {
+              showToast(`👑 ${rd.winnerName || 'Opponent'} won the 1v1 Battle!`);
+            }
+          } else {
+            showToast('⏳ Finished! Waiting for your opponent to complete their test.');
+          }
+          return true;
+        }
+
+        // Group Battle: first to finish closes room
         if (!alreadyWon) {
           patch.status = 'closed';
           patch.winnerId = me.id;
@@ -10099,8 +10181,6 @@
             battleState.roomData.winnerAvatar = me.avatar;
             battleState.roomData.winnerScore = quiz.correctCount;
             battleState.roomData.winnerFinishMs = finishMs;
-            if (!battleState.roomData.players) battleState.roomData.players = {};
-            battleState.roomData.players[me.id] = patch['players.' + me.id];
           }
         }
         if (battleState.roomCode && _btFbDb) {
@@ -10176,7 +10256,32 @@
             waitMsg.style.display = 'block';
           }
 
-          // Someone won -> close room immediately for all players and announce winner
+          // 1v1 simultaneous finish safeguard: if both finished and room not yet closed, finalize winner
+          if (rd.mode === '1v1' && rd.status !== 'closed' && !rd.winnerId && players.length >= 2 && players.every(p => !!p.finished)) {
+            const win = _battlePick1v1Winner(rd.players);
+            if (win && battleState.roomCode && _btFbDb) {
+              _btFbDb.collection('math_battles').doc(battleState.roomCode).update({
+                status: 'closed',
+                winnerId: win.id,
+                winnerName: win.name,
+                winnerAvatar: win.avatar || '🏆',
+                winnerScore: win.score || 0,
+                winnerFinishMs: win.finishMs || 0,
+                closedAt: Date.now()
+              }).catch(() => {});
+            }
+          }
+
+          // 1v1: If opponent finished while we are still playing, notify gently without interrupting our test
+          if (rd.mode === '1v1' && rd.status === 'playing' && battleState.inMatch && !battleState._oppDoneNotified) {
+            const opp = players.find(p => p.id !== me.id);
+            if (opp && opp.finished) {
+              battleState._oppDoneNotified = true;
+              showToast(`⚡ ${opp.name || 'Opponent'} finished! Keep going — finish your test!`);
+            }
+          }
+
+          // Someone won -> close room and announce winner
           if (rd.status === 'closed' && rd.winnerId) {
             const wasInMatch = battleState.inMatch;
             if (wasInMatch) {
@@ -10200,8 +10305,12 @@
             _battleRenderResults();
             if (currentScreen !== 'screen-battle-results') {
               showScreen('screen-battle-results');
+            }
+            if (!battleState._closedAnnounced) {
+              battleState._closedAnnounced = true;
               if (rd.winnerId === me.id) {
                 try { playCompleteTone(); setTimeout(launchConfetti, 120); } catch (_) {}
+                showToast('🏆 You won the battle!');
               } else {
                 try { playCompleteTone(); } catch (_) {}
                 showToast(`👑 ${rd.winnerName || 'Opponent'} won! Room closed.`);
@@ -10215,6 +10324,8 @@
           if (rd.status === 'playing' && Array.isArray(rd.questions) && rd.questions.length > 0 && rd.roundId && rd.roundId !== battleState.roundId) {
             battleState.roundId = rd.roundId;
             battleState.inMatch = true;
+            battleState._oppDoneNotified = false;
+            battleState._closedAnnounced = false;
             battleState.startedAt = Date.now();
             const bDiffLabel = rd.diff ? (String(rd.diff)[0].toUpperCase() + String(rd.diff).slice(1).toLowerCase()) : 'Medium';
             launchWorkout({
