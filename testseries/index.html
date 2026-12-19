@@ -2498,6 +2498,258 @@ body.tcs-mode .cbt-sec-pill.active {
   font-size: 12px; font-weight: 600; cursor: pointer;
 }
 
+
+/* === v168 PREMIUM END-TO-END MOCK SERIES UI POLISH (Oliveboard / Testbook / Eduquity / TCS Grade) === */
+:root {
+  --ts-canvas: #f3f5fa;
+  --ts-card: #ffffff;
+  --ts-ink: #0f172a;
+  --ts-muted: #64748b;
+  --ts-indigo: #3b28cc;
+  --ts-indigo-hover: #2f1fa8;
+  --ts-green: #008f39;
+  --ts-red: #e11d48;
+  --ts-border: #e2e8f0;
+  --ts-soft-bg: #f5f6fb;
+}
+[data-theme="dark"] {
+  --ts-canvas: #0b1120;
+  --ts-card: #111827;
+  --ts-ink: #f1f5f9;
+  --ts-muted: #94a3b8;
+  --ts-border: #1e293b;
+  --ts-soft-bg: #172033;
+}
+body {
+  background: var(--ts-canvas) !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Home & Org Cards */
+.org-card, .tr-exam-row, .tr-paper-row {
+  background: var(--ts-card) !important;
+  border: 1px solid var(--ts-border) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04) !important;
+  transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease !important;
+}
+.org-card:hover, .tr-exam-row:hover, .tr-paper-row:hover {
+  border-color: rgba(59, 40, 204, 0.28) !important;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.07) !important;
+}
+.tr-paper-row {
+  padding: 13px 14px !important;
+  margin-bottom: 9px !important;
+}
+.tr-paper-title {
+  font-size: 14.5px !important;
+  font-weight: 700 !important;
+  color: var(--ts-ink) !important;
+  line-height: 1.35 !important;
+}
+.tr-paper-meta {
+  font-size: 12px !important;
+  color: var(--ts-muted) !important;
+  margin-top: 4px !important;
+  gap: 8px !important;
+}
+.tr-start-btn {
+  background: var(--ts-indigo) !important;
+  color: #fff !important;
+  border-radius: 9px !important;
+  font-size: 12.5px !important;
+  font-weight: 700 !important;
+  padding: 7px 14px !important;
+  box-shadow: 0 2px 6px rgba(59, 40, 204, 0.22) !important;
+}
+.tr-anl-btn {
+  background: var(--ts-soft-bg) !important;
+  color: var(--ts-indigo) !important;
+  border: 1px solid rgba(59, 40, 204, 0.22) !important;
+  border-radius: 8px !important;
+  font-size: 11.5px !important;
+  font-weight: 700 !important;
+  padding: 4px 11px !important;
+}
+
+/* Exam Detail Progress Bar */
+.tr-prog-strip {
+  display: flex; align-items: center; gap: 10px;
+  background: var(--ts-card); border: 1px solid var(--ts-border);
+  border-radius: 12px; padding: 10px 14px; margin: 0 0 12px 0;
+}
+.tr-prog-bar {
+  flex: 1; height: 7px; border-radius: 999px;
+  background: var(--ts-soft-bg); overflow: hidden;
+}
+.tr-prog-fill {
+  height: 100%; border-radius: 999px;
+  background: linear-gradient(90deg, #008f39, #22c55e);
+  transition: width 0.35s ease;
+}
+.tr-prog-txt {
+  font-size: 12px; font-weight: 700; color: var(--ts-green); white-space: nowrap;
+}
+
+/* Markdown Tables inside Questions & Solutions */
+.ts-tbl-wrap, .q-stem table, .exp-box table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0 !important;
+  font-size: 13px !important;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--ts-border) !important;
+  background: var(--ts-card);
+}
+.q-stem table th, .exp-box table th, .ts-tbl th {
+  background: var(--ts-soft-bg) !important;
+  color: var(--ts-ink) !important;
+  font-weight: 700 !important;
+  padding: 7px 10px !important;
+  border: 1px solid var(--ts-border) !important;
+  text-align: center;
+}
+.q-stem table td, .exp-box table td, .ts-tbl td {
+  padding: 6px 10px !important;
+  border: 1px solid var(--ts-border) !important;
+  color: var(--ts-ink) !important;
+  font-variant-numeric: tabular-nums;
+}
+.q-stem table tr:nth-child(even) td {
+  background: rgba(148, 163, 184, 0.05);
+}
+
+/* Eduquity Live Exam Screen — Unified Oliveboard/Eduquity Card + Green Active Part Pill */
+.cbt-sec-pill.active {
+  background: #008f39 !important;
+  color: #ffffff !important;
+  border-color: #008f39 !important;
+  box-shadow: 0 2px 6px rgba(0, 143, 57, 0.25) !important;
+}
+.cbt-sheet {
+  background: var(--ts-card) !important;
+  border: 1px solid var(--ts-border) !important;
+  border-radius: 14px !important;
+  margin: 10px 10px 92px 10px !important;
+  padding: 14px 14px 16px 14px !important;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04) !important;
+}
+.cbt-opt-table {
+  border: 1px solid var(--ts-border) !important;
+  border-radius: 12px !important;
+  margin-top: 14px !important;
+  overflow: hidden;
+}
+.cbt-opt-row {
+  min-height: 48px !important;
+  transition: background 0.12s ease !important;
+}
+.cbt-opt-row.selected {
+  background: rgba(59, 40, 204, 0.07) !important;
+}
+.cbt-opt-row.selected .cbt-radio {
+  border-color: var(--ts-indigo) !important;
+  box-shadow: inset 0 0 0 4px var(--ts-indigo) !important;
+}
+
+/* TCS (Old) Live Exam Screen — Authentic Soft-Lavender Options + 4-Color Bottom Dock */
+.tcs-opt-row {
+  background: var(--ts-soft-bg) !important;
+  border: 1.5px solid transparent !important;
+  border-radius: 11px !important;
+  padding: 11px 14px !important;
+  margin-bottom: 9px !important;
+  transition: border-color 0.12s ease, background 0.12s ease !important;
+}
+.tcs-opt-row.selected {
+  background: rgba(59, 40, 204, 0.08) !important;
+  border-color: var(--ts-indigo) !important;
+}
+.tcs-bbtn.prev {
+  background: #8b8d98 !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 9px !important;
+}
+.tcs-bbtn.mfr {
+  background: var(--ts-card) !important;
+  color: var(--ts-indigo) !important;
+  border: 1.5px solid var(--ts-indigo) !important;
+  border-radius: 9px !important;
+}
+.tcs-bbtn.clr {
+  background: #ef4444 !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 9px !important;
+}
+.tcs-bbtn.clr:disabled, .tcs-bbtn.prev:disabled {
+  opacity: 0.45 !important;
+}
+.tcs-bbtn.nxt {
+  background: var(--ts-indigo) !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 9px !important;
+}
+
+/* Result & Performance Report Polish */
+.tr-rep-wrap {
+  padding: 12px 12px 90px 12px !important;
+}
+.tr-kpi-card {
+  background: var(--ts-card) !important;
+  border: 1px solid var(--ts-border) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04) !important;
+}
+.tr-kpi-num {
+  font-variant-numeric: tabular-nums !important;
+  letter-spacing: -0.02em !important;
+}
+
+/* Solution Screen & Step-by-Step Solution Box Polish */
+.tr-sol-page {
+  margin-top: 8px !important;
+}
+.tr-sol-opt {
+  border-radius: 10px !important;
+  margin-bottom: 8px !important;
+  border: 1px solid var(--ts-border) !important;
+  padding: 10px 12px !important;
+  background: var(--ts-card) !important;
+}
+.tr-sol-opt.correct {
+  background: rgba(16, 185, 129, 0.09) !important;
+  border-color: #10b981 !important;
+}
+.tr-sol-opt.wrong {
+  background: rgba(239, 68, 68, 0.08) !important;
+  border-color: #ef4444 !important;
+}
+.tr-sol-card {
+  margin-top: 16px !important;
+  background: var(--ts-soft-bg) !important;
+  border: 1px solid var(--ts-border) !important;
+  border-left: 4px solid var(--ts-indigo) !important;
+  border-radius: 12px !important;
+  padding: 13px 14px !important;
+}
+.tr-sol-card-hdr {
+  font-size: 12.5px !important;
+  font-weight: 800 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.04em !important;
+  color: var(--ts-indigo) !important;
+  margin-bottom: 8px !important;
+}
+.exp-box {
+  line-height: 1.65 !important;
+  font-size: 13.8px !important;
+  color: var(--ts-ink) !important;
+}
+
 </style>
 <link rel="preload" as="style" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"></noscript>
@@ -4099,6 +4351,10 @@ function fmtRich(raw, qObj) {
       <div class="tr-det-head">
         ${orgLogoHtml(ex.cat, 42, "50%")}
         <h2 class="tr-det-title">${esc(ex.name)} Mock Test Series</h2>
+      </div>
+      <div class="tr-prog-strip">
+        <div class="tr-prog-bar"><div class="tr-prog-fill" style="width:${pct}%"></div></div>
+        <span class="tr-prog-txt">${doneCnt}/${ep.length} Done (${pct}%)</span>
       </div>
       <div class="tr-det-tabs">
         <button type="button" class="tr-det-tab ${st.tab === "mock" ? "active" : ""}" data-tab="mock">Mock Tests (${mockCnt})</button>
