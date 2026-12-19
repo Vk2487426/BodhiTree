@@ -8727,7 +8727,20 @@ input, textarea, .q-stem, .opt-text, .rm-sol-body, .exp-box {
   contain-intrinsic-size: 1px 110px;
 }
 
-</style>
+
+    /* v175: Multi-Device Responsive Optimization (WARMOCK) */
+    html, body { min-height: 100dvh; overflow-x: hidden; }
+    @media (max-width: 380px) {
+      .container { padding-left: 10px; padding-right: 10px; }
+    }
+    @media (min-width: 768px) and (max-width: 1023px) {
+      .container { max-width: 860px !important; margin-left: auto !important; margin-right: auto !important; padding: 18px 20px 76px !important; }
+    }
+    @media (min-width: 1024px) {
+      .container { max-width: 1120px !important; margin-left: auto !important; margin-right: auto !important; padding: 22px 26px 80px !important; }
+    }
+
+  </style>
 <!-- Firebase SDK (Auth + Firestore Cloud Sync) -->
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script defer src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>

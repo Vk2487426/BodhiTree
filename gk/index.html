@@ -329,7 +329,29 @@ body {
 .hist-empty-ico { font-size: 40px; margin-bottom: 8px; }
 .hist-empty-t { font-family: 'Outfit', sans-serif; font-size: 17px; font-weight: 800; margin-bottom: 5px; }
 .hist-empty-s { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
-</style>
+
+    /* v175: Multi-Device Responsive Optimization (General Knowledge) */
+    html, body { min-height: 100dvh; overflow-x: hidden; }
+    .topbar {
+      padding-top: env(safe-area-inset-top, 0px);
+    }
+    .wrap {
+      padding-bottom: calc(36px + env(safe-area-inset-bottom, 0px));
+    }
+    @media (max-width: 380px) {
+      .wrap { padding: 10px 10px calc(32px + env(safe-area-inset-bottom, 0px)); }
+    }
+    @media (min-width: 768px) and (max-width: 1023px) {
+      .wrap { max-width: 860px; padding: 18px 22px calc(44px + env(safe-area-inset-bottom, 0px)); }
+      .topic-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    }
+    @media (min-width: 1024px) {
+      .wrap { max-width: 1080px; padding: 22px 28px 52px; }
+      .topic-row { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+      .card { max-width: 880px; margin-left: auto; margin-right: auto; }
+    }
+
+  </style>
 </head>
 <body>
 <header class="topbar">
