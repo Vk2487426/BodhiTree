@@ -2987,6 +2987,7 @@ body {
     qTime: [],
     cur: 0,
     instant: false,
+    lang: "en",
     paused: false,
     leftSec: 0,
     spentSec: 0,
@@ -3330,6 +3331,132 @@ body {
     }</tr></thead><tbody>${
       body.map(r => `<tr>${r.map(c => `<td class="${isNum(c) ? "num" : ""}">${esc(c)}</td>`).join("")}</tr>`).join("")
     }</tbody></table></div><div class="ts-tbl-hint">↔ Scroll table sideways to see all columns</div>`;
+  }
+
+  // === v182: Live EN <-> HI Question Translation (Token-Safe + Cached) ===
+  const _hiCache = {};
+  const _hiPending = {};
+  function _needsTranslate(s) {
+    const t = String(s || "").trim();
+    if (!t) return false;
+    // Strip visual tags, math, numbers, punctuation, and pure short uppercase codes
+    const stripped = t
+      .replace(/\[\[(?:SVG|MIRROR|MOPT|IMG|GEO):[^\]]+\]\]/g, " ")
+      .replace(/\$\$[\s\S]*?\$\$/g, " ")
+      .replace(/\$[^$\n]+\$/g, " ")
+      .replace(/`[^`]+`/g, " ")
+      .trim();
+    if (!stripped) return false;
+    // Skip pure numbers, math symbols, or single-token uppercase letter codes (e.g. QDS, UWSV)
+    if (/^[0-9\s.,:%+\-*/=()<>₹?!'"/\\]+$/.test(stripped)) return false;
+    if (/^[A-Z0-9]{1,8}$/.test(stripped)) return false;
+    return /[a-zA-Z]{2,}/.test(stripped);
+  }
+  async function _translateTextHi(raw) {
+    if (!_needsTranslate(raw)) return raw;
+    const tokens = [];
+    const safe = String(raw).replace(
+      /\[\[(?:SVG|MIRROR|MOPT|IMG|GEO):[^\]]+\]\]|\$\$[\s\S]*?\$\$|\$[^$\n]+\$|`[^`]+`/g,
+      (m) => {
+        const idx = tokens.length;
+        tokens.push(m);
+        return ` ZXQ${idx}QXZ `;
+      }
+    );
+    let out = null;
+    try {
+      const url = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=hi&dt=t&q=" + encodeURIComponent(safe);
+      const r = await fetch(url);
+      if (r.ok) {
+        const data = await r.json();
+        if (Array.isArray(data) && Array.isArray(data[0])) {
+          out = data[0].map(seg => (seg && seg[0]) ? seg[0] : "").join("");
+        }
+      }
+    } catch (_) {}
+    if (!out) {
+      try {
+        const url2 = "https://api.mymemory.translated.net/get?q=" + encodeURIComponent(safe.slice(0, 480)) + "&langpair=en|hi";
+        const r2 = await fetch(url2);
+        if (r2.ok) {
+          const d2 = await r2.json();
+          if (d2 && d2.responseData && d2.responseData.translatedText) {
+            out = d2.responseData.translatedText;
+          }
+        }
+      } catch (_) {}
+    }
+    if (!out) return null;
+    // Restore protected tokens verbatim
+    return out.replace(/\s*ZXQ\s*(\d+)\s*QXZ\s*/gi, (_, i) => {
+      const tok = tokens[parseInt(i, 10)];
+      return tok !== undefined ? tok : "";
+    }).trim();
+  }
+  async function _fetchQuestionHi(paperId, qIdx, q) {
+    const key = paperId + ":" + qIdx;
+    if (_hiCache[key]) return _hiCache[key];
+    if (_hiPending[key]) return _hiPending[key];
+    _hiPending[key] = (async () => {
+      const qHi = await _translateTextHi(q.q || "");
+      if (qHi === null) return null;
+      const optsHi = await Promise.all((q.opts || []).map(async (o) => {
+        const tr = await _translateTextHi(o);
+        return tr === null ? o : tr;
+      }));
+      let expHi = q.exp || "";
+      if (expHi && _needsTranslate(expHi)) {
+        const trExp = await _translateTextHi(expHi);
+        if (trExp) expHi = trExp;
+      }
+      const res = { q: qHi, opts: optsHi, exp: expHi };
+      _hiCache[key] = res;
+      return res;
+    })().finally(() => { delete _hiPending[key]; });
+    return _hiPending[key];
+  }
+  function _applyLangToDOM(q, showExp) {
+    if (!st.paper || st.view !== "test") return;
+    const key = st.paper.id + ":" + st.cur;
+    const isHi = st.lang === "hi";
+    const btn = document.getElementById("langPillBtn");
+    const cached = _hiCache[key];
+    if (btn) {
+      btn.classList.toggle("hi-active", isHi);
+      btn.classList.toggle("loading", isHi && !cached);
+      btn.innerHTML = (isHi ? (cached ? "HI" : "HI⋯") : "EN") +
+        ' <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>';
+    }
+    const useQ = (isHi && cached) ? cached.q : q.q;
+    const useOpts = (isHi && cached) ? cached.opts : q.opts;
+    const stemEl = document.querySelector("#app .q-stem");
+    if (stemEl) stemEl.innerHTML = fmtRich(useQ, q);
+    const optEls = document.querySelectorAll("#app [data-pick] .opt-text");
+    optEls.forEach((el, idx) => {
+      if (useOpts[idx] !== undefined) el.innerHTML = fmtRichOpt(useOpts[idx]);
+    });
+    if (showExp && isHi && cached && cached.exp) {
+      const expEl = document.querySelector("#app .exp-box");
+      if (expEl) expEl.outerHTML = renderExpBox(Object.assign({}, q, { exp: cached.exp }));
+    } else if (showExp && !isHi) {
+      const expEl = document.querySelector("#app .exp-box");
+      if (expEl) expEl.outerHTML = renderExpBox(q);
+    }
+    runKatex();
+    if (isHi && !cached) {
+      const reqCur = st.cur;
+      const reqPaper = st.paper.id;
+      _fetchQuestionHi(reqPaper, reqCur, q).then((res) => {
+        if (st.view !== "test" || !st.paper || st.paper.id !== reqPaper || st.cur !== reqCur || st.lang !== "hi") return;
+        if (!res) {
+          st.lang = "en";
+          if (typeof toast === "function") toast("Connect to internet to translate to Hindi");
+          _applyLangToDOM(q, showExp);
+          return;
+        }
+        _applyLangToDOM(q, showExp);
+      });
+    }
   }
 
   function renderInlineSvg(spec, isOpt) {
@@ -4563,7 +4690,7 @@ function fmtRich(raw, qObj) {
               <span class="tcs-mk">+${st.paper.pos}/ <span>-${st.paper.neg}</span></span>
             </div>
             <div class="tcs-qmeta-right">
-              <button type="button" class="tcs-lang-pill" id="langPillBtn" title="Language">EN <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+              <button type="button" class="tcs-lang-pill ${st.lang === "hi" ? "hi-active" : ""}" id="langPillBtn" title="Switch English / Hindi">${st.lang === "hi" ? "HI" : "EN"} <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
               <button type="button" class="tcs-ico-btn ${store.bookmarks[bmKey(st.paper.id, st.cur)] ? "saved" : ""}" id="bmQBtn" title="Bookmark" aria-label="Bookmark">
                 <svg width="19" height="19" viewBox="0 0 24 24" fill="${store.bookmarks[bmKey(st.paper.id, st.cur)] ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
               </button>
@@ -4602,6 +4729,7 @@ function fmtRich(raw, qObj) {
           </div>
         </div>`;
       runKatex();
+      if (st.lang === "hi") _applyLangToDOM(q, showExp);
       return;
     }
 
@@ -4641,7 +4769,7 @@ function fmtRich(raw, qObj) {
             <span class="cbt-mk-pill">+${st.paper.pos}/ <span>-${st.paper.neg}</span></span>
           </div>
           <div class="tcs-qmeta-right">
-            <button type="button" class="tcs-lang-pill" id="langPillBtn" title="Language">EN <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <button type="button" class="tcs-lang-pill ${st.lang === "hi" ? "hi-active" : ""}" id="langPillBtn" title="Switch English / Hindi">${st.lang === "hi" ? "HI" : "EN"} <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
             <button type="button" class="tcs-ico-btn ${store.bookmarks[bmKey(st.paper.id, st.cur)] ? "saved" : ""}" id="bmQBtn" title="Bookmark" aria-label="Bookmark">
               <svg width="19" height="19" viewBox="0 0 24 24" fill="${store.bookmarks[bmKey(st.paper.id, st.cur)] ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
             </button>
@@ -4680,6 +4808,7 @@ function fmtRich(raw, qObj) {
         </div>
       </div>`;
     runKatex();
+    if (st.lang === "hi") _applyLangToDOM(q, showExp);
   }
 
   function _getAiExpCache() {
@@ -5210,7 +5339,13 @@ function fmtRich(raw, qObj) {
       return;
     }
     if (t.closest("#langPillBtn") && st.view === "test") {
-      if (typeof toast === "function") toast("Paper language: English (EN)");
+      st.lang = (st.lang === "hi") ? "en" : "hi";
+      const qCur = st.qs[st.cur];
+      const showExpCur = st.instant && st.ans[st.cur] !== -1;
+      if (qCur) _applyLangToDOM(qCur, showExpCur);
+      if (typeof toast === "function") {
+        toast(st.lang === "hi" ? "Translating to Hindi (हिन्दी)…" : "Switched to English (EN)");
+      }
       return;
     }
     if (t.closest("#bmQBtn") && st.view === "test") {
@@ -6850,6 +6985,18 @@ body.cbt-active .q-stem,
   width: auto;
   max-width: 100%;
   pointer-events: none !important;
+}
+
+
+/* v182: Active Hindi Translation Pill */
+.tcs-lang-pill.hi-active {
+  background: linear-gradient(135deg, #4338ca 0%, #2563eb 100%) !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+}
+.tcs-lang-pill.loading {
+  opacity: 0.78;
 }
 
 </style>
