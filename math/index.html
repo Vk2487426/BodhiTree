@@ -7514,6 +7514,8 @@
         quiz.mistakes = [];
         quiz.roundLog = [];
         quiz.retryQueue = [];
+        quiz.stepCount = 0;
+        quiz.poolCursor = 0;
         quiz.wrongMode = config.wrongMode || 'default';
         quiz.currentHadMistake = false;
         quiz.inputLocked = false;
@@ -7610,17 +7612,24 @@
 
         let q = null;
         if (quiz.retryQueue && quiz.retryQueue.length > 0) {
-          let dueIdx = quiz.retryQueue.findIndex(r => r.dueAt <= quiz.currentIndex);
-          if (dueIdx === -1 && quiz.mode === 'questions' && quiz.currentIndex >= quiz.totalQuestions - quiz.retryQueue.length) {
+          let dueIdx = quiz.retryQueue.findIndex(r => r.dueAt <= (quiz.stepCount || 0));
+          if (dueIdx === -1 && quiz.mode === 'questions' && (quiz.currentIndex + quiz.retryQueue.length) >= quiz.totalQuestions) {
             dueIdx = 0;
           }
           if (dueIdx !== -1) q = quiz.retryQueue.splice(dueIdx, 1)[0].q;
         }
         if (!q) {
-          if (quiz.pool.length > 0) q = quiz.pool[quiz.currentIndex % quiz.pool.length];
-          else if (quiz.generator) q = quiz.generator();
-          else q = generateSingleOpQuestion('add', 'Easy');
+          if (quiz.pool.length > 0) {
+            const idx = (quiz.poolCursor || 0) % quiz.pool.length;
+            quiz.poolCursor = (quiz.poolCursor || 0) + 1;
+            q = quiz.pool[idx];
+          } else if (quiz.generator) {
+            q = quiz.generator();
+          } else {
+            q = generateSingleOpQuestion('add', 'Easy');
+          }
         }
+        quiz.stepCount = (quiz.stepCount || 0) + 1;
 
         quiz.currentQ = q;
         quiz.typed = '';
@@ -7858,15 +7867,12 @@
           quiz.elapsedSec += 3;
           updateQuizHeader();
           showAnswerReveal(displayAns, 'This one comes back in a moment', true);
-          const delay = 2 + Math.floor(Math.random() * 3);
-          quiz.retryQueue.push({ dueAt: quiz.currentIndex + delay, q: quiz.currentQ });
+          const delay = 2 + Math.floor(Math.random() * 2);
+          quiz.retryQueue.push({ dueAt: (quiz.stepCount || 0) + delay, q: quiz.currentQ });
           const _wt1 = setTimeout(() => {
             if (!quiz.active) return;
             clearAnswerReveal();
-            quiz.currentIndex++;
-            quiz.totalQuestions++;
-            if (quiz.currentIndex >= quiz.totalQuestions) finishWorkout();
-            else loadNextQuestion();
+            loadNextQuestion();
           }, 1150);
           quiz.actionTimers.push(_wt1);
           return;
