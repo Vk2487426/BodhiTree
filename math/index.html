@@ -7891,10 +7891,13 @@
           return;
         }
 
-        showAnswerReveal(displayAns, '', false);
+        const inBattle = (typeof battleState !== 'undefined' && !!battleState.inMatch);
+        if (!inBattle) {
+          showAnswerReveal(displayAns, '', false);
+        }
         const _wt3 = setTimeout(() => {
           if (!quiz.active) return;
-          clearAnswerReveal();
+          if (!inBattle) clearAnswerReveal();
           quiz.typed = '';
           ansEl.textContent = '';
           ansEl.classList.remove('wrong');
@@ -7908,7 +7911,7 @@
             setFracActivePart('num');
           }
           quiz.inputLocked = false;
-        }, 850);
+        }, inBattle ? 360 : 850);
         quiz.actionTimers.push(_wt3);
       }
 
@@ -9857,6 +9860,10 @@
               closeSheet();
               clearAllTimers();
               quiz.active = false;
+              if (typeof battleState !== 'undefined' && battleState.inMatch) {
+                if (typeof _battlePushProgress === 'function') _battlePushProgress(true, 0);
+                if (typeof _battleLeaveCleanup === 'function') _battleLeaveCleanup();
+              }
               showScreen(quiz.returnScreen || 'screen-home', 'back');
             });
           });
@@ -9864,6 +9871,10 @@
         }
         clearAllTimers();
         quiz.active = false;
+        if (typeof battleState !== 'undefined' && battleState.inMatch) {
+          if (typeof _battlePushProgress === 'function') _battlePushProgress(true, 0);
+          if (typeof _battleLeaveCleanup === 'function') _battleLeaveCleanup();
+        }
         showScreen(quiz.returnScreen || 'screen-home', 'back');
       });
 
@@ -10188,12 +10199,23 @@
           powers: ['exp', 'sqrt', 'cbrt'],
           percent: ['pct_of_num', 'frac_to_pct', 'pct_to_frac']
         };
-        const validOps = new Set(topicMap.mixed);
+        const validOps = new Set([...topicMap.mixed, 'sq2']);
         let ops = topicMap[topic] || topicMap.mixed;
         if (topic === 'custom' && Array.isArray(customOps)) {
           const filtered = customOps.filter(o => validOps.has(o));
           if (filtered.length > 0) ops = filtered;
         }
+        const sqRangeMap = {
+          Easy: [2, 20],
+          Medium: [2, 30],
+          Hard: [5, 40],
+          Challenging: [8, 50],
+          Expert: [11, 65]
+        };
+        const sqRange = sqRangeMap[normDiff] || [2, 30];
+        const validExpP = (Array.isArray(expPowers) ? expPowers.map(Number).filter(p => p === 2 || p === 3 || p === 4) : []);
+        const perOpCount = Math.ceil(count / Math.max(1, ops.length));
+
         const list = [];
         const seen = new Set();
         const opSeq = [];
@@ -10202,30 +10224,54 @@
           const j = Math.floor(Math.random() * (i + 1));
           [opSeq[i], opSeq[j]] = [opSeq[j], opSeq[i]];
         }
+        let prevPlain = '';
         for (let i = 0; i < count; i++) {
           const op = opSeq[i];
           let q = null;
-          const validExpP = (Array.isArray(expPowers) ? expPowers.map(Number).filter(p => p === 2 || p === 3 || p === 4) : []);
-          for (let attempt = 0; attempt < 12; attempt++) {
+          const s = diffScale(normDiff);
+          for (let attempt = 0; attempt < 36; attempt++) {
             let cand;
-            if (op === 'exp' && validExpP.length > 0) {
-              const p = pick(validExpP);
-              const s = diffScale(normDiff);
-              const maxBase = p === 4 ? Math.min(s.exp[1], 10) : (p === 3 ? Math.min(s.exp[1], 12) : s.exp[1]);
-              const base = randInt(Math.max(2, s.exp[0]), Math.max(2, maxBase));
+            if (op === 'sq2') {
+              const minB = sqRange[0];
+              const maxB = Math.max(sqRange[1], minB + perOpCount + 3);
+              const base = randInt(minB, maxB);
+              cand = { op: 'sq2', html: `${base}<sup>2</sup>`, plain: `${base}^2`, answer: String(base * base) };
+            } else if (op === 'exp') {
+              const powers = validExpP.length > 0 ? validExpP : (normDiff === 'Easy' ? [2] : [2, 3]);
+              const p = pick(powers);
+              let minB = p === 2 ? sqRange[0] : Math.max(2, s.exp[0]);
+              let maxB = p === 4 ? Math.min(s.exp[1], 10) : (p === 3 ? Math.min(s.exp[1], 15) : sqRange[1]);
+              const needPerP = Math.ceil(perOpCount / powers.length);
+              if (p === 2) maxB = Math.max(maxB, minB + needPerP + 3);
+              else if (p === 3) maxB = Math.max(maxB, Math.min(30, minB + needPerP + 2));
+              else maxB = Math.max(maxB, Math.min(18, minB + needPerP + 1));
+              const base = randInt(minB, maxB);
               cand = { op: 'exp', html: `${base}<sup>${p}</sup>`, plain: `${base}^${p}`, answer: String(Math.pow(base, p)) };
+            } else if (op === 'sqrt') {
+              const minR = Math.max(2, s.sqrt[0]);
+              const maxR = Math.max(s.sqrt[1], minR + perOpCount + 3);
+              const root = randInt(minR, maxR);
+              cand = { op: 'sqrt', html: `√${root * root}`, plain: `√${root * root}`, answer: String(root) };
+            } else if (op === 'cbrt') {
+              const minR = Math.max(2, s.cbrt[0]);
+              const maxR = Math.max(s.cbrt[1], minR + perOpCount + 3);
+              const root = randInt(minR, maxR);
+              cand = { op: 'cbrt', html: `∛${root * root * root}`, plain: `∛${root * root * root}`, answer: String(root) };
             } else {
               cand = generateSingleOpQuestion(op, normDiff);
             }
             if (!cand) continue;
             const k = (typeof questionKey === 'function' ? questionKey(cand) : '') || cand.plain || '';
-            if (k && !seen.has(k)) {
+            if (k && !seen.has(k) && cand.plain !== prevPlain) {
               q = cand;
               seen.add(k);
               break;
             }
-            q = cand;
+            if (!q || (q.plain === prevPlain && cand.plain !== prevPlain)) {
+              q = cand;
+            }
           }
+          prevPlain = (q && q.plain) || '';
           const item = {
             op: String((q && q.op) || op),
             html: String((q && (q.html || q.plain)) || ''),
@@ -10732,6 +10778,13 @@
         document.getElementById('btab-join').classList.toggle('active', isJoin);
         document.getElementById('battle-create-pane').style.display = isJoin ? 'none' : 'block';
         document.getElementById('battle-join-pane').style.display = isJoin ? 'block' : 'none';
+        document.querySelectorAll('#bchips-topic [data-btopic]').forEach(b => b.classList.toggle('active', b.dataset.btopic === (battleState.topic || 'mixed')));
+        const cOpsWrap = document.getElementById('battle-custom-ops-wrap');
+        if (cOpsWrap) cOpsWrap.style.display = (battleState.topic === 'custom') ? 'block' : 'none';
+        if (typeof _syncCustomOpsUI === 'function') _syncCustomOpsUI();
+        document.querySelectorAll('#bchips-exp-powers [data-bexp]').forEach(b => b.classList.toggle('active', (battleState.expPowers || [2, 3]).includes(parseInt(b.dataset.bexp, 10))));
+        if (typeof _syncExpPowersVisibility === 'function') _syncExpPowersVisibility();
+        document.querySelectorAll('#bchips-diff [data-bdiff]').forEach(b => b.classList.toggle('active', b.dataset.bdiff === (battleState.diff || 'medium')));
         document.getElementById('battle-lobby-title').textContent = isJoin ? 'Join Battle' : (battleState.mode === '1v1' ? '1v1 Battle' : 'Group Battle');
         showScreen('screen-battle-lobby');
       }
