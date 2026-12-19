@@ -6565,7 +6565,7 @@
         document.getElementById('std-difficulty-label').textContent = stdState.difficulty;
         document.getElementById('btn-std-range').style.display = hasRange ? 'inline-flex' : 'none';
         document.getElementById('std-range-label').textContent = rObj.short;
-        document.getElementById('btn-std-wrongmode').style.display = isPctFrac ? 'inline-flex' : 'none';
+        document.getElementById('btn-std-wrongmode').style.display = isBlitz ? 'none' : 'inline-flex';
         document.getElementById('std-wrongmode-label').textContent = stdState.wrongMode === 'move_on' ? 'Move on' : 'Retry';
         document.getElementById('btn-std-cheat').style.display = isPctFrac ? 'inline-flex' : 'none';
         document.getElementById('memory-info-card').style.display = modeKey === 'memory' ? 'flex' : 'none';
@@ -9620,7 +9620,7 @@
           rangeLabel: BASIC_RANGE_MODES.has(stdState.mode) ? formatBestRangeShort(stdState.rangeId) : '-',
           mode: 'questions',
           totalQuestions: stdState.questions,
-          wrongMode: PCT_FRAC_MODES.has(stdState.mode) ? stdState.wrongMode : 'default',
+          wrongMode: stdState.wrongMode || 'retry',
           generator: () => generateSingleOpQuestion(pick(meta.ops), stdState.difficulty, customRange),
           returnScreen: 'screen-standard-setup'
         });
@@ -9747,6 +9747,7 @@
         launchWorkout({
           title: 'Square Root',
           difficulty: _sMeta.diff,
+          wrongMode: 'retry',
           qLabel: _sMeta.qLbl,
           rangeLabel: _sMeta.rLbl,
           mode: sqrtState.mode,
@@ -9804,6 +9805,7 @@
         launchWorkout({
           title: 'Exponents',
           difficulty: _eMeta.diff,
+          wrongMode: 'retry',
           qLabel: _eMeta.qLbl,
           rangeLabel: _eMeta.rLbl,
           mode: expState.mode,
@@ -9834,6 +9836,7 @@
         launchWorkout({
           title: 'Customizable',
           mode: customState.mode,
+          wrongMode: 'retry',
           totalQuestions: customState.questions,
           timeMin: customState.timeMin,
           generator: () => generateSingleOpQuestion(pick(opsArr), customState.difficulty),
