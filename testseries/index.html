@@ -2531,9 +2531,20 @@ body.tcs-mode .cbt-sec-pill.active {
   }
   .edu-tb-timer.low { color: #fca5a5; }
   .edu-tb-title {
-    font-size: 11.5px; font-weight: 500; color: #94a3b8;
+    font-size: 12.5px; font-weight: 500; color: #cbd5e1;
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-    line-height: 1.2; max-width: 195px;
+    line-height: 1.25; width: 100%;
+  }
+  .edu-tb-meta { flex: 1; }
+  .edu-font-btn {
+    border: 1px solid #e2e8f0; background: #f8fafc; color: #475569;
+    border-radius: 6px; height: 24px; padding: 0 6px;
+    font-size: 11px; font-weight: 700; cursor: pointer;
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  .edu-font-btn:active { background: #e2e8f0; }
+  [data-theme="dark"] .edu-font-btn {
+    background: #1e293b; border-color: #334155; color: #cbd5e1;
   }
   .edu-tb-right {
     display: flex; align-items: center; gap: 6px; flex-shrink: 0;
@@ -4369,9 +4380,7 @@ function fmtRich(raw, qObj) {
             <div class="edu-tb-title">${esc(pTitle)}</div>
           </div>
         </div>
-        <div class="edu-tb-right">
-          <button type="button" class="edu-tb-ico" id="fontDecBtn" title="Decrease Text Size" aria-label="Decrease Text Size">A−</button>
-          <button type="button" class="edu-tb-ico" id="fontIncBtn" title="Increase Text Size" aria-label="Increase Text Size">A+</button>
+        <div class="edu-tb-right" style="gap:10px;">
           ${hideLang ? "" : `<button type="button" class="edu-tb-ico edu-book-btn ${st.lang === "hi" ? "active" : ""}" id="langPillBtn" title="Switch Language (EN / Hindi)" aria-label="Translate">
             <svg width="20" height="18" viewBox="0 0 26 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
               <path d="M2 3.5L13 2v15.5L2 19V3.5z"/><path d="M24 3.5L13 2v15.5L24 19V3.5z"/>
@@ -4640,7 +4649,9 @@ function fmtRich(raw, qObj) {
               <span class="edu-mk-tag">+${st.paper.pos}/<span>-${st.paper.neg}</span></span>
             </div>
             <div class="edu-qmeta-right">
-              <button type="button" class="edu-meta-ico" id="repQBtn" title="Report issue" aria-label="Report issue">
+              <button type="button" class="edu-font-btn" id="fontDecBtn" title="Decrease Text Size" aria-label="Decrease Text Size">A−</button>
+            <button type="button" class="edu-font-btn" id="fontIncBtn" title="Increase Text Size" aria-label="Increase Text Size">A+</button>
+            <button type="button" class="edu-meta-ico" id="repQBtn" title="Report issue" aria-label="Report issue">
                 <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
               </button>
               <button type="button" class="edu-meta-ico ${isSavedBm ? "saved" : ""}" id="bmQBtn" title="Bookmark" aria-label="Bookmark">
@@ -4711,6 +4722,8 @@ function fmtRich(raw, qObj) {
           </div>
           <div class="edu-qmeta-right">
             ${picked !== -1 ? `<button type="button" class="edu-clear-chip" id="clearRespBtn">Clear</button>` : ""}
+            <button type="button" class="edu-font-btn" id="fontDecBtn" title="Decrease Text Size" aria-label="Decrease Text Size">A−</button>
+            <button type="button" class="edu-font-btn" id="fontIncBtn" title="Increase Text Size" aria-label="Increase Text Size">A+</button>
             <button type="button" class="edu-meta-ico" id="repQBtn" title="Report issue" aria-label="Report issue">
               <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
             </button>

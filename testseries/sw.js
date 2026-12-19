@@ -1,4 +1,4 @@
-const SHELL_CACHE = "testseries-offline-v74";
+const SHELL_CACHE = "testseries-offline-v75";
 const PAPER_CACHE = "testseries-papers-v27";
 const FIG_CACHE = "testseries-figs-v5";
 const SHELL_ASSETS = [
