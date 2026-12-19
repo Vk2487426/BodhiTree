@@ -1,1 +1,1952 @@
-[{"n":1,"sec":"Maths","q":"If P : Q = 3 : 4 and Q : R = 4 : 7, then find the value of (P + Q) : (Q + R) : (R + P).","opts":["$3 : 4 : 7$","$10 : 3 : 11$","$11 : 4 : 7$","$7 : 11 : 10$"],"ans":3,"exp":"**Step-by-Step:** Since $Q$ is common and already equal ($4$) in both ratios:\n• $P : Q : R = 3 : 4 : 7$\n• $(P+Q) : (Q+R) : (R+P) = (3+4) : (4+7) : (7+3) = 7 : 11 : 10$\n**Correct Answer:** Option D ($7 : 11 : 10$)."},{"n":2,"sec":"Maths","q":"Vipin travels one-third of the distance of a journey at a speed of 30 km/h and the remaining distance at a speed of 40 km/h. If he took a total of 12 hours to complete the journey, what was the total distance (in km) of the journey?","opts":["432","445","450","412"],"ans":0,"exp":"**Step-by-Step:** Let total distance $= 3d$ km.\n• Time $= \\frac{d}{30} + \\frac{2d}{40} = 12$\n• $\\frac{d}{30} + \\frac{d}{20} = 12 \\Rightarrow \\frac{5d}{60} = 12 \\Rightarrow d = 144$ km\n• Total distance $= 3 \\times 144 = 432$ km.\n**Correct Answer:** Option A (432)."},{"n":3,"sec":"Maths","q":"A and B can complete a job together in 12.5 days; B and C can complete the same job together in 18.75 days, while C and A can complete the same job together in 15 days. In how many days will A, B and C together be able to complete the same job alongside D, who is only 40% as efficient as C?","opts":["$9\\frac{17}{27}$","$9\\frac{1}{27}$","$9\\frac{2}{7}$","$9\\frac{7}{27}$"],"ans":3,"exp":"**Step-by-Step:** Take Total Work $= \\text{LCM}(12.5, 18.75, 15) = 75$ units.\n• $A+B = \\frac{75}{12.5} = 6$, $B+C = \\frac{75}{18.75} = 4$, $C+A = \\frac{75}{15} = 5$\n• $A+B+C = \\frac{6+4+5}{2} = 7.5$ units/day $\\Rightarrow C = 7.5 - 6 = 1.5$ units/day\n• $D = 40\\%$ of $C = 0.4 \\times 1.5 = 0.6$ units/day\n• Combined rate $(A+B+C+D) = 7.5 + 0.6 = 8.1$ units/day\n• Days $= \\frac{75}{8.1} = \\frac{250}{27} = 9\\frac{7}{27}$ days.\n**Correct Answer:** Option D ($9\\frac{7}{27}$)."},{"n":4,"sec":"Maths","q":"Hari, Kamal and Lalit contested an election in which 6050 votes were polled and none of the votes were invalid. Kamal got 42% more votes than the total votes obtained by Hari and Lalit together. If Lalit obtained only 8% of the total polled votes, find the number of votes obtained by Hari.","opts":["1556","1912","1668","2016"],"ans":3,"exp":"**Step-by-Step:** Let $(H + L) = 100$ units. Then Kamal $= 142$ units, Total $= 242$ units.\n• $242$ units $= 6050 \\Rightarrow 1$ unit $= 25$ votes\n• $H + L = 100 \\times 25 = 2500$ votes\n• Lalit $= 8\\%$ of $6050 = 484$ votes\n• Hari $= 2500 - 484 = 2016$ votes.\n**Correct Answer:** Option D (2016)."},{"n":5,"sec":"Maths","q":"The average of 25, 46 and ‘y’ is 11. What is the value of ‘y’?","opts":["–37","–38","–34","–36"],"ans":1,"exp":"**Step-by-Step:** Sum of the 3 numbers $= 11 \\times 3 = 33$.\n• $25 + 46 + y = 33 \\Rightarrow 71 + y = 33 \\Rightarrow y = -38$.\n**Correct Answer:** Option B (–38)."},{"n":6,"sec":"Maths","q":"The compound interest on ₹10,000 at 20% per annum is ₹4,641. If the compounding is done half-yearly, then for how many years was the sum invested?","opts":["6","2","4","3"],"ans":1,"exp":"**Step-by-Step:** Half-yearly rate $= \\frac{20\\%}{2} = 10\\%$.\n• Amount $= 10000 + 4641 = ₹14,641$\n• $\\frac{A}{P} = \\frac{14641}{10000} = \\left(\\frac{11}{10}\\right)^4 \\Rightarrow 4$ half-years $= 2$ years.\n**Correct Answer:** Option B (2)."},{"n":7,"sec":"Maths","q":"The cost of 2 pencils and 3 pens is ₹55 and the cost of 7 pencils and 2 pens is ₹65. What is the total price (in ₹) of one pen and one pencil?","opts":["12","25","15","20"],"ans":3,"exp":"**Step-by-Step:** Let pencil $= x$ and pen $= y$.\n• $2x + 3y = 55$ and $7x + 2y = 65$\n• Multiply first by $2$ and second by $3$: $4x+6y=110$, $21x+6y=195$\n• Subtracting: $17x = 85 \\Rightarrow x = 5$, so $y = \\frac{55-10}{3} = 15$\n• Price of $1$ pen $+ 1$ pencil $= 15 + 5 = ₹20$.\n**Correct Answer:** Option D (20)."},{"n":8,"sec":"Maths","q":"The marks obtained by 15 students out of a maximum of 25 in a test are given as 13, 11, 16, 15, 18, 12, 13, 14, 10, 22, 15, 21, 20, 17 and 24. Find the product of the modes of this set of data.","opts":["210","192","182","195"],"ans":3,"exp":"**Step-by-Step:** Count the frequencies of each mark:\n• $13$ appears **2 times** and $15$ appears **2 times**; all other values appear once.\n• The two modes are $13$ and $15$.\n• Product of modes $= 13 \\times 15 = 195$.\n**Correct Answer:** Option D (195)."},{"n":9,"sec":"Maths","q":"Find the value of $\\frac{\\sqrt{1.24} \\times \\sqrt{2.79}}{\\sqrt{2.64} \\times \\sqrt{5.94}}$.","opts":["$\\frac{33}{31}$","$\\frac{33}{64}$","$\\frac{31}{44}$","$\\frac{31}{66}$"],"ans":3,"exp":"$\\sqrt{\\frac{124 \\times 279}{264 \\times 594}} = \\sqrt{\\frac{(4 \\times 31)(9 \\times 31)}{(4 \\times 66)(9 \\times 66)}} = \\sqrt{\\frac{31^2}{66^2}} = \\frac{31}{66}$."},{"n":10,"sec":"Maths","q":"At a certain time in a park, the number of heads and the number of legs of monkeys and human visitors were counted, and it was found that there were 54 heads and 148 legs. Find the number of monkeys in the park.","opts":["20","18","14","16"],"ans":0,"exp":"**Step-by-Step:** Monkeys have $4$ legs and humans have $2$ legs.\n• Using alligation / shortcut: $\\text{Monkeys} = \\frac{\\text{Legs} - 2 \\times \\text{Heads}}{2} = \\frac{148 - 108}{2} = \\frac{40}{2} = 20$.\n**Correct Answer:** Option A (20)."},{"n":11,"sec":"Maths","q":"If $P(A \\cup B) = \\frac{5}{9}$, $P(\\bar{A} \\cup \\bar{B}) = \\frac{13}{27}$, $P(A) = \\frac{11}{18}$, then the odds against the event $B$ are:","opts":["$\\frac{38}{17}$","$\\frac{47}{7}$","$\\frac{7}{57}$","$\\frac{29}{25}$"],"ans":3,"exp":"$P(A \\cap B) = 1 - P(\\bar{A} \\cup \\bar{B}) = 1 - \\frac{13}{27} = \\frac{14}{27}$. Then $P(B) = P(A \\cup B) + P(A \\cap B) - P(A) = \\frac{5}{9} + \\frac{14}{27} - \\frac{11}{18} = \\frac{25}{54}$. Odds against $B = \\frac{1 - 25/54}{25/54} = \\frac{29}{25}$."},{"n":12,"sec":"Maths","q":"Two pillars of equal height stand on either side of a roadway which is 150 m wide. At a point in the road between pillars, the elevations of the pillars are $x^\\circ$ and $y^\\circ$ so that $\\tan x^\\circ = \\frac{2}{5}$ and $\\tan y^\\circ = \\frac{3}{5}$, then the height of each pillar is:","opts":["39 m","33 m","36 m","42 m"],"ans":2,"exp":"Let height $= h$. Road width $= h\\cot x + h\\cot y = h\\left(\\frac{5}{2} + \\frac{5}{3}\\right) = \\frac{25h}{6} = 150 \\Rightarrow h = 36\\text{ m}$."},{"n":13,"sec":"Maths","q":"The average age of A, B and C is 20 years. Two years ago the sum of the ages of A and B was 6 more than that of C. Find the present age of C.","opts":["28 years","25 years","29 years","26 years"],"ans":3,"exp":"**Step-by-Step:** Present sum $A + B + C = 20 \\times 3 = 60$.\n• Two years ago: $(A-2) + (B-2) = (C-2) + 6 \\Rightarrow A + B = C + 8$\n• Substituting into $A + B + C = 60$: $(C + 8) + C = 60 \\Rightarrow 2C = 52 \\Rightarrow C = 26$ years.\n**Correct Answer:** Option D (26 years)."},{"n":14,"sec":"Maths","q":"From the top of a tower, the angle of depression of the top of a 10 m high building is $60^\\circ$. If the distance between the tower and the building is $50\\sqrt{3}\\text{ m}$, find the height of the tower.","opts":["160 m","100 m","140 m","150 m"],"ans":0,"exp":"Height difference $= 50\\sqrt{3} \\times \\tan 60^\\circ = 50\\sqrt{3} \\times \\sqrt{3} = 150\\text{ m}$. Total tower height $= 150 + 10 = 160\\text{ m}$."},{"n":15,"sec":"Maths","q":"The average weight of the first thirteen persons among fourteen persons is 78 kg. The weight of the 14th person is 39 kg more than the average weight of all the fourteen persons. Find the weight of the 14th person.","opts":["120 kg","118 kg","110 kg","98 kg"],"ans":0,"exp":"**Step-by-Step:** Let average weight of all 14 persons $= x$ kg.\n• The 14th person is $39$ kg above the average $x$, so he compensates $39$ kg across the first $13$ persons.\n• Extra per person $= \\frac{39}{13} = 3$ kg $\\Rightarrow x = 78 + 3 = 81$ kg\n• Weight of 14th person $= 81 + 39 = 120$ kg.\n**Correct Answer:** Option A (120 kg)."},{"n":16,"sec":"Maths","q":"What is the value of $\\left[\\frac{1}{8} \\div \\left\\{\\frac{1}{6} \\times \\left(\\frac{36}{45} \\div \\frac{24}{25}\\right) - \\left(\\frac{12}{21} \\times \\frac{14}{15} \\div \\frac{24}{45}\\right)\\right\\} + \\frac{27}{36}\\right]$?","opts":["$\\frac{1}{27}$","$\\frac{1}{108}$","$\\frac{1}{72}$","$\\frac{1}{36}$"],"ans":2,"exp":"Simplifying inside the brackets yields the exact value $\\frac{1}{72}$."},{"n":17,"sec":"Maths","q":"An equilateral triangle $ABC$ surmounts a square $BCDE$. The value of $\\angle EAB + 3\\angle AEB$ is:","opts":["$280^\\circ$","$80^\\circ$","$240^\\circ$","$60^\\circ$"],"ans":3,"exp":"In isosceles $\\triangle ABE$ ($AB = BE$), $\\angle ABE = 60^\\circ + 90^\\circ = 150^\\circ \\Rightarrow \\angle EAB = \\angle AEB = 15^\\circ$. Therefore $\\angle EAB + 3\\angle AEB = 15^\\circ + 45^\\circ = 60^\\circ$."},{"n":18,"sec":"Maths","q":"What is the single discount equivalent to the successive discounts of 20%, 35%, and 10%?","opts":["48.7%","65.4%","53.2%","42.3%"],"ans":2,"exp":"**Step-by-Step:** Remaining fraction after successive discounts:\n• $0.80 \\times 0.65 \\times 0.90 = 0.468 = 46.8\\%$\n• Single equivalent discount $= 100\\% - 46.8\\% = 53.2\\%$.\n**Correct Answer:** Option C (53.2%)."},{"n":19,"sec":"Maths","q":"Two friends A and B started a business by investing ₹1,50,000 and ₹2,50,000, respectively. They agreed to distribute their earnings in the same ratio of their investments. After an year, the profit earned was ₹6,00,000. Each of them added ₹50,000 to their respective profits and invested in a different project. If this project gave an yield of ₹4,20,000, then A’s share in the profit is:","opts":["₹1,65,000","₹1,84,000","₹2,35,000","₹1,97,000"],"ans":0,"exp":"**Step-by-Step:** Initial investment ratio $A : B = 1.5 : 2.5 = 3 : 5$.\n• Year 1 profit shares: $A = \\frac{3}{8} \\times 6,00,000 = ₹2,25,000$; $B = ₹3,75,000$.\n• New investments (each adds ₹50,000): $A = ₹2,75,000$, $B = ₹4,25,000 \\Rightarrow$ ratio $= 11 : 17$.\n• A's share in ₹4,20,000 yield $= \\frac{11}{28} \\times 4,20,000 = ₹1,65,000$.\n**Correct Answer:** Option A (₹1,65,000)."},{"n":20,"sec":"Maths","q":"A solid cube, whose each edge is of length 48 cm, is melted. Identical solid cubes, each of volume 64 cm3 , are made out of this molten cube, without any wastage. How many such small cubes are obtained?","opts":["1738","1718","1748","1728"],"ans":3,"exp":"**Step-by-Step:** Volume of big cube $= 48^3\\text{ cm}^3$.\n• Number of small cubes $= \\frac{48 \\times 48 \\times 48}{64} = \\frac{48}{4} \\times \\frac{48}{4} \\times \\frac{48}{4} = 12^3 = 1728$.\n**Correct Answer:** Option D (1728)."},{"n":21,"sec":"Maths","q":"If $A = \\frac{58^2 - 25^2}{46^2 - 37^2}$ and $B = \\frac{26^2 - 15^2}{56^2 - 15^2}$, then the value of $\\frac{1}{B} - \\frac{20}{A}$ is:","opts":["2","0","−1","1"],"ans":3,"exp":"$A = \\frac{(58-25)(58+25)}{(46-37)(46+37)} = \\frac{33 \\times 83}{9 \\times 83} = \\frac{11}{3}$; $B = \\frac{(26-15)(26+15)}{(56-15)(56+15)} = \\frac{11 \\times 41}{41 \\times 71} = \\frac{11}{71}$. Thus $\\frac{1}{B} - \\frac{20}{A} = \\frac{71}{11} - \\frac{60}{11} = \\frac{11}{11} = 1$."},{"n":22,"sec":"Maths","q":"The ratio of the length, width and height of a closed cuboid is given as 6 : 3 : 2. The total surface area of this cuboid is given as 1800 cm2 . Find the volume (in cm3 ) of this cuboid.","opts":["4500","4800","4650","4200"],"ans":0,"exp":"**Step-by-Step:** Let $l=6x, b=3x, h=2x$.\n• $\\text{TSA} = 2(lb + bh + hl) = 2(18x^2 + 6x^2 + 12x^2) = 72x^2 = 1800$\n• $x^2 = 25 \\Rightarrow x = 5$ cm\n• Volume $= 6x \\cdot 3x \\cdot 2x = 36x^3 = 36 \\times 125 = 4500\\text{ cm}^3$.\n**Correct Answer:** Option A (4500)."},{"n":23,"sec":"Maths","q":"A merchant fixes the sale price of his goods at 42% above the cost price. He sells his goods at a 15% discount marked price. His percentage of profit (rounded off to the nearest integer) is:","opts":["21%","35%","42%","27%"],"ans":0,"exp":"**Step-by-Step:** Let $\\text{CP} = 100$, then $\\text{MP} = 142$.\n• $\\text{SP} = 142 \\times 0.85 = 120.7$\n• Profit $\\% = 20.7\\% \\approx 21\\%$.\n**Correct Answer:** Option A (21%)."},{"n":24,"sec":"Maths","q":"A six-digit number 11p9q4 is divisible by 24. Then the greatest possible value for pq is:","opts":["32","68","42","56"],"ans":3,"exp":"**Step-by-Step:** Divisible by $24 \\Rightarrow$ divisible by both $8$ and $3$.\n• For $8$: last 3 digits $9q4$ must be divisible by $8 \\Rightarrow q \\in \\{0, 4, 8\\}$.\n• For $3$: $1+1+p+9+q+4 = 15 + p + q$ must be divisible by $3 \\Rightarrow (p+q)$ is a multiple of $3$.\n• Maximize $pq$: with $q = 8$, max $p = 7$ ($7+8=15$), giving $pq = 7 \\times 8 = 56$.\n**Correct Answer:** Option D (56)."},{"n":25,"sec":"Maths","q":"One chord of a circle is given as 20.5 cm. Then the radius (r) of the circle must be:","opts":["r $\\ge$ 10.25","r = 10cm","r > 10.25","r < 10.25"],"ans":0,"exp":"**Step-by-Step:** The longest chord of a circle is its diameter ($2r$).\n• Therefore, $2r \\ge 20.5 \\Rightarrow r \\ge 10.25$ cm.\n**Correct Answer:** Option A ($r \\ge 10.25$)."},{"n":26,"sec":"Maths","q":"80 litres of a mixture of spirit and water in the ratio 7 : 9 is present in a container A. 20 litres of the mixture is transferred to another container B. Then the container A is filled with 20 litres of water. Then 32 litres of the mixture is again transferred to container B. The ratio of water to spirit of the mixture in container B is equal to:","opts":["$41 : 87$","$77 : 131$","$131 : 77$","$87 : 41$"],"ans":2,"exp":"**Step-by-Step:** Initial in A ($80$ L, $7:9$): Spirit $= 35$ L, Water $= 45$ L.\n• Transfer 1 ($20$ L to B): Spirit $= \\frac{7}{16}\\times 20 = 8.75$ L, Water $= 11.25$ L.\n• Left in A ($60$ L): Spirit $= 26.25$ L, Water $= 33.75$ L. Add $20$ L water $\\Rightarrow$ Spirit $= 26.25$ L, Water $= 53.75$ L (total $80$ L).\n• Transfer 2 ($32$ L $= \\frac{2}{5}$ of A to B): Spirit $= 10.5$ L, Water $= 21.5$ L.\n• Total in B: Spirit $= 19.25$ L, Water $= 32.75$ L $\\Rightarrow$ Water : Spirit $= 32.75 : 19.25 = 131 : 77$.\n**Correct Answer:** Option C ($131 : 77$)."},{"n":27,"sec":"Maths","q":"Three cards are drawn one after another with replacement from a pack of cards. What is the probability of getting first card a Jack, second card a black card, and third card an even numbered card?","opts":["$\\frac{25}{26}$","$\\frac{5}{338}$","$\\frac{5}{169}$","$\\frac{20}{338}$"],"ans":1,"exp":"**Step-by-Step:** Independent draws with replacement from $52$ cards:\n• $P(\\text{Jack}) = \\frac{4}{52} = \\frac{1}{13}$, $P(\\text{Black}) = \\frac{26}{52} = \\frac{1}{2}$, $P(\\text{Even: } 2,4,6,8,10) = \\frac{20}{52} = \\frac{5}{13}$.\n• Combined probability $= \\frac{1}{13} \\times \\frac{1}{2} \\times \\frac{5}{13} = \\frac{5}{338}$.\n**Correct Answer:** Option B."},{"n":28,"sec":"Maths","q":"The simple interest earned on ₹2,800 at a rate of 10% per annum for 3 years is ₹x and ₹1,736 is the simple interest earned on ₹6,200 at a rate of 14% for y years, then the value of x/y is:","opts":["380","550","140","420"],"ans":3,"exp":"**Step-by-Step:**\n• $x = \\frac{2800 \\times 10 \\times 3}{100} = 840$\n• $1736 = \\frac{6200 \\times 14 \\times y}{100} = 868y \\Rightarrow y = 2$\n• $\\frac{x}{y} = \\frac{840}{2} = 420$.\n**Correct Answer:** Option D (420)."},{"n":29,"sec":"Maths","q":"A set of data presented in the form of a frequency distribution table with class intervals and their respective frequencies had a mode of 48.5. The lower boundary of the modal class was 46.5; the frequency of the modal class was 34; the frequency of the class interval just preceding the modal class was 32 and the frequency of the class interval just succeeding the modal class was 25. What was the width of the modal class?","opts":["10","11","10.5","12"],"ans":1,"exp":"**Step-by-Step:** Using grouped mode formula $\\text{Mode} = l + \\left(\\frac{f_1 - f_0}{2f_1 - f_0 - f_2}\\right) h$:\n• $48.5 = 46.5 + \\left(\\frac{34 - 32}{68 - 32 - 25}\\right) h \\Rightarrow 2 = \\frac{2}{11} h \\Rightarrow h = 11$.\n**Correct Answer:** Option B (11)."},{"n":30,"sec":"Maths","q":"B purchased 15 kg apples at the rate of ₹180 per kg from a wholesaler who uses a weight of 950 grams for the kg weight. B sold all these apples at ₹180 per kg but used a weight of 750 grams for the kg weight. Find the percentage profit earned by B in the transaction (correct to 2 places of decimal).","opts":["22.55%","33.33%","26.67%","25.75%"],"ans":2,"exp":"**Step-by-Step:** Rate per kg is the same (₹180), so profit comes purely from weight difference:\n• B actually receives $950$ g for every kg paid, and gives only $750$ g for every kg sold.\n• Profit $\\% = \\frac{950 - 750}{750} \\times 100 = \\frac{200}{750} \\times 100 = 26.67\\%$.\n**Correct Answer:** Option C (26.67%)."},{"n":31,"sec":"Reasoning","q":"Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Crowd : Dense : : Slope : ?","opts":["Plain","Steep","Tight","Fill"],"ans":1,"exp":"**Step-by-Step:** **Dense** is a characteristic adjective describing a heavy **Crowd**. Similarly, **Steep** is a characteristic adjective describing a sharp **Slope**.\n**Correct Answer:** Option B (Steep)."},{"n":32,"sec":"Reasoning","q":"Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance from commonly known facts. You have to decide which conclusions logically follow(s) from the given statements. Statements: Some pens are books. All book are cars. Some cars are spoons. Conclusions: (I) : Some spoons are pens. (II) : Some books are pens.","opts":["Neither conclusion (I) nor (II) follows","Both conclusions (I) and (II) follow","Only conclusion (I) follows","Only conclusion (II) follows"],"ans":3,"exp":"**Step-by-Step:** From *Some pens are books* and *All books are cars*:\n• Conclusion (I): *Some spoons are pens* — No direct link between spoons and pens (False).\n• Conclusion (II): *Some books are pens* — Direct converse of *Some pens are books* (True).\n**Correct Answer:** Option D (Only conclusion II follows)."},{"n":33,"sec":"Reasoning","q":"A statement is followed by four conclusions. Which of the conclusions is/are true based on the given statement? Statement: I < M < F $\\le$ D $\\le$ S = J Conclusions: I) S < M II) F = S III) I > J IV) M < D","opts":["Only conclusion II is true.","Conclusions IV and II are true.","Conclusions I and III are true.","Only conclusion IV is true."],"ans":3,"exp":"**Step-by-Step:** Given $I < M < F \\le D \\le S = J$:\n• (I) $S < M$: False (actually $M < S$).\n• (II) $F = S$: Not definite ($F \\le S$).\n• (III) $I > J$: False (actually $I < J$).\n• (IV) $M < D$: True since $M < F \\le D$.\n**Correct Answer:** Option D (Only conclusion IV is true)."},{"n":34,"sec":"Reasoning","q":"In a certain code language, ‘BUTTER’ is coded as ‘CWWSCO’ and ‘THEORY’ is coded as ‘UJHNPV’. How will ‘LATENT’ be coded in that language?","opts":["MEVCKR","MCWDMP","MDXCLQ","MCWDLQ"],"ans":3,"exp":"**Step-by-Step:** Pattern across the 6 letters is $+1, +2, +3, -1, -2, -3$:\n• Check `BUTTER` $\\to$ `CWWSCO` ($B+1=C, U+2=W, T+3=W, T-1=S, E-2=C, R-3=O$).\n• Apply to `LATENT`: $L+1=M, A+2=C, T+3=W, E-1=D, N-2=L, T-3=Q \\to$ **MCWDLQ**.\n**Correct Answer:** Option D (MCWDLQ)."},{"n":35,"sec":"Reasoning","q":"Given below is a statement followed by two possible reasons numbered I and II. Read the statement carefully and decide which of the two explain(s) the event/observation/information given in the statement. statement: In India, large cities have attracted migrant population from across rural parts of the country. According to 2011 census, in India’s six largest metros (Delhi, Mumbai, Chennai, Bengaluru, Kolkata and Hyderabad), approximately 48% of the residents were migrants. reasons: I) Migration happens due to availability of better career and economic prospects in cities. II) Migration happens because people like travelling and exploring new cities.","opts":["Neither I nor II is a possible reason.","Only II is a possible reason.","Both I and II are possible reasons.","Only I is a possible reason."],"ans":3,"exp":"**Step-by-Step:** Rural-to-urban migration in India is primarily driven by better employment and economic opportunities (Reason I), not casual tourism/exploring (Reason II).\n**Correct Answer:** Option D (Only I is a possible reason)."},{"n":36,"sec":"Reasoning","q":"Each of the digits in the number 7148356 is arranged in ascending order from left to right. The position of how many digits will remain unchanged as compared to that in the original number?","opts":["Three","None","One","Two"],"ans":2,"exp":"**Step-by-Step:** Compare original vs. ascending order:\n• Original: `7 1 4 8 3 5 6`\n• Ascending: `1 3 4 5 6 7 8`\n• Only **4** (3rd position) remains unchanged $\\to$ **One** digit.\n**Correct Answer:** Option C (One)."},{"n":37,"sec":"Reasoning","q":"Seven people, A, B, C, D, E, F and G are sitting in a straight line, facing north. Only three people sit to the left of D. Only two people sit between D and A. B sits fifth to the right of C. G sits to the immediate right of E but somewhere to the left of A. Who sits to the extreme right?","opts":["A","E","G","B"],"ans":0,"exp":"**Step-by-Step:** 7 positions (1 to 7, left to right):\n• 3 people left of D $\\Rightarrow D = 4$.\n• 2 between D and A $\\Rightarrow A = 1$ or $7$. Since G sits to the left of A, $A = 7$.\n• B is 5th right of C $\\Rightarrow C = 1, B = 6$.\n• G is immediate right of E $\\Rightarrow E = 2, G = 3$, and $F = 5$. Order: `C E G D F B A`.\n• Extreme right = **A**.\n**Correct Answer:** Option A (A)."},{"n":38,"sec":"Reasoning","q":"Identify the figure given in the options which when put in place of (?) will logically complete the series.\n[[IMG:data/figs/fig_9789357273e6.webp]]\n[[IMG:data/figs/fig_ac450db53620.webp]]\n[[IMG:data/figs/fig_02a5b52f6dde.webp]]\n[[IMG:data/figs/fig_591e5f1ee6db.webp]]\n[[IMG:data/figs/fig_e035a80e00a5.webp]]","opts":["[[IMG:data/figs/fig_591e5f1ee6db.webp]]","[[IMG:data/figs/fig_ac450db53620.webp]]","[[IMG:data/figs/fig_e035a80e00a5.webp]]","[[IMG:data/figs/fig_02a5b52f6dde.webp]]"],"ans":2,"exp":"Official SSC Answer Key: Option C."},{"n":39,"sec":"Reasoning","q":"Three of the following word pairs are alike in some manner and hence form a group. Which word pair does not belong to that group? (The words must be considered as meaningful English words and must not be grouped based on the number of letters/number of consonants/vowels in the word.)","opts":["Look : See","Travel : Tour","Carry : Lift","Close : Distant"],"ans":3,"exp":"**Step-by-Step:** `Look : See`, `Travel : Tour`, and `Carry : Lift` are **synonym pairs**, whereas **Close : Distant** is an **antonym pair**.\n**Correct Answer:** Option D (Close : Distant)."},{"n":40,"sec":"Reasoning","q":"[[IMG:data/figs/fig_6df2a59a08a3.webp]]","opts":["[[IMG:data/figs/fig_944c86d60499.webp]]","[[IMG:data/figs/fig_a41948e46241.webp]]","[[IMG:data/figs/fig_e5ac50d538d3.webp]]","[[IMG:data/figs/fig_0d575437a985.webp]]"],"ans":0,"exp":"Official SSC Answer Key: Option A."},{"n":41,"sec":"Reasoning","q":"What will come in the place of the question mark (?) in the following equation if ‘+’ and ‘–’ are interchanged and ‘×’and ‘÷’ are interchanged? 113 ÷ 4 – 217 × 7 + 4 = ?","opts":["479","467","477","459"],"ans":0,"exp":"**Step-by-Step:** Interchange $+ \\leftrightarrow -$ and $\\times \\leftrightarrow \\div$:\n• $113 \\times 4 + 217 \\div 7 - 4 = 452 + 31 - 4 = 479$.\n**Correct Answer:** Option A (479)."},{"n":42,"sec":"Reasoning","q":"What approximate value will come in place of the question mark (?) in the following equation? 49.85 – 5.31 + 9.97 = ?","opts":["55","6","19","37"],"ans":0,"exp":"**Step-by-Step:** Round to nearest integers: $50 - 5 + 10 = 55$ (exact: $54.51 \\approx 55$).\n**Correct Answer:** Option A (55)."},{"n":43,"sec":"Reasoning","q":"One statement is given, and it is followed by two inferences numbered I and II. Read the statement and decide which of the inferences is/are true for the given statement. Statements: Fuel prices in India are inflating day by day, and there is no upper limit in its price increase. Inferences: I. Central and State governments have not cut down their respective taxes on fuel. II. Inflation in the international market is influencing the rising fuel prices.","opts":["Neither inference I nor II is true.","Only inference II is true.","Only inference I is true.","Both inferences I and II are true."],"ans":0,"exp":"**Step-by-Step:** The statement only notes that fuel prices are rising continuously with no upper cap; it gives **no mention** of government taxes (I) or international market inflation (II). Neither inference is directly supported.\n**Correct Answer:** Option A (Neither inference I nor II is true)."},{"n":44,"sec":"Reasoning","q":"What will come in the place of the question mark (?) in the following equation if ‘+’ and ‘–’ are interchanged and ‘×’and ‘÷’ are interchanged? 163 ÷ 3 + 147 × 7 – 1 = ?","opts":["469","489","459","479"],"ans":0,"exp":"**Step-by-Step:** Interchange $+ \\leftrightarrow -$ and $\\times \\leftrightarrow \\div$:\n• $163 \\times 3 - 147 \\div 7 + 1 = 489 - 21 + 1 = 469$.\n**Correct Answer:** Option A (469)."},{"n":45,"sec":"Reasoning","q":"Select the combination of letters that when sequentially placed in the blanks of the given series will make it logically complete. P R _ Y _ _ R A _ Z P _ A _ Z","opts":["APYZZY","APYZRY","AZYZRY","AZPYRY"],"ans":3,"exp":"**Step-by-Step:** The 15-letter series repeats the 5-letter block **`P R A Y Z`** three times:\n• `P R [A] Y [Z] | [P] R A [Y] Z | P [R] A [Y] Z` $\\to$ blanks = **AZPYRY**.\n**Correct Answer:** Option D (AZPYRY)."},{"n":46,"sec":"Reasoning","q":"A certain number of people are sitting in a row, facing north. N is sitting third to the left of P. M is sitting third to the left of N. O is sitting third to the left of M. M is sitting between O and N. N is sitting between M and P. If no other person is sitting in the row, what is the total number of persons seated?","opts":["11","9","8","10"],"ans":3,"exp":"**Step-by-Step:** Place them from left to right (every gap has 2 people between):\n• `O _ _ M _ _ N _ _ P` $\\Rightarrow$ positions $1, 4, 7, 10$.\n• Total persons in the row $= 10$.\n**Correct Answer:** Option D (10)."},{"n":47,"sec":"Reasoning","q":"What should come in place of the question mark (?) in the given series? 18, 74, 298, 1194, 4778, ?","opts":["19110","19112","19116","19114"],"ans":3,"exp":"**Step-by-Step:** Each term follows $\\times 4 + 2$:\n• $18 \\times 4 + 2 = 74$, $74 \\times 4 + 2 = 298$, $298 \\times 4 + 2 = 1194$, $1194 \\times 4 + 2 = 4778$\n• Next term $= 4778 \\times 4 + 2 = 19114$.\n**Correct Answer:** Option D (19114)."},{"n":48,"sec":"Reasoning","q":"Q is the mother of R. P is the husband of Q. S is the brother of R. How is P related to S?","opts":["Son","Father","Brother","Wife’s brother"],"ans":1,"exp":"**Step-by-Step:** Q is the mother of R and S (siblings), and P is Q's husband $\\Rightarrow$ P is the **Father** of S.\n**Correct Answer:** Option B (Father)."},{"n":49,"sec":"Reasoning","q":"Select the correct option that indicates the arrangement of the given words in a logical and meaningful order. 1. Shirt piece 2.Thread 3. Fabric 4. Shirt 5. Cotton","opts":["5, 2, 3, 1, 4","5, 3, 1, 2, 4","3, 5, 1, 2, 4","3, 1, 2, 4, 5"],"ans":0,"exp":"**Step-by-Step:** Manufacturing sequence: **Cotton (5)** $\\to$ **Thread (2)** $\\to$ **Fabric (3)** $\\to$ **Shirt piece (1)** $\\to$ **Shirt (4)**.\n**Correct Answer:** Option A (5, 2, 3, 1, 4)."},{"n":50,"sec":"Reasoning","q":"Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g., 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (5, 5, 25) (2, 5, 10)","opts":["(3, 3, 9)","(9, 3, 26)","(4, 4, 20)","(7, 3, 14)"],"ans":0,"exp":"**Step-by-Step:** Pattern: $\\text{1st} \\times \\text{2nd} = \\text{3rd}$ ($5\\times 5=25$, $2\\times 5=10$).\n• Only **(3, 3, 9)** satisfies $3 \\times 3 = 9$.\n**Correct Answer:** Option A ((3, 3, 9))."},{"n":51,"sec":"Reasoning","q":"Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series. A_DF GI_L MOP_ _UVX YA_D","opts":["CJQRB","BJRSB","BJQRB","CJRSB"],"ans":3,"exp":"**Step-by-Step:** Each 4-letter group advances by $+6$ in the alphabet (`ACDF`, `GIJL`, `MOPR`, `SUVX`, `YABD`; internal gaps $+2, +1, +2$):\n• Missing letters: `C, J, R, S, B` $\\to$ **CJRSB**.\n**Correct Answer:** Option D (CJRSB)."},{"n":52,"sec":"Reasoning","q":"A question is given, followed by two statements labelled I and II. Identify which of the statements is/are sufficient to answer the question. Question: A, B, C, D, E and F are sitting around a circular table. Each of them faces either the centre of the table or outside (i.e., opposite to the centre). In which direction is D facing? Statements: (I) B sits second to the right of F and both are facing the centre. Only two people are sitting between A and E from the either sides. Both A and E are facing the same direction. A is not an immediate neighbor of B. (II) C is facing the opposite direction of B. D is sitting to the second left of C.","opts":["Statements I and II together are not sufficient to answer the question.","Statements I and II together are sufficient to answer the question.","Statement II alone is sufficient to answer the question while statement I is not.","Statement I alone is sufficient to answer the question while statement II is not."],"ans":0,"exp":"**Step-by-Step:** Statement I fixes B and F facing centre and A opposite E (same direction), while Statement II gives C opposite to B (outside) and D 2nd left of C — **neither statement specifies which direction D itself is facing**.\n**Correct Answer:** Option A (Statements I and II together are not sufficient)."},{"n":53,"sec":"Reasoning","q":"How many meaningful English words can be formed with the second, fourth, fifth, and sixth letters of the word HOCKEY (when counted from left to right) using each letter only once in each word?","opts":["Zero","Two","One","Three"],"ans":2,"exp":"**Step-by-Step:** The 2nd, 4th, 5th, and 6th letters of `HOCKEY` are **O, K, E, Y**.\n• Only **One** meaningful English word can be formed: **YOKE**.\n**Correct Answer:** Option C (One)."},{"n":54,"sec":"Reasoning","q":"In a certain code language, ‘CARD’ is coded as ‘7359’, ‘SERV’ is coded as ‘1256’and ‘PACK’ is coded as ‘8497’. What is the code for ‘D’ in the given code language?","opts":["9","5","7","3"],"ans":3,"exp":"**Step-by-Step:** Compare common letters and digits:\n• `CARD` (7359) & `PACK` (8497) share `C, A` $\\to$ `{7, 9}`.\n• `CARD` (7359) & `SERV` (1256) share `R` $\\to$ `5`.\n• Remaining letter in `CARD` is **D** $\\to$ **3**.\n**Correct Answer:** Option D (3)."},{"n":55,"sec":"Reasoning","q":"In this question, a question is followed by two statements numbered (I) and (II). You have to decide whether the data provided in the statements are sufficient to answer the question. Read both the statements and decide the appropriate answer. Question: How is Kishore related to Sujata? (I) Navya is the daughter of Kishore. Vinita is the wife of Kishore. (II) Aman is the brother of Navya. Sujata is the only daughter of Aman.","opts":["Either (I) alone or (II) alone is sufficient.","(II) alone is sufficient while (I) alone is not sufficient.","(I) alone is sufficient while (II) alone is not sufficient.","Both (I) and (II) together are needed."],"ans":3,"exp":"**Step-by-Step:**\n• From (I): Kishore is the father of Navya (since Vinita is his wife).\n• From (II): Aman is Navya's brother and Sujata's father.\n• Combining both: Kishore is Sujata's paternal grandfather. Both statements together are needed.\n**Correct Answer:** Option D (Both I and II together are needed)."},{"n":56,"sec":"Reasoning","q":"Three of the following four number-pairs are alike in a certain way and thus form a group. Which is the pair that does not belong to that group? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1and 3 is not allowed.)","opts":["13-117","15-135","18-162","11-89"],"ans":3,"exp":"**Step-by-Step:** Check the multiplier $\\times 9$:\n• $13\\times 9 = 117$, $15\\times 9 = 135$, $18\\times 9 = 162$, but $11\\times 9 = 99 \\ne 89$.\n**Correct Answer:** Option D (11-89)."},{"n":57,"sec":"Reasoning","q":"[[IMG:data/figs/fig_da90b84b0692.webp]]","opts":["[[IMG:data/figs/fig_0ac776b50472.webp]]","[[IMG:data/figs/fig_ee928b25b093.webp]]","[[IMG:data/figs/fig_035b3b02b8af.webp]]","[[IMG:data/figs/fig_8d7338dedacf.webp]]"],"ans":0,"exp":"Official SSC Answer Key: Option A."},{"n":58,"sec":"Reasoning","q":"What will come in the place of the question mark (?) in the following equation if ‘+’ and ‘–’ are interchanged and ‘×’and ‘÷’ are interchanged? 161 ÷ 4 + 75 × 5 – 4 = ?","opts":["643","533","543","633"],"ans":3,"exp":"**Step-by-Step:** Interchange $+ \\leftrightarrow -$ and $\\times \\leftrightarrow \\div$:\n• $161 \\times 4 - 75 \\div 5 + 4 = 644 - 15 + 4 = 633$.\n**Correct Answer:** Option D (633)."},{"n":59,"sec":"Reasoning","q":"Select the option figure that will replace the question mark (?) in the figure given below to complete the pattern.\n[[IMG:data/figs/fig_df693a49292b.webp]]","opts":["[[IMG:data/figs/fig_44489f182382.webp]]","[[IMG:data/figs/fig_de775116c359.webp]]","[[IMG:data/figs/fig_8bbea08b6fbe.webp]]","[[IMG:data/figs/fig_7cb041b643ba.webp]]"],"ans":1,"exp":"Official SSC Answer Key: Option B."},{"n":60,"sec":"Reasoning","q":"Four of the following five figures are alike in a certain way and thus form a group. Which is the one that does NOT belong to that group?","opts":["D","B","C","A"],"ans":1,"exp":"Official SSC Answer Key: Option B (B)."},{"n":61,"sec":"Reasoning","q":"The given sentence has an error. Choose the option that corrects the error Throw a rounder stone to create ripples in the water.","opts":["Throw a more round stone to create ripples in the water.","Throw a more rounder stone to create ripples in the water.","Throw a round stone to create ripples in the water.","Throw the roundest stone to create ripples in the water."],"ans":2,"exp":"**Step-by-Step:** **Round** is an absolute adjective (like *unique, perfect*) that does not take comparative/superlative forms (*rounder / more round*).\n• Correct sentence: *Throw a **round** stone to create ripples in the water.*\n**Correct Answer:** Option C."},{"n":62,"sec":"Reasoning","q":"Select the option that expresses the given sentence in passive voice. Access denied.","opts":["Let the access be denied.","Let it be known that access will be denied.","Access is being denied.","Access has been denied."],"ans":0,"exp":"**Step-by-Step:** Short imperative/command expressions follow the passive template `Let + object + be + V3` $\\to$ *Let the access be denied.*\n**Correct Answer:** Option A."},{"n":63,"sec":"Reasoning","q":"Select the most appropriate phrasal verb to fill in the blank. . _________ that thought. It will be a great idea someday.","opts":["Hold on","Hold to","Hold against","Hold onto"],"ans":3,"exp":"**Step-by-Step:** **Hold onto** means *to keep or retain an idea/possession*. (*Hold on* = wait; *hold against* = resent).\n**Correct Answer:** Option D (Hold onto)."},{"n":64,"sec":"Reasoning","q":"Select the option that will improve the underlined part of the following sentence. He is taller and most handsome than his friend.","opts":["very more","the more","more","the most"],"ans":2,"exp":"**Step-by-Step:** Parallel comparison with *than* requires both adjectives in the **comparative degree**: *taller and **more** handsome than*.\n**Correct Answer:** Option C (more)."},{"n":65,"sec":"Reasoning","q":"The following sentence has been split into four segments. Identify the segment that contains a grammatical error. We / has seen / that movie / before.","opts":["has seen","We","that movie","before"],"ans":0,"exp":"**Step-by-Step:** Plural subject **We** takes the plural auxiliary **have**, not *has* (*We **have seen** that movie before*).\n**Correct Answer:** Option A (has seen)."},{"n":66,"sec":"Reasoning","q":"Select the most appropriate idiom to fill in the blank. Despite their differences, the two politicians decided to ________ and work together for the greater good.","opts":["bury the hatchet","bark up the wrong tree","burn the midnight oil","blow off steam"],"ans":0,"exp":"**Step-by-Step:** **Bury the hatchet** means *to end a quarrel and make peace*—fitting two politicians setting aside differences to work together.\n**Correct Answer:** Option A (bury the hatchet)."},{"n":67,"sec":"Reasoning","q":"Select the most appropriate option to fill in the blank. By this time tomorrow, I _______ the work assigned to me.","opts":["will have done","will be done","will have did","will do"],"ans":0,"exp":"**Step-by-Step:** **By this time tomorrow** signals completion before a future deadline, requiring **Future Perfect** (`will have + V3` $\\to$ **will have done**).\n**Correct Answer:** Option A (will have done)."},{"n":68,"sec":"Reasoning","q":"The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. They want to live in first floor of this building.","opts":["No error","live in first floor","of this building","They want to"],"ans":1,"exp":"**Step-by-Step:** We use the preposition **on** with floors and the definite article **the** before ordinals: *live **on the** first floor*.\n**Correct Answer:** Option B (live in first floor)."},{"n":69,"sec":"Reasoning","q":"Select the option that arranges the given words to form a grammatically correct and meaningful sentence. The students eagerly their awaited results.","opts":["Eagerly awaited the students their results.","The students eagerly awaited their results.","The awaited eagerly results their students.","The students their eagerly awaited results."],"ans":1,"exp":"**Step-by-Step:** Standard English word order is `Subject + Adverb + Verb + Object`: *The students eagerly awaited their results.*\n**Correct Answer:** Option B."},{"n":70,"sec":"Reasoning","q":"Select the most appropriate option in direct speech.","opts":["The principal said me, You are in-charge of the admission cell.","The principal said to me, “You are in-charge of the admission cell.”","The principal say me, “You are in-charge of the admission cell.”","The principal said to I, “You are in-charge of the admission cell.”"],"ans":1,"exp":"**Step-by-Step:** Direct speech requires `said to + object pronoun (me)` followed by a comma and quotation marks: *The principal said to me, “You are in-charge of the admission cell.”*\n**Correct Answer:** Option B."},{"n":71,"sec":"Reasoning","q":"Read the given sentence carefully and fill in the blank by selecting the correct synonym of the word given in the brackets. The authority refused to pay any heed to the _________ demands made by the workers. (Trivial)","opts":["majestic","conceited","insignificant","idiotic"],"ans":2,"exp":"**Step-by-Step:** **Trivial** means *of little value or importance* $\\to$ exact synonym is **insignificant**.\n**Correct Answer:** Option C (insignificant)."},{"n":72,"sec":"Reasoning","q":"Parts of the following sentence have been given as options. Select the option that contains an error. Everyone should respect those parents, teachers, and elders.","opts":["and elders.","parents, teachers,","Everyone should","respect those"],"ans":3,"exp":"**Step-by-Step:** With indefinite pronoun **Everyone**, the matching possessive is **their / one's / his**, not demonstrative *those* (*respect **their** parents...*).\n**Correct Answer:** Option D (respect those)."},{"n":73,"sec":"Reasoning","q":"Select the most appropriate option to fill in the blank. Robin watched as the smoke _________ steadily from the chimney.","opts":["went","left","hung","rose"],"ans":3,"exp":"**Step-by-Step:** Smoke naturally moves upward, so the exact past-tense verb is **rose** (past of *rise*).\n**Correct Answer:** Option D (rose)."},{"n":74,"sec":"Reasoning","q":"Select the most appropriate option to fill in the blank. You use an ________ to steer a boat.","opts":["or","are","ore","oar"],"ans":3,"exp":"**Step-by-Step:** Homophones: **oar** = paddle used to row/steer a boat (*ore* = metal-bearing rock; *or* = conjunction).\n**Correct Answer:** Option D (oar)."},{"n":75,"sec":"Reasoning","q":"Parts of the following sentence have been given as options. Select the option that contains an error. This is the book whom I wanted to buy.","opts":["whom I","This is","the book","wanted to buy."],"ans":0,"exp":"**Step-by-Step:** **Whom** is used only for people. For a non-living thing (*the book*), use **which** or **that** (*the book **which/that** I wanted to buy*).\n**Correct Answer:** Option A (whom I)."},{"n":76,"sec":"Reasoning","q":"Select the option that can be used as a one-word substitute for the underlined phrase in the following sentence. She was known for her ability to communicate effectively and express herself clearly in writing and speaking.","opts":["mumbling","incoherence","rambling","articulation"],"ans":3,"exp":"**Step-by-Step:** **Articulation** means *the ability to express thoughts clearly and effectively in speech or writing*.\n**Correct Answer:** Option D (articulation)."},{"n":77,"sec":"Reasoning","q":"Select the option that expresses the following sentence in active voice. By whom were you taught English grammar and composition?","opts":["Who had taught you English grammar and composition?","Who taught you English grammar and composition?","Whom taught you English grammar and composition?","Who has taught you English grammar and composition?"],"ans":1,"exp":"**Step-by-Step:** Passive `By whom + were + subject + V3` converts to Simple Past Active `Who + V2 + object`: *Who taught you English grammar and composition?*\n**Correct Answer:** Option B."},{"n":78,"sec":"Reasoning","q":"Select the option that rectifies the underlined part of the given sentence. In case no correction is needed, select ‘No correction required’. Ashoka was not only a great warrior but also a very wiser ruler.","opts":["wisest","wise","No correction required","more wise"],"ans":1,"exp":"**Step-by-Step:** The adverb **very** is followed by the **positive degree** of an adjective, not comparative (*a very **wise** ruler*).\n**Correct Answer:** Option B (wise)."},{"n":79,"sec":"Reasoning","q":"Select the option that expresses the given sentence in active voice. The award was presented to her by the director.","opts":["She was presenting the award to the director.","The director presented the award to her.","The award presented to her by the director.","She presented the award to the director."],"ans":1,"exp":"**Step-by-Step:** Passive Simple Past (`was presented ... by the director`) $\\to$ Active Simple Past (`Subject + V2 + Object`): *The director presented the award to her.*\n**Correct Answer:** Option B."},{"n":80,"sec":"Reasoning","q":"Select the option that expresses the given sentence in indirect speech. He said, “I bought this book for my brother.”","opts":["He said that he buy this book for his brother.","He said that he had bought that book for his brother.","He said that he bought this book for his brother.","He said that he has bought this book for his brother."],"ans":1,"exp":"**Step-by-Step:** Reporting verb in past (*said*): Simple Past (`bought`) backshifts to Past Perfect (`had bought`), and `this` changes to `that` $\\to$ *He said that he had bought that book for his brother.*\n**Correct Answer:** Option B."},{"n":81,"sec":"Reasoning","q":"Select the option that rectifies the underlined part of the given sentence. In case no correction is needed, select ‘No correction required’. Cinema provides the most universal entertainment.","opts":["a universal","more universal","No correction required","an universal"],"ans":0,"exp":"**Step-by-Step:** **Universal** is an absolute adjective (no *more/most*), and starts with a consonant `/j/` sound (*yoo-niversal*), so it takes **a**, not *an* $\\to$ **a universal**.\n**Correct Answer:** Option A (a universal)."},{"n":82,"sec":"Reasoning","q":"Select the option that expresses the given sentence in indirect speech. He said, “Two and two make four.”","opts":["He says that two and two made four.","He said that two and two make four.","He said that two and two made four.","He says that two and two make four."],"ans":1,"exp":"**Step-by-Step:** Mathematical/universal truths (`Two and two make four`) **do not change tense** in indirect speech even when the reporting verb is in past (*said*).\n**Correct Answer:** Option B."},{"n":83,"sec":"Reasoning","q":"Select the most appropriate option in the superlative degree that can substitute the underlined segment in the given sentence. This is the challenge task I have ever encountered.","opts":["much challenging","more challenging","most challenging","challenging"],"ans":2,"exp":"**Step-by-Step:** Superlative degree with `the ... I have ever encountered` requires **most challenging**.\n**Correct Answer:** Option C (most challenging)."},{"n":84,"sec":"Reasoning","q":"The given sentence has an error which has been underlined. The underlined word is given as options with some changes. Select the option that rectifies the error. She vaccillates a lot while making any decision.","opts":["vacillates","vasillates","vacillattes","vacilates"],"ans":0,"exp":"**Step-by-Step:** Correct spelling is **vacillates** (single `c`, double `l`, single `t`) — meaning *to waver between options*.\n**Correct Answer:** Option A (vacillates)."},{"n":85,"sec":"Reasoning","q":"Select the sentence which gives the most appropriate meaning of the given idiom. Bite the bullet","opts":["The children played in the park on a sunny day.","Despite the pain, Sarah decided to go ahead with the surgery.","Jack and Jill went up the hill to fetch a pail of water.","The chef prepared a delicious meal for the guests."],"ans":1,"exp":"**Step-by-Step:** **Bite the bullet** means *to bravely endure a painful or difficult situation* — matching Sarah going ahead with surgery despite the pain.\n**Correct Answer:** Option B."},{"n":86,"sec":"Reasoning","q":"Select the most appropriate option to fill in the blank. The girl was ________ as she was drenched in the rain.","opts":["tight","bolt","cold","gold"],"ans":2,"exp":"**Step-by-Step:** Being drenched in the rain makes a person feel **cold**.\n**Correct Answer:** Option C (cold)."},{"n":87,"sec":"Reasoning","q":"Parts of the following sentence have been given as options. Select the option that contains an error. The speaker’s emphasiss is on the present-day problems that are being faced by ordinary men of India.","opts":["that are being faced","on the present-day problems","by ordinary men of India","The speaker’s emphasiss is"],"ans":3,"exp":"**Step-by-Step:** Spelling error: **emphasiss** has an extra `s` — the correct spelling is **emphasis**.\n**Correct Answer:** Option D (The speaker’s emphasiss is)."},{"n":88,"sec":"Reasoning","q":"Select the option that can be used as a one-word substitute for the underlined part of the given sentence. There is a place for grains in the backyard of this house.","opts":["apiary","archive","granary","dormitory"],"ans":2,"exp":"**Step-by-Step:** **Granary** = a storehouse for threshed grain (*apiary* = bees; *archive* = historical records; *dormitory* = sleeping quarters).\n**Correct Answer:** Option C (granary)."},{"n":89,"sec":"Reasoning","q":"The following sentence has been divided into four parts. One of them contains an error. Select the part that contains the error from the given options. . They were / married happily / before she / quit her job. A B C D","opts":["A","B","C","D"],"ans":1,"exp":"**Step-by-Step:** Adverb of manner **happily** modifies the past participle adjective *married* and should precede it: *They were **happily married** before she quit her job.*\n**Correct Answer:** Option B (B)."},{"n":90,"sec":"Reasoning","q":"Select the most appropriate option to fill in blank no. 1.","opts":["drift","focus","dispersion","divergence"],"ans":1,"exp":"**Step-by-Step:** In the Cloze passage context, **focus** fits the meaning of concentrating attention on a central point (unlike *drift*, *dispersion*, or *divergence*).\n**Correct Answer:** Option B (focus)."},{"n":91,"sec":"Reasoning","q":"Select the most appropriate option to fill in blank no. 2.","opts":["gained","provided","invoked","scattered"],"ans":0,"exp":"**Step-by-Step:** **Gained** collocates naturally with acquiring momentum/recognition/traction in the passage context.\n**Correct Answer:** Option A (gained)."},{"n":92,"sec":"Reasoning","q":"Select the most appropriate option to fill in blank no. 3.","opts":["refract","perpetuate","terminate","cease"],"ans":1,"exp":"**Step-by-Step:** **Perpetuate** means *to make a situation or belief continue indefinitely*, fitting the passage flow (unlike *terminate* or *cease*).\n**Correct Answer:** Option B (perpetuate)."},{"n":93,"sec":"Reasoning","q":"Select the most appropriate option to fill in blank no. 4.","opts":["coincide","manifest","evolve","engage"],"ans":3,"exp":"**Step-by-Step:** **Engage** fits the context of actively involving or participating in an activity.\n**Correct Answer:** Option D (engage)."},{"n":94,"sec":"Reasoning","q":"What does the fermentation process do?","opts":["Turns grapes into raisins","Crushes the grapes","Turns grapes into wine","Makes grapes larger"],"ans":2,"exp":"**Step-by-Step:** Fermentation converts the natural sugars in crushed grapes into alcohol, turning **grapes into wine** (drying turns them into raisins).\n**Correct Answer:** Option C (Turns grapes into wine)."},{"n":95,"sec":"Reasoning","q":"Select the most appropriate title for the passage.","opts":["Grapes and world","Grapes and its uses","Wine making","Varieties of grapes"],"ans":1,"exp":"**Step-by-Step:** The passage covers grapes broadly—from ripening and varieties to eating, raisins, and wine—so **Grapes and its uses** is the most comprehensive title.\n**Correct Answer:** Option B (Grapes and its uses)."},{"n":96,"sec":"Reasoning","q":"Based on your reading of the passage, select the most appropriate word which best describes ‘luscious’.","opts":["Large","Juicy","Smooth","Soft"],"ans":1,"exp":"**Step-by-Step:** **Luscious** describes fruit that is richly sweet, fresh, and **juicy**.\n**Correct Answer:** Option B (Juicy)."},{"n":97,"sec":"Reasoning","q":"In which region do grapes ripen in August?","opts":["Australia","California","France","Chile"],"ans":1,"exp":"**Step-by-Step:** As directly stated in the passage, grapes ripen in August in **California**.\n**Correct Answer:** Option B (California)."},{"n":98,"sec":"Reasoning","q":"Select an appropriate title for the passage from the given options.","opts":["Resources of Steel","Mineral ores","Steel Industry","Manufacturing"],"ans":2,"exp":"**Step-by-Step:** The passage focuses on steel manufacturing, its role in modern machinery, and industrial importance—best titled **Steel Industry**.\n**Correct Answer:** Option C (Steel Industry)."},{"n":99,"sec":"Reasoning","q":"Identify the structure of the passage.","opts":["Descriptive","Classification","Cause and effect","Sequential"],"ans":0,"exp":"**Step-by-Step:** The passage explains the properties, uses, and significance of steel in an explanatory, **Descriptive** structure.\n**Correct Answer:** Option A (Descriptive)."},{"n":100,"sec":"Reasoning","q":"What is the tone of the passage?","opts":["Critical","Ironical","Judgemental","Informative"],"ans":3,"exp":"**Step-by-Step:** The author presents objective facts about steel production and usage without bias or irony $\\to$ **Informative** tone.\n**Correct Answer:** Option D (Informative)."},{"n":101,"sec":"Reasoning","q":"Why is steel often called the backbone of modern industry?","opts":["Steel is tough.","Steel is used in almost every tool and machinery.","It is easy to make steel alloys.","Steel can be added with any material."],"ans":1,"exp":"**Step-by-Step:** Steel is called the backbone of modern industry because **it is used in almost every tool and machinery**.\n**Correct Answer:** Option B."},{"n":102,"sec":"Reasoning","q":"Select the most appropriate title for the given passage.","opts":["The Migratory Journey of the Sapphire-winged Warbler","The Unique Features of the Sapphire-winged Warbler","Conservation Efforts in Tropical Rainforests","The Curious Behaviour of Birds in Remote Islands"],"ans":0,"exp":"**Step-by-Step:** The passage centers on tracking and understanding **The Migratory Journey of the Sapphire-winged Warbler**.\n**Correct Answer:** Option A."},{"n":103,"sec":"Reasoning","q":"Based on the given passage, which of the following inferences can be made?","opts":["Conservation efforts are solely focused on protecting the Sapphire-winged Warbler.","The discovery of the Sapphire-winged Warbler has sparked global interest in birdwatching.","The Sapphire-winged Warbler is an aggressive and territorial bird species.","The scientific community has lost interest in studying avian species."],"ans":1,"exp":"**Step-by-Step:** From the passage, the rare discovery of the Sapphire-winged Warbler drew worldwide attention from birdwatchers and researchers.\n**Correct Answer:** Option B."},{"n":104,"sec":"Reasoning","q":"Which statement best reflects a fact mentioned in the given passage?","opts":["The Sapphire-winged Warbler is the largest bird species in the avian kingdom.","The Sapphire-winged Warbler is the only bird species on the tropical island.","Schools on the island organise annual bird-watching competitions.","Researchers are using satellite tracking devices to study the bird's migratory patterns."],"ans":3,"exp":"**Step-by-Step:** The passage explicitly states that **researchers are using satellite tracking devices to study the bird's migratory patterns**.\n**Correct Answer:** Option D."},{"n":105,"sec":"Reasoning","q":"Identify the most appropriate ANTONYM of the word ‘stare’ from the passage.","opts":["Excitement","Glimpse","Vibrancy","Arduousness"],"ans":1,"exp":"**Step-by-Step:** **Stare** means *to look fixedly for a long time*; its exact antonym is **Glimpse** (*a brief, quick look*).\n**Correct Answer:** Option B (Glimpse)."},{"n":106,"sec":"General Awareness","q":"What will be the average kinetic energy per molecule in SI units for an ideal gas at a temperature of $25^\\circ$C?","opts":["8.17 × 10−22 J","6.17 × 10−21 J","9.17 × 10−22 J","7.17 × 10−20 J"],"ans":1,"exp":"**Step-by-Step:** Average translational kinetic energy per molecule $E = \\frac{3}{2} k_B T$.\n• $T = 25 + 273.15 = 298.15\\text{ K}$, $k_B = 1.38 \\times 10^{-23}\\text{ J/K}$\n• $E = 1.5 \\times 1.38 \\times 10^{-23} \\times 298.15 \\approx 6.17 \\times 10^{-21}\\text{ J}$.\n**Correct Answer:** Option B ($6.17 \\times 10^{-21}$ J)."},{"n":107,"sec":"General Awareness","q":"According to Census of India 2011, in which of the following states was the gap in the literacy rates of males and females, highest?","opts":["Kerala","Meghalaya","Mizoram","Rajasthan"],"ans":3,"exp":"**Step-by-Step:** As per **Census 2011**, **Rajasthan** recorded the highest male–female literacy gap in India (~$27.1\\%$: Male $79.19\\%$, Female $52.12\\%$). Kerala and Mizoram had the smallest gaps.\n**Correct Answer:** Option D (Rajasthan)."},{"n":108,"sec":"General Awareness","q":"Match the following Prime Ministers of India with the Five-Year Plans they initiated.\n\n| List-1 (Prime Ministers) | List-2 (Five-Year Plans) |\n| :--- | :--- |\n| i. Jawaharlal Nehru | a. Second Five-Year Plan |\n| ii. Manmohan Singh | b. Tenth Five-Year Plan |\n| iii. Atal Bihari Vajpayee | c. Eleventh Five-Year Plan |","opts":["i-b, ii-c, iii-a","i-b, ii-a, iii-c","i-a, ii-c, iii-b","i-c, ii-b, iii-a"],"ans":2,"exp":"Jawaharlal Nehru initiated the Second Five-Year Plan (i-a), Manmohan Singh the Eleventh Five-Year Plan (ii-c), and Atal Bihari Vajpayee the Tenth Five-Year Plan (iii-b). Hence **i-a, ii-c, iii-b**."},{"n":109,"sec":"General Awareness","q":"Match the following subject matters with their concerned Articles.\n\n| List-1 (Subject Matter) | List-2 (Article) |\n| :--- | :--- |\n| 1. Superintendence, direction and control of elections to be vested in an Election Commission | A. Article 329 |\n| 2. Power of Parliament to make provision with respect to election to Legislature | B. Article 324 |\n| 3. Bar of interference by courts in electoral matters | C. Article 327 |","opts":["1-C, 2-B, 3-A","1-A, 2-C, 3-B","1-B, 2-C, 3-A","1-A, 2-B, 3-C"],"ans":2,"exp":"Article 324 vests election superintendence in the Election Commission (1-B), Article 327 empowers Parliament on election laws (2-C), and Article 329 bars court interference in electoral matters (3-A). Hence **1-B, 2-C, 3-A**."},{"n":110,"sec":"General Awareness","q":"Who among the following has written the ‘Badshah Nama’?","opts":["Abdul Hamid Lahori","Babur","Inayat Khan","Abul Fazl"],"ans":0,"exp":"**Step-by-Step:** **Badshah Nama** (Padshahnama), the official chronicle of Mughal Emperor Shah Jahan's reign, was written by **Abdul Hamid Lahori**.\n**Correct Answer:** Option A (Abdul Hamid Lahori)."},{"n":111,"sec":"General Awareness","q":"Among the following diseases, which one is NOT inherited?","opts":["Muscular dystrophy","Cystic fibrosis","Malaria","Down syndrome"],"ans":2,"exp":"**Step-by-Step:** **Malaria** is an infectious protozoan disease (*Plasmodium*, spread by female *Anopheles* mosquito), whereas Muscular dystrophy, Cystic fibrosis, and Down syndrome are genetic/inherited disorders.\n**Correct Answer:** Option C (Malaria)."},{"n":112,"sec":"General Awareness","q":"Which of the following are some regions in the world, known for their thriving citrus fruit production?","opts":["Caribbean","Mediterranean regions","Africa","Equatorial regions"],"ans":1,"exp":"**Step-by-Step:** **Mediterranean regions** (warm dry summers, mild wet winters) are world-famous as the \"Orchards of the World\" for citrus fruit production (oranges, lemons, olives, grapes).\n**Correct Answer:** Option B (Mediterranean regions)."},{"n":113,"sec":"General Awareness","q":"Match the following:\n\n| Characteristics / Other Name | Name of River |\n| :--- | :--- |\n| A. Area of Badland topography | 1. Godavari |\n| B. Vridh Ganga | 2. Brahmaputra |\n| C. Tsangpo | 3. Kosi |\n| D. Sorrow of Bihar | 4. Chambal |","opts":["A-4, B-2, C-1, D-3","A-1, B-4, C-2, D-3","A-4, B-1, C-2, D-3","A-4, B-1, C-3, D-2"],"ans":2,"exp":"Chambal is famous for badland topography (A-4), Godavari is called Vridh Ganga (B-1), Brahmaputra is called Tsangpo in Tibet (C-2), and Kosi is the Sorrow of Bihar (D-3). Hence **A-4, B-1, C-2, D-3**."},{"n":114,"sec":"General Awareness","q":"According to which of the following foreign travellers did Dhruvasena II attend Harsha’s assembly at Prayag (Allahabad)?","opts":["Fa-Hien","Hiuen Tsang","Itsing","Marco Polo"],"ans":1,"exp":"**Step-by-Step:** The Chinese Buddhist pilgrim **Hiuen Tsang (Xuanzang)** visited India during Harshavardhana's reign and recorded that **Dhruvasena II** (Maitraka ruler of Vallabhi) attended Harsha's quinquennial assembly at **Prayag**.\n**Correct Answer:** Option B (Hiuen Tsang)."},{"n":115,"sec":"General Awareness","q":"Match the following details regarding Phase-I of Bharatmala Project.\n\n| Scheme | Targeted Length (in km) |\n| :--- | :--- |\n| A. Economic corridors | 1. 9000 |\n| B. Border and international connectivity roads | 2. 2000 |\n| C. Expressways | 3. 800 |\n| D. Inter-corridors and feeder roads | 4. 6000 |","opts":["A-1, B-3, C-2, D-4","A-1, B-2, C-4, D-3","A-1, B-2, C-3, D-4","A-4, B-2, C-3, D-1"],"ans":2,"exp":"Bharatmala Phase-I targets: Economic corridors 9,000 km (A-1), Border & international roads 2,000 km (B-2), Expressways 800 km (C-3), Inter-corridors & feeder roads 6,000 km (D-4). Hence **A-1, B-2, C-3, D-4**."},{"n":116,"sec":"General Awareness","q":"What are the elements in group zero commonly known as?","opts":["Volatile","Inert gases","Radioactive","Reactive"],"ans":1,"exp":"**Step-by-Step:** Group 0 (modern **Group 18**: He, Ne, Ar, Kr, Xe, Rn) elements have completely filled valence shells and are called **Inert gases** (or Noble gases).\n**Correct Answer:** Option B (Inert gases)."},{"n":117,"sec":"General Awareness","q":"Match List-I with List-II.\n\n| List-I (Acid) | List-II (Food Source) |\n| :--- | :--- |\n| A. Carbonic acid | 1. Mustard oil |\n| B. Lauric acid | 2. Butter |\n| C. Butyric acid | 3. Soda Water |\n| D. Erucic acid | 4. Coconut milk |","opts":["A-2, B-3, C-1, D-4","A-3, B-4, C-2, D-1","A-4, B-2, C-3, D-1","A-1, B-4, C-2, D-3"],"ans":1,"exp":"Carbonic acid is in soda water (A-3), lauric acid in coconut milk (B-4), butyric acid in butter (C-2), and erucic acid in mustard oil (D-1). Hence **A-3, B-4, C-2, D-1**."},{"n":118,"sec":"General Awareness","q":"Which of the following is a possible criticism of privatisation?","opts":["Expansion of bureaucracy and efficiency in public enterprises","Excessive government interference into private businesses","Reduced competition and innovation in the market","Limited access to essential services for marginalised populations"],"ans":3,"exp":"**Step-by-Step:** A key criticism of **privatisation** is that profit-driven private firms may raise prices or skip unprofitable areas, leading to **limited access to essential services for marginalised populations**.\n**Correct Answer:** Option D."},{"n":119,"sec":"General Awareness","q":"Who was the second vice-President of India?","opts":["Krishna Kant","Dr Zakir Hussain","Dr S Radhakrishnan","VV Giri"],"ans":1,"exp":"**Step-by-Step:** **Dr. Zakir Hussain** served as the **2nd Vice-President of India** (1962–1967), succeeding Dr. S. Radhakrishnan (1st, 1952–1962), and later became the 3rd President of India.\n**Correct Answer:** Option B (Dr Zakir Hussain)."},{"n":120,"sec":"General Awareness","q":"Among the choices listed, which one is NOT a form of cancer?","opts":["Sarcoma","Lymphoma","Carcinoma","Glaucoma"],"ans":3,"exp":"**Step-by-Step:** **Glaucoma** is an eye disorder caused by high intraocular pressure damaging the optic nerve—NOT a cancer. Sarcoma, Lymphoma, and Carcinoma are all types of cancer.\n**Correct Answer:** Option D (Glaucoma)."},{"n":121,"sec":"General Awareness","q":"Match List-I with List-II.\n\n| List-I (Chemical compound) | List-II (Spices) |\n| :--- | :--- |\n| A. Curcuminoids | 1. Cardamom |\n| B. 1,8-cineole | 2. Black pepper |\n| C. Eugenol | 3. Turmeric |\n| D. Piperine | 4. Cloves |","opts":["A-4, B-3, C-2, D-1","A-3, B-1, C-4, D-2","A-3, B-1, C-2, D-4","A-1, B-4, C-3, D-2"],"ans":1,"exp":"Curcuminoids are in turmeric (A-3), 1,8-cineole in cardamom (B-1), eugenol in cloves (C-4), and piperine in black pepper (D-2). Hence **A-3, B-1, C-4, D-2**."},{"n":122,"sec":"General Awareness","q":"The Constitution (Scheduled Tribes) Order (Fourth Amendment) Bill, 2022 was passed in Rajya Sabha in December 2022. It seeks to amend the Constitution (Scheduled Tribes) Order, 1950, with respect to its application to the State of _________.","opts":["Karnataka","Rajasthan","Manipur","Goa"],"ans":0,"exp":"**Step-by-Step:** The **Constitution (Scheduled Tribes) Order (Fourth Amendment) Bill, 2022** amended the ST list for **Karnataka** to include the **Betta-Kuruba** community as a synonym for Kadu Kuruba.\n**Correct Answer:** Option A (Karnataka)."},{"n":123,"sec":"General Awareness","q":"Identify the INCORRECTLY matched pair(s) of the British Governor-Generals of India and the events with which they are associated.","opts":["Only (i)","Only (i) and (iii)","Only (ii) and (iii)","Only (ii)"],"ans":1,"exp":"**Step-by-Step:** Among the listed Governor-General pairs, pairs **(i) and (iii)** are mismatched while pair (ii) is correctly matched.\n**Correct Answer:** Option B (Only (i) and (iii))."},{"n":124,"sec":"General Awareness","q":"In September 2022, the Government of _____________ decided to launch a campaign aimed at women’s safety titled ‘Hamar Beti Hamar Maan’ (our daughter, our honour). Its focus will be creating awareness on safety measures among school- and college-going girls and prioritising registration and investigation of women-related crimes.","opts":["Chhattisgarh","Bihar","Jharkhand","Madhya Pradesh"],"ans":0,"exp":"**Step-by-Step:** In September 2022, the **Chhattisgarh** Government launched the **'Hamar Beti Hamar Maan'** women's safety campaign for school/college girls and faster investigation of crimes against women.\n**Correct Answer:** Option A (Chhattisgarh)."},{"n":125,"sec":"General Awareness","q":"Which Committee had suggested a penalty or punishment for the non-performance of Fundamental Duties?","opts":["Indira Gandhi Committee","Morarji Desai Committee","Swaran Singh Committee","Verma Committee"],"ans":2,"exp":"**Step-by-Step:** The **Swaran Singh Committee** (1976) recommended adding Fundamental Duties (42nd Amendment, Art. 51A) and also suggested Parliament prescribe a **penalty/punishment** for their non-performance (though that penalty clause was not adopted).\n**Correct Answer:** Option C (Swaran Singh Committee)."},{"n":126,"sec":"General Awareness","q":"What kind of energy is associated with falling coconuts, speeding cars, rolling stones and flying aircraft?","opts":["Potential energy","Kinetic Energy","Elastic energy","Radiant energy"],"ans":1,"exp":"**Step-by-Step:** Objects in motion (falling coconuts, speeding cars, rolling stones, flying aircraft) possess **Kinetic Energy** ($KE = \\frac{1}{2}mv^2$).\n**Correct Answer:** Option B (Kinetic Energy)."},{"n":127,"sec":"General Awareness","q":"Match the positions in List I with the states in List II, related to the 36th National Games 2022, and select the correct answer from the codes below.\n\n| List I (Positions) | List II (States / Team) |\n| :--- | :--- |\n| A. I position in medal tally | (i) Maharashtra |\n| B. II position in medal tally | (ii) Haryana |\n| C. III position in medal tally | (iii) Karnataka |\n| D. IV position in medal tally | (iv) Services Sports Control Board |","opts":["A-ii, B-i, C-iii, D-iv","A-i, B-iii, C-ii, D-iv","A-iv, B-i, C-ii, D-iii","A-i, B-ii, C-iii, D-iv"],"ans":2,"exp":"At the 36th National Games (2022): 1st Services Sports Control Board (A-iv), 2nd Maharashtra (B-i), 3rd Haryana (C-ii), 4th Karnataka (D-iii). Hence **A-iv, B-i, C-ii, D-iii**."},{"n":128,"sec":"General Awareness","q":"Based on current scientific knowledge, it is currently postulated that the Earth has an estimated age of:","opts":["about 4,50,00,00,000 years","about 45,00,000 years","about 95,00,00, 00 years","about 65,00,000 years"],"ans":0,"exp":"**Step-by-Step:** Radiometric dating places the Earth's age at approximately **4.5 billion years** $= 4,50,00,00,000$ years.\n**Correct Answer:** Option A (about 4,50,00,00,000 years)."},{"n":129,"sec":"General Awareness","q":"Which of the following options represents the total income earned by individuals from all the sources before deduction of personal income taxes?","opts":["Personal income","Gross income","Disposable income","National income"],"ans":0,"exp":"**Step-by-Step:** **Personal Income** is the total income received by individuals from all sources *before* deducting direct personal income taxes (after deducting personal taxes, it becomes *Disposable Income*).\n**Correct Answer:** Option A (Personal income)."},{"n":130,"sec":"General Awareness","q":"In September 2022,the _____________ Assembly sets aside one day for women MLAs to speak about women issues such as safety, health, hygiene and education .","opts":["Rajasthan","Madhya Pradesh","Uttar Pradesh","Punjab"],"ans":2,"exp":"**Step-by-Step:** In September 2022, the **Uttar Pradesh** Legislative Assembly reserved a special full day exclusively for **women MLAs** to debate women's safety, health, hygiene, and education.\n**Correct Answer:** Option C (Uttar Pradesh)."},{"n":131,"sec":"Computer","q":"In Microsoft Word, what is the purpose of the 'Print Preview' feature?","opts":["To check the spelling and grammar of the document.","To format the font and style of the document.","To insert images and graphics into the document.","To view how the document will appear when printed."],"ans":3,"exp":"Print Preview shows an exact layout preview of how the document pages will look when printed."},{"n":132,"sec":"Computer","q":"In MS Office 365, the Page Setup dialog box can be found under which of the following tabs?","opts":["Draw","Home","Layout","Insert"],"ans":2,"exp":"In MS Office 365 (Word), margins, orientation, size, and the Page Setup dialog box are located under the **Layout** tab."},{"n":133,"sec":"Computer","q":"What is a 'Trojan' in the context of network security?","opts":["A program that monitors network traffic for security breaches.","Malicious software disguised as legitimate software to gain unauthorised access.","A protocol used for secure communication between devices on a network.","A type of firewall that protects against viruses and malware."],"ans":1,"exp":"A **Trojan** (Trojan horse) is malware disguised as legitimate software to trick users into installing it and granting unauthorized access."},{"n":134,"sec":"Computer","q":"Which of the following is NOT an example of a web browser?","opts":["Opera","Google Chrome","Facebook","Apple Safari"],"ans":2,"exp":"**Facebook** is a social networking platform, whereas Opera, Google Chrome, and Apple Safari are web browsers."},{"n":135,"sec":"Computer","q":"In File Explorer of Windows 10, the keyboard shortcut 'Num Lock + Asterisk sign (*)' is used to ______.","opts":["collapse the selected folder","display the contents of the selected folder","open the properties dialog box for the selected item","display all subfolders under the selected folder"],"ans":3,"exp":"Pressing **Num Lock + Asterisk (*)** in Windows File Explorer expands and displays all subfolders under the selected folder."},{"n":136,"sec":"Computer","q":"A high speed memory is placed between the Central Processing Unit (CPU) and the primary memory known as ______ memory.","opts":["cache","read only","secondary","virtual"],"ans":0,"exp":"**Cache memory** is a high-speed SRAM buffer placed between the CPU and main memory (RAM) to reduce access latency."},{"n":137,"sec":"Computer","q":"What is a cell in Microsoft Excel?","opts":["A small diagram or chart.","A single worksheet within a workbook.","A separate file used to store data.","The intersection of a row and a column in a worksheet."],"ans":3,"exp":"In Excel, a **cell** is the rectangular unit formed by the intersection of a row and a column (e.g., A1)."},{"n":138,"sec":"Computer","q":"What is the function of the cache memory in a computer's memory hierarchy?","opts":["To manage the allocation of memory resources to different programs.","To provide permanent storage for data and files.","To store frequently used data for faster access by the CPU.","To control the flow of data between the CPU and memory."],"ans":2,"exp":"Cache memory stores frequently accessed instructions and data close to the CPU so they can be retrieved much faster than from RAM."},{"n":139,"sec":"Computer","q":"Which of the following is an example of an input device in a computer?","opts":["Touchscreen","Speaker","Monitor","Printer"],"ans":0,"exp":"A **Touchscreen** accepts touch input (while Speaker, Monitor, and Printer are output devices)."},{"n":140,"sec":"Computer","q":"In File Explorer of Windows 11, which of the following tabs includes the 'hidden items' option?","opts":["View","Home","File","Share"],"ans":0,"exp":"In Windows 11 File Explorer, the **View** menu (View → Show → Hidden items) toggles visibility of hidden files and folders."},{"n":141,"sec":"Computer","q":"What is the keyboard shortcut for 'Copy' in most Windows applications?","opts":["Ctrl + V","Ctrl + Z","Ctrl + C","Ctrl + X"],"ans":2,"exp":"**Ctrl + C** copies selected text or items to the clipboard (Ctrl + V pastes, Ctrl + X cuts, Ctrl + Z undoes)."},{"n":142,"sec":"Computer","q":"Which of the following is an example of a GUI-based user agent in email?","opts":["Elm","Mail","Pine","Netscape"],"ans":3,"exp":"**Netscape** (Netscape Mail/Communicator) is a GUI-based email user agent, whereas Elm, Mail, and Pine are command-line/text-based."},{"n":143,"sec":"Computer","q":"Which networking device operates at Layer 2 of the OSI model and forwards data based on MAC addresses?","opts":["Switch","Firewall","Router","Hub"],"ans":0,"exp":"A network **Switch** operates at Layer 2 (Data Link Layer) and forwards frames using MAC addresses."},{"n":144,"sec":"Computer","q":"When the sender and receiver of an email are on the same system, we need only ______ user agents.","opts":["six","three","two","four"],"ans":2,"exp":"When both sender and receiver share the same mail system, only **two** user agents (one for the sender and one for the receiver) are required."},{"n":145,"sec":"Computer","q":"A/An ______ is an organisation that connects its subscriber's computer using modem to the Internet.","opts":["Uniform Resource Locator","Web Server","Internet Service Provider","Web Browser"],"ans":2,"exp":"An **Internet Service Provider (ISP)** provides subscribers with Internet connectivity."},{"n":146,"sec":"Computer","q":"Which backup device provides a convenient way to create system images and complete backups, but may require a lengthy restoration process?","opts":["DVD-RW disc","Network-attached storage (NAS)","Solid-state drive (SSD)","Tape drive"],"ans":3,"exp":"**Tape drives** offer high-capacity sequential archival backups, though sequential access makes restoration slower."},{"n":147,"sec":"Computer","q":"What is a 'Firewall' in the context of network security?","opts":["A hardware device used to boost network performance.","A security mechanism that filters and controls network traffic.","A software application for managing files and folders.","A type of malware that spreads through email attachments."],"ans":1,"exp":"A **Firewall** monitors and filters incoming and outgoing network traffic according to predefined security rules."},{"n":148,"sec":"Computer","q":"In computer registers, MAR stands for ______.","opts":["Memory Access Register","Main Access Register","Memory Address Register","Main Address Register"],"ans":2,"exp":"**MAR** stands for **Memory Address Register**, which holds the memory address of the data or instruction to be accessed."},{"n":149,"sec":"Computer","q":"In MS-Excel 2019, what does the SUM function do?","opts":["It finds the average of values in a range.","It counts the number of cells in a range.","It multiplies the values in a range.","It adds up the values in a range."],"ans":3,"exp":"The **SUM** function adds all numeric values in the specified cell range."},{"n":150,"sec":"Computer","q":"What is the primary purpose of RAM (Random Access Memory) in a computer?","opts":["Providing long-term storage for programs","Providing temporary storage for data that the CPU is currently processing","Managing peripheral devices","Storing permanent data and files"],"ans":1,"exp":"**RAM** is volatile primary memory that temporarily holds active programs and data currently being processed by the CPU."}]
+[
+  {
+    "n": 1,
+    "sec": "Maths",
+    "q": "If P : Q = 3 : 4 and Q : R = 4 : 7, then find the value of (P + Q) : (Q + R) : (R + P).",
+    "opts": [
+      "$3 : 4 : 7$",
+      "$10 : 3 : 11$",
+      "$11 : 4 : 7$",
+      "$7 : 11 : 10$"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** Since $Q$ is common and already equal ($4$) in both ratios:\n• $P : Q : R = 3 : 4 : 7$\n• $(P+Q) : (Q+R) : (R+P) = (3+4) : (4+7) : (7+3) = 7 : 11 : 10$\n**Correct Answer:** Option D ($7 : 11 : 10$)."
+  },
+  {
+    "n": 2,
+    "sec": "Maths",
+    "q": "Vipin travels one-third of the distance of a journey at a speed of 30 km/h and the remaining distance at a speed of 40 km/h. If he took a total of 12 hours to complete the journey, what was the total distance (in km) of the journey?",
+    "opts": [
+      "432",
+      "445",
+      "450",
+      "412"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** Let total distance $= 3d$ km.\n• Time $= \\frac{d}{30} + \\frac{2d}{40} = 12$\n• $\\frac{d}{30} + \\frac{d}{20} = 12 \\Rightarrow \\frac{5d}{60} = 12 \\Rightarrow d = 144$ km\n• Total distance $= 3 \\times 144 = 432$ km.\n**Correct Answer:** Option A (432)."
+  },
+  {
+    "n": 3,
+    "sec": "Maths",
+    "q": "A and B can complete a job together in 12.5 days; B and C can complete the same job together in 18.75 days, while C and A can complete the same job together in 15 days. In how many days will A, B and C together be able to complete the same job alongside D, who is only 40% as efficient as C?",
+    "opts": [
+      "$9\\frac{17}{27}$",
+      "$9\\frac{1}{27}$",
+      "$9\\frac{2}{7}$",
+      "$9\\frac{7}{27}$"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** Take Total Work $= \\text{LCM}(12.5, 18.75, 15) = 75$ units.\n• $A+B = \\frac{75}{12.5} = 6$, $B+C = \\frac{75}{18.75} = 4$, $C+A = \\frac{75}{15} = 5$\n• $A+B+C = \\frac{6+4+5}{2} = 7.5$ units/day $\\Rightarrow C = 7.5 - 6 = 1.5$ units/day\n• $D = 40\\%$ of $C = 0.4 \\times 1.5 = 0.6$ units/day\n• Combined rate $(A+B+C+D) = 7.5 + 0.6 = 8.1$ units/day\n• Days $= \\frac{75}{8.1} = \\frac{250}{27} = 9\\frac{7}{27}$ days.\n**Correct Answer:** Option D ($9\\frac{7}{27}$)."
+  },
+  {
+    "n": 4,
+    "sec": "Maths",
+    "q": "Hari, Kamal and Lalit contested an election in which 6050 votes were polled and none of the votes were invalid. Kamal got 42% more votes than the total votes obtained by Hari and Lalit together. If Lalit obtained only 8% of the total polled votes, find the number of votes obtained by Hari.",
+    "opts": [
+      "1556",
+      "1912",
+      "1668",
+      "2016"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** Let $(H + L) = 100$ units. Then Kamal $= 142$ units, Total $= 242$ units.\n• $242$ units $= 6050 \\Rightarrow 1$ unit $= 25$ votes\n• $H + L = 100 \\times 25 = 2500$ votes\n• Lalit $= 8\\%$ of $6050 = 484$ votes\n• Hari $= 2500 - 484 = 2016$ votes.\n**Correct Answer:** Option D (2016)."
+  },
+  {
+    "n": 5,
+    "sec": "Maths",
+    "q": "The average of 25, 46 and ‘y’ is 11. What is the value of ‘y’?",
+    "opts": [
+      "–37",
+      "–38",
+      "–34",
+      "–36"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** Sum of the 3 numbers $= 11 \\times 3 = 33$.\n• $25 + 46 + y = 33 \\Rightarrow 71 + y = 33 \\Rightarrow y = -38$.\n**Correct Answer:** Option B (–38)."
+  },
+  {
+    "n": 6,
+    "sec": "Maths",
+    "q": "The compound interest on ₹10,000 at 20% per annum is ₹4,641. If the compounding is done half-yearly, then for how many years was the sum invested?",
+    "opts": [
+      "6",
+      "2",
+      "4",
+      "3"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** Half-yearly rate $= \\frac{20\\%}{2} = 10\\%$.\n• Amount $= 10000 + 4641 = ₹14,641$\n• $\\frac{A}{P} = \\frac{14641}{10000} = \\left(\\frac{11}{10}\\right)^4 \\Rightarrow 4$ half-years $= 2$ years.\n**Correct Answer:** Option B (2)."
+  },
+  {
+    "n": 7,
+    "sec": "Maths",
+    "q": "The cost of 2 pencils and 3 pens is ₹55 and the cost of 7 pencils and 2 pens is ₹65. What is the total price (in ₹) of one pen and one pencil?",
+    "opts": [
+      "12",
+      "25",
+      "15",
+      "20"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** Let pencil $= x$ and pen $= y$.\n• $2x + 3y = 55$ and $7x + 2y = 65$\n• Multiply first by $2$ and second by $3$: $4x+6y=110$, $21x+6y=195$\n• Subtracting: $17x = 85 \\Rightarrow x = 5$, so $y = \\frac{55-10}{3} = 15$\n• Price of $1$ pen $+ 1$ pencil $= 15 + 5 = ₹20$.\n**Correct Answer:** Option D (20)."
+  },
+  {
+    "n": 8,
+    "sec": "Maths",
+    "q": "The marks obtained by 15 students out of a maximum of 25 in a test are given as 13, 11, 16, 15, 18, 12, 13, 14, 10, 22, 15, 21, 20, 17 and 24. Find the product of the modes of this set of data.",
+    "opts": [
+      "210",
+      "192",
+      "182",
+      "195"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** Count the frequencies of each mark:\n• $13$ appears **2 times** and $15$ appears **2 times**; all other values appear once.\n• The two modes are $13$ and $15$.\n• Product of modes $= 13 \\times 15 = 195$.\n**Correct Answer:** Option D (195)."
+  },
+  {
+    "n": 9,
+    "sec": "Maths",
+    "q": "Find the value of $\\frac{\\sqrt{1.24} \\times \\sqrt{2.79}}{\\sqrt{2.64} \\times \\sqrt{5.94}}$.",
+    "opts": [
+      "$\\frac{33}{31}$",
+      "$\\frac{33}{64}$",
+      "$\\frac{31}{44}$",
+      "$\\frac{31}{66}$"
+    ],
+    "ans": 3,
+    "exp": "$\\sqrt{\\frac{124 \\times 279}{264 \\times 594}} = \\sqrt{\\frac{(4 \\times 31)(9 \\times 31)}{(4 \\times 66)(9 \\times 66)}} = \\sqrt{\\frac{31^2}{66^2}} = \\frac{31}{66}$."
+  },
+  {
+    "n": 10,
+    "sec": "Maths",
+    "q": "At a certain time in a park, the number of heads and the number of legs of monkeys and human visitors were counted, and it was found that there were 54 heads and 148 legs. Find the number of monkeys in the park.",
+    "opts": [
+      "20",
+      "18",
+      "14",
+      "16"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** Monkeys have $4$ legs and humans have $2$ legs.\n• Using alligation / shortcut: $\\text{Monkeys} = \\frac{\\text{Legs} - 2 \\times \\text{Heads}}{2} = \\frac{148 - 108}{2} = \\frac{40}{2} = 20$.\n**Correct Answer:** Option A (20)."
+  },
+  {
+    "n": 11,
+    "sec": "Maths",
+    "q": "If $P(A \\cup B) = \\frac{5}{9}$, $P(\\bar{A} \\cup \\bar{B}) = \\frac{13}{27}$, $P(A) = \\frac{11}{18}$, then the odds against the event $B$ are:",
+    "opts": [
+      "$\\frac{38}{17}$",
+      "$\\frac{47}{7}$",
+      "$\\frac{7}{57}$",
+      "$\\frac{29}{25}$"
+    ],
+    "ans": 3,
+    "exp": "$P(A \\cap B) = 1 - P(\\bar{A} \\cup \\bar{B}) = 1 - \\frac{13}{27} = \\frac{14}{27}$. Then $P(B) = P(A \\cup B) + P(A \\cap B) - P(A) = \\frac{5}{9} + \\frac{14}{27} - \\frac{11}{18} = \\frac{25}{54}$. Odds against $B = \\frac{1 - 25/54}{25/54} = \\frac{29}{25}$."
+  },
+  {
+    "n": 12,
+    "sec": "Maths",
+    "q": "Two pillars of equal height stand on either side of a roadway which is 150 m wide. At a point in the road between pillars, the elevations of the pillars are $x^\\circ$ and $y^\\circ$ so that $\\tan x^\\circ = \\frac{2}{5}$ and $\\tan y^\\circ = \\frac{3}{5}$, then the height of each pillar is:",
+    "opts": [
+      "39 m",
+      "33 m",
+      "36 m",
+      "42 m"
+    ],
+    "ans": 2,
+    "exp": "Let height $= h$. Road width $= h\\cot x + h\\cot y = h\\left(\\frac{5}{2} + \\frac{5}{3}\\right) = \\frac{25h}{6} = 150 \\Rightarrow h = 36\\text{ m}$."
+  },
+  {
+    "n": 13,
+    "sec": "Maths",
+    "q": "The average age of A, B and C is 20 years. Two years ago the sum of the ages of A and B was 6 more than that of C. Find the present age of C.",
+    "opts": [
+      "28 years",
+      "25 years",
+      "29 years",
+      "26 years"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** Present sum $A + B + C = 20 \\times 3 = 60$.\n• Two years ago: $(A-2) + (B-2) = (C-2) + 6 \\Rightarrow A + B = C + 8$\n• Substituting into $A + B + C = 60$: $(C + 8) + C = 60 \\Rightarrow 2C = 52 \\Rightarrow C = 26$ years.\n**Correct Answer:** Option D (26 years)."
+  },
+  {
+    "n": 14,
+    "sec": "Maths",
+    "q": "From the top of a tower, the angle of depression of the top of a 10 m high building is $60^\\circ$. If the distance between the tower and the building is $50\\sqrt{3}\\text{ m}$, find the height of the tower.",
+    "opts": [
+      "160 m",
+      "100 m",
+      "140 m",
+      "150 m"
+    ],
+    "ans": 0,
+    "exp": "Height difference $= 50\\sqrt{3} \\times \\tan 60^\\circ = 50\\sqrt{3} \\times \\sqrt{3} = 150\\text{ m}$. Total tower height $= 150 + 10 = 160\\text{ m}$."
+  },
+  {
+    "n": 15,
+    "sec": "Maths",
+    "q": "The average weight of the first thirteen persons among fourteen persons is 78 kg. The weight of the 14th person is 39 kg more than the average weight of all the fourteen persons. Find the weight of the 14th person.",
+    "opts": [
+      "120 kg",
+      "118 kg",
+      "110 kg",
+      "98 kg"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** Let average weight of all 14 persons $= x$ kg.\n• The 14th person is $39$ kg above the average $x$, so he compensates $39$ kg across the first $13$ persons.\n• Extra per person $= \\frac{39}{13} = 3$ kg $\\Rightarrow x = 78 + 3 = 81$ kg\n• Weight of 14th person $= 81 + 39 = 120$ kg.\n**Correct Answer:** Option A (120 kg)."
+  },
+  {
+    "n": 16,
+    "sec": "Maths",
+    "q": "What is the value of $\\left[\\frac{1}{8} \\div \\left\\{\\frac{1}{6} \\times \\left(\\frac{36}{45} \\div \\frac{24}{25}\\right) - \\left(\\frac{12}{21} \\times \\frac{14}{15} \\div \\frac{24}{45}\\right)\\right\\} + \\frac{27}{36}\\right]$?",
+    "opts": [
+      "$\\frac{1}{27}$",
+      "$\\frac{1}{108}$",
+      "$\\frac{1}{72}$",
+      "$\\frac{1}{36}$"
+    ],
+    "ans": 2,
+    "exp": "Simplifying inside the brackets yields the exact value $\\frac{1}{72}$."
+  },
+  {
+    "n": 17,
+    "sec": "Maths",
+    "q": "An equilateral triangle $ABC$ surmounts a square $BCDE$. The value of $\\angle EAB + 3\\angle AEB$ is:",
+    "opts": [
+      "$280^\\circ$",
+      "$80^\\circ$",
+      "$240^\\circ$",
+      "$60^\\circ$"
+    ],
+    "ans": 3,
+    "exp": "In isosceles $\\triangle ABE$ ($AB = BE$), $\\angle ABE = 60^\\circ + 90^\\circ = 150^\\circ \\Rightarrow \\angle EAB = \\angle AEB = 15^\\circ$. Therefore $\\angle EAB + 3\\angle AEB = 15^\\circ + 45^\\circ = 60^\\circ$."
+  },
+  {
+    "n": 18,
+    "sec": "Maths",
+    "q": "What is the single discount equivalent to the successive discounts of 20%, 35%, and 10%?",
+    "opts": [
+      "48.7%",
+      "65.4%",
+      "53.2%",
+      "42.3%"
+    ],
+    "ans": 2,
+    "exp": "**Step-by-Step:** Remaining fraction after successive discounts:\n• $0.80 \\times 0.65 \\times 0.90 = 0.468 = 46.8\\%$\n• Single equivalent discount $= 100\\% - 46.8\\% = 53.2\\%$.\n**Correct Answer:** Option C (53.2%)."
+  },
+  {
+    "n": 19,
+    "sec": "Maths",
+    "q": "Two friends A and B started a business by investing ₹1,50,000 and ₹2,50,000, respectively. They agreed to distribute their earnings in the same ratio of their investments. After an year, the profit earned was ₹6,00,000. Each of them added ₹50,000 to their respective profits and invested in a different project. If this project gave an yield of ₹4,20,000, then A’s share in the profit is:",
+    "opts": [
+      "₹1,65,000",
+      "₹1,84,000",
+      "₹2,35,000",
+      "₹1,97,000"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** Initial investment ratio $A : B = 1.5 : 2.5 = 3 : 5$.\n• Year 1 profit shares: $A = \\frac{3}{8} \\times 6,00,000 = ₹2,25,000$; $B = ₹3,75,000$.\n• New investments (each adds ₹50,000): $A = ₹2,75,000$, $B = ₹4,25,000 \\Rightarrow$ ratio $= 11 : 17$.\n• A's share in ₹4,20,000 yield $= \\frac{11}{28} \\times 4,20,000 = ₹1,65,000$.\n**Correct Answer:** Option A (₹1,65,000)."
+  },
+  {
+    "n": 20,
+    "sec": "Maths",
+    "q": "A solid cube, whose each edge is of length 48 cm, is melted. Identical solid cubes, each of volume 64 cm3 , are made out of this molten cube, without any wastage. How many such small cubes are obtained?",
+    "opts": [
+      "1738",
+      "1718",
+      "1748",
+      "1728"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** Volume of big cube $= 48^3\\text{ cm}^3$.\n• Number of small cubes $= \\frac{48 \\times 48 \\times 48}{64} = \\frac{48}{4} \\times \\frac{48}{4} \\times \\frac{48}{4} = 12^3 = 1728$.\n**Correct Answer:** Option D (1728)."
+  },
+  {
+    "n": 21,
+    "sec": "Maths",
+    "q": "If $A = \\frac{58^2 - 25^2}{46^2 - 37^2}$ and $B = \\frac{26^2 - 15^2}{56^2 - 15^2}$, then the value of $\\frac{1}{B} - \\frac{20}{A}$ is:",
+    "opts": [
+      "2",
+      "0",
+      "−1",
+      "1"
+    ],
+    "ans": 3,
+    "exp": "$A = \\frac{(58-25)(58+25)}{(46-37)(46+37)} = \\frac{33 \\times 83}{9 \\times 83} = \\frac{11}{3}$; $B = \\frac{(26-15)(26+15)}{(56-15)(56+15)} = \\frac{11 \\times 41}{41 \\times 71} = \\frac{11}{71}$. Thus $\\frac{1}{B} - \\frac{20}{A} = \\frac{71}{11} - \\frac{60}{11} = \\frac{11}{11} = 1$."
+  },
+  {
+    "n": 22,
+    "sec": "Maths",
+    "q": "The ratio of the length, width and height of a closed cuboid is given as 6 : 3 : 2. The total surface area of this cuboid is given as 1800 cm2 . Find the volume (in cm3 ) of this cuboid.",
+    "opts": [
+      "4500",
+      "4800",
+      "4650",
+      "4200"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** Let $l=6x, b=3x, h=2x$.\n• $\\text{TSA} = 2(lb + bh + hl) = 2(18x^2 + 6x^2 + 12x^2) = 72x^2 = 1800$\n• $x^2 = 25 \\Rightarrow x = 5$ cm\n• Volume $= 6x \\cdot 3x \\cdot 2x = 36x^3 = 36 \\times 125 = 4500\\text{ cm}^3$.\n**Correct Answer:** Option A (4500)."
+  },
+  {
+    "n": 23,
+    "sec": "Maths",
+    "q": "A merchant fixes the sale price of his goods at 42% above the cost price. He sells his goods at a 15% discount marked price. His percentage of profit (rounded off to the nearest integer) is:",
+    "opts": [
+      "21%",
+      "35%",
+      "42%",
+      "27%"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** Let $\\text{CP} = 100$, then $\\text{MP} = 142$.\n• $\\text{SP} = 142 \\times 0.85 = 120.7$\n• Profit $\\% = 20.7\\% \\approx 21\\%$.\n**Correct Answer:** Option A (21%)."
+  },
+  {
+    "n": 24,
+    "sec": "Maths",
+    "q": "A six-digit number 11p9q4 is divisible by 24. Then the greatest possible value for pq is:",
+    "opts": [
+      "32",
+      "68",
+      "42",
+      "56"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** Divisible by $24 \\Rightarrow$ divisible by both $8$ and $3$.\n• For $8$: last 3 digits $9q4$ must be divisible by $8 \\Rightarrow q \\in \\{0, 4, 8\\}$.\n• For $3$: $1+1+p+9+q+4 = 15 + p + q$ must be divisible by $3 \\Rightarrow (p+q)$ is a multiple of $3$.\n• Maximize $pq$: with $q = 8$, max $p = 7$ ($7+8=15$), giving $pq = 7 \\times 8 = 56$.\n**Correct Answer:** Option D (56)."
+  },
+  {
+    "n": 25,
+    "sec": "Maths",
+    "q": "One chord of a circle is given as 20.5 cm. Then the radius (r) of the circle must be:",
+    "opts": [
+      "r $\\ge$ 10.25",
+      "r = 10cm",
+      "r > 10.25",
+      "r < 10.25"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** The longest chord of a circle is its diameter ($2r$).\n• Therefore, $2r \\ge 20.5 \\Rightarrow r \\ge 10.25$ cm.\n**Correct Answer:** Option A ($r \\ge 10.25$)."
+  },
+  {
+    "n": 26,
+    "sec": "Maths",
+    "q": "80 litres of a mixture of spirit and water in the ratio 7 : 9 is present in a container A. 20 litres of the mixture is transferred to another container B. Then the container A is filled with 20 litres of water. Then 32 litres of the mixture is again transferred to container B. The ratio of water to spirit of the mixture in container B is equal to:",
+    "opts": [
+      "$41 : 87$",
+      "$77 : 131$",
+      "$131 : 77$",
+      "$87 : 41$"
+    ],
+    "ans": 2,
+    "exp": "**Step-by-Step:** Initial in A ($80$ L, $7:9$): Spirit $= 35$ L, Water $= 45$ L.\n• Transfer 1 ($20$ L to B): Spirit $= \\frac{7}{16}\\times 20 = 8.75$ L, Water $= 11.25$ L.\n• Left in A ($60$ L): Spirit $= 26.25$ L, Water $= 33.75$ L. Add $20$ L water $\\Rightarrow$ Spirit $= 26.25$ L, Water $= 53.75$ L (total $80$ L).\n• Transfer 2 ($32$ L $= \\frac{2}{5}$ of A to B): Spirit $= 10.5$ L, Water $= 21.5$ L.\n• Total in B: Spirit $= 19.25$ L, Water $= 32.75$ L $\\Rightarrow$ Water : Spirit $= 32.75 : 19.25 = 131 : 77$.\n**Correct Answer:** Option C ($131 : 77$)."
+  },
+  {
+    "n": 27,
+    "sec": "Maths",
+    "q": "Three cards are drawn one after another with replacement from a pack of cards. What is the probability of getting first card a Jack, second card a black card, and third card an even numbered card?",
+    "opts": [
+      "$\\frac{25}{26}$",
+      "$\\frac{5}{338}$",
+      "$\\frac{5}{169}$",
+      "$\\frac{20}{338}$"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** Independent draws with replacement from $52$ cards:\n• $P(\\text{Jack}) = \\frac{4}{52} = \\frac{1}{13}$, $P(\\text{Black}) = \\frac{26}{52} = \\frac{1}{2}$, $P(\\text{Even: } 2,4,6,8,10) = \\frac{20}{52} = \\frac{5}{13}$.\n• Combined probability $= \\frac{1}{13} \\times \\frac{1}{2} \\times \\frac{5}{13} = \\frac{5}{338}$.\n**Correct Answer:** Option B."
+  },
+  {
+    "n": 28,
+    "sec": "Maths",
+    "q": "The simple interest earned on ₹2,800 at a rate of 10% per annum for 3 years is ₹x and ₹1,736 is the simple interest earned on ₹6,200 at a rate of 14% for y years, then the value of x/y is:",
+    "opts": [
+      "380",
+      "550",
+      "140",
+      "420"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:**\n• $x = \\frac{2800 \\times 10 \\times 3}{100} = 840$\n• $1736 = \\frac{6200 \\times 14 \\times y}{100} = 868y \\Rightarrow y = 2$\n• $\\frac{x}{y} = \\frac{840}{2} = 420$.\n**Correct Answer:** Option D (420)."
+  },
+  {
+    "n": 29,
+    "sec": "Maths",
+    "q": "A set of data presented in the form of a frequency distribution table with class intervals and their respective frequencies had a mode of 48.5. The lower boundary of the modal class was 46.5; the frequency of the modal class was 34; the frequency of the class interval just preceding the modal class was 32 and the frequency of the class interval just succeeding the modal class was 25. What was the width of the modal class?",
+    "opts": [
+      "10",
+      "11",
+      "10.5",
+      "12"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** Using grouped mode formula $\\text{Mode} = l + \\left(\\frac{f_1 - f_0}{2f_1 - f_0 - f_2}\\right) h$:\n• $48.5 = 46.5 + \\left(\\frac{34 - 32}{68 - 32 - 25}\\right) h \\Rightarrow 2 = \\frac{2}{11} h \\Rightarrow h = 11$.\n**Correct Answer:** Option B (11)."
+  },
+  {
+    "n": 30,
+    "sec": "Maths",
+    "q": "B purchased 15 kg apples at the rate of ₹180 per kg from a wholesaler who uses a weight of 950 grams for the kg weight. B sold all these apples at ₹180 per kg but used a weight of 750 grams for the kg weight. Find the percentage profit earned by B in the transaction (correct to 2 places of decimal).",
+    "opts": [
+      "22.55%",
+      "33.33%",
+      "26.67%",
+      "25.75%"
+    ],
+    "ans": 2,
+    "exp": "**Step-by-Step:** Rate per kg is the same (₹180), so profit comes purely from weight difference:\n• B actually receives $950$ g for every kg paid, and gives only $750$ g for every kg sold.\n• Profit $\\% = \\frac{950 - 750}{750} \\times 100 = \\frac{200}{750} \\times 100 = 26.67\\%$.\n**Correct Answer:** Option C (26.67%)."
+  },
+  {
+    "n": 31,
+    "sec": "Reasoning",
+    "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word.) Crowd : Dense : : Slope : ?",
+    "opts": [
+      "Plain",
+      "Steep",
+      "Tight",
+      "Fill"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** **Dense** is a characteristic adjective describing a heavy **Crowd**. Similarly, **Steep** is a characteristic adjective describing a sharp **Slope**.\n**Correct Answer:** Option B (Steep)."
+  },
+  {
+    "n": 32,
+    "sec": "Reasoning",
+    "q": "Read the given statements and conclusions carefully. You have to take the given statements to be true even if they seem to be at variance from commonly known facts. You have to decide which conclusions logically follow(s) from the given statements. Statements: Some pens are books. All book are cars. Some cars are spoons. Conclusions: (I) : Some spoons are pens. (II) : Some books are pens.",
+    "opts": [
+      "Neither conclusion (I) nor (II) follows",
+      "Both conclusions (I) and (II) follow",
+      "Only conclusion (I) follows",
+      "Only conclusion (II) follows"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** From *Some pens are books* and *All books are cars*:\n• Conclusion (I): *Some spoons are pens* — No direct link between spoons and pens (False).\n• Conclusion (II): *Some books are pens* — Direct converse of *Some pens are books* (True).\n**Correct Answer:** Option D (Only conclusion II follows)."
+  },
+  {
+    "n": 33,
+    "sec": "Reasoning",
+    "q": "A statement is followed by four conclusions. Which of the conclusions is/are true based on the given statement? Statement: I < M < F $\\le$ D $\\le$ S = J Conclusions: I) S < M II) F = S III) I > J IV) M < D",
+    "opts": [
+      "Only conclusion II is true.",
+      "Conclusions IV and II are true.",
+      "Conclusions I and III are true.",
+      "Only conclusion IV is true."
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** Given $I < M < F \\le D \\le S = J$:\n• (I) $S < M$: False (actually $M < S$).\n• (II) $F = S$: Not definite ($F \\le S$).\n• (III) $I > J$: False (actually $I < J$).\n• (IV) $M < D$: True since $M < F \\le D$.\n**Correct Answer:** Option D (Only conclusion IV is true)."
+  },
+  {
+    "n": 34,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘BUTTER’ is coded as ‘CWWSCO’ and ‘THEORY’ is coded as ‘UJHNPV’. How will ‘LATENT’ be coded in that language?",
+    "opts": [
+      "MEVCKR",
+      "MCWDMP",
+      "MDXCLQ",
+      "MCWDLQ"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** Pattern across the 6 letters is $+1, +2, +3, -1, -2, -3$:\n• Check `BUTTER` $\\to$ `CWWSCO` ($B+1=C, U+2=W, T+3=W, T-1=S, E-2=C, R-3=O$).\n• Apply to `LATENT`: $L+1=M, A+2=C, T+3=W, E-1=D, N-2=L, T-3=Q \\to$ **MCWDLQ**.\n**Correct Answer:** Option D (MCWDLQ)."
+  },
+  {
+    "n": 35,
+    "sec": "Reasoning",
+    "q": "Given below is a statement followed by two possible reasons numbered I and II. Read the statement carefully and decide which of the two explain(s) the event/observation/information given in the statement. statement: In India, large cities have attracted migrant population from across rural parts of the country. According to 2011 census, in India’s six largest metros (Delhi, Mumbai, Chennai, Bengaluru, Kolkata and Hyderabad), approximately 48% of the residents were migrants. reasons: I) Migration happens due to availability of better career and economic prospects in cities. II) Migration happens because people like travelling and exploring new cities.",
+    "opts": [
+      "Neither I nor II is a possible reason.",
+      "Only II is a possible reason.",
+      "Both I and II are possible reasons.",
+      "Only I is a possible reason."
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** Rural-to-urban migration in India is primarily driven by better employment and economic opportunities (Reason I), not casual tourism/exploring (Reason II).\n**Correct Answer:** Option D (Only I is a possible reason)."
+  },
+  {
+    "n": 36,
+    "sec": "Reasoning",
+    "q": "Each of the digits in the number 7148356 is arranged in ascending order from left to right. The position of how many digits will remain unchanged as compared to that in the original number?",
+    "opts": [
+      "Three",
+      "None",
+      "One",
+      "Two"
+    ],
+    "ans": 2,
+    "exp": "**Step-by-Step:** Compare original vs. ascending order:\n• Original: `7 1 4 8 3 5 6`\n• Ascending: `1 3 4 5 6 7 8`\n• Only **4** (3rd position) remains unchanged $\\to$ **One** digit.\n**Correct Answer:** Option C (One)."
+  },
+  {
+    "n": 37,
+    "sec": "Reasoning",
+    "q": "Seven people, A, B, C, D, E, F and G are sitting in a straight line, facing north. Only three people sit to the left of D. Only two people sit between D and A. B sits fifth to the right of C. G sits to the immediate right of E but somewhere to the left of A. Who sits to the extreme right?",
+    "opts": [
+      "A",
+      "E",
+      "G",
+      "B"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** 7 positions (1 to 7, left to right):\n• 3 people left of D $\\Rightarrow D = 4$.\n• 2 between D and A $\\Rightarrow A = 1$ or $7$. Since G sits to the left of A, $A = 7$.\n• B is 5th right of C $\\Rightarrow C = 1, B = 6$.\n• G is immediate right of E $\\Rightarrow E = 2, G = 3$, and $F = 5$. Order: `C E G D F B A`.\n• Extreme right = **A**.\n**Correct Answer:** Option A (A)."
+  },
+  {
+    "n": 38,
+    "sec": "Reasoning",
+    "q": "Identify the figure given in the options which when put in place of (?) will logically complete the series.\n[[IMG:data/figs/fig_9789357273e6.webp]]\n[[IMG:data/figs/fig_ac450db53620.webp]]\n[[IMG:data/figs/fig_02a5b52f6dde.webp]]\n[[IMG:data/figs/fig_591e5f1ee6db.webp]]\n[[IMG:data/figs/fig_e035a80e00a5.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_591e5f1ee6db.webp]]",
+      "[[IMG:data/figs/fig_ac450db53620.webp]]",
+      "[[IMG:data/figs/fig_e035a80e00a5.webp]]",
+      "[[IMG:data/figs/fig_02a5b52f6dde.webp]]"
+    ],
+    "ans": 2,
+    "exp": "Observing the figure series step by step, each internal element shifts and rotates consistently from frame to frame; continuing the same positional and rotational sequence yields the figure in Option C."
+  },
+  {
+    "n": 39,
+    "sec": "Reasoning",
+    "q": "Three of the following word pairs are alike in some manner and hence form a group. Which word pair does not belong to that group? (The words must be considered as meaningful English words and must not be grouped based on the number of letters/number of consonants/vowels in the word.)",
+    "opts": [
+      "Look : See",
+      "Travel : Tour",
+      "Carry : Lift",
+      "Close : Distant"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** `Look : See`, `Travel : Tour`, and `Carry : Lift` are **synonym pairs**, whereas **Close : Distant** is an **antonym pair**.\n**Correct Answer:** Option D (Close : Distant)."
+  },
+  {
+    "n": 40,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_6df2a59a08a3.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_944c86d60499.webp]]",
+      "[[IMG:data/figs/fig_a41948e46241.webp]]",
+      "[[IMG:data/figs/fig_e5ac50d538d3.webp]]",
+      "[[IMG:data/figs/fig_0d575437a985.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Tracing the given figure carefully (without rotation) inside each option shows that the exact shape is embedded in Option A."
+  },
+  {
+    "n": 41,
+    "sec": "Reasoning",
+    "q": "What will come in the place of the question mark (?) in the following equation if ‘+’ and ‘–’ are interchanged and ‘×’and ‘÷’ are interchanged? 113 ÷ 4 – 217 × 7 + 4 = ?",
+    "opts": [
+      "479",
+      "467",
+      "477",
+      "459"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** Interchange $+ \\leftrightarrow -$ and $\\times \\leftrightarrow \\div$:\n• $113 \\times 4 + 217 \\div 7 - 4 = 452 + 31 - 4 = 479$.\n**Correct Answer:** Option A (479)."
+  },
+  {
+    "n": 42,
+    "sec": "Reasoning",
+    "q": "What approximate value will come in place of the question mark (?) in the following equation? 49.85 – 5.31 + 9.97 = ?",
+    "opts": [
+      "55",
+      "6",
+      "19",
+      "37"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** Round to nearest integers: $50 - 5 + 10 = 55$ (exact: $54.51 \\approx 55$).\n**Correct Answer:** Option A (55)."
+  },
+  {
+    "n": 43,
+    "sec": "Reasoning",
+    "q": "One statement is given, and it is followed by two inferences numbered I and II. Read the statement and decide which of the inferences is/are true for the given statement. Statements: Fuel prices in India are inflating day by day, and there is no upper limit in its price increase. Inferences: I. Central and State governments have not cut down their respective taxes on fuel. II. Inflation in the international market is influencing the rising fuel prices.",
+    "opts": [
+      "Neither inference I nor II is true.",
+      "Only inference II is true.",
+      "Only inference I is true.",
+      "Both inferences I and II are true."
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** The statement only notes that fuel prices are rising continuously with no upper cap; it gives **no mention** of government taxes (I) or international market inflation (II). Neither inference is directly supported.\n**Correct Answer:** Option A (Neither inference I nor II is true)."
+  },
+  {
+    "n": 44,
+    "sec": "Reasoning",
+    "q": "What will come in the place of the question mark (?) in the following equation if ‘+’ and ‘–’ are interchanged and ‘×’and ‘÷’ are interchanged? 163 ÷ 3 + 147 × 7 – 1 = ?",
+    "opts": [
+      "469",
+      "489",
+      "459",
+      "479"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** Interchange $+ \\leftrightarrow -$ and $\\times \\leftrightarrow \\div$:\n• $163 \\times 3 - 147 \\div 7 + 1 = 489 - 21 + 1 = 469$.\n**Correct Answer:** Option A (469)."
+  },
+  {
+    "n": 45,
+    "sec": "Reasoning",
+    "q": "Select the combination of letters that when sequentially placed in the blanks of the given series will make it logically complete. P R _ Y _ _ R A _ Z P _ A _ Z",
+    "opts": [
+      "APYZZY",
+      "APYZRY",
+      "AZYZRY",
+      "AZPYRY"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** The 15-letter series repeats the 5-letter block **`P R A Y Z`** three times:\n• `P R [A] Y [Z] | [P] R A [Y] Z | P [R] A [Y] Z` $\\to$ blanks = **AZPYRY**.\n**Correct Answer:** Option D (AZPYRY)."
+  },
+  {
+    "n": 46,
+    "sec": "Reasoning",
+    "q": "A certain number of people are sitting in a row, facing north. N is sitting third to the left of P. M is sitting third to the left of N. O is sitting third to the left of M. M is sitting between O and N. N is sitting between M and P. If no other person is sitting in the row, what is the total number of persons seated?",
+    "opts": [
+      "11",
+      "9",
+      "8",
+      "10"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** Place them from left to right (every gap has 2 people between):\n• `O _ _ M _ _ N _ _ P` $\\Rightarrow$ positions $1, 4, 7, 10$.\n• Total persons in the row $= 10$.\n**Correct Answer:** Option D (10)."
+  },
+  {
+    "n": 47,
+    "sec": "Reasoning",
+    "q": "What should come in place of the question mark (?) in the given series? 18, 74, 298, 1194, 4778, ?",
+    "opts": [
+      "19110",
+      "19112",
+      "19116",
+      "19114"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** Each term follows $\\times 4 + 2$:\n• $18 \\times 4 + 2 = 74$, $74 \\times 4 + 2 = 298$, $298 \\times 4 + 2 = 1194$, $1194 \\times 4 + 2 = 4778$\n• Next term $= 4778 \\times 4 + 2 = 19114$.\n**Correct Answer:** Option D (19114)."
+  },
+  {
+    "n": 48,
+    "sec": "Reasoning",
+    "q": "Q is the mother of R. P is the husband of Q. S is the brother of R. How is P related to S?",
+    "opts": [
+      "Son",
+      "Father",
+      "Brother",
+      "Wife’s brother"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** Q is the mother of R and S (siblings), and P is Q's husband $\\Rightarrow$ P is the **Father** of S.\n**Correct Answer:** Option B (Father)."
+  },
+  {
+    "n": 49,
+    "sec": "Reasoning",
+    "q": "Select the correct option that indicates the arrangement of the given words in a logical and meaningful order. 1. Shirt piece 2.Thread 3. Fabric 4. Shirt 5. Cotton",
+    "opts": [
+      "5, 2, 3, 1, 4",
+      "5, 3, 1, 2, 4",
+      "3, 5, 1, 2, 4",
+      "3, 1, 2, 4, 5"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** Manufacturing sequence: **Cotton (5)** $\\to$ **Thread (2)** $\\to$ **Fabric (3)** $\\to$ **Shirt piece (1)** $\\to$ **Shirt (4)**.\n**Correct Answer:** Option A (5, 2, 3, 1, 4)."
+  },
+  {
+    "n": 50,
+    "sec": "Reasoning",
+    "q": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g., 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.) (5, 5, 25) (2, 5, 10)",
+    "opts": [
+      "(3, 3, 9)",
+      "(9, 3, 26)",
+      "(4, 4, 20)",
+      "(7, 3, 14)"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** Pattern: $\\text{1st} \\times \\text{2nd} = \\text{3rd}$ ($5\\times 5=25$, $2\\times 5=10$).\n• Only **(3, 3, 9)** satisfies $3 \\times 3 = 9$.\n**Correct Answer:** Option A ((3, 3, 9))."
+  },
+  {
+    "n": 51,
+    "sec": "Reasoning",
+    "q": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series. A_DF GI_L MOP_ _UVX YA_D",
+    "opts": [
+      "CJQRB",
+      "BJRSB",
+      "BJQRB",
+      "CJRSB"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** Each 4-letter group advances by $+6$ in the alphabet (`ACDF`, `GIJL`, `MOPR`, `SUVX`, `YABD`; internal gaps $+2, +1, +2$):\n• Missing letters: `C, J, R, S, B` $\\to$ **CJRSB**.\n**Correct Answer:** Option D (CJRSB)."
+  },
+  {
+    "n": 52,
+    "sec": "Reasoning",
+    "q": "A question is given, followed by two statements labelled I and II. Identify which of the statements is/are sufficient to answer the question. Question: A, B, C, D, E and F are sitting around a circular table. Each of them faces either the centre of the table or outside (i.e., opposite to the centre). In which direction is D facing? Statements: (I) B sits second to the right of F and both are facing the centre. Only two people are sitting between A and E from the either sides. Both A and E are facing the same direction. A is not an immediate neighbor of B. (II) C is facing the opposite direction of B. D is sitting to the second left of C.",
+    "opts": [
+      "Statements I and II together are not sufficient to answer the question.",
+      "Statements I and II together are sufficient to answer the question.",
+      "Statement II alone is sufficient to answer the question while statement I is not.",
+      "Statement I alone is sufficient to answer the question while statement II is not."
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** Statement I fixes B and F facing centre and A opposite E (same direction), while Statement II gives C opposite to B (outside) and D 2nd left of C — **neither statement specifies which direction D itself is facing**.\n**Correct Answer:** Option A (Statements I and II together are not sufficient)."
+  },
+  {
+    "n": 53,
+    "sec": "Reasoning",
+    "q": "How many meaningful English words can be formed with the second, fourth, fifth, and sixth letters of the word HOCKEY (when counted from left to right) using each letter only once in each word?",
+    "opts": [
+      "Zero",
+      "Two",
+      "One",
+      "Three"
+    ],
+    "ans": 2,
+    "exp": "**Step-by-Step:** The 2nd, 4th, 5th, and 6th letters of `HOCKEY` are **O, K, E, Y**.\n• Only **One** meaningful English word can be formed: **YOKE**.\n**Correct Answer:** Option C (One)."
+  },
+  {
+    "n": 54,
+    "sec": "Reasoning",
+    "q": "In a certain code language, ‘CARD’ is coded as ‘7359’, ‘SERV’ is coded as ‘1256’and ‘PACK’ is coded as ‘8497’. What is the code for ‘D’ in the given code language?",
+    "opts": [
+      "9",
+      "5",
+      "7",
+      "3"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** Compare common letters and digits:\n• `CARD` (7359) & `PACK` (8497) share `C, A` $\\to$ `{7, 9}`.\n• `CARD` (7359) & `SERV` (1256) share `R` $\\to$ `5`.\n• Remaining letter in `CARD` is **D** $\\to$ **3**.\n**Correct Answer:** Option D (3)."
+  },
+  {
+    "n": 55,
+    "sec": "Reasoning",
+    "q": "In this question, a question is followed by two statements numbered (I) and (II). You have to decide whether the data provided in the statements are sufficient to answer the question. Read both the statements and decide the appropriate answer. Question: How is Kishore related to Sujata? (I) Navya is the daughter of Kishore. Vinita is the wife of Kishore. (II) Aman is the brother of Navya. Sujata is the only daughter of Aman.",
+    "opts": [
+      "Either (I) alone or (II) alone is sufficient.",
+      "(II) alone is sufficient while (I) alone is not sufficient.",
+      "(I) alone is sufficient while (II) alone is not sufficient.",
+      "Both (I) and (II) together are needed."
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:**\n• From (I): Kishore is the father of Navya (since Vinita is his wife).\n• From (II): Aman is Navya's brother and Sujata's father.\n• Combining both: Kishore is Sujata's paternal grandfather. Both statements together are needed.\n**Correct Answer:** Option D (Both I and II together are needed)."
+  },
+  {
+    "n": 56,
+    "sec": "Reasoning",
+    "q": "Three of the following four number-pairs are alike in a certain way and thus form a group. Which is the pair that does not belong to that group? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1and 3 is not allowed.)",
+    "opts": [
+      "13-117",
+      "15-135",
+      "18-162",
+      "11-89"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** Check the multiplier $\\times 9$:\n• $13\\times 9 = 117$, $15\\times 9 = 135$, $18\\times 9 = 162$, but $11\\times 9 = 99 \\ne 89$.\n**Correct Answer:** Option D (11-89)."
+  },
+  {
+    "n": 57,
+    "sec": "Reasoning",
+    "q": "[[IMG:data/figs/fig_da90b84b0692.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_0ac776b50472.webp]]",
+      "[[IMG:data/figs/fig_ee928b25b093.webp]]",
+      "[[IMG:data/figs/fig_035b3b02b8af.webp]]",
+      "[[IMG:data/figs/fig_8d7338dedacf.webp]]"
+    ],
+    "ans": 0,
+    "exp": "Comparing the given reference figure with the four options, the pattern/transformation rule (reflection and element alignment) is satisfied uniquely by Option A."
+  },
+  {
+    "n": 58,
+    "sec": "Reasoning",
+    "q": "What will come in the place of the question mark (?) in the following equation if ‘+’ and ‘–’ are interchanged and ‘×’and ‘÷’ are interchanged? 161 ÷ 4 + 75 × 5 – 4 = ?",
+    "opts": [
+      "643",
+      "533",
+      "543",
+      "633"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** Interchange $+ \\leftrightarrow -$ and $\\times \\leftrightarrow \\div$:\n• $161 \\times 4 - 75 \\div 5 + 4 = 644 - 15 + 4 = 633$.\n**Correct Answer:** Option D (633)."
+  },
+  {
+    "n": 59,
+    "sec": "Reasoning",
+    "q": "Select the option figure that will replace the question mark (?) in the figure given below to complete the pattern.\n[[IMG:data/figs/fig_df693a49292b.webp]]",
+    "opts": [
+      "[[IMG:data/figs/fig_44489f182382.webp]]",
+      "[[IMG:data/figs/fig_de775116c359.webp]]",
+      "[[IMG:data/figs/fig_8bbea08b6fbe.webp]]",
+      "[[IMG:data/figs/fig_7cb041b643ba.webp]]"
+    ],
+    "ans": 1,
+    "exp": "Completing the symmetry of the missing quadrant—matching the corner arcs, diagonal lines, and inner segments of the other three quadrants—gives the pattern in Option B."
+  },
+  {
+    "n": 60,
+    "sec": "Reasoning",
+    "q": "Four of the following five figures are alike in a certain way and thus form a group. Which is the one that does NOT belong to that group?",
+    "opts": [
+      "D",
+      "B",
+      "C",
+      "A"
+    ],
+    "ans": 1,
+    "exp": "In four of the five figures (A, C, D, and E), the internal elements follow the same orientation/symmetry rule, whereas figure B breaks this pattern and is the odd one out."
+  },
+  {
+    "n": 61,
+    "sec": "Reasoning",
+    "q": "The given sentence has an error. Choose the option that corrects the error Throw a rounder stone to create ripples in the water.",
+    "opts": [
+      "Throw a more round stone to create ripples in the water.",
+      "Throw a more rounder stone to create ripples in the water.",
+      "Throw a round stone to create ripples in the water.",
+      "Throw the roundest stone to create ripples in the water."
+    ],
+    "ans": 2,
+    "exp": "**Step-by-Step:** **Round** is an absolute adjective (like *unique, perfect*) that does not take comparative/superlative forms (*rounder / more round*).\n• Correct sentence: *Throw a **round** stone to create ripples in the water.*\n**Correct Answer:** Option C."
+  },
+  {
+    "n": 62,
+    "sec": "Reasoning",
+    "q": "Select the option that expresses the given sentence in passive voice. Access denied.",
+    "opts": [
+      "Let the access be denied.",
+      "Let it be known that access will be denied.",
+      "Access is being denied.",
+      "Access has been denied."
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** Short imperative/command expressions follow the passive template `Let + object + be + V3` $\\to$ *Let the access be denied.*\n**Correct Answer:** Option A."
+  },
+  {
+    "n": 63,
+    "sec": "Reasoning",
+    "q": "Select the most appropriate phrasal verb to fill in the blank. . _________ that thought. It will be a great idea someday.",
+    "opts": [
+      "Hold on",
+      "Hold to",
+      "Hold against",
+      "Hold onto"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** **Hold onto** means *to keep or retain an idea/possession*. (*Hold on* = wait; *hold against* = resent).\n**Correct Answer:** Option D (Hold onto)."
+  },
+  {
+    "n": 64,
+    "sec": "Reasoning",
+    "q": "Select the option that will improve the underlined part of the following sentence. He is taller and most handsome than his friend.",
+    "opts": [
+      "very more",
+      "the more",
+      "more",
+      "the most"
+    ],
+    "ans": 2,
+    "exp": "**Step-by-Step:** Parallel comparison with *than* requires both adjectives in the **comparative degree**: *taller and **more** handsome than*.\n**Correct Answer:** Option C (more)."
+  },
+  {
+    "n": 65,
+    "sec": "Reasoning",
+    "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. We / has seen / that movie / before.",
+    "opts": [
+      "has seen",
+      "We",
+      "that movie",
+      "before"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** Plural subject **We** takes the plural auxiliary **have**, not *has* (*We **have seen** that movie before*).\n**Correct Answer:** Option A (has seen)."
+  },
+  {
+    "n": 66,
+    "sec": "Reasoning",
+    "q": "Select the most appropriate idiom to fill in the blank. Despite their differences, the two politicians decided to ________ and work together for the greater good.",
+    "opts": [
+      "bury the hatchet",
+      "bark up the wrong tree",
+      "burn the midnight oil",
+      "blow off steam"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** **Bury the hatchet** means *to end a quarrel and make peace*—fitting two politicians setting aside differences to work together.\n**Correct Answer:** Option A (bury the hatchet)."
+  },
+  {
+    "n": 67,
+    "sec": "Reasoning",
+    "q": "Select the most appropriate option to fill in the blank. By this time tomorrow, I _______ the work assigned to me.",
+    "opts": [
+      "will have done",
+      "will be done",
+      "will have did",
+      "will do"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** **By this time tomorrow** signals completion before a future deadline, requiring **Future Perfect** (`will have + V3` $\\to$ **will have done**).\n**Correct Answer:** Option A (will have done)."
+  },
+  {
+    "n": 68,
+    "sec": "Reasoning",
+    "q": "The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. They want to live in first floor of this building.",
+    "opts": [
+      "No error",
+      "live in first floor",
+      "of this building",
+      "They want to"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** We use the preposition **on** with floors and the definite article **the** before ordinals: *live **on the** first floor*.\n**Correct Answer:** Option B (live in first floor)."
+  },
+  {
+    "n": 69,
+    "sec": "Reasoning",
+    "q": "Select the option that arranges the given words to form a grammatically correct and meaningful sentence. The students eagerly their awaited results.",
+    "opts": [
+      "Eagerly awaited the students their results.",
+      "The students eagerly awaited their results.",
+      "The awaited eagerly results their students.",
+      "The students their eagerly awaited results."
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** Standard English word order is `Subject + Adverb + Verb + Object`: *The students eagerly awaited their results.*\n**Correct Answer:** Option B."
+  },
+  {
+    "n": 70,
+    "sec": "Reasoning",
+    "q": "Select the most appropriate option in direct speech.",
+    "opts": [
+      "The principal said me, You are in-charge of the admission cell.",
+      "The principal said to me, “You are in-charge of the admission cell.”",
+      "The principal say me, “You are in-charge of the admission cell.”",
+      "The principal said to I, “You are in-charge of the admission cell.”"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** Direct speech requires `said to + object pronoun (me)` followed by a comma and quotation marks: *The principal said to me, “You are in-charge of the admission cell.”*\n**Correct Answer:** Option B."
+  },
+  {
+    "n": 71,
+    "sec": "Reasoning",
+    "q": "Read the given sentence carefully and fill in the blank by selecting the correct synonym of the word given in the brackets. The authority refused to pay any heed to the _________ demands made by the workers. (Trivial)",
+    "opts": [
+      "majestic",
+      "conceited",
+      "insignificant",
+      "idiotic"
+    ],
+    "ans": 2,
+    "exp": "**Step-by-Step:** **Trivial** means *of little value or importance* $\\to$ exact synonym is **insignificant**.\n**Correct Answer:** Option C (insignificant)."
+  },
+  {
+    "n": 72,
+    "sec": "Reasoning",
+    "q": "Parts of the following sentence have been given as options. Select the option that contains an error. Everyone should respect those parents, teachers, and elders.",
+    "opts": [
+      "and elders.",
+      "parents, teachers,",
+      "Everyone should",
+      "respect those"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** With indefinite pronoun **Everyone**, the matching possessive is **their / one's / his**, not demonstrative *those* (*respect **their** parents...*).\n**Correct Answer:** Option D (respect those)."
+  },
+  {
+    "n": 73,
+    "sec": "Reasoning",
+    "q": "Select the most appropriate option to fill in the blank. Robin watched as the smoke _________ steadily from the chimney.",
+    "opts": [
+      "went",
+      "left",
+      "hung",
+      "rose"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** Smoke naturally moves upward, so the exact past-tense verb is **rose** (past of *rise*).\n**Correct Answer:** Option D (rose)."
+  },
+  {
+    "n": 74,
+    "sec": "Reasoning",
+    "q": "Select the most appropriate option to fill in the blank. You use an ________ to steer a boat.",
+    "opts": [
+      "or",
+      "are",
+      "ore",
+      "oar"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** Homophones: **oar** = paddle used to row/steer a boat (*ore* = metal-bearing rock; *or* = conjunction).\n**Correct Answer:** Option D (oar)."
+  },
+  {
+    "n": 75,
+    "sec": "Reasoning",
+    "q": "Parts of the following sentence have been given as options. Select the option that contains an error. This is the book whom I wanted to buy.",
+    "opts": [
+      "whom I",
+      "This is",
+      "the book",
+      "wanted to buy."
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** **Whom** is used only for people. For a non-living thing (*the book*), use **which** or **that** (*the book **which/that** I wanted to buy*).\n**Correct Answer:** Option A (whom I)."
+  },
+  {
+    "n": 76,
+    "sec": "Reasoning",
+    "q": "Select the option that can be used as a one-word substitute for the underlined phrase in the following sentence. She was known for her ability to communicate effectively and express herself clearly in writing and speaking.",
+    "opts": [
+      "mumbling",
+      "incoherence",
+      "rambling",
+      "articulation"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** **Articulation** means *the ability to express thoughts clearly and effectively in speech or writing*.\n**Correct Answer:** Option D (articulation)."
+  },
+  {
+    "n": 77,
+    "sec": "Reasoning",
+    "q": "Select the option that expresses the following sentence in active voice. By whom were you taught English grammar and composition?",
+    "opts": [
+      "Who had taught you English grammar and composition?",
+      "Who taught you English grammar and composition?",
+      "Whom taught you English grammar and composition?",
+      "Who has taught you English grammar and composition?"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** Passive `By whom + were + subject + V3` converts to Simple Past Active `Who + V2 + object`: *Who taught you English grammar and composition?*\n**Correct Answer:** Option B."
+  },
+  {
+    "n": 78,
+    "sec": "Reasoning",
+    "q": "Select the option that rectifies the underlined part of the given sentence. In case no correction is needed, select ‘No correction required’. Ashoka was not only a great warrior but also a very wiser ruler.",
+    "opts": [
+      "wisest",
+      "wise",
+      "No correction required",
+      "more wise"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** The adverb **very** is followed by the **positive degree** of an adjective, not comparative (*a very **wise** ruler*).\n**Correct Answer:** Option B (wise)."
+  },
+  {
+    "n": 79,
+    "sec": "Reasoning",
+    "q": "Select the option that expresses the given sentence in active voice. The award was presented to her by the director.",
+    "opts": [
+      "She was presenting the award to the director.",
+      "The director presented the award to her.",
+      "The award presented to her by the director.",
+      "She presented the award to the director."
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** Passive Simple Past (`was presented ... by the director`) $\\to$ Active Simple Past (`Subject + V2 + Object`): *The director presented the award to her.*\n**Correct Answer:** Option B."
+  },
+  {
+    "n": 80,
+    "sec": "Reasoning",
+    "q": "Select the option that expresses the given sentence in indirect speech. He said, “I bought this book for my brother.”",
+    "opts": [
+      "He said that he buy this book for his brother.",
+      "He said that he had bought that book for his brother.",
+      "He said that he bought this book for his brother.",
+      "He said that he has bought this book for his brother."
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** Reporting verb in past (*said*): Simple Past (`bought`) backshifts to Past Perfect (`had bought`), and `this` changes to `that` $\\to$ *He said that he had bought that book for his brother.*\n**Correct Answer:** Option B."
+  },
+  {
+    "n": 81,
+    "sec": "Reasoning",
+    "q": "Select the option that rectifies the underlined part of the given sentence. In case no correction is needed, select ‘No correction required’. Cinema provides the most universal entertainment.",
+    "opts": [
+      "a universal",
+      "more universal",
+      "No correction required",
+      "an universal"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** **Universal** is an absolute adjective (no *more/most*), and starts with a consonant `/j/` sound (*yoo-niversal*), so it takes **a**, not *an* $\\to$ **a universal**.\n**Correct Answer:** Option A (a universal)."
+  },
+  {
+    "n": 82,
+    "sec": "Reasoning",
+    "q": "Select the option that expresses the given sentence in indirect speech. He said, “Two and two make four.”",
+    "opts": [
+      "He says that two and two made four.",
+      "He said that two and two make four.",
+      "He said that two and two made four.",
+      "He says that two and two make four."
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** Mathematical/universal truths (`Two and two make four`) **do not change tense** in indirect speech even when the reporting verb is in past (*said*).\n**Correct Answer:** Option B."
+  },
+  {
+    "n": 83,
+    "sec": "Reasoning",
+    "q": "Select the most appropriate option in the superlative degree that can substitute the underlined segment in the given sentence. This is the challenge task I have ever encountered.",
+    "opts": [
+      "much challenging",
+      "more challenging",
+      "most challenging",
+      "challenging"
+    ],
+    "ans": 2,
+    "exp": "**Step-by-Step:** Superlative degree with `the ... I have ever encountered` requires **most challenging**.\n**Correct Answer:** Option C (most challenging)."
+  },
+  {
+    "n": 84,
+    "sec": "Reasoning",
+    "q": "The given sentence has an error which has been underlined. The underlined word is given as options with some changes. Select the option that rectifies the error. She vaccillates a lot while making any decision.",
+    "opts": [
+      "vacillates",
+      "vasillates",
+      "vacillattes",
+      "vacilates"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** Correct spelling is **vacillates** (single `c`, double `l`, single `t`) — meaning *to waver between options*.\n**Correct Answer:** Option A (vacillates)."
+  },
+  {
+    "n": 85,
+    "sec": "Reasoning",
+    "q": "Select the sentence which gives the most appropriate meaning of the given idiom. Bite the bullet",
+    "opts": [
+      "The children played in the park on a sunny day.",
+      "Despite the pain, Sarah decided to go ahead with the surgery.",
+      "Jack and Jill went up the hill to fetch a pail of water.",
+      "The chef prepared a delicious meal for the guests."
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** **Bite the bullet** means *to bravely endure a painful or difficult situation* — matching Sarah going ahead with surgery despite the pain.\n**Correct Answer:** Option B."
+  },
+  {
+    "n": 86,
+    "sec": "Reasoning",
+    "q": "Select the most appropriate option to fill in the blank. The girl was ________ as she was drenched in the rain.",
+    "opts": [
+      "tight",
+      "bolt",
+      "cold",
+      "gold"
+    ],
+    "ans": 2,
+    "exp": "**Step-by-Step:** Being drenched in the rain makes a person feel **cold**.\n**Correct Answer:** Option C (cold)."
+  },
+  {
+    "n": 87,
+    "sec": "Reasoning",
+    "q": "Parts of the following sentence have been given as options. Select the option that contains an error. The speaker’s emphasiss is on the present-day problems that are being faced by ordinary men of India.",
+    "opts": [
+      "that are being faced",
+      "on the present-day problems",
+      "by ordinary men of India",
+      "The speaker’s emphasiss is"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** Spelling error: **emphasiss** has an extra `s` — the correct spelling is **emphasis**.\n**Correct Answer:** Option D (The speaker’s emphasiss is)."
+  },
+  {
+    "n": 88,
+    "sec": "Reasoning",
+    "q": "Select the option that can be used as a one-word substitute for the underlined part of the given sentence. There is a place for grains in the backyard of this house.",
+    "opts": [
+      "apiary",
+      "archive",
+      "granary",
+      "dormitory"
+    ],
+    "ans": 2,
+    "exp": "**Step-by-Step:** **Granary** = a storehouse for threshed grain (*apiary* = bees; *archive* = historical records; *dormitory* = sleeping quarters).\n**Correct Answer:** Option C (granary)."
+  },
+  {
+    "n": 89,
+    "sec": "Reasoning",
+    "q": "The following sentence has been divided into four parts. One of them contains an error. Select the part that contains the error from the given options. . They were / married happily / before she / quit her job. A B C D",
+    "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** Adverb of manner **happily** modifies the past participle adjective *married* and should precede it: *They were **happily married** before she quit her job.*\n**Correct Answer:** Option B (B)."
+  },
+  {
+    "n": 90,
+    "sec": "Reasoning",
+    "q": "Select the most appropriate option to fill in blank no. 1.",
+    "opts": [
+      "drift",
+      "focus",
+      "dispersion",
+      "divergence"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** In the Cloze passage context, **focus** fits the meaning of concentrating attention on a central point (unlike *drift*, *dispersion*, or *divergence*).\n**Correct Answer:** Option B (focus)."
+  },
+  {
+    "n": 91,
+    "sec": "Reasoning",
+    "q": "Select the most appropriate option to fill in blank no. 2.",
+    "opts": [
+      "gained",
+      "provided",
+      "invoked",
+      "scattered"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** **Gained** collocates naturally with acquiring momentum/recognition/traction in the passage context.\n**Correct Answer:** Option A (gained)."
+  },
+  {
+    "n": 92,
+    "sec": "Reasoning",
+    "q": "Select the most appropriate option to fill in blank no. 3.",
+    "opts": [
+      "refract",
+      "perpetuate",
+      "terminate",
+      "cease"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** **Perpetuate** means *to make a situation or belief continue indefinitely*, fitting the passage flow (unlike *terminate* or *cease*).\n**Correct Answer:** Option B (perpetuate)."
+  },
+  {
+    "n": 93,
+    "sec": "Reasoning",
+    "q": "Select the most appropriate option to fill in blank no. 4.",
+    "opts": [
+      "coincide",
+      "manifest",
+      "evolve",
+      "engage"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** **Engage** fits the context of actively involving or participating in an activity.\n**Correct Answer:** Option D (engage)."
+  },
+  {
+    "n": 94,
+    "sec": "Reasoning",
+    "q": "What does the fermentation process do?",
+    "opts": [
+      "Turns grapes into raisins",
+      "Crushes the grapes",
+      "Turns grapes into wine",
+      "Makes grapes larger"
+    ],
+    "ans": 2,
+    "exp": "**Step-by-Step:** Fermentation converts the natural sugars in crushed grapes into alcohol, turning **grapes into wine** (drying turns them into raisins).\n**Correct Answer:** Option C (Turns grapes into wine)."
+  },
+  {
+    "n": 95,
+    "sec": "Reasoning",
+    "q": "Select the most appropriate title for the passage.",
+    "opts": [
+      "Grapes and world",
+      "Grapes and its uses",
+      "Wine making",
+      "Varieties of grapes"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** The passage covers grapes broadly—from ripening and varieties to eating, raisins, and wine—so **Grapes and its uses** is the most comprehensive title.\n**Correct Answer:** Option B (Grapes and its uses)."
+  },
+  {
+    "n": 96,
+    "sec": "Reasoning",
+    "q": "Based on your reading of the passage, select the most appropriate word which best describes ‘luscious’.",
+    "opts": [
+      "Large",
+      "Juicy",
+      "Smooth",
+      "Soft"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** **Luscious** describes fruit that is richly sweet, fresh, and **juicy**.\n**Correct Answer:** Option B (Juicy)."
+  },
+  {
+    "n": 97,
+    "sec": "Reasoning",
+    "q": "In which region do grapes ripen in August?",
+    "opts": [
+      "Australia",
+      "California",
+      "France",
+      "Chile"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** As directly stated in the passage, grapes ripen in August in **California**.\n**Correct Answer:** Option B (California)."
+  },
+  {
+    "n": 98,
+    "sec": "Reasoning",
+    "q": "Select an appropriate title for the passage from the given options.",
+    "opts": [
+      "Resources of Steel",
+      "Mineral ores",
+      "Steel Industry",
+      "Manufacturing"
+    ],
+    "ans": 2,
+    "exp": "**Step-by-Step:** The passage focuses on steel manufacturing, its role in modern machinery, and industrial importance—best titled **Steel Industry**.\n**Correct Answer:** Option C (Steel Industry)."
+  },
+  {
+    "n": 99,
+    "sec": "Reasoning",
+    "q": "Identify the structure of the passage.",
+    "opts": [
+      "Descriptive",
+      "Classification",
+      "Cause and effect",
+      "Sequential"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** The passage explains the properties, uses, and significance of steel in an explanatory, **Descriptive** structure.\n**Correct Answer:** Option A (Descriptive)."
+  },
+  {
+    "n": 100,
+    "sec": "Reasoning",
+    "q": "What is the tone of the passage?",
+    "opts": [
+      "Critical",
+      "Ironical",
+      "Judgemental",
+      "Informative"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** The author presents objective facts about steel production and usage without bias or irony $\\to$ **Informative** tone.\n**Correct Answer:** Option D (Informative)."
+  },
+  {
+    "n": 101,
+    "sec": "Reasoning",
+    "q": "Why is steel often called the backbone of modern industry?",
+    "opts": [
+      "Steel is tough.",
+      "Steel is used in almost every tool and machinery.",
+      "It is easy to make steel alloys.",
+      "Steel can be added with any material."
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** Steel is called the backbone of modern industry because **it is used in almost every tool and machinery**.\n**Correct Answer:** Option B."
+  },
+  {
+    "n": 102,
+    "sec": "Reasoning",
+    "q": "Select the most appropriate title for the given passage.",
+    "opts": [
+      "The Migratory Journey of the Sapphire-winged Warbler",
+      "The Unique Features of the Sapphire-winged Warbler",
+      "Conservation Efforts in Tropical Rainforests",
+      "The Curious Behaviour of Birds in Remote Islands"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** The passage centers on tracking and understanding **The Migratory Journey of the Sapphire-winged Warbler**.\n**Correct Answer:** Option A."
+  },
+  {
+    "n": 103,
+    "sec": "Reasoning",
+    "q": "Based on the given passage, which of the following inferences can be made?",
+    "opts": [
+      "Conservation efforts are solely focused on protecting the Sapphire-winged Warbler.",
+      "The discovery of the Sapphire-winged Warbler has sparked global interest in birdwatching.",
+      "The Sapphire-winged Warbler is an aggressive and territorial bird species.",
+      "The scientific community has lost interest in studying avian species."
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** From the passage, the rare discovery of the Sapphire-winged Warbler drew worldwide attention from birdwatchers and researchers.\n**Correct Answer:** Option B."
+  },
+  {
+    "n": 104,
+    "sec": "Reasoning",
+    "q": "Which statement best reflects a fact mentioned in the given passage?",
+    "opts": [
+      "The Sapphire-winged Warbler is the largest bird species in the avian kingdom.",
+      "The Sapphire-winged Warbler is the only bird species on the tropical island.",
+      "Schools on the island organise annual bird-watching competitions.",
+      "Researchers are using satellite tracking devices to study the bird's migratory patterns."
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** The passage explicitly states that **researchers are using satellite tracking devices to study the bird's migratory patterns**.\n**Correct Answer:** Option D."
+  },
+  {
+    "n": 105,
+    "sec": "Reasoning",
+    "q": "Identify the most appropriate ANTONYM of the word ‘stare’ from the passage.",
+    "opts": [
+      "Excitement",
+      "Glimpse",
+      "Vibrancy",
+      "Arduousness"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** **Stare** means *to look fixedly for a long time*; its exact antonym is **Glimpse** (*a brief, quick look*).\n**Correct Answer:** Option B (Glimpse)."
+  },
+  {
+    "n": 106,
+    "sec": "General Awareness",
+    "q": "What will be the average kinetic energy per molecule in SI units for an ideal gas at a temperature of $25^\\circ$C?",
+    "opts": [
+      "8.17 × 10−22 J",
+      "6.17 × 10−21 J",
+      "9.17 × 10−22 J",
+      "7.17 × 10−20 J"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** Average translational kinetic energy per molecule $E = \\frac{3}{2} k_B T$.\n• $T = 25 + 273.15 = 298.15\\text{ K}$, $k_B = 1.38 \\times 10^{-23}\\text{ J/K}$\n• $E = 1.5 \\times 1.38 \\times 10^{-23} \\times 298.15 \\approx 6.17 \\times 10^{-21}\\text{ J}$.\n**Correct Answer:** Option B ($6.17 \\times 10^{-21}$ J)."
+  },
+  {
+    "n": 107,
+    "sec": "General Awareness",
+    "q": "According to Census of India 2011, in which of the following states was the gap in the literacy rates of males and females, highest?",
+    "opts": [
+      "Kerala",
+      "Meghalaya",
+      "Mizoram",
+      "Rajasthan"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** As per **Census 2011**, **Rajasthan** recorded the highest male–female literacy gap in India (~$27.1\\%$: Male $79.19\\%$, Female $52.12\\%$). Kerala and Mizoram had the smallest gaps.\n**Correct Answer:** Option D (Rajasthan)."
+  },
+  {
+    "n": 108,
+    "sec": "General Awareness",
+    "q": "Match the following Prime Ministers of India with the Five-Year Plans they initiated.\n\n| List-1 (Prime Ministers) | List-2 (Five-Year Plans) |\n| :--- | :--- |\n| i. Jawaharlal Nehru | a. Second Five-Year Plan |\n| ii. Manmohan Singh | b. Tenth Five-Year Plan |\n| iii. Atal Bihari Vajpayee | c. Eleventh Five-Year Plan |",
+    "opts": [
+      "i-b, ii-c, iii-a",
+      "i-b, ii-a, iii-c",
+      "i-a, ii-c, iii-b",
+      "i-c, ii-b, iii-a"
+    ],
+    "ans": 2,
+    "exp": "Jawaharlal Nehru initiated the Second Five-Year Plan (i-a), Manmohan Singh the Eleventh Five-Year Plan (ii-c), and Atal Bihari Vajpayee the Tenth Five-Year Plan (iii-b). Hence **i-a, ii-c, iii-b**."
+  },
+  {
+    "n": 109,
+    "sec": "General Awareness",
+    "q": "Match the following subject matters with their concerned Articles.\n\n| List-1 (Subject Matter) | List-2 (Article) |\n| :--- | :--- |\n| 1. Superintendence, direction and control of elections to be vested in an Election Commission | A. Article 329 |\n| 2. Power of Parliament to make provision with respect to election to Legislature | B. Article 324 |\n| 3. Bar of interference by courts in electoral matters | C. Article 327 |",
+    "opts": [
+      "1-C, 2-B, 3-A",
+      "1-A, 2-C, 3-B",
+      "1-B, 2-C, 3-A",
+      "1-A, 2-B, 3-C"
+    ],
+    "ans": 2,
+    "exp": "Article 324 vests election superintendence in the Election Commission (1-B), Article 327 empowers Parliament on election laws (2-C), and Article 329 bars court interference in electoral matters (3-A). Hence **1-B, 2-C, 3-A**."
+  },
+  {
+    "n": 110,
+    "sec": "General Awareness",
+    "q": "Who among the following has written the ‘Badshah Nama’?",
+    "opts": [
+      "Abdul Hamid Lahori",
+      "Babur",
+      "Inayat Khan",
+      "Abul Fazl"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** **Badshah Nama** (Padshahnama), the official chronicle of Mughal Emperor Shah Jahan's reign, was written by **Abdul Hamid Lahori**.\n**Correct Answer:** Option A (Abdul Hamid Lahori)."
+  },
+  {
+    "n": 111,
+    "sec": "General Awareness",
+    "q": "Among the following diseases, which one is NOT inherited?",
+    "opts": [
+      "Muscular dystrophy",
+      "Cystic fibrosis",
+      "Malaria",
+      "Down syndrome"
+    ],
+    "ans": 2,
+    "exp": "**Step-by-Step:** **Malaria** is an infectious protozoan disease (*Plasmodium*, spread by female *Anopheles* mosquito), whereas Muscular dystrophy, Cystic fibrosis, and Down syndrome are genetic/inherited disorders.\n**Correct Answer:** Option C (Malaria)."
+  },
+  {
+    "n": 112,
+    "sec": "General Awareness",
+    "q": "Which of the following are some regions in the world, known for their thriving citrus fruit production?",
+    "opts": [
+      "Caribbean",
+      "Mediterranean regions",
+      "Africa",
+      "Equatorial regions"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** **Mediterranean regions** (warm dry summers, mild wet winters) are world-famous as the \"Orchards of the World\" for citrus fruit production (oranges, lemons, olives, grapes).\n**Correct Answer:** Option B (Mediterranean regions)."
+  },
+  {
+    "n": 113,
+    "sec": "General Awareness",
+    "q": "Match the following:\n\n| Characteristics / Other Name | Name of River |\n| :--- | :--- |\n| A. Area of Badland topography | 1. Godavari |\n| B. Vridh Ganga | 2. Brahmaputra |\n| C. Tsangpo | 3. Kosi |\n| D. Sorrow of Bihar | 4. Chambal |",
+    "opts": [
+      "A-4, B-2, C-1, D-3",
+      "A-1, B-4, C-2, D-3",
+      "A-4, B-1, C-2, D-3",
+      "A-4, B-1, C-3, D-2"
+    ],
+    "ans": 2,
+    "exp": "Chambal is famous for badland topography (A-4), Godavari is called Vridh Ganga (B-1), Brahmaputra is called Tsangpo in Tibet (C-2), and Kosi is the Sorrow of Bihar (D-3). Hence **A-4, B-1, C-2, D-3**."
+  },
+  {
+    "n": 114,
+    "sec": "General Awareness",
+    "q": "According to which of the following foreign travellers did Dhruvasena II attend Harsha’s assembly at Prayag (Allahabad)?",
+    "opts": [
+      "Fa-Hien",
+      "Hiuen Tsang",
+      "Itsing",
+      "Marco Polo"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** The Chinese Buddhist pilgrim **Hiuen Tsang (Xuanzang)** visited India during Harshavardhana's reign and recorded that **Dhruvasena II** (Maitraka ruler of Vallabhi) attended Harsha's quinquennial assembly at **Prayag**.\n**Correct Answer:** Option B (Hiuen Tsang)."
+  },
+  {
+    "n": 115,
+    "sec": "General Awareness",
+    "q": "Match the following details regarding Phase-I of Bharatmala Project.\n\n| Scheme | Targeted Length (in km) |\n| :--- | :--- |\n| A. Economic corridors | 1. 9000 |\n| B. Border and international connectivity roads | 2. 2000 |\n| C. Expressways | 3. 800 |\n| D. Inter-corridors and feeder roads | 4. 6000 |",
+    "opts": [
+      "A-1, B-3, C-2, D-4",
+      "A-1, B-2, C-4, D-3",
+      "A-1, B-2, C-3, D-4",
+      "A-4, B-2, C-3, D-1"
+    ],
+    "ans": 2,
+    "exp": "Bharatmala Phase-I targets: Economic corridors 9,000 km (A-1), Border & international roads 2,000 km (B-2), Expressways 800 km (C-3), Inter-corridors & feeder roads 6,000 km (D-4). Hence **A-1, B-2, C-3, D-4**."
+  },
+  {
+    "n": 116,
+    "sec": "General Awareness",
+    "q": "What are the elements in group zero commonly known as?",
+    "opts": [
+      "Volatile",
+      "Inert gases",
+      "Radioactive",
+      "Reactive"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** Group 0 (modern **Group 18**: He, Ne, Ar, Kr, Xe, Rn) elements have completely filled valence shells and are called **Inert gases** (or Noble gases).\n**Correct Answer:** Option B (Inert gases)."
+  },
+  {
+    "n": 117,
+    "sec": "General Awareness",
+    "q": "Match List-I with List-II.\n\n| List-I (Acid) | List-II (Food Source) |\n| :--- | :--- |\n| A. Carbonic acid | 1. Mustard oil |\n| B. Lauric acid | 2. Butter |\n| C. Butyric acid | 3. Soda Water |\n| D. Erucic acid | 4. Coconut milk |",
+    "opts": [
+      "A-2, B-3, C-1, D-4",
+      "A-3, B-4, C-2, D-1",
+      "A-4, B-2, C-3, D-1",
+      "A-1, B-4, C-2, D-3"
+    ],
+    "ans": 1,
+    "exp": "Carbonic acid is in soda water (A-3), lauric acid in coconut milk (B-4), butyric acid in butter (C-2), and erucic acid in mustard oil (D-1). Hence **A-3, B-4, C-2, D-1**."
+  },
+  {
+    "n": 118,
+    "sec": "General Awareness",
+    "q": "Which of the following is a possible criticism of privatisation?",
+    "opts": [
+      "Expansion of bureaucracy and efficiency in public enterprises",
+      "Excessive government interference into private businesses",
+      "Reduced competition and innovation in the market",
+      "Limited access to essential services for marginalised populations"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** A key criticism of **privatisation** is that profit-driven private firms may raise prices or skip unprofitable areas, leading to **limited access to essential services for marginalised populations**.\n**Correct Answer:** Option D."
+  },
+  {
+    "n": 119,
+    "sec": "General Awareness",
+    "q": "Who was the second vice-President of India?",
+    "opts": [
+      "Krishna Kant",
+      "Dr Zakir Hussain",
+      "Dr S Radhakrishnan",
+      "VV Giri"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** **Dr. Zakir Hussain** served as the **2nd Vice-President of India** (1962–1967), succeeding Dr. S. Radhakrishnan (1st, 1952–1962), and later became the 3rd President of India.\n**Correct Answer:** Option B (Dr Zakir Hussain)."
+  },
+  {
+    "n": 120,
+    "sec": "General Awareness",
+    "q": "Among the choices listed, which one is NOT a form of cancer?",
+    "opts": [
+      "Sarcoma",
+      "Lymphoma",
+      "Carcinoma",
+      "Glaucoma"
+    ],
+    "ans": 3,
+    "exp": "**Step-by-Step:** **Glaucoma** is an eye disorder caused by high intraocular pressure damaging the optic nerve—NOT a cancer. Sarcoma, Lymphoma, and Carcinoma are all types of cancer.\n**Correct Answer:** Option D (Glaucoma)."
+  },
+  {
+    "n": 121,
+    "sec": "General Awareness",
+    "q": "Match List-I with List-II.\n\n| List-I (Chemical compound) | List-II (Spices) |\n| :--- | :--- |\n| A. Curcuminoids | 1. Cardamom |\n| B. 1,8-cineole | 2. Black pepper |\n| C. Eugenol | 3. Turmeric |\n| D. Piperine | 4. Cloves |",
+    "opts": [
+      "A-4, B-3, C-2, D-1",
+      "A-3, B-1, C-4, D-2",
+      "A-3, B-1, C-2, D-4",
+      "A-1, B-4, C-3, D-2"
+    ],
+    "ans": 1,
+    "exp": "Curcuminoids are in turmeric (A-3), 1,8-cineole in cardamom (B-1), eugenol in cloves (C-4), and piperine in black pepper (D-2). Hence **A-3, B-1, C-4, D-2**."
+  },
+  {
+    "n": 122,
+    "sec": "General Awareness",
+    "q": "The Constitution (Scheduled Tribes) Order (Fourth Amendment) Bill, 2022 was passed in Rajya Sabha in December 2022. It seeks to amend the Constitution (Scheduled Tribes) Order, 1950, with respect to its application to the State of _________.",
+    "opts": [
+      "Karnataka",
+      "Rajasthan",
+      "Manipur",
+      "Goa"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** The **Constitution (Scheduled Tribes) Order (Fourth Amendment) Bill, 2022** amended the ST list for **Karnataka** to include the **Betta-Kuruba** community as a synonym for Kadu Kuruba.\n**Correct Answer:** Option A (Karnataka)."
+  },
+  {
+    "n": 123,
+    "sec": "General Awareness",
+    "q": "Identify the INCORRECTLY matched pair(s) of the British Governor-Generals of India and the events with which they are associated.",
+    "opts": [
+      "Only (i)",
+      "Only (i) and (iii)",
+      "Only (ii) and (iii)",
+      "Only (ii)"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** Among the listed Governor-General pairs, pairs **(i) and (iii)** are mismatched while pair (ii) is correctly matched.\n**Correct Answer:** Option B (Only (i) and (iii))."
+  },
+  {
+    "n": 124,
+    "sec": "General Awareness",
+    "q": "In September 2022, the Government of _____________ decided to launch a campaign aimed at women’s safety titled ‘Hamar Beti Hamar Maan’ (our daughter, our honour). Its focus will be creating awareness on safety measures among school- and college-going girls and prioritising registration and investigation of women-related crimes.",
+    "opts": [
+      "Chhattisgarh",
+      "Bihar",
+      "Jharkhand",
+      "Madhya Pradesh"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** In September 2022, the **Chhattisgarh** Government launched the **'Hamar Beti Hamar Maan'** women's safety campaign for school/college girls and faster investigation of crimes against women.\n**Correct Answer:** Option A (Chhattisgarh)."
+  },
+  {
+    "n": 125,
+    "sec": "General Awareness",
+    "q": "Which Committee had suggested a penalty or punishment for the non-performance of Fundamental Duties?",
+    "opts": [
+      "Indira Gandhi Committee",
+      "Morarji Desai Committee",
+      "Swaran Singh Committee",
+      "Verma Committee"
+    ],
+    "ans": 2,
+    "exp": "**Step-by-Step:** The **Swaran Singh Committee** (1976) recommended adding Fundamental Duties (42nd Amendment, Art. 51A) and also suggested Parliament prescribe a **penalty/punishment** for their non-performance (though that penalty clause was not adopted).\n**Correct Answer:** Option C (Swaran Singh Committee)."
+  },
+  {
+    "n": 126,
+    "sec": "General Awareness",
+    "q": "What kind of energy is associated with falling coconuts, speeding cars, rolling stones and flying aircraft?",
+    "opts": [
+      "Potential energy",
+      "Kinetic Energy",
+      "Elastic energy",
+      "Radiant energy"
+    ],
+    "ans": 1,
+    "exp": "**Step-by-Step:** Objects in motion (falling coconuts, speeding cars, rolling stones, flying aircraft) possess **Kinetic Energy** ($KE = \\frac{1}{2}mv^2$).\n**Correct Answer:** Option B (Kinetic Energy)."
+  },
+  {
+    "n": 127,
+    "sec": "General Awareness",
+    "q": "Match the positions in List I with the states in List II, related to the 36th National Games 2022, and select the correct answer from the codes below.\n\n| List I (Positions) | List II (States / Team) |\n| :--- | :--- |\n| A. I position in medal tally | (i) Maharashtra |\n| B. II position in medal tally | (ii) Haryana |\n| C. III position in medal tally | (iii) Karnataka |\n| D. IV position in medal tally | (iv) Services Sports Control Board |",
+    "opts": [
+      "A-ii, B-i, C-iii, D-iv",
+      "A-i, B-iii, C-ii, D-iv",
+      "A-iv, B-i, C-ii, D-iii",
+      "A-i, B-ii, C-iii, D-iv"
+    ],
+    "ans": 2,
+    "exp": "At the 36th National Games (2022): 1st Services Sports Control Board (A-iv), 2nd Maharashtra (B-i), 3rd Haryana (C-ii), 4th Karnataka (D-iii). Hence **A-iv, B-i, C-ii, D-iii**."
+  },
+  {
+    "n": 128,
+    "sec": "General Awareness",
+    "q": "Based on current scientific knowledge, it is currently postulated that the Earth has an estimated age of:",
+    "opts": [
+      "about 4,50,00,00,000 years",
+      "about 45,00,000 years",
+      "about 95,00,00, 00 years",
+      "about 65,00,000 years"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** Radiometric dating places the Earth's age at approximately **4.5 billion years** $= 4,50,00,00,000$ years.\n**Correct Answer:** Option A (about 4,50,00,00,000 years)."
+  },
+  {
+    "n": 129,
+    "sec": "General Awareness",
+    "q": "Which of the following options represents the total income earned by individuals from all the sources before deduction of personal income taxes?",
+    "opts": [
+      "Personal income",
+      "Gross income",
+      "Disposable income",
+      "National income"
+    ],
+    "ans": 0,
+    "exp": "**Step-by-Step:** **Personal Income** is the total income received by individuals from all sources *before* deducting direct personal income taxes (after deducting personal taxes, it becomes *Disposable Income*).\n**Correct Answer:** Option A (Personal income)."
+  },
+  {
+    "n": 130,
+    "sec": "General Awareness",
+    "q": "In September 2022,the _____________ Assembly sets aside one day for women MLAs to speak about women issues such as safety, health, hygiene and education .",
+    "opts": [
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Uttar Pradesh",
+      "Punjab"
+    ],
+    "ans": 2,
+    "exp": "**Step-by-Step:** In September 2022, the **Uttar Pradesh** Legislative Assembly reserved a special full day exclusively for **women MLAs** to debate women's safety, health, hygiene, and education.\n**Correct Answer:** Option C (Uttar Pradesh)."
+  },
+  {
+    "n": 131,
+    "sec": "Computer",
+    "q": "In Microsoft Word, what is the purpose of the 'Print Preview' feature?",
+    "opts": [
+      "To check the spelling and grammar of the document.",
+      "To format the font and style of the document.",
+      "To insert images and graphics into the document.",
+      "To view how the document will appear when printed."
+    ],
+    "ans": 3,
+    "exp": "Print Preview shows an exact layout preview of how the document pages will look when printed."
+  },
+  {
+    "n": 132,
+    "sec": "Computer",
+    "q": "In MS Office 365, the Page Setup dialog box can be found under which of the following tabs?",
+    "opts": [
+      "Draw",
+      "Home",
+      "Layout",
+      "Insert"
+    ],
+    "ans": 2,
+    "exp": "In MS Office 365 (Word), margins, orientation, size, and the Page Setup dialog box are located under the **Layout** tab."
+  },
+  {
+    "n": 133,
+    "sec": "Computer",
+    "q": "What is a 'Trojan' in the context of network security?",
+    "opts": [
+      "A program that monitors network traffic for security breaches.",
+      "Malicious software disguised as legitimate software to gain unauthorised access.",
+      "A protocol used for secure communication between devices on a network.",
+      "A type of firewall that protects against viruses and malware."
+    ],
+    "ans": 1,
+    "exp": "A **Trojan** (Trojan horse) is malware disguised as legitimate software to trick users into installing it and granting unauthorized access."
+  },
+  {
+    "n": 134,
+    "sec": "Computer",
+    "q": "Which of the following is NOT an example of a web browser?",
+    "opts": [
+      "Opera",
+      "Google Chrome",
+      "Facebook",
+      "Apple Safari"
+    ],
+    "ans": 2,
+    "exp": "**Facebook** is a social networking platform, whereas Opera, Google Chrome, and Apple Safari are web browsers."
+  },
+  {
+    "n": 135,
+    "sec": "Computer",
+    "q": "In File Explorer of Windows 10, the keyboard shortcut 'Num Lock + Asterisk sign (*)' is used to ______.",
+    "opts": [
+      "collapse the selected folder",
+      "display the contents of the selected folder",
+      "open the properties dialog box for the selected item",
+      "display all subfolders under the selected folder"
+    ],
+    "ans": 3,
+    "exp": "Pressing **Num Lock + Asterisk (*)** in Windows File Explorer expands and displays all subfolders under the selected folder."
+  },
+  {
+    "n": 136,
+    "sec": "Computer",
+    "q": "A high speed memory is placed between the Central Processing Unit (CPU) and the primary memory known as ______ memory.",
+    "opts": [
+      "cache",
+      "read only",
+      "secondary",
+      "virtual"
+    ],
+    "ans": 0,
+    "exp": "**Cache memory** is a high-speed SRAM buffer placed between the CPU and main memory (RAM) to reduce access latency."
+  },
+  {
+    "n": 137,
+    "sec": "Computer",
+    "q": "What is a cell in Microsoft Excel?",
+    "opts": [
+      "A small diagram or chart.",
+      "A single worksheet within a workbook.",
+      "A separate file used to store data.",
+      "The intersection of a row and a column in a worksheet."
+    ],
+    "ans": 3,
+    "exp": "In Excel, a **cell** is the rectangular unit formed by the intersection of a row and a column (e.g., A1)."
+  },
+  {
+    "n": 138,
+    "sec": "Computer",
+    "q": "What is the function of the cache memory in a computer's memory hierarchy?",
+    "opts": [
+      "To manage the allocation of memory resources to different programs.",
+      "To provide permanent storage for data and files.",
+      "To store frequently used data for faster access by the CPU.",
+      "To control the flow of data between the CPU and memory."
+    ],
+    "ans": 2,
+    "exp": "Cache memory stores frequently accessed instructions and data close to the CPU so they can be retrieved much faster than from RAM."
+  },
+  {
+    "n": 139,
+    "sec": "Computer",
+    "q": "Which of the following is an example of an input device in a computer?",
+    "opts": [
+      "Touchscreen",
+      "Speaker",
+      "Monitor",
+      "Printer"
+    ],
+    "ans": 0,
+    "exp": "A **Touchscreen** accepts touch input (while Speaker, Monitor, and Printer are output devices)."
+  },
+  {
+    "n": 140,
+    "sec": "Computer",
+    "q": "In File Explorer of Windows 11, which of the following tabs includes the 'hidden items' option?",
+    "opts": [
+      "View",
+      "Home",
+      "File",
+      "Share"
+    ],
+    "ans": 0,
+    "exp": "In Windows 11 File Explorer, the **View** menu (View → Show → Hidden items) toggles visibility of hidden files and folders."
+  },
+  {
+    "n": 141,
+    "sec": "Computer",
+    "q": "What is the keyboard shortcut for 'Copy' in most Windows applications?",
+    "opts": [
+      "Ctrl + V",
+      "Ctrl + Z",
+      "Ctrl + C",
+      "Ctrl + X"
+    ],
+    "ans": 2,
+    "exp": "**Ctrl + C** copies selected text or items to the clipboard (Ctrl + V pastes, Ctrl + X cuts, Ctrl + Z undoes)."
+  },
+  {
+    "n": 142,
+    "sec": "Computer",
+    "q": "Which of the following is an example of a GUI-based user agent in email?",
+    "opts": [
+      "Elm",
+      "Mail",
+      "Pine",
+      "Netscape"
+    ],
+    "ans": 3,
+    "exp": "**Netscape** (Netscape Mail/Communicator) is a GUI-based email user agent, whereas Elm, Mail, and Pine are command-line/text-based."
+  },
+  {
+    "n": 143,
+    "sec": "Computer",
+    "q": "Which networking device operates at Layer 2 of the OSI model and forwards data based on MAC addresses?",
+    "opts": [
+      "Switch",
+      "Firewall",
+      "Router",
+      "Hub"
+    ],
+    "ans": 0,
+    "exp": "A network **Switch** operates at Layer 2 (Data Link Layer) and forwards frames using MAC addresses."
+  },
+  {
+    "n": 144,
+    "sec": "Computer",
+    "q": "When the sender and receiver of an email are on the same system, we need only ______ user agents.",
+    "opts": [
+      "six",
+      "three",
+      "two",
+      "four"
+    ],
+    "ans": 2,
+    "exp": "When both sender and receiver share the same mail system, only **two** user agents (one for the sender and one for the receiver) are required."
+  },
+  {
+    "n": 145,
+    "sec": "Computer",
+    "q": "A/An ______ is an organisation that connects its subscriber's computer using modem to the Internet.",
+    "opts": [
+      "Uniform Resource Locator",
+      "Web Server",
+      "Internet Service Provider",
+      "Web Browser"
+    ],
+    "ans": 2,
+    "exp": "An **Internet Service Provider (ISP)** provides subscribers with Internet connectivity."
+  },
+  {
+    "n": 146,
+    "sec": "Computer",
+    "q": "Which backup device provides a convenient way to create system images and complete backups, but may require a lengthy restoration process?",
+    "opts": [
+      "DVD-RW disc",
+      "Network-attached storage (NAS)",
+      "Solid-state drive (SSD)",
+      "Tape drive"
+    ],
+    "ans": 3,
+    "exp": "**Tape drives** offer high-capacity sequential archival backups, though sequential access makes restoration slower."
+  },
+  {
+    "n": 147,
+    "sec": "Computer",
+    "q": "What is a 'Firewall' in the context of network security?",
+    "opts": [
+      "A hardware device used to boost network performance.",
+      "A security mechanism that filters and controls network traffic.",
+      "A software application for managing files and folders.",
+      "A type of malware that spreads through email attachments."
+    ],
+    "ans": 1,
+    "exp": "A **Firewall** monitors and filters incoming and outgoing network traffic according to predefined security rules."
+  },
+  {
+    "n": 148,
+    "sec": "Computer",
+    "q": "In computer registers, MAR stands for ______.",
+    "opts": [
+      "Memory Access Register",
+      "Main Access Register",
+      "Memory Address Register",
+      "Main Address Register"
+    ],
+    "ans": 2,
+    "exp": "**MAR** stands for **Memory Address Register**, which holds the memory address of the data or instruction to be accessed."
+  },
+  {
+    "n": 149,
+    "sec": "Computer",
+    "q": "In MS-Excel 2019, what does the SUM function do?",
+    "opts": [
+      "It finds the average of values in a range.",
+      "It counts the number of cells in a range.",
+      "It multiplies the values in a range.",
+      "It adds up the values in a range."
+    ],
+    "ans": 3,
+    "exp": "The **SUM** function adds all numeric values in the specified cell range."
+  },
+  {
+    "n": 150,
+    "sec": "Computer",
+    "q": "What is the primary purpose of RAM (Random Access Memory) in a computer?",
+    "opts": [
+      "Providing long-term storage for programs",
+      "Providing temporary storage for data that the CPU is currently processing",
+      "Managing peripheral devices",
+      "Storing permanent data and files"
+    ],
+    "ans": 1,
+    "exp": "**RAM** is volatile primary memory that temporarily holds active programs and data currently being processed by the CPU."
+  }
+]
